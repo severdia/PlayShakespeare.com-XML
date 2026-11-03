@@ -38,6 +38,7 @@
 29. [Attribute Addenda](#29-attribute-addenda)
 30. [Generating Open-Source Editions from Pro XML](#30-generating-open-source-editions-from-pro-xml)
 31. [TEI Alignment & Legacy Reference (PDF/DTD)](#31-tei-alignment--legacy-reference-pdfdtd)
+32. [Editorial Conventions and Catalogue Rules](#32-editorial-conventions-and-catalogue-rules)
 
 ---
 
@@ -113,6 +114,10 @@ Located in `/plays/first_folio_editions/`. These files use a simplified structur
   <performances>...</performances>  <!-- may contain only <media> -->
   <listBibl type="sources">...</listBibl>
   <fileDesc>...</fileDesc>
+  <statistics>                      <!-- genre and verse form only; see §7 -->
+    <category type="genre">Narrative poem</category>
+    <category subtype="form">Rhyme Royal</category>
+  </statistics>
   <poemdescription>...</poemdescription>
   <poemintro>...</poemintro>
   <poembody>
@@ -135,6 +140,10 @@ Located in `/plays/first_folio_editions/`. These files use a simplified structur
   <editions>...</editions>
   <listBibl type="sources">...</listBibl>
   <fileDesc>...</fileDesc>
+  <statistics>
+    <category type="genre">Sonnet sequence</category>
+    <category subtype="form">Shakespearean sonnet</category>
+  </statistics>
   <sonnets>
     <sonnet num="1" ...>
       <desc>...</desc>
@@ -302,6 +311,9 @@ Approximate year or date range when the work was written. Text content (e.g., `"
 |---|---|---|---|
 | `rend` | Optional | Enum | `"long"` to display the full date range. |
 
+The app catalogue (`shakespeare.plist`, key `date`) carries a single year for sorting: the
+**earliest** year of this range (`1600-3` → `1600`). See §32.
+
 ### `<register>`
 
 The Stationers' Register entry date.
@@ -443,6 +455,11 @@ A single statistical value. Self-closing element.
 </statistics>
 ```
 
+**Counting rules.** `numberOfCharacters` is the number of `<castItem>` entries minus those with
+`category="extra"` and `category="animal"`. `numberOfLines` is the count of numbered (`gn`)
+original lines; `numberOfScenes` counts scenes, prologues and epilogues. `verse` and `prose`
+percentages are by words, not lines. See §32 for the other conventions.
+
 ### `<category>` (within `<statistics>`)
 
 A categorical classification for the work.
@@ -450,13 +467,19 @@ A categorical classification for the work.
 | Attribute | Required | Type | Description |
 |---|---|---|---|
 | `type` | Conditional | Enum | `"genre"` — primary genre of the work. |
-| `subtype` | Conditional | Enum | Secondary classification type: `"period"` or `"subgenre"`. |
+| `subtype` | Conditional | Enum | Secondary classification type: `"period"` or `"subgenre"` (plays), `"form"` (poems). |
 
-**Known `type="genre"` values:** `Comedy`, `Tragedy`, `History`
+**Known `type="genre"` values (plays):** `Comedy`, `Tragedy`, `History`
+
+**Known `type="genre"` values (poems):** `Narrative poem`, `Lyric poem`, `Anthology`, `Occasional poem`, `Sonnet sequence`, `Elegy`
 
 **Known `subtype="period"` values:** `Elizabethan`, `Jacobean`, `Roman`
 
 **Known `subtype="subgenre"` values:** `Late Romance`, `Problem`, `Roman`
+
+**Known `subtype="form"` values (poems):** `Rhyme Royal`, `Sixain`, `Quatrains and tercets`, `Mixed`, `Tercets`, `Shakespearean sonnet`, `Ten-line stanza`, `Heroic quatrains`
+
+**Poems.** In poem and sonnet files `<statistics>` sits directly after `</fileDesc>` and contains only the two `<category>` elements — one `type="genre"` and one `subtype="form"` — with no `<num>` or `<common>` children. The form names the work's dominant stanza; a work of mixed forms (The Passionate Pilgrim) uses `Mixed`. TEI equivalent: `teiHeader/profileDesc/textClass/keywords/term`.
 
 ### `<common>`
 
@@ -482,15 +505,16 @@ A summary list of distinct scene locations used in the play.
 |---|---|---|---|
 | `numberOfLocations` | Optional | Integer | Count of distinct locations. |
 
-### `<placename>` (within `<locations>`)
+### `<placeName>` (within `<locations>`)
 
 A single location.
 
 | Attribute | Required | Type | Description |
 |---|---|---|---|
-| `numberOfWords` | Optional | Integer | Total word count spoken in scenes set at this location. |
+| `id` | Required | UUID | Identifies the location; every section set there carries the same id on its `<scenelocation>` (§13), as a soliloquy's `<sp id>` matches its index entry. |
+| `numberOfWords` | Optional | Integer | Total word count spoken in sections set at this location: the sum of `numberOfVerseWords` + `numberOfProseWords` over every `<scene>`, `<prologue>` and `<epilogue>` whose `<scenelocation id>` matches. |
 
-Text content: The location description as it appears in scene headings.
+Text content: The location description. A section's heading may be worded a little differently (a town name added, "a room in the palace" against "a palace room"); the id, not the wording, ties them together.
 
 ---
 
@@ -852,7 +876,7 @@ Child elements within `<scene>` (standard editions):
 | Element | Description |
 |---|---|
 | `<scenetitle>` | Display title of the scene. |
-| `<scenelocation>` | Location description for the scene. |
+| `<scenelocation>` | Location description for the scene, with `id` = the `<placeName id>` of its entry in the locations index (§8). Empty, and without an id, for a prologue, chorus or induction section with no place (e.g. *The Winter's Tale* 4.1, Time); an induction with a place (*The Taming of the Shrew*) has both. Historical editions carry no id (they have no index). |
 | `<scenetime>` | Time setting (e.g., "At midnight."). |
 | `<scenepersonae>` | List of characters in this scene. |
 | `<scenelanguage>` | Languages used in this scene (with nested `<language>` and `<statistics>`). |
@@ -1292,26 +1316,82 @@ Text content: The word as it appears in the text.
 
 ### `<name>`
 
-Marks a named entity in the text.
+Marks a named entity in the text. `<name>` records *what* the words are; it carries no
+formatting of its own. Appearance is recorded separately in `rend`, so the same tag serves
+the modern editions (where names are set in roman) and the historical editions (where the
+original often sets them in italic).
 
 | Attribute | Required | Type | Description |
 |---|---|---|---|
 | `type` | Required | Enum | Entity type. Values: `"title"`, `"person"`, `"deity"`, `"religious"`, `"historical"`, `"place"`, `"song"`. |
 | `subtype` | Optional | String | Further classification. For `"deity"`: `"greek-roman"`, `"Roman"`. For `"religious"`: `"biblical"`. For `"historical"`: `"folklore"`. |
-| `rend` | Optional | Enum | `"noitalic"` to suppress italic formatting. |
+| `rend` | Optional | Enum | How the name is set, where that differs from its surroundings. `"italic"` or `"noitalic"`. See the rules below. |
 | `role` | Optional | String | In `<publicationStmt>`, used to mark the editor's role (e.g., `role="editor"`). |
+
+#### `rend` values
+
+A name inherits the style of the text around it. `rend` is used only where the name is set
+differently from that text.
+
+| Value | Meaning | Typical use |
+|---|---|---|
+| *(absent)* | The name looks like the text around it. | Names in the modern editions. Names inside historical stage directions, which are already italic. Names in header blocks (`<publicationStmt>`, `<listBibl>`, `<performances>`). |
+| `"italic"` | The name is set in italic inside roman text. | Names in the verse and prose of the historical editions, where the original prints them in italic. Every `type="title"` and `type="song"` (see below). |
+| `"noitalic"` | The name is set in roman inside italic text. | A name the original prints in roman inside an italic stage direction, an italic letter, or a character description. |
+
+`rend` is a statement about the source, not a request to the stylesheet. In the historical
+editions it records what the printer did; the stylesheets follow it. In the modern editions no
+name carries `rend` except titles and songs.
+
+#### Titles and songs
+
+`type="title"` and `type="song"` always take `rend="italic"`, in every file type and in every
+block (dialogue, synopsis, notes, bibliography, the `<songs>` index). Titles of works and of
+songs are italic by editorial convention, not by the typography of any one source, and the
+attribute makes that explicit rather than leaving it to the stylesheet to infer from `type`.
+This holds even where the surrounding text is already italic, such as a song named inside a
+historical stage direction: the attribute is kept for consistency, and the stylesheet shows the
+title the same as the text around it.
+
+```xml
+<l gn="1419" n="354" form="prose">Can you play <name type="title" rend="italic">&#8220;The Murder of Gonzago&#8221;</name>?</l>
+<name type="song" rend="italic">Come Away</name>
+```
+
+#### Partly italic names (historical editions)
+
+The tag always covers the whole name, even when the original sets part of it differently.
+The part that differs is marked inside the name with `<emph>`:
+
+- a roman initial inside an italic name: `<name type="person" rend="italic"><emph rend="noitalic">H</emph>amlet</name>`
+- a roman plural or possessive ending: `<name type="person" rend="italic">Hamlet<emph rend="noitalic">s</emph></name>`
+- an italic initial inside a roman name: `<name type="person"><emph>H</emph>amlet</name>`
+
+Do not start the tag after the initial or end it before the ending (`P<name>roximus</name>`,
+`<name>Hamlet</name>s`). A tag that covers only the italic letters is a formatting tag, and the
+name it holds is not the name.
 
 **Examples:**
 ```xml
-<name type="title">The Passionate Pilgrim</name>
-<name type="person">Barnardo</name>
+<!-- modern edition: no rend -->
+<l gn="12" n="12">Well, good night. If you do meet <name type="person">Horatio</name> and <name type="person">Marcellus</name>,</l>
+
+<!-- historical edition, italic name in roman verse -->
+<l gn="12" n="12">Well, goodnight. If you do meet <name type="person" rend="italic">Horatio</name> and</l>
+
+<!-- historical edition, stage direction: the direction is italic, the names follow it -->
+<stage sgn="14.01" sn="14.01" rend="center">Enter <name type="person">Horatio</name>, and <name type="person">Marcellus</name>.</stage>
+
+<!-- historical edition, stage direction with a name the printer set in roman -->
+<stage sgn="390.02" sn="0.01" rend="center">Enter <name type="person" rend="noitalic">Hamlet</name>.</stage>
+
+<!-- other types -->
 <name type="deity" subtype="greek-roman">Zeus</name>
 <name type="deity" subtype="Roman">Goddess of Love</name>
 <name type="religious" subtype="biblical">Moses</name>
 <name type="historical">Hostilius</name>
 <name type="historical" subtype="folklore">Merlin</name>
 <name type="place">Ireland</name>
-<name type="song">Come Away</name>
 ```
 
 ### `<date>` (inline)
@@ -1359,6 +1439,11 @@ Apply or remove italic formatting.
 | `rend` | Optional | Enum | `"noitalic"` to render as normal (removes default italic). `"ls8"` and similar letter-spacing values may appear in historical editions. |
 
 Default behavior (no `rend`): Renders in italics.
+
+`<emph>` is for italic that is not a name: foreign words, letters, mottoes, quoted matter.
+Where the italic text is a proper name, use `<name rend="italic">` instead, so the entity is
+recorded and the italic with it. Inside a `<name>`, `<emph rend="noitalic">` marks the letters
+the original sets in roman (an initial, a plural or possessive ending); see `<name>`.
 
 ### `<bold>`
 
@@ -1466,6 +1551,33 @@ Historical edition files are located in `/plays/first_folio_editions/`. As of 20
 All files use the XSL stylesheet `../xsl/folios-and-quartos.xsl` (not `plays.xsl`).
 
 Historical editions are **companion files** to the main PS edition files — they share character UUIDs with the corresponding main play file and are cross-referenced via `corresp` attributes. They are not replacements or supplements in the editorial sense; they represent distinct source texts encoded in a simplified schema focused on faithful transcription of the original.
+
+**Speech matching across editions.** The `<sp id>` UUID is shared between a historical
+edition and its PlayShakespeare edition so that Compare View can keep the two texts in step. The
+match is editorial, not mechanical: the editions can be nearly identical, differ in detail, or
+overlap very little (*The Taming of A Shrew* against *The Taming of the Shrew*, *King Leir*
+against *King Lear*). The same lines may be given to a different speaker, gathered into one
+speech in one edition and spread across several with stage directions between them in the
+other, or paraphrased rather than repeated. A matching id therefore means "this is the
+corresponding passage", and a speaker prefix that differs from the modern text is not by itself
+an error. Checking a match needs a reading of the text, not a text comparison.
+
+**Speaker tags in historical editions.** `<speaker short="…">` holds the normalised tag that is
+looked up in the edition's own `<castList>` (a `<role short>` or a `<persaliases>` entry); the
+element text keeps the printed prefix. A tag that is in no cast entry breaks highlighting and
+the speaker filter. When the printed prefix is ambiguous or belongs to another character
+(Hamlet Q1 prints "2." for both Barnardo and the Second Clown; Measure for Measure F1 gives the
+Boy's song to "Moth"), the `short` is resolved against the PlayShakespeare edition through the
+shared `<sp id>`, and the printed form stays as the element text. Group prefixes that the
+PlayShakespeare edition carries as aliases (`ALL QUEENS.`, `BOTH WIT.`, `CHIL.`) are added as
+aliases on the same cast items; a character the historical cast list lacks is added with the
+PlayShakespeare uuid. A bare `ALL.` stays unmapped unless the PlayShakespeare edition itself
+lists `ALL.` as an alias (Locrine, Sejanus).
+
+**Manuscripts.** The four `variant="manuscript"` editions (*Sir Thomas More*, *The Second
+Maiden's Tragedy*, *To the Queen*, *Shall I Die?*) are facsimile images of handwritten pages.
+They are deliberately absent from the search index (`index_fts.db`), because there is no text
+to index.
 
 ### 20.2 Top-Level File Structure
 
@@ -1577,6 +1689,10 @@ Historical editions often do not divide the text into the same act/scene structu
 **Note:** The `actnum` attribute is a valid alternative to `num` on `<actref>` elements in first_folio_editions files.
 
 Contains `<sceneref>` (not `<scene>`) elements.
+
+**How the app's table of contents reads these (`shakespeare_FF.plist`).** The historical edition's menu shows a division printed in the facsimile — a `<scene>` with its `<scenetitle>` — under that printed title ("Scena Secunda."), with the modern number in parentheses after it when the two differ ("Scena Tertia. (Scene 2)"). A modern scene that the facsimile does not divide off — a `<sceneref>`, or a `<milestone type="start">` where a modern scene break falls inside a longer original scene — appears as "(Scene N)" in parentheses alone. So "(Scene 5)" after Cymbeline F1's four act-2 scenes is correct: modern editions split F1's Scena Quarta, and the milestone marks where. An act title may be shown either as the section name or as its first entry. Prologues, inductions and epilogues are not entries. When auditing the catalogue against the files, a parenthesised entry with no `<sceneref>` or `<milestone>` behind it, or an unparenthesised one with no `<scene>`, is the mismatch to flag; a different count alone is not.
+
+**`<milestone>`** — two uses. With `type="start"` / `type="end"` and a `corresp`, a pair brackets the stretch of an original scene that modern editions divide off as a scene of their own (Cymbeline F1 2.4 → modern 2.5). Without a `type` (`<milestone actnum="5" num="2" />`), an empty marker at the point where a modern scene would fall that the edition has no text for at all (The Merry Wives Q1 5.1–5.4, The Spanish Tragedy Q1 3.13, Mucedorus Q1 1.1): it keeps the menu's "(Scene N)" entry and gives the Compare View a place to scroll to.
 
 **`<sceneref>`** — used when the PS edition has scene divisions but the historical source does not, or when scene boundaries differ. Marks the span of text corresponding to a PS scene.
 
@@ -1723,6 +1839,8 @@ Historical editions do not include `<l variant="modern">` translations.
 Historical edition files share character UUIDs with the corresponding main PS edition file. A `castItem` in `hamlet_FF.xml` with `id="91d29aa8-..."` is the same character as the `castItem` with the same UUID in `hamlet/hamlet.xml`. This cross-file UUID linkage connects the historical text to the full analytical data in the PS edition.
 
 The `corresp` attributes on `<act>`, `<actref>`, `<scene>`, `<sceneref>`, and `<prologueref>` elements map each historical unit to its PS edition equivalent (e.g., `corresp="scene-1-4"` links to PS scene 1.4).
+
+Speeches are linked the same way: a historical `<sp id>` is the UUID of the PS edition speech whose words it carries, which is what the Compare View uses to keep the two editions in step. The link is an editorial judgement on the text, not on the speaker: the same lines may belong to a different character in another edition, one modern speech may be split across several historical ones (they share its id) or several modern speeches run together in one historical speech (it carries the first one's id), and a line may be paraphrased rather than repeated. A speech with no counterpart (the bad quartos, *A Shrew*, *King Leir*) has no id. When auditing the links, compare the words: a link is wrong only when the speech's words are found almost entirely in a different modern speech next to its position and hardly at all in the linked one.
 
 Role names in historical edition castLists may differ from main PS edition names for the same UUID. Differences fall into two categories:
 1. **Orthographic variants** — reflecting original spelling in the historical source (e.g., "Courtezan" for "Courtesan", "Halberds" for "Halberdiers"). Expected.
@@ -1901,8 +2019,11 @@ Values for `form` on `<l>`:
 
 ### 22.9 Genre Values
 
-Values for `<category type="genre">`:
+Values for `<category type="genre">` in plays:
 `Comedy`, `Tragedy`, `History`
+
+Values for `<category type="genre">` in poems:
+`Narrative poem`, `Lyric poem`, `Anthology`, `Occasional poem`, `Sonnet sequence`, `Elegy`
 
 ### 22.10 Period/Subgenre Values
 
@@ -1911,6 +2032,9 @@ Values for `<category subtype="period">`:
 
 Values for `<category subtype="subgenre">`:
 `Late Romance`, `Problem`, `Roman`
+
+Values for `<category subtype="form">` (poems only):
+`Rhyme Royal` (7-line ababbcc: Lucrece, A Lover's Complaint), `Sixain` (6-line ababcc: Venus and Adonis), `Quatrains and tercets` (Phoenix and Turtle), `Mixed` (Passionate Pilgrim), `Tercets` (To the Queen), `Shakespearean sonnet` (Sonnets), `Ten-line stanza` (Shall I Die), `Heroic quatrains` (Funeral Elegy)
 
 ### 22.11 Speaker/Stage Rend Values
 
@@ -1927,7 +2051,9 @@ Values for `<category subtype="subgenre">`:
 | `parens` | `<sp>` | Wrap speech in parentheses |
 | `indent(N)` | `<l>` | Indent by N syllables (shared verse lines) |
 | `indent` | `<l>` | Single paragraph indent |
-| `noitalic` | `<name>`, `<emph>` | Remove default italic formatting |
+| `italic` | `<name>` | Name set in italic inside roman text; always on `type="title"` and `type="song"` |
+| `noitalic` | `<name>` | Name set in roman inside italic text |
+| `noitalic` | `<emph>` | Remove default italic formatting; inside `<name>`, the roman letters of a partly italic name |
 | `nobold` | `<bold>` | Remove default bold formatting |
 | `ls8` etc. | `<emph>` | Letter-spacing value (historical editions) |
 
@@ -2250,6 +2376,113 @@ per-character scene breakdowns, modern-translation lines, glossary `<term>`s, an
 historical-edition typographic set) that have no direct TEI equivalent. The PDF's
 "TEI Equivalent" column is preserved here in spirit by this note; consult the TEI P5
 Guidelines (https://tei-c.org/release/doc/tei-p5-doc/en/html/) for the base elements.
+
+---
+
+## 32. Editorial Conventions and Catalogue Rules
+
+Rules confirmed by the editor (2026-09 to 2026-11) that the markup alone does not make
+obvious. They are the baseline for any statistics regeneration or cross-reference check.
+
+**Cast and speakers**
+
+- `numberOfCharacters` = cast items minus `category="extra"` minus `category="animal"` (§7).
+- Group nouns in `<scenepersonae>` and in stage-direction `<actor>` elements (Lords, Soldiers,
+  Citizens) carry no `short` and need no `<castItem>`.
+- `ALL.` is dynamic — everyone on stage at that moment — and is never a `<persaliases>` entry.
+  A fixed subset gets its own named alias (`ALL LORDS.`, `ALL WITCHES`, `ALL COBB.` for the
+  three cobblers in Locrine 2.3, `ALL SEN.` for the six senators in Sejanus 1.2). Line and word
+  statistics credit `ALL.` speeches to nobody; a speech tagged with an alias is credited to
+  every cast item that lists the alias.
+- Every `<castItem death="yes">` has exactly one `<persscene death="…">` row on the scene where
+  the death happens or is reported, even if the character is absent there (a zero-line row
+  without `numberOfWords`). The wording is lowercase free text that reuses existing terms
+  (stabbed, killed in battle, hanged, poisoned, suicide by stabbing, old age, illness …).
+- Every cast item with at least one spoken line has a `<languages>` block (English plus whatever
+  it speaks); extras and other silent entries have none.
+- A character with a single foreign loanword still lists that language in `<languages>`.
+  Accented English (Fluellen, Evans, Jamy, Macmorris, Caius) is a dialect (`cy`, `ga`, `gd`
+  with `type="dialect"`), never a language. `art` is Gibberish.
+
+**Indexes**
+
+- `<songs male="…" female="…">` count singers, so a song with a mixed cast is counted under
+  both and the two can sum to more than `numberOfSongs`.
+- The `<soliloquies>` index lists only the first part of a soliloquy split by stage business
+  (later parts carry `continues`); `soliloquyNumberOfLines` sums all parts. An entry may point
+  inside a speech (`l` = first line spoken alone).
+- Prologue rows in `<persscenes>` are labelled `"A. Prologue 1"` (`num="0"`) and
+  `"A. Prologue 2"` (`num="00"`); epilogue rows `"Epilogue"`. *Thomas Lord Cromwell* keeps its
+  `2.0` / `3.0` / `4.0` labels for act prologues. The `<soliloquy>` index uses `act="A"
+  scene="0"` for the same prologue.
+- The historical editions' table of contents (`shakespeare_FF.plist`) puts facsimile divisions
+  under their printed titles and modern-only scenes in parentheses (§20.6); a `<scenelocation>`
+  may be worded differently from its index entry and share the entry's id regardless.
+- The locations index (§8) is joined to the sections by id (`<placeName id>` = `<scenelocation id>`,
+  since 2026-11-02); its `numberOfWords` is the sum of the matching sections' verse and prose words.
+- A song sung on stage with no printed words (Lady Mortimer's Welsh song in *Henry IV Part 1*
+  3.1, Lucius in *Julius Caesar* 4.3, Marina in *Pericles* 5.1) still has a `<song>` entry, named
+  descriptively ("A Welsh song (words not given)"). A one-line snatch quoted in the text ("When
+  Cynthia with her borrowed light, etc.") is an entry too.
+- A character's `<languages>` block lists English plus the `xml:lang` of every `<foreign>` span
+  inside that character's own speeches. A foreign phrase read out of a stage direction (the Latin
+  conjuration in *Henry VI Part 2* 1.4) does not count.
+- Every `<action type="death">` whose `<actor>`/`<recipient>` is a cast member corresponds to
+  `death="yes"` on that cast item and a `death` wording on the scene's `<persscene>` row (the
+  stage-play death of "Pyramus" in *A Midsummer Night's Dream* 5.1 is the one deliberate
+  exception). Deaths reported offstage carry the flag and row without an action.
+- A prologue, chorus or dumbshow section has no `<scenetime>` (the Henry V choruses, Locrine's
+  Ate dumbshows, The Spanish Tragedy 1.1); only scenes with action in a time and place carry one.
+- The quotes database (`quotes_sqlite3.sql`) stores each quote's local and global line number;
+  they are regenerated from the text by locating the line that carries the quote's first words
+  (a quote may begin at the tail of a line), and go stale whenever a scene is re-lineated. The
+  quote text follows the PlayShakespeare wording (`beggar'd`, `woo'd`, `scepterd`), not a
+  modernised spelling.
+- A glossary `<term word="…">` carries the corrected headword even where the line prints a
+  compositor's error; the historical editions keep the printed form, so headword and text can
+  differ by design.
+- The `form` attribute on lines follows the editor's judgement of the original, which is itself
+  inconsistent in some apocrypha (The Birth of Merlin); the verse and prose percentages are
+  computed from the markup as it stands.
+- `lexicon.db` stores each glossary id's play, act and scene; after a scene is renumbered the
+  column is rewritten from the position of the `<term id>` in the XML. A glossary id must be used
+  once; two occurrences of one headword in different scenes need two ids.
+
+**Poems**
+
+- `numberOfLines` on `<poem>` counts every `gn`-numbered line including intro, dedication and
+  argument where those are numbered (*Venus and Adonis* 1200). *A Funeral Elegy* is the
+  exception: 580 = its 579 numbered lines plus the dedication, which is not numbered because it
+  is not part of the poem.
+- Sonnet 126 (two `(. . .)` lines as the couplet) and Sonnet 145 (`iamb="10"` on tetrameter)
+  are intentional.
+- Stanza `id`s on `<lg type="stanza">` are present on every poem for consistency; nothing reads
+  them yet.
+
+**Header vocabulary**
+
+- Company names keep the article: `The King's Men`, `The Lord Chamberlain's Men`.
+- Printer and register spellings: `James Robertes`, `Thomas Millington`, `Cuthbert Burby`,
+  `Matthew Law`, `Augustine Mathewes`, `Valentine Simmes`, `Richard Meighen`, `Nathaniel
+  Butter`, `Thomas Thorpe`, `Abel Jeffes`, `Simon Stafford`, `Isaac Jaggard and William
+  Jaggard`, `John Heminges and Henry Condell`.
+- An unregistered work has `<register>Not registered</register>`; an unknown venue is
+  `<location>Unknown location</location>`; `<idno>0000</idno>` in the apocrypha stays.
+
+**Catalogue (`shakespeare.plist`)**
+
+- `date` is the earliest year of the work's `<written>` range, as a single year.
+- A play's epilogue is flagged on the work (`has_epilogue` at the top level), never on its last
+  act; the twelve plays with an `<epilogue>` all follow this.
+- Only the modern editions and the historical editions with transcribed text are in the search
+  index; manuscripts are not (§20.1).
+
+**Things that are not defects**
+
+Bare `rend="indent"`; empty `<date when="">`; `<action type="see">`; the Lucrece argument
+`<l>` without `n`; empty `<scan position="">`; anything inside an XML comment (strip comments
+before scanning); repeated `<sp id>` in historical editions; dialect spellings; an empty
+`<speaker>` in a historical edition; an empty `<scenelocation>` on a prologue or chorus.
 
 ---
 
