@@ -170,7 +170,8 @@ The root element for all poem and sonnet files.
 | Attribute | Required | Type | Description |
 |---|---|---|---|
 | `variant` | Required | Enum | Always `"ps-poems"` for standard editions. |
-| `unique` | Optional | String | Unique slug identifier (e.g., `"sonnets"`, `"venus-and-adonis"`). |
+| `unique` | Optional | String | Unique slug identifier. The standard editions: `"sonnets"`, `"venus-and-adonis"`, `"rape-of-lucrece"`, `"passionate-pilgrim"`, `"lovers-complaint"`, `"phoenix-turtle"`, `"to-the-queen"`; the apocrypha: `"a-funeral-elegy"`, `"shall-i-die"`. |
+| `trans` | Optional | Enum | `"no"` when the work has no modern translation. Set on the two apocryphal poems; the counterpart of `<play trans>`. |
 
 ---
 
@@ -214,6 +215,9 @@ In historical editions, `<titleStmt>` contains only `type="short"` and `type="ma
 
 Used for secondary titles in poems and historical edition front matter.
 
+| Attribute | Required | Type | Description |
+|---|---|---|---|
+
 **Example:** `<title type="sub">The Moor of Venice</title>`
 
 ### `<authors>`
@@ -255,14 +259,13 @@ Child elements:
 | `<name type="person" role="editor">` | Editor's name. |
 | `<email>` | Contact email address. |
 | `<date from="..." to="...">` | Copyright date range. Text content is human-readable. |
-| `<availability>` | Contains `<license>` with text of the copyright/license statement. Has `status` attribute (e.g., `"restricted"`). |
-| `<note type="editorial">` | Optional editorial note. Used in historical editions to describe the transcription methodology. |
+| `<availability>` | Contains `<license>` with the text of the copyright/licence statement. `status` is `"free"`: these editions are published under the GFDL. TEI allows `"free"`, `"restricted"` or `"unknown"`. |
 
 ### `<editionStmt>`
 
 Contains file version information.
 
-Child element: `<edition n="...">` — the file version number (e.g., `n="5.4"`).
+Child element: `<edition n="...">` — the file version number (e.g., `n="6.0"`).
 
 ## 6. Cast List (castList)
 
@@ -301,14 +304,26 @@ The character's name. Used both in `<castItem>` and in `<persaliases>`.
 
 | Attribute | Required | Type | Description |
 |---|---|---|---|
-| `short` | Required | String | The abbreviated speaker tag used in `<speaker>` elements (e.g., `"HAM."`, `"1. CLO."`). |
+| `short` | Required | String | The abbreviated speaker tag used in `<speaker>` elements (e.g., `"HAM."`, `"1. CLO."`). Every speech tag matches one of these, with one exception: a bare `<speaker>ALL.</speaker>`, for which see below. |
 | `nameChange` | Optional | Enum | Reason for alias. Values: `"disguise"`, `"ghost"`, `"accession"`. |
 
 Text content: The full character name (e.g., "Hamlet", "Claudius, King of Denmark").
 
 ### `<persaliases>`
 
-Container for alternate names or identities for a character (disguises, multiple characters speaking together, title changes). Contains one or more `<role>` elements.
+Container for alternate names or identities for a character (disguises, multiple characters
+speaking together, title changes). Contains one or more `<role>` elements.
+
+**A tag several characters speak under is declared on each of them.** `ALL. SEN.` ("All
+Senators"), `ALL. RIOT.`, `ALL. CIT.`, `ALL. TRADES.` and the dozen others of that family each
+appear as a `<role>` inside the `<persaliases>` of every character who joins in, so the speech
+tag still resolves to cast members.
+
+**The one tag that resolves to nobody is a bare `ALL.`** — 30 speeches across 16 files. It means
+whoever is on stage at that moment, which is not a fixed set, so it is deliberately not a cast
+member: 15 of those files declare no `ALL.` at all, and only *The Birth of Merlin* happens to
+have one. Anything that joins speeches to characters must expect it and attribute the speech to
+the scene's present company rather than dropping it.
 
 ### `<roleDesc>`
 
@@ -322,6 +337,7 @@ In historical editions (`first-folio`, `first-quarto`, etc.), `<castItem>` has o
 - `id` attribute (UUID, matching the standard edition)
 - `<role short="...">` — character name and abbreviated tag
 - `<persaliases>` — containing `<role short="...">` elements with no text content, listing all spelling variants for the character's abbreviated name in that edition
+- `variant` attribute — on an edition that prints a cast list of its own, marks a `<castItem>` belonging to one witness only: `"first-octavo"`, `"first-quarto"`, `"second-quarto"` (*Double Falsehood* O1, *Romeo and Juliet* Q1/Q2)
 
 **Example (historical edition):**
 ```xml
@@ -392,6 +408,8 @@ One character in a scene.
 | Attribute | Required | Type | Description |
 |---|---|---|---|
 | `short` | Optional | String | The abbreviated character tag (e.g., `"KING."`, `"1. GENT."`). |
+| `alias` | Optional | String | The tag the character is listed under *in this scene* when it differs from `short` — a disguise, a ghost, or a name taken on (`<scenepersona short="HEL." alias="PIL.">`, Helena as the Pilgrim). The same value appears on the `<actor>` / `<recipient>` of that scene's stage directions. |
+| `type` | Optional | Enum | `"dead"` for a corpse carried on stage. See §32 for how corpses are catalogued. |
 
 Text content: Full character name.
 
@@ -408,7 +426,9 @@ Contains the same child elements as `<scene>`: `<scenetitle type="prologue">`, `
 
 ### `<epilogue>`
 
-An epilogue speech block, appearing after all `<act>` elements at the top level of `<play>`. Attributes same as `<prologue>`.
+An epilogue speech block, appearing after all `<act>` elements at the top level of `<play>`. It
+takes the same attributes as `<prologue>`: `actnum`, `num`, `minutesRunning`,
+`numberOfProseWords`, `numberOfVerseWords`, `numberOfLines`, `corresp`.
 
 Contains `<scenetitle type="epilogue">`, `<scenepersonae>`, `<stage>`, `<sp>`.
 
@@ -418,13 +438,18 @@ Optional closing statement at the end of a work. Used in historical editions and
 
 | Attribute | Required | Type | Description |
 |---|---|---|---|
-| `rend` | Optional | Enum | `"word"` to display only the word without border lines. |
+| `rend` | Optional | Enum | `"word"` to display only the word without border lines; `"word right"` to set that word to the right (one instance). |
 
 Contains `<finistitle>` — the finis text (e.g., "FINIS."). May contain `<emph>` for italic formatting.
+`<finistitle>` takes `rend="handwriting"` where the facsimile's finis is written by hand rather
+than printed (*Much Ado About Nothing* Q1).
 
 ### `<actfinis>`
 
 Used within an `<act>` to indicate a closing statement at the end of an individual act (in historical editions).
+
+| Attribute | Required | Type | Description |
+|---|---|---|---|
 
 ---
 
@@ -452,12 +477,23 @@ Text content: The abbreviated speaker name as it appears in the text (e.g., `"BA
 
 ### `<lg>` (Line Group)
 
-A grouping of lines: in sonnets and poems, a structural unit (quatrain, couplet, stanza, tercet).
+A grouping of lines: in sonnets and poems, a structural unit (stanza, quatrain, couplet).
 
 | Attribute | Required | Type | Description |
 |---|---|---|---|
-| `type` | Optional | Enum | In poems/sonnets: `"quatrain"`, `"couplet"`, `"stanza"`. |
-| `num` | Optional | Integer | Sequential number of the unit (for quatrains in sonnets). |
+| `type` | Optional | Enum | In poems/sonnets: `"stanza"`, `"quatrain"`, `"couplet"`. See the table below. |
+| `num` | Optional | Integer | Sequential number of the unit (for quatrains in sonnets, and for stanzas). |
+| `rhyme` | Optional | String | The group's rhyme scheme in capitals, one letter per line (`"ABAB"`, `"AABB"`, `"AB"`, `"ABABAB"`, `"AAAAA"`). Used on the verse letters and songs inside the historical editions; the per-line `<l rhyme>` carries the same information one line at a time, in lower case. |
+
+**`type` values:**
+
+| Value | Meaning | Where it occurs |
+|---|---|---|
+| `type="stanza"` | A stanza of a poem. Numbered with `num`. | all poems |
+| `type="quatrain"` | A four-line group. Numbered with `num` in the sonnets (1–3). | sonnets, poems |
+| `type="couplet"` | A two-line group — the closing couplet of a sonnet, or the closing pair of a stanza. | sonnets, poems |
+
+A three-line group is a `<tercet>` element in these files rather than an `<lg>`.
 
 **Standard play structure:**
 ```xml
@@ -485,8 +521,10 @@ A single line of text (verse, prose, lyric, or rhyme).
 | `n` | Optional | Integer or Decimal | Scene-level line number. Shared lines use the same integer with different iamb/rend values. |
 | `form` | Optional | Enum | Line form. Values: `"verse"`, `"prose"`, `"rhyme"`, `"lyric"`. |
 | `rend` | Optional | String | Visual rendering hint. `"indent(N)"` where N is 0–9 indicating syllable offset for shared lines; `"indent"` for a single paragraph indent. |
+| `type` | Optional | Enum | A line belonging to a titled block rather than the work's verse: `"argument"` (the Argument before *The Rape of Lucrece*), `"ded"` (a line of the prose dedication or epistle in the historical poem quartos), `"couplet"` (*The Tempest* F1). |
 | `lb` | Optional | Integer | Line break count (used for long prose passages that span multiple print lines). |
 | `rhyme` | Optional | String | Rhyme scheme letter (e.g., `"a"`, `"b"`, `"g"`). Used in sonnets and poems. |
+| `edition` | Optional | String | Marks a line that belongs to one early edition of a work that survives in several. Used in Mucedorus, where 27 lines are marked `"Q1"` as found only in the First Quarto. |
 
 ### `<recite>`
 
@@ -507,12 +545,16 @@ Stage directions encode character action, movement, and production notes.
 
 ### `<stage>`
 
-Container for a stage direction. Must contain a `<dir>` element and typically an `<action>` element.
+Container for a stage direction. Normally holds a `<dir>` and an `<action>`. Twenty of the corpus's
+10,252 `<stage>` elements have no `<dir>`: they record a presence or a departure the edition prints
+no direction for — a character carried over from the previous scene, or one revealed where the
+original says nothing (*Romeo and Juliet* 4.5, *Henry IV Part 2* 4.5).
 
 | Attribute | Required | Type | Description |
 |---|---|---|---|
 | `sgn` | Optional | Decimal | Global stage direction number (decimal notation: previous line's `gn` + two-digit sequential suffix, e.g., `"1322.01"`). |
 | `sn` | Optional | Decimal | Scene-level stage direction number. |
+| `lb` | Optional | Integer | `"1"` to start the direction on a new line. Used for the items of *Henry VIII* 4.1's coronation procession, each of which is its own `<stage>`. |
 
 Stage directions can appear:
 - Between speeches (at scene level)
@@ -522,9 +564,24 @@ Stage directions can appear:
 
 The actual stage direction text. May contain inline markup such as `<foreign>` and `<name>`.
 
+**It carries no attributes** — not one `<dir>` in the corpus has any. What a direction *does* is
+classified on its sibling `<action>` elements, never on the `<dir>` itself, so code looking for a
+`type` on `<dir>` finds nothing and should read the `<action>` children instead.
+
 ### `<action>`
 
 Structured encoding of a stage direction action.
+
+**Stage direction example:**
+```xml
+<stage sgn="0.01" sn="0.01">
+  <dir>Enter Barnardo and Francisco, two sentinels, meeting.</dir>
+  <action type="enter">
+    <actor>BAR.</actor>
+    <actor>FRAN.</actor>
+  </action>
+</stage>
+```
 
 | Attribute | Required | Type | Description |
 |---|---|---|---|
@@ -540,8 +597,25 @@ The character performing the action.
 | Attribute | Required | Type | Description |
 |---|---|---|---|
 | `short` | Optional | String | Abbreviated character name. |
+| `alias` | Optional | String | The tag the character goes by in this scene when it differs from their cast-list name — a disguise, a ghost, a name taken on. Matches the `alias` on that scene's `<scenepersona>`. **Two shapes occur** and a reader must accept both: most files put the cast-list tag in the element and the scene tag in `alias` (`<actor alias="PIL.">HEL.</actor>`, 375 references), while *Henry VI Part 3*, *Richard III*, *Coriolanus*, *A Midsummer Night's Dream*, *Henry VIII* and *Richard II* do the reverse (254). Each file is consistent in itself apart from *Macbeth*, *Henry VI Part 1*, *A Midsummer Night's Dream* and *Thomas of Woodstock*, which carry a handful of each. |
 
-Text content: The abbreviated character name.
+Text content: The abbreviated character name — **except for a mute collective**, which is
+named by its `<role>` text instead. Every character of category `major`, `supporting`, `minor`,
+`ensemble` or `animal` is referred to by its `short` tag, all 20,698 references without exception;
+a cast item of category `extra` is referred to by its display name in 512 of 615 references
+(`<actor>Attendants</actor>`, not `<actor>ATTENDANTS.</actor>`), because an unnamed part that
+never speaks has no printed speaker tag for a `short` to abbreviate. That covers both a crowd
+(Attendants, Lords, Gentlemen) and a single unnamed person (Attendant, Servant, Officer, Guard,
+Man): 41 of the 182 `extra` cast items are singular. Eight collectives are still spelled both ways
+within one file — Attendants in *Richard II*, *Pericles*, *Titus Andronicus* and *Twelfth Night*,
+Lords in *Pericles*, Soldiers in *Henry VI Part 1*, Gentlemen in *Othello* and the Guard in
+*Richard III* — so a reader must accept either form.
+
+A direction that moves **one unnamed member** of a crowd ("Exit an Attendant", "Exit one
+of his men") names that member in the singular, which matches no cast item at all: 84 such entries
+across 14 files. They are deliberate — pointing them at the collective would mark the whole group
+as having left — and a presence model should ignore an entry it cannot resolve rather than treat
+it as the group.
 
 ### `<recipient>` (within `<stage>/<action>`)
 
@@ -549,38 +623,48 @@ The character receiving or being acted upon.
 
 | Attribute | Required | Type | Description |
 |---|---|---|---|
+| `alias` | Optional | String | As on `<actor>`. |
 
-Text content: The abbreviated character name.
+Text content: The abbreviated character name, with the same mute-collective exception as on
+`<actor>` above.
+
+A character who is carried, borne, dragged, led out or brought on — who does not move under
+their own power — is the `<recipient>` of the `enter` or `exit`, not an `<actor>` of it. See
+§32, which also covers corpses and infants.
 
 ### `<death>` (within `<action>`)
 
-When `<action type="death">` is used, a `<death>` element can specify the manner of death.
+**The manner of death may be given by a `<death>` element inside the direction, but rarely is.**
+Of the 148 `<action type="death">` entries in the corpus just **three** carry one: *Richard II*'s
+two executed servants (`axe`) and *Edward III*'s King of Bohemia (`in battle`). Every other death
+direction records only that a death occurs.
 
-| Attribute | Required | Type | Description |
-|---|---|---|---|
+The element takes no attributes.
 
-Text content: Method of death (e.g., `"stabbing"`, `"poisoning"`, `"drowning"`).
+Text content: The manner of death.
 
-**Known death methods (from spec):** poisoning, stabbing, suicide, grief, hanging, beheading, illness, eaten by a bear, in battle, old age, treason, drowning, suffocation, burned alive, burned at the stake, struck by lightning, jump from castle, insanity, murdered, murdered in sleep, axe, lynching, buried up to his neck, limb amputation, cannonball in face, concussion, arrow in the neck, thrown from a horse.
-
-**Stage direction example:**
+**The usual form** — *Hamlet* 5.2. The direction records only that he dies:
 ```xml
-<stage sgn="0.01" sn="0.01">
-  <dir>Enter Barnardo and Francisco, two sentinels, meeting.</dir>
-  <action type="enter">
-    <actor>BAR.</actor>
-    <actor>FRAN.</actor>
+<stage sgn="3350.01" sn="243.01">
+  <dir>King dies.</dir>
+  <action type="death">
+    <actor>KING.</actor>
   </action>
 </stage>
 ```
 
-**Death example:**
+**With a `<death>` element** — *Richard II* 5.5, one of the three. Note that the blow is a
+separate `fight` action:
 ```xml
-<stage sgn="3436.01" sn="320.01">
-  <dir>King dies.</dir>
+<stage sgn="2736.01" sn="106.01">
+  <dir>Snatches an axe from a Servant and kills him.</dir>
+  <action type="fight">
+    <actor>K. RICH.</actor>
+    <recipient>Servant</recipient>
+  </action>
   <action type="death">
-    <actor>KING.</actor>
-    <death cause="poisoning">stabbing</death>
+    <actor>Servant</actor>
+    <death>axe</death>
   </action>
 </stage>
 ```
@@ -623,7 +707,10 @@ The author signature at the end of a dedication.
 The main body of a poem, containing the poem's stanzas.
 
 Child elements:
-- `<lg type="stanza" num="N">` — a stanza.
+- `<lg type="stanza" num="N">` — a stanza. It may hold
+  `<lg type="stanzasmall">` sub-stanzas, which in turn hold `quatrain`/`couplet` groups.
+- `<lg type="stanzalarge" num="N" id="...">` — a long undivided poem whose verse lines are
+  direct `<l>` children.
 
 ### Poem `<lg>` Structure
 
@@ -689,7 +776,7 @@ original often sets them in italic).
 
 | Attribute | Required | Type | Description |
 |---|---|---|---|
-| `type` | Required | Enum | Entity type. Values: `"title"`, `"person"`, `"deity"`, `"religious"`, `"historical"`, `"place"`, `"song"`. |
+| `type` | Required | Enum | Entity type. Values: `"title"`, `"person"`, `"deity"`, `"religious"`, `"historical"`, `"place"`, `"song"`, `"ship"`. |
 | `rend` | Optional | Enum | How the name is set, where that differs from its surroundings. `"italic"` or `"noitalic"`. See the rules below. |
 | `role` | Optional | String | In `<publicationStmt>`, used to mark the editor's role (e.g., `role="editor"`). |
 
@@ -700,28 +787,36 @@ differently from that text.
 
 | Value | Meaning | Typical use |
 |---|---|---|
-| *(absent)* | The name looks like the text around it. | Names in the modern editions. Names inside historical stage directions, which are already italic. Names in header blocks (`<publicationStmt>`, `<listBibl>`, `<performances>`). |
+| *(absent)* | The name looks like the text around it. | Names in the modern editions. Names inside historical stage directions, which are already italic. Names in the `<publicationStmt>` header. |
 | `"italic"` | The name is set in italic inside roman text. | Names in the verse and prose of the historical editions, where the original prints them in italic. Every `type="title"` and `type="song"` (see below). |
 | `"noitalic"` | The name is set in roman inside italic text. | A name the original prints in roman inside an italic stage direction, an italic letter, or a character description. |
 
-`rend` is a statement about the source, not a request to the stylesheet. In the historical
-editions it records what the printer did; the stylesheets follow it. In the modern editions no
-name carries `rend` except titles and songs.
+`rend` is a statement about the source, not a rendering instruction: in the historical editions
+it records what the printer did. In the modern editions no name carries `rend` except titles and
+songs.
 
 #### Titles and songs
 
 `type="title"` and `type="song"` always take `rend="italic"`, in every file type and in every
-block (dialogue, synopsis, notes, bibliography, the `<songs>` index). Titles of works and of
-songs are italic by editorial convention, not by the typography of any one source, and the
-attribute makes that explicit rather than leaving it to the stylesheet to infer from `type`.
-This holds even where the surrounding text is already italic, such as a song named inside a
-historical stage direction: the attribute is kept for consistency, and the stylesheet shows the
-title the same as the text around it.
+block. Titles of works and of songs are italic by editorial convention, not by the typography of
+any one source, and the attribute makes that explicit rather than leaving it to be inferred from
+`type`. This holds even where the surrounding text is already italic, such as a song named inside
+a historical stage direction: the attribute is kept for consistency.
 
 ```xml
 <l gn="1419" n="354" form="prose">Can you play <name type="title" rend="italic">&#8220;The Murder of Gonzago&#8221;</name>?</l>
 <name type="song" rend="italic">Come Away</name>
 ```
+
+#### Ships
+
+`type="ship"` marks a named vessel: the *Andrew* in *The Merchant of Venice*, the *Tiger* in
+*Twelfth Night*, the *Katherine and Hugh* in *The London Prodigal*. A ship is not a person and not a place.
+
+Beware the names that look like vessels and are not. The Tiger, the Phoenix, the Porpentine and the
+Centaur in *The Comedy of Errors* are inns, and every other Tiger in the corpus is the animal. Sir
+Andrew Aguecheek in *Twelfth Night* is a person, and shares his name with the ship in *The Merchant
+of Venice*; the two are told apart by their line, not by their spelling.
 
 #### Partly italic names (historical editions)
 
@@ -896,7 +991,7 @@ Historical edition files differ from the standard editions as follows:
 
 ### 14.4 `<edition>` (top-level, singular)
 
-In historical edition files (not inside `<editions>`), a top-level `<edition>` element gives the edition description as plain text. It is a direct child of `<play>`, appearing after `<authors>`:
+In historical edition files, a top-level `<edition>` element gives the edition description as plain text. It is a direct child of `<play>`, appearing after `<authors>`:
 
 ```xml
 <edition>First Folio of 1623</edition>
@@ -1017,8 +1112,8 @@ Some historical editions include front matter from the original publication. Thi
 
 Child elements observed:
 - `<frontispiece>` — A frontispiece image reference.
-- `<titlepage>` — The printed title page.
-- `<dedication>` — A dedication. May contain `<dedtitle>`, `<dedsubtitle>`, `<dedsubtitlesub>`, `<dedauthor>`, `<dedbody>`, `<dedclosing>`.
+- `<titlePage>` — The printed title page. Note the capital P: the element is `<titlePage>`.
+- `<dedication>` — A dedication. May contain `<dedtitle>`, `<dedsubtitle>`, `<dedsubtitlesub>`, `<dedauthor>`, `<dedbody>`, `<dedclosing>`. An `author` attribute names the writer of the dedication where the dedication itself does not sign it.
 - `<preface>` — An editorial preface.
 - `<castList>` — A second cast list as it appeared in the front matter (e.g. *Double Falsehood*). When present, this duplicates the UUIDs of the primary `<castList>`.
 
@@ -1055,63 +1150,285 @@ Historical editions do not include `<l variant="modern">` translations.
 
 ## 15. Special Glyphs and Entities
 
-The Special Glyphs sheet documents the HTML entities and Unicode characters used in the XML files. These entities appear as numeric HTML entity references (e.g., `&#8217;` for a right curly apostrophe).
+The files are UTF-8, but characters outside ASCII are written as **numeric character
+references** (`&#8217;` for a right curly apostrophe, `&#383;` for a long s) rather than as the
+characters themselves. This section is the mapping: standard punctuation, accented and modified
+letters, and the early-modern letterforms of the historical editions, which need the IM Fell types
+to render (§15.4).
 
-### Standard Punctuation Entities
+The tables below hold every glyph the corpus uses. A few rows are marked *(not used)*: the
+letterform exists in the font and is available, but no file calls for it yet.
 
-| Entity | Glyph | Description |
-|---|---|---|
-| `&#160;` | (NBSP) | Non-breaking space |
-| `&#8211;` | – | En dash / Hyphen |
-| `&#8212;` | — | Em dash |
-| `&#8213;` | ― | Horizontal bar |
-| `&#8216;` | ' | Left curly apostrophe (single) |
-| `&#8217;` | ' | Right curly apostrophe (single) |
-| `&#8220;` | " | Left curly quotation mark |
-| `&#8221;` | " | Right curly quotation mark |
-| `&#8222;` | „ | Right low quotation mark |
-| `&#8288;` | (WJ) | Word joiner (zero-width non-breaking space; used before hyphens) |
+### 15.1 Entities, not literal characters
 
-### Accented Characters (selection)
+Write every non-ASCII character as `&#N;` in decimal, and an ampersand as `&#38;`. Named
+entities are not used, `&amp;` included: both spell the same character, and one numeric form keeps
+the sources uniform and greppable. Hexadecimal references (`&#x2019;`) are not used either.
 
-| Entity | Glyph | Description |
-|---|---|---|
-| `&#198;` | Æ | AE diphthong (uppercase) |
-| `&#230;` | æ | ae diphthong (lowercase) |
-| `&#338;` | Œ | OE diphthong (uppercase) |
-| `&#339;` | œ | oe diphthong (lowercase) |
-| `&#383;` | ſ | Long s (looks like italic f) |
-| `&#253;` | ý | y with acute (represents "th'") |
+The rule governs the **text of the works** — `<l>`, `<stage>` and the other body elements.
+Front-matter fields that carry other languages are written as plain characters instead, chiefly
+`<title type="translated">`, where the nineteen translated titles bring in Greek, Czech, Hungarian
+and much else; so are the Greek passages in The Spanish Tragedy and Sejanus.
 
-### Typographic Ligatures and Special Letterforms
+Both spellings parse to the same character, so a literal in body text is not an error in the
+document — but it is invisible to any tool that reads the raw XML, and a search of the sources for
+`&#8217;` silently misses it. The residue, all of it older material, is small:
 
-These private-use area characters are used in historical editions to represent specialized printing glyphs:
+| Character | Entity | Written literally | Files |
+|---|---|---|---|
+| right single quotation mark | `&#8217;` | 693 | 4 |
+| em dash | `&#8212;` | 36 | 2 |
+| left / right double quotation mark | `&#8220;` `&#8221;` | 20 each | 1 |
+| e with acute | `&#233;` | 10 | 9 |
+| left single quotation mark | `&#8216;` | 5 | 2 |
+| e with grave | `&#232;` | 4 | 3 |
 
-| Entity | Fallback | Description |
-|---|---|---|
-| `&#57348;` | ct | ct ligature |
-| `&#57352;` | sh | Long s + h ligature (ſh) |
-| `&#57356;` | Q | Alternate Q with swash (italic) |
-| `&#57357;` | Q | Alternate cursive Q (italic) |
-| `&#57358;` | E | Alternate E with rounded sides (italic) |
-| `&#57359;` | N | Alternate N with swash (italic) |
-| `&#57360;` | P | Alternate P with swash (italic) |
-| `&#57361;` | A | Alternate A with swash (italic) |
-| `&#57362;` | M | Alternate M with swash (italic) |
-| `&#64256;` | ss | ff ligature (double long S) |
-| `&#64257;` | fi | fi ligature |
-| `&#64258;` | fl | fl ligature |
-| `&#64259;` | ffi | ffi ligature |
-| `&#64260;` | ffl | ffl ligature |
-| `&#64261;` | ft | ft ligature |
-| `&#64262;` | st | st ligature |
+A further thirteen characters occur once or twice each as literals — à, ó, ē, ç, ê, ï, ú, ô, ß, ã,
+œ, í, and a word joiner — each in one or two files. 804 literals in all, against roughly 400,000
+entities.
 
-### Encoding Pattern for Special Characters
+### 15.2 Punctuation and spacing
 
-When a special glyph character is used in historical edition text, it is typically encoded using the `<choice>` element:
+| Entity | Glyph | Description | Used in |
+|---|---|---|---|
+| `&#34;` | " | Straight quotation mark | *(not used — the curly forms below are preferred)* |
+| `&#38;` | & | Ampersand (never `&amp;`) | historical editions, apocrypha |
+| `&#42;` | * | Asterisk, marking a printer's note | historical editions |
+| `&#160;` | (NBSP) | Non-breaking space | historical editions |
+| `&#8211;` | – | En dash | historical editions, apocrypha |
+| `&#8212;` | — | Em dash | all |
+| `&#8213;` | ― | Horizontal bar, for a dash set as a rule. Not in IM Fell, and does not need to be — it falls back to a long horizontal bar in most fonts | historical editions |
+| `&#8216;` | ' | Left curly apostrophe (single) | all |
+| `&#8217;` | ' | Right curly apostrophe (single) | all |
+| `&#8220;` | " | Left curly quotation mark | all |
+| `&#8221;` | " | Right curly quotation mark | all |
+| `&#8222;` | „ | Low double quotation mark | historical editions |
+| `&#8230;` | … | Horizontal ellipsis | modern editions |
+| `&#8288;` | (WJ) | Word joiner (zero-width non-breaking space; used before hyphens) | modern editions, apocrypha |
+
+### 15.3 Accented and modified letters
+
+| Entity | Glyph | Fallback | Description | Used in |
+|---|---|---|---|---|
+| `&#198;` | Æ | AE | AE diphthong (uppercase) | historical editions |
+| `&#199;` | Ç | C | C with cedilla | modern editions |
+| `&#201;` | É | E | E with acute | modern editions |
+| `&#223;` | ß | ss | Sharp s | historical editions |
+| `&#224;` | à | a | a with grave | modern editions, apocrypha |
+| `&#225;` | á | a | a with acute | historical editions, apocrypha |
+| `&#226;` | â | a | a with circumflex | modern editions, historical editions |
+| `&#227;` | ã | a | a with tilde (marks an omitted n or m) | historical editions |
+| `&#230;` | æ | ae | ae diphthong (lowercase) | all |
+| `&#231;` | ç | c | c with cedilla | modern editions |
+| `&#232;` | è | e | e with grave (marks a sounded -ed) | all |
+| `&#233;` | é | e | e with acute | all |
+| `&#234;` | ê | e | e with circumflex | modern editions, historical editions |
+| `&#235;` | ë | e | e with diaeresis | modern editions, apocrypha |
+| `&#237;` | í | i | i with acute | historical editions, apocrypha |
+| `&#238;` | î | i | i with circumflex | modern editions |
+| `&#239;` | ï | i | i with diaeresis | apocrypha |
+| `&#241;` | ñ | n | n with tilde | all |
+| `&#242;` | ò | o | o with grave | historical editions |
+| `&#243;` | ó | o | o with acute | historical editions, apocrypha |
+| `&#244;` | ô | o | o with circumflex | historical editions |
+| `&#249;` | ù | u | u with grave | apocrypha |
+| `&#250;` | ú | u | u with acute | apocrypha |
+| `&#252;` | ü | u | u with diaeresis (marks a syllable to be sounded, as `&#235;` ë does) | historical editions |
+| `&#255;` | ÿ | y | y with diaeresis | historical editions |
+| `&#257;` | ā | a | a with macron (marks an omitted n or m) | historical editions |
+| `&#259;` | ă | a | a with breve | historical editions |
+| `&#275;` | ē | e | e with macron (marks an omitted n or m) | historical editions |
+| `&#333;` | ō | o | o with macron (marks an omitted n or m) | historical editions |
+| `&#338;` | Œ | OE | OE diphthong (uppercase) | *(not used — only the lowercase œ occurs)* |
+| `&#339;` | œ | oe | oe diphthong (lowercase) | historical editions, apocrypha |
+| `&#363;` | ū | u | u with macron (marks an omitted n or m) | historical editions |
+| `&#383;` | ſ | s | Long s (looks like an italic f) | historical editions |
+
+The macron and tilde letters stand for a letter the compositor left out to save space:
+`th&#275;` is *then* or *them*, `c&#333;ming` is *coming*. Expand them to the fallback letter plus
+*n* or *m* when a modern reading is needed; the **fallback** column gives only the base letter.
+
+### 15.4 Early-modern letterforms: the IM Fell types
+
+The historical editions reproduce letterforms that the IM Fell types provide and an ordinary font
+does not. The two faces used are **IM Fell English Pro** roman (`IMFeENrm29C.otf`) and italic
+(`IMFeENit29C.otf`), from the IM Fell family published at
+<https://github.com/severdia/IM-Fell-Fonts>. Without that font these characters render as a blank
+or a box, and plain-text extraction loses them entirely — so every row below carries the letter to
+substitute. Some of the sorts exist only in the italic face; the **face** column says which.
+
+**Borrowed codepoints.** These are ordinary Unicode characters chosen because the IM Fell glyph at
+that codepoint is the early-modern form. The Unicode name is *not* the reading.
+
+| Entity | Codepoint | Unicode name | Reads as | Fallback | Face |
+|---|---|---|---|---|---|
+| `&#253;` | U+00FD | y with acute | *the*, or *th'* before a vowel | th' | both |
+| `&#1266;` | U+04F2 | Cyrillic capital U with double acute | *Thou* | Y | both *(not used)* |
+| `&#1267;` | U+04F3 | Cyrillic small u with double acute | *thou* | y | both |
+| `&#7690;` | U+1E0A | D with dot above | alternate capital D with swash | D | italic *(not used)* |
+| `&#7710;` | U+1E1E | F with dot above | alternate capital F | F | both |
+| `&#7711;` | U+1E1F | f with dot above | alternate f | f | both *(not used)* |
+| `&#7712;` | U+1E20 | G with macron | alternate capital G with swash | G | italic |
+| `&#7774;` | U+1E5E | R with line below | alternate capital R without swash | R | italic *(not used)* |
+| `&#7811;` | U+1E83 | w with acute | *which* | w | both |
+| `&#7814;` | U+1E86 | W with dot above | capital W set as a double V | W | both |
+| `&#7815;` | U+1E87 | w with dot above | w set as a double v | w | both |
+
+`&#253;`, `&#1266;`/`&#1267;` and `&#7811;` are the abbreviations a printer set as a letter with a
+small letter above it: *yᵉ* for *the*, *yᵘ* for *thou*, *wᶜʰ* for *which*. They stand for whole
+words, so a plain-letter substitution leaves nonsense (`ý world` reads *the world*, not
+*y world*); substitute the word.
+
+**Private-use letterforms.** Alternate sorts with no Unicode codepoint of their own, mapped into
+the private-use area by the font.
+
+| Entity | Codepoint | Fallback | Description | Face |
+|---|---|---|---|---|
+| `&#57348;` | U+E004 | ct | ct ligature | both |
+| `&#57352;` | U+E008 | sh | Long s + h ligature (ſh) | both |
+| `&#57356;` | U+E00C | Q | Alternate Q with swash | italic *(not used)* |
+| `&#57357;` | U+E00D | Q | Alternate cursive Q | italic |
+| `&#57358;` | U+E00E | E | Alternate E with rounded sides | italic |
+| `&#57359;` | U+E00F | N | Alternate N with swash | italic |
+| `&#57360;` | U+E010 | P | Alternate P with swash | italic |
+| `&#57361;` | U+E011 | A | Alternate A with swash | italic |
+| `&#57362;` | U+E012 | M | Alternate M with swash | italic *(not used)* |
+
+Because the swash capitals exist only in the italic face, they are used only where the surrounding
+text is italic — stage directions, proper names and title pages. The font defines further
+private-use glyphs beyond this range that the corpus does not use.
+
+### 15.5 Ligatures
+
+Two of the ligatures have no codepoint of their own and are written as the letters they join; the
+IM Fell faces carry the standard and discretionary ligature features, so the font joins them.
+
+| Written as | Glyph | Fallback | Description | Face |
+|---|---|---|---|---|
+| `&#64256;` | ﬀ | ff | **ff** ligature — see §15.6 | both |
+| `&#64257;` | ﬁ | fi | fi ligature | both |
+| `&#64258;` | ﬂ | fl | fl ligature | both |
+| `&#64259;` | ﬃ | ffi | ffi ligature | both |
+| `&#64260;` | ﬄ | ffl | ffl ligature | both |
+| `&#64261;` | ﬅ | ft | **ft** ligature — see §15.6 | both |
+| `&#64262;` | ﬆ | st | st ligature | italic |
+| `&#383;&#383;` | ſſ | ss | Double long s, written as two long s — see §15.6 | both |
+| `&#383;t` | ﬅ | st | Long s + t, written as a long s and a t | both |
+
+### 15.6 Two pairs that are easy to confuse: ﬅ / ſt and ﬀ / ſſ
+
+The two readings of this sort are separated by how it is written: `&#64261;` (U+FB05) is the **ft**
+ligature, and a long s joined to a t is written as the two letters `&#383;t` and left to the font,
+or as `&#64262;` ﬆ in italic. The codepoint's own Unicode name, *latin small ligature long s t*,
+says the opposite, which is the source of the confusion — but the convention above is the one to
+follow.
+
+Where it sits decides the reading. It occurred 537 times across 36 historical editions, of which
+110 were *st* and have been corrected to `&#383;t`; the 427 that remain are all *ft*:
+
+| Where | Occurrences | Reading | |
+|---|---|---|---|
+| running text — `<l>`, `<stage>` | 427 | **ft** | correct as `&#64261;` |
+| running text | 2 | *st* | corrected — both were `fi&#64261;s`, *fists* (The Puritan F3 line 45, Sir John Oldcastle F3 line 93) |
+| `<role short="…">` speech prefixes in `<castList>` | 108 | *st* | corrected — every one was a character's name |
+
+Correcting the prefixes also repaired a join. The `<role short>` entries inside `<persaliases>`
+record each printed spelling of a speech prefix, and they are matched against the `<speaker>`
+bodies, `<actor>`, `<recipient>` and `<scenepersona>` in the same file — which spell these names
+with `&#383;t`. 106 of the 108 therefore matched nothing in their own file; after the correction,
+all but five do.
+
+The running text is *ft* almost without exception: *after* (97), *soft* (43), *often* (39),
+*swift* (19), *bereft*, *gifts*, *theft*, *shift*, *craft*, *thrift*, *witchcraft*, and the less
+obvious *Fi&#64261;* (Fift, for *fifth*), *&#64257;&#64261;eene* (fifteene), *ri&#64261;* (drift,
+shrift, unthrifts), *tu&#64261;* (tuft, stuft), *cle&#64261;* (cleft), *the&#64261;* (theft),
+*li&#64261;ed* (lifted), *&#383;i&#64261;* (sift) and *he&#64261;ed* (hefted). A word test alone
+mis-sorts several of these, because the *st* spelling of each is also an English word.
+
+The speech prefixes are the opposite case, and unambiguous, because the cast list gives each
+character's full name beside the abbreviation:
+
+| Prefix | Character | Prefix | Character |
+|---|---|---|---|
+| `Gho&#64261;.` | Ghost | `Pi&#64261;.`, `Pi&#64261;ol` | Pistol |
+| `Ho&#64261;.`, `Ho&#64261;e&#64256;e.` | Host, Hostess | `Ba&#64261;.`, `Ba&#64261;ard` | Bastard |
+| `Con&#64261;.`, `Con&#64261;ance`, `Con&#64261;able` | Constance, Constable | `Glo&#64261;.`, `Glo&#64261;er.` | Gloster |
+| `Fal&#64261;.`, `Fal&#64261;affe` | Falstaffe | `Ha&#64261;.`, `Ha&#64261;ings` | Hastings |
+| `Iu&#64261;.`, `Iu&#64261;ice` | Justice | `Prie&#64261;.` | Priest |
+| `We&#64261;.` | Westmoreland | `Wor&#64261;.` | Worcester (as *Worster*) |
+| `O&#64261;.`, `O&#64261;ler.` | Ostler | `Tap&#64261;er.` | Tapster |
+| `Mu&#64261;.` | Mustardseed | `Min&#64261;.`, `Min&#64261;rel.` | Minstrel |
+| `Tip&#64261;.` | Tipstaff | `Co&#64261;.` | Costard |
+| `Mode&#64261;.`, `Mode&#64261;ia.` | Modestia | `O&#64261;or.`, `O&#64261;orius.` | Ostorius |
+| `Philo&#64261;.`, `Philo&#64261;rate.` | Philostrate | `E&#64261;r.`, `E&#64261;rild.` | Estrild |
+| `Ne&#64261;.`, `Ne&#64261;or.` | Nestor | `Mi&#64261;. Ba.` | Mistress Ba. |
+| `Po&#64261;.` | Post | `Go&#64261;.` | Ghost |
+
+#### `&#64256;` ﬀ and `&#383;&#383;` ſſ
+
+`&#64256;` is the **ff** ligature and a double long s is written `&#383;&#383;`, and the corpus
+mixed them the same way, in the same places. Of 1,008 uses, 199 were a double long s and have been
+corrected; the 809 that remain are all *ff*:
+
+| Where | Occurrences | Reading | |
+|---|---|---|---|
+| `<l>` / `<stage>` | 799 | **ff** | correct as `&#64256;` |
+| `<l>` | 1 | *ss* | corrected — `kindne&#64256;`, *kindnesse* (The Puritan F3) |
+| `<speaker>` bodies | 159 | *ss* | corrected |
+| `<speaker>` bodies | 7 | **ff** | correct — *Fal&#383;ta&#64256;e.*, *O&#64256;.*, *O&#64256;icer.* |
+| `<role short="…">` prefixes | 39 | *ss* | corrected |
+| `<role short="…">` prefixes | 3 | **ff** | correct — the same three names |
+
+The corrected prefixes are *Me&#64256;.* Messenger, *Ba&#64256;.* Bassanio, *Ro&#64256;.*
+Rosencrantz, *Ro&#64256;e* Lord Ross, *Ca&#64256;.* Cassandra, *Amba&#64256;.* Ambassador,
+*A&#64256;a.* Assaracus, *Nerri&#64256;.* Nerissa, *Ie&#64256;ca.* Jessica, *Vle&#64256;.* Ulysses
+and *Ho&#64261;e&#64256;e.* Hostess — which needed both corrections to reach the
+`Ho&#383;te&#383;&#383;e.` the text uses.
+
+The running text is *ff* without real exception, and a word test alone is worse here than for
+`&#64261;`, because an `&#57348;` ct ligature inside the word hides the reading: `e&#64256;e&#57348;`
+is *effect*, not *esse*, and `ru&#64256;el` is *ruffle* (the modern edition's own aligned line reads
+"You should not ruffle thus"), not *Russell*. Expand every other ligature in the word before judging
+this one.
+
+#### `&#64257;` ﬁ and `&#383;i`
+
+The same slip once more, in six speech-prefix spellings where a `&#64257;` ﬁ stood for a long s
+followed by an i: `Doll a&#64257;de.` for `Doll a&#383;ide.`, `&#64257;r Iohn` for
+`&#383;ir Iohn`, `Ro&#64257;lio.` for `Ro&#383;ilio.`, `Ambo &#64257;ir,`. All corrected. Elsewhere
+`&#64257;` is always a genuine *fi*.
+
+### 15.7 Encoding an alternate form explicitly
+
+A glyph can be wrapped in `<choice>` to record the modern reading alongside the original sort:
 
 ```xml
 ```
+
+This is the exception, not the rule: the corpus uses `<choice>` seven times, in two files
+(Henry V and Henry VIII, First Folio). Everywhere else the entity stands on its own and the
+fallback comes from the tables above.
+
+### 15.8 Loose ends
+
+Nothing in the body text of the corpus falls outside the tables above: every non-ASCII character is
+either written as one of these entities or is Greek, which is written as literal Greek in The
+Spanish Tragedy and Sejanus and is deliberately outside this mapping.
+
+Nothing is open in the mapping itself.
+
+Two data matters are left over, both in the historical editions and neither about glyphs. **The
+speech-prefix join is sound**: attribution runs through `<speaker short="…">`, whose value matches
+a `<role short>` in the cast list, and 59,875 of the 59,882 speeches resolve that way. The seven
+that do not are a bare `All.` with `short="ALL."` in five quartos, where no character lists `ALL.`
+among its aliases.
+
+Separately, 84 of the 6,004 printed spellings listed in `<persaliases>` never occur in their own
+file. They are inert — a listed spelling simply never matches — but they fall into three kinds: 50
+have no counterpart in the text at all, 25 differ only by punctuation or case (`Ca&#383;tile`
+against `Ca&#383;tile,`; `Alb` against `Alb.`), and 9 disagree about the long s. Those nine are
+worth a look because in five of them the **text** has the plain letter where a facsimile wants
+`&#383;` (The Spanish Tragedy Q4 prints `Cas.`, `Chris.`, `Embas.`, `Mes.`).
 
 ---
 
@@ -1148,7 +1465,7 @@ Values for `type` on `<action>`:
 | `fight` | Fight or combat action |
 | `speak` | Character speaks (offstage or otherwise) |
 | `song` | Character sings |
-| `death` | Character dies; should contain `<death>` child element |
+| `death` | Character dies. A `<death>` child is optional and rare — 3 of 148 |
 | `dance` | Characters dance |
 | `dumbshow` | A dumbshow (mime sequence) |
 | `see` | Character observes something |
@@ -1242,6 +1559,8 @@ Attributes previously undocumented on their host elements:
 | Element | Attribute | Description |
 |---|---|---|
 | `<role>` | `nameChanges` | Count of in-play name changes for the character. |
+| `<actref>` | `num` | The act number, optionally with a letter suffix (`"3a"`, `"4a"`, `"5a"` in *Pericles* F3) where the edition prints one act's text in more than one block and each block needs its own reference. |
+| `<speaker>` | `rend` | `"center"`, `"hidden"`, `"italic"`, `"handwriting"` — the last for a prefix written in by hand in the facsimile. |
 
 `xml:lang` (on `<title type="translated">`, `<foreign>`, etc.) uses ISO-639 codes.
 
