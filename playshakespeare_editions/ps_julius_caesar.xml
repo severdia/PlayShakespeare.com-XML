@@ -8,21 +8,21 @@
     <title type="translated" xml:lang="ar">يوليوس قيصر</title>
     <title type="translated" xml:lang="zh">凯撒大帝</title>
     <title type="translated" xml:lang="cs">Julius Caesar</title>
-    <title type="translated" xml:lang="da">Julius C&#230;sar</title>
+    <title type="translated" xml:lang="da">Julius Cæsar</title>
     <title type="translated" xml:lang="nl">Julius Caesar</title>
-    <title type="translated" xml:lang="fr">Jules C&#233;sar</title>
+    <title type="translated" xml:lang="fr">Jules César</title>
     <title type="translated" xml:lang="de">Julius Cäsar</title>
     <title type="translated" xml:lang="el">Ιούλιος Καίσαρας</title>
     <title type="translated" xml:lang="hi">जूलियस सीज़र</title>
     <title type="translated" xml:lang="hu">Julius Caesar</title>
     <title type="translated" xml:lang="it">Giulio Cesare</title>
     <title type="translated" xml:lang="ja">ジュリアス・シーザー</title>
-    <title type="translated" xml:lang="lv">J&#363;lijs C&#275;zars</title>
-    <title type="translated" xml:lang="pt">Júlio C&#233;sar</title>
+    <title type="translated" xml:lang="lv">Jūlijs Cēzars</title>
+    <title type="translated" xml:lang="pt">Júlio César</title>
     <title type="translated" xml:lang="sr">Julije Cezar</title>
     <title type="translated" xml:lang="sk">Julius Caesar</title>
     <title type="translated" xml:lang="sw">Julius Kaisari</title>
-    <title type="translated" xml:lang="es">Julio C&#233;sar</title>
+    <title type="translated" xml:lang="es">Julio César</title>
     <title type="translated" xml:lang="uk">Юлій Цезар</title>
   </titleStmt>
   <authors>
@@ -33,13 +33,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2025">2005-2025</date>
-      <availability status="restricted">
+      <date from="2005" to="2026">2005-2026</date>
+      <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="5.4"/>
+      <edition n="6.0" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="Julius Caesar">
@@ -98,7 +98,7 @@
     </castItem>
     <castItem gender="male" id="f7022d20-8c73-4972-a78c-94d1ab93f439">
       <role short="LUCIL.">Lucilius</role>
-      <roleDesc>Lucillius is an officer in Brutus&#8217;s army.</roleDesc>
+      <roleDesc>Lucilius is an officer in Brutus&#8217;s army.</roleDesc>
     </castItem>
     <castItem gender="male" id="38676f06-b498-4367-9eef-97989ea43ccd">
       <role short="FLAV.">Flavius</role>
@@ -251,7 +251,7 @@
     </castItem>
     <castItem gender="male" id="b65b1c3c-f91d-4f38-9bfa-3e48905227c2">
       <role short="1. ANT. SOLD.">First Soldier of Antony&#8217;s</role>
-      <roleDesc>First Soldier of Antony&#8217;s helps to kill Cato, and refuses to kill Lucillius when he is convinced that the latter is Brutus.</roleDesc>
+      <roleDesc>First Soldier of Antony&#8217;s helps to kill Cato, and refuses to kill Lucilius when he is convinced that the latter is Brutus.</roleDesc>
     </castItem>
     <castItem gender="male" id="8168d759-6abc-430b-8350-8739cceebd4b">
       <role short="2. ANT. SOLD.">Second Soldier of Antony&#8217;s</role>
@@ -277,9 +277,6 @@
       <role short="CAR.">Carpenter</role>
       <roleDesc>A Carpenter leaves his shop to go see Caesar&#8217;s triumph, dressed in his best clothes.</roleDesc>
     </castItem>
-    <castItem gender="male" id="b079714f-7fca-42e0-b690-fc482eca6e44">
-      <role short="COMMONERS.">Commoners</role>
-    </castItem>
     <castItem gender="male" id="98d404f0-7379-4399-bbc9-0cba5795356c">
       <role short="CITIZENS.">Citizens</role>
     </castItem>
@@ -295,14 +292,16 @@
       <scenepersonae>
         <scenepersona short="FLAV.">Flavius</scenepersona>
         <scenepersona short="MUR.">Murellus</scenepersona>
-        <scenepersona short="COMMONERS.">Commoners</scenepersona>
+        <scenepersona short="COB.">Cobbler</scenepersona>
+        <scenepersona short="CAR.">Carpenter</scenepersona>
       </scenepersonae>
       <stage sgn="0.01" sn="0.01">
         <dir>Enter Flavius, Murellus, and certain Commoners over the stage.</dir>
         <action type="enter">
           <actor>FLAV.</actor>
           <actor>MUR.</actor>
-          <actor>Commoners</actor>
+          <actor>COB.</actor>
+          <actor>CAR.</actor>
         </action>
       </stage>
       <sp>
@@ -385,7 +384,7 @@
         <l gn="34" n="34" form="verse">Have you not made an universal shout,</l>
         <l gn="35" n="35" form="verse">That Tiber trembled underneath her banks</l>
         <l gn="36" n="36" form="verse">To hear the replication of your sounds</l>
-        <l gn="37" n="37" form="verse">Made in her concaveshores?</l>
+        <l gn="37" n="37" form="verse">Made in her concave shores?</l>
         <l gn="38" n="38" form="verse">And do you now put on your best attire?</l>
         <l gn="39" n="39" form="verse">And do you now cull out a holiday?</l>
         <l gn="40" n="40" form="verse">And do you now strew flowers in his way,</l>
@@ -405,10 +404,11 @@
         <stage sgn="50.01" sn="50.01">
           <dir>Exeunt all the Commoners.</dir>
           <action type="exit">
-            <actor>Commoners</actor>
+            <actor>COB.</actor>
+            <actor>CAR.</actor>
           </action>
         </stage>
-        <l gn="51" n="51" form="verse">See whe&#8217;er their basestmetal be not mov&#8217;d;</l>
+        <l gn="51" n="51" form="verse">See whe&#8217;er their basest metal be not mov&#8217;d;</l>
         <l gn="52" n="52" form="verse">They vanish tongue-tied in their guiltiness.</l>
         <l gn="53" n="53" form="verse">Go you down that way towards the Capitol,</l>
         <l gn="54" n="54" form="verse">This way will I. Disrobe the images,</l>
@@ -435,7 +435,6 @@
         <action type="exit">
           <actor>FLAV.</actor>
           <actor>MUR.</actor>
-          <actor>Commoners</actor>
         </action>
       </stage>
     </scene>
@@ -518,7 +517,8 @@
       </sp>
       <stage sgn="79.01" sn="11.01">
         <dir>Flourish.</dir>
-        <action type="action"/>
+        <action type="action">
+	</action>
       </stage>
       <sp>
         <speaker long="Soothsayer">SOOTH.</speaker>
@@ -572,7 +572,8 @@
       </sp>
       <stage sgn="93.01" sn="24.01">
         <dir>Sennet.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
       <stage sgn="93.02" sn="24.02">
         <dir>Exeunt. Manent Brutus and Cassius.</dir>
@@ -667,7 +668,7 @@
         <l gn="136" n="66" form="verse">Therefore, good Brutus, be prepar&#8217;d to hear;</l>
         <l gn="137" n="67" form="verse">And since you know you cannot see yourself</l>
         <l gn="138" n="68" form="verse">So well as by reflection, I, your glass,</l>
-        <l gn="139" n="69" form="verse">Will modestlydiscover to yourself</l>
+        <l gn="139" n="69" form="verse">Will modestly discover to yourself</l>
         <l gn="140" n="70" form="verse">That of yourself which you yet know not of.</l>
         <l gn="141" n="71" form="verse">And be not jealous on me, gentle Brutus:</l>
         <l gn="142" n="72" form="verse">Were I a common laughter, or did use</l>
@@ -680,7 +681,8 @@
       </sp>
       <stage sgn="148.01" sn="78.01">
         <dir>Flourish and shout.</dir>
-        <action type="action"/>
+        <action type="action">
+	</action>
       </stage>
       <sp>
         <speaker long="Marcus Brutus">BRU.</speaker>
@@ -706,7 +708,7 @@
       <sp>
         <speaker long="Cassius">CAS.</speaker>
         <l gn="161" n="90" form="verse">I know that virtue to be in you, Brutus,</l>
-        <l gn="162" n="91" form="verse">As well as I do know your outwardfavor.</l>
+        <l gn="162" n="91" form="verse">As well as I do know your outward favor.</l>
         <l gn="163" n="92" form="verse">Well, honor is the subject of my story:</l>
         <l gn="164" n="93" form="verse">I cannot tell what you and other men</l>
         <l gn="165" n="94" form="verse">Think of this life; but, for my single self,</l>
@@ -750,7 +752,8 @@
       </sp>
       <stage sgn="202.01" sn="131.01">
         <dir>Shout. Flourish.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
       <sp>
         <speaker long="Marcus Brutus">BRU.</speaker>
@@ -840,7 +843,7 @@
         <speaker long="Marcus Brutus">BRU.</speaker>
         <l gn="253" n="182" form="verse">I will do so. But look you, Cassius,</l>
         <l gn="254" n="183" form="verse">The angry spot doth glow on Caesar&#8217;s brow,</l>
-        <l gn="255" n="184" form="verse">And all the rest look like a chiddentrain:</l>
+        <l gn="255" n="184" form="verse">And all the rest look like a chidden train:</l>
         <l gn="256" n="185" form="verse">Calphurnia&#8217;s cheek is pale, and Cicero</l>
         <l gn="257" n="186" form="verse">Looks with such ferret and such fiery eyes</l>
         <l gn="258" n="187" form="verse">As we have seen him in the Capitol,</l>
@@ -892,7 +895,8 @@
       </sp>
       <stage sgn="285.01" sn="214.01">
         <dir>Sennet. Exeunt Caesar and his Train. Casca stays.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
         <action type="exit">
           <actor>CAES.</actor>
           <actor>ANT.</actor>
@@ -1034,7 +1038,7 @@
       </sp>
       <sp>
         <speaker long="Casca">CASCA.</speaker>
-        <l gn="319" n="248" form="prose">Ay, if I be alive, and your mindhold, and your dinner worth the eating.</l>
+        <l gn="319" n="248" form="prose">Ay, if I be alive, and your mind hold, and your dinner worth the eating.</l>
       </sp>
       <sp>
         <speaker long="Cassius">CAS.</speaker>
@@ -1053,13 +1057,13 @@
       <sp>
         <speaker long="Marcus Brutus">BRU.</speaker>
         <l gn="322" n="251" form="verse">What a blunt fellow is this grown to be!</l>
-        <l gn="323" n="252" form="verse">He was quickmettle when he went to school.</l>
+        <l gn="323" n="252" form="verse">He was quick mettle when he went to school.</l>
       </sp>
       <sp>
         <speaker long="Cassius">CAS.</speaker>
         <l gn="324" n="253" form="verse">So is he now in execution</l>
         <l gn="325" n="254" form="verse">Of any bold or noble enterprise,</l>
-        <l gn="326" n="255" form="verse">However he puts on this tardyform.</l>
+        <l gn="326" n="255" form="verse">However he puts on this tardy form.</l>
         <l gn="327" n="256" form="verse">This rudeness is a sauce to his good wit,</l>
         <l gn="328" n="257" form="verse">Which gives men stomach to digest his words</l>
         <l gn="329" n="258" form="verse">With better appetite.</l>
@@ -1088,7 +1092,7 @@
         <l gn="340" n="269" form="verse">Caesar doth bear me hard, but he loves Brutus.</l>
         <l gn="341" n="270" form="verse">If I were Brutus now and he were Cassius,</l>
         <l gn="342" n="271" form="verse">He should not humor me. I will this night,</l>
-        <l gn="343" n="272" form="verse">In severalhands, in at his windows throw,</l>
+        <l gn="343" n="272" form="verse">In several hands, in at his windows throw,</l>
         <l gn="344" n="273" form="verse">As if they came from several citizens,</l>
         <l gn="345" n="274" form="verse">Writings, all tending to the great opinion</l>
         <l gn="346" n="275" form="verse">That Rome holds of his name; wherein obscurely</l>
@@ -1114,7 +1118,8 @@
       </scenepersonae>
       <stage sgn="349.02" sn="0.01">
         <dir>Thunder and lightning.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
       <stage sgn="349.03" sn="0.02">
         <dir>Enter from opposite sides Casca with his sword drawn and Cicero.</dir>
@@ -1148,11 +1153,11 @@
       </sp>
       <sp>
         <speaker long="Casca">CASCA.</speaker>
-        <l gn="364" n="15" form="verse">A common slave&#8212;you know him well by sight⁠&#8212;</l>
+        <l gn="364" n="15" form="verse">A common slave&#8212;you know him well by sight&#8288;&#8212;</l>
         <l gn="365" n="16" form="verse">Held up his left hand, which did flame and burn</l>
         <l gn="366" n="17" form="verse">Like twenty torches join&#8217;d; and yet his hand,</l>
         <l gn="367" n="18" form="verse">Not sensible of fire, remain&#8217;d unscorch&#8217;d.</l>
-        <l gn="368" n="19" form="verse">Besides&#8212;I ha&#8217; not since put up my sword⁠&#8212;</l>
+        <l gn="368" n="19" form="verse">Besides&#8212;I ha&#8217; not since put up my sword&#8288;&#8212;</l>
         <l gn="369" n="20" form="verse">Against the Capitol I met a lion,</l>
         <l gn="370" n="21" form="verse">Who glaz&#8217;d upon me, and went surly by,</l>
         <l gn="371" n="22" form="verse">Without annoying me. And there were drawn</l>
@@ -1254,15 +1259,15 @@
         <l gn="416" n="64" form="verse">Why birds and beasts from quality and kind,</l>
         <l gn="417" n="65" form="verse">Why old men, fools, and children calculate,</l>
         <l gn="418" n="66" form="verse">Why all these things change from their ordinance,</l>
-        <l gn="419" n="67" form="verse">Their natures, and preformedfaculties,</l>
-        <l gn="420" n="68" form="verse">To monstrousquality&#8212;why, you shall find</l>
+        <l gn="419" n="67" form="verse">Their natures, and preformed faculties,</l>
+        <l gn="420" n="68" form="verse">To monstrous quality&#8212;why, you shall find</l>
         <l gn="421" n="69" form="verse">That heaven hath infus&#8217;d them with these spirits,</l>
         <l gn="422" n="70" form="verse">To make them instruments of fear and warning</l>
         <l gn="423" n="71" form="verse">Unto some monstrous state.</l>
         <l gn="424" n="72" form="verse">Now could I, Casca, name to thee a man</l>
         <l gn="425" n="73" form="verse">Most like this dreadful night,</l>
         <l gn="426" n="74" form="verse">That thunders, lightens, opens graves, and roars</l>
-        <l gn="427" n="75" form="verse">As doth the lion in the Capitol⁠&#8212;</l>
+        <l gn="427" n="75" form="verse">As doth the lion in the Capitol&#8288;&#8212;</l>
         <l gn="428" n="76" form="verse">A man no mightier than thyself, or me,</l>
         <l gn="429" n="77" form="verse">In personal action, yet prodigious grown,</l>
         <l gn="430" n="78" form="verse">And fearful, as these strange eruptions are.</l>
@@ -1303,7 +1308,8 @@
       </sp>
       <stage sgn="452.01" sn="100.01">
         <dir>Thunder still.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
       <sp>
         <speaker long="Casca">CASCA.</speaker>
@@ -1386,7 +1392,7 @@
         <speaker long="Cinna">CIN.</speaker>
         <l gn="494" n="139" form="verse" rend="indent(6)">Yes, you are.</l>
         <l gn="495" n="140" form="verse">O Cassius, if you could</l>
-        <l gn="496" n="141" form="verse">But win the noble Brutus to our party⁠&#8212;</l>
+        <l gn="496" n="141" form="verse">But win the noble Brutus to our party&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Cassius">CAS.</speaker>
@@ -1509,13 +1515,13 @@
         <l gn="536" n="17" form="verse">That at his will he may do danger with.</l>
         <l gn="537" n="18" form="verse">Th&#8217; abuse of greatness is when it disjoins</l>
         <l gn="538" n="19" form="verse">Remorse from power; and to speak truth of Caesar,</l>
-        <l gn="539" n="20" form="verse">I have not known when his affectionssway&#8217;d</l>
+        <l gn="539" n="20" form="verse">I have not known when his affections sway&#8217;d</l>
         <l gn="540" n="21" form="verse">More than his reason. But &#8217;tis a common proof</l>
         <l gn="541" n="22" form="verse">That lowliness is young ambition&#8217;s ladder,</l>
         <l gn="542" n="23" form="verse">Whereto the climber-upward turns his face;</l>
-        <l gn="543" n="24" form="verse">But when he once attains the upmostround,</l>
+        <l gn="543" n="24" form="verse">But when he once attains the upmost round,</l>
         <l gn="544" n="25" form="verse">He then unto the ladder turns his back,</l>
-        <l gn="545" n="26" form="verse">Looks in the clouds, scorning the basedegrees</l>
+        <l gn="545" n="26" form="verse">Looks in the clouds, scorning the base degrees</l>
         <l gn="546" n="27" form="verse">By which he did ascend. So Caesar may;</l>
         <l gn="547" n="28" form="verse">Then lest he may, prevent. And since the quarrel</l>
         <l gn="548" n="29" form="verse">Will bear no color for the thing he is,</l>
@@ -1628,7 +1634,7 @@
         <l gn="582" n="63" form="verse">Between the acting of a dreadful thing</l>
         <l gn="583" n="64" form="verse">And the first motion, all the interim is</l>
         <l gn="584" n="65" form="verse">Like a phantasma or a hideous dream.</l>
-        <l gn="585" n="66" form="verse">The Genius and the mortalinstruments</l>
+        <l gn="585" n="66" form="verse">The Genius and the mortal instruments</l>
         <l gn="586" n="67" form="verse">Are then in council; and the state of a man,</l>
         <l gn="587" n="68" form="verse">Like to a little kingdom, suffers then</l>
         <l gn="588" n="69" form="verse">The nature of an insurrection.</l>
@@ -1676,7 +1682,7 @@
         <l gn="600" n="78" form="verse">Sham&#8217;st thou to show thy dang&#8217;rous brow by night,</l>
         <l gn="601" n="79" form="verse">When evils are most free? O then, by day</l>
         <l gn="602" n="80" form="verse">Where wilt thou find a cavern dark enough</l>
-        <l gn="603" n="81" form="verse">To mask thy monstrousvisage? Seek none, Conspiracy!</l>
+        <l gn="603" n="81" form="verse">To mask thy monstrous visage? Seek none, Conspiracy!</l>
         <l gn="604" n="82" form="verse">Hide it in smiles and affability;</l>
         <l gn="605" n="83" form="verse">For if thou path, thy native semblance on,</l>
         <l gn="606" n="84" form="verse">Not Erebus itself were dim enough</l>
@@ -1778,7 +1784,7 @@
       <sp>
         <speaker long="Marcus Brutus">BRU.</speaker>
         <l gn="638" n="114" form="verse">No, not an oath! If not the face of men,</l>
-        <l gn="639" n="115" form="verse">The sufferance of our souls, the time&#8217;sabuse⁠&#8212;</l>
+        <l gn="639" n="115" form="verse">The sufferance of our souls, the time&#8217;s abuse&#8288;&#8212;</l>
         <l gn="640" n="116" form="verse">If these be motives weak, break off betimes,</l>
         <l gn="641" n="117" form="verse">And every man hence to his idle bed;</l>
         <l gn="642" n="118" form="verse">So let high-sighted tyranny range on,</l>
@@ -1797,11 +1803,11 @@
         <l gn="655" n="131" form="verse">That welcome wrongs; unto bad causes swear</l>
         <l gn="656" n="132" form="verse">Such creatures as men doubt; but do not stain</l>
         <l gn="657" n="133" form="verse">The even virtue of our enterprise,</l>
-        <l gn="658" n="134" form="verse">Nor th&#8217; insuppressivemettle of our spirits,</l>
+        <l gn="658" n="134" form="verse">Nor th&#8217; insuppressive mettle of our spirits,</l>
         <l gn="659" n="135" form="verse">To think that or our cause or our performance</l>
         <l gn="660" n="136" form="verse">Did need an oath; when every drop of blood</l>
         <l gn="661" n="137" form="verse">That every Roman bears, and nobly bears,</l>
-        <l gn="662" n="138" form="verse">Is guilty of a severalbastardy,</l>
+        <l gn="662" n="138" form="verse">Is guilty of a several bastardy,</l>
         <l gn="663" n="139" form="verse">If he do break the smallest particle</l>
         <l gn="664" n="140" form="verse">Of any promise that hath pass&#8217;d from him.</l>
       </sp>
@@ -1850,7 +1856,7 @@
         <l gn="681" n="155" form="verse">Decius, well urg&#8217;d. I think it is not meet,</l>
         <l gn="682" n="156" form="verse">Mark Antony, so well belov&#8217;d of Caesar,</l>
         <l gn="683" n="157" form="verse">Should outlive Caesar. We shall find of him</l>
-        <l gn="684" n="158" form="verse">A shrewdcontriver; and you know, his means,</l>
+        <l gn="684" n="158" form="verse">A shrewd contriver; and you know, his means,</l>
         <l gn="685" n="159" form="verse">If he improve them, may well stretch so far</l>
         <l gn="686" n="160" form="verse">As to annoy us all; which to prevent,</l>
         <l gn="687" n="161" form="verse">Let Antony and Caesar fall together.</l>
@@ -1858,7 +1864,7 @@
       <sp>
         <speaker long="Marcus Brutus">BRU.</speaker>
         <l gn="688" n="162" form="verse">Our course will seem too bloody, Caius Cassius,</l>
-        <l gn="689" n="163" form="verse">To cut the head off and then hack the limbs⁠&#8212;</l>
+        <l gn="689" n="163" form="verse">To cut the head off and then hack the limbs&#8288;&#8212;</l>
         <l gn="690" n="164" form="verse">Like wrath in death and envy afterwards;</l>
         <l gn="691" n="165" form="verse">For Antony is but a limb of Caesar.</l>
         <l gn="692" n="166" form="verse">Let&#8217;s be sacrificers, but not butchers, Caius.</l>
@@ -1883,7 +1889,7 @@
       <sp>
         <speaker long="Cassius">CAS.</speaker>
         <l gn="710" n="183" form="verse" rend="indent(5)">Yet I fear him,</l>
-        <l gn="711" n="184" form="verse">For in the ingrafted love he bears to Caesar⁠&#8212;</l>
+        <l gn="711" n="184" form="verse">For in the ingrafted love he bears to Caesar&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Marcus Brutus">BRU.</speaker>
@@ -1900,7 +1906,8 @@
       </sp>
       <stage sgn="718.01" sn="191.01">
         <dir>Clock strikes.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
       <sp>
         <speaker long="Marcus Brutus">BRU.</speaker>
@@ -1921,7 +1928,7 @@
         <l gn="724" n="195" form="verse">For he is superstitious grown of late,</l>
         <l gn="725" n="196" form="verse">Quite from the main opinion he held once</l>
         <l gn="726" n="197" form="verse">Of fantasy, of dreams, and ceremonies.</l>
-        <l gn="727" n="198" form="verse">It may be these apparentprodigies,</l>
+        <l gn="727" n="198" form="verse">It may be these apparent prodigies,</l>
         <l gn="728" n="199" form="verse">The unaccustom&#8217;d terror of this night,</l>
         <l gn="729" n="200" form="verse">And the persuasion of his augurers</l>
         <l gn="730" n="201" form="verse">May hold him from the Capitol today.</l>
@@ -1974,7 +1981,7 @@
         <l gn="753" n="224" form="verse">Good gentlemen, look fresh and merrily;</l>
         <l gn="754" n="225" form="verse">Let not our looks put on our purposes,</l>
         <l gn="755" n="226" form="verse">But bear it as our Roman actors do,</l>
-        <l gn="756" n="227" form="verse">With untir&#8217;d spirits and formalconstancy.</l>
+        <l gn="756" n="227" form="verse">With untir&#8217;d spirits and formal constancy.</l>
         <l gn="757" n="228" form="verse">And so good morrow to you every one.</l>
         <stage sgn="757.01" sn="228.01">
           <dir>Exeunt. Manet Brutus.</dir>
@@ -2054,7 +2061,7 @@
         <l gn="795" n="265" form="verse">To dare the vile contagion of the night,</l>
         <l gn="796" n="266" form="verse">And tempt the rheumy and unpurged air</l>
         <l gn="797" n="267" form="verse">To add unto his sickness? No, my Brutus,</l>
-        <l gn="798" n="268" form="verse">You have some sickoffense within your mind,</l>
+        <l gn="798" n="268" form="verse">You have some sick offense within your mind,</l>
         <l gn="799" n="269" form="verse">Which, by the right and virtue of my place,</l>
         <l gn="800" n="270" form="verse">I ought to know of; and upon my knees</l>
         <l gn="801" n="271" form="verse">I charm you, by my once commended beauty,</l>
@@ -2118,7 +2125,7 @@
         <l gn="837" n="305" form="verse">And by and by thy bosom shall partake</l>
         <l gn="838" n="306" form="verse">The secrets of my heart.</l>
         <l gn="839" n="307" form="verse">All my engagements I will construe to thee,</l>
-        <l gn="840" n="308" form="verse">All the charactery of my sadbrows.</l>
+        <l gn="840" n="308" form="verse">All the charactery of my sad brows.</l>
         <l gn="841" n="309" form="verse">Leave me with haste.</l>
         <stage sgn="841.01" sn="309.01">
           <dir>Exit Portia.</dir>
@@ -2203,7 +2210,8 @@
       </sp>
       <stage sgn="869.01" sn="336.01">
         <dir>Thunder.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
       <sp>
         <speaker long="Marcus Brutus">BRU.</speaker>
@@ -2236,7 +2244,8 @@
       </scenepersonae>
       <stage sgn="870.02" sn="0.01">
         <dir>Thunder and lightning.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
       <stage sgn="870.03" sn="0.02">
         <dir>Enter Julius Caesar in his night-gown.</dir>
@@ -2294,14 +2303,14 @@
       </sp>
       <sp>
         <speaker long="Calphurnia">CAL.</speaker>
-        <l gn="883" n="13" form="verse">Caesar, I never stood onceremonies,</l>
+        <l gn="883" n="13" form="verse">Caesar, I never stood on ceremonies,</l>
         <l gn="884" n="14" form="verse">Yet now they fright me. There is one within,</l>
         <l gn="885" n="15" form="verse">Besides the things that we have heard and seen,</l>
         <l gn="886" n="16" form="verse">Recounts most horrid sights seen by the watch.</l>
         <l gn="887" n="17" form="verse">A lioness hath whelped in the streets,</l>
         <l gn="888" n="18" form="verse">And graves have yawn&#8217;d and yielded up their dead;</l>
         <l gn="889" n="19" form="verse">Fierce fiery warriors fight upon the clouds</l>
-        <l gn="890" n="20" form="verse">In ranks and squadrons and rightform of war,</l>
+        <l gn="890" n="20" form="verse">In ranks and squadrons and right form of war,</l>
         <l gn="891" n="21" form="verse">Which drizzled blood upon the Capitol;</l>
         <l gn="892" n="22" form="verse">The noise of battle hurtled in the air;</l>
         <l gn="893" n="23" form="verse">Horses did neigh, and dying men did groan,</l>
@@ -2412,7 +2421,7 @@
         <l gn="947" n="73" form="verse">But for your private satisfaction,</l>
         <l gn="948" n="74" form="verse">Because I love you, I will let you know.</l>
         <l gn="949" n="75" form="verse">Calphurnia here, my wife, stays me at home:</l>
-        <l gn="950" n="76" form="verse">She dreamt tonight she saw my statuë,</l>
+        <l gn="950" n="76" form="verse">She dreamt tonight she saw my statu&#235;,</l>
         <l gn="951" n="77" form="verse">Which, like a fountain with an hundred spouts,</l>
         <l gn="952" n="78" form="verse">Did run pure blood; and many lusty Romans</l>
         <l gn="953" n="79" form="verse">Came smiling and did bathe their hands in it.</l>
@@ -2617,11 +2626,11 @@
       <sp>
         <speaker long="Portia">POR.</speaker>
         <l gn="1019" n="4" form="verse">I would have had thee there and here again</l>
-        <l gn="1020" n="5" form="verse">Ere I can tell thee what thou shouldst do there.⁠&#8212;</l>
+        <l gn="1020" n="5" form="verse">Ere I can tell thee what thou shouldst do there.&#8288;&#8212;</l>
         <l gn="1021" n="6" form="verse">O constancy, be strong upon my side,</l>
         <l gn="1022" n="7" form="verse">Set a huge mountain &#8217;tween my heart and tongue!</l>
         <l gn="1023" n="8" form="verse">I have a man&#8217;s mind, but a woman&#8217;s might.</l>
-        <l gn="1024" n="9" form="verse">How hard it is for women to keep counsel!⁠&#8212;</l>
+        <l gn="1024" n="9" form="verse">How hard it is for women to keep counsel!&#8288;&#8212;</l>
         <l gn="1025" n="10" form="verse">Art thou here yet?</l>
       </sp>
       <sp>
@@ -2634,7 +2643,7 @@
         <speaker long="Portia">POR.</speaker>
         <l gn="1029" n="13" form="verse">Yes, bring me word, boy, if thy lord look well,</l>
         <l gn="1030" n="14" form="verse">For he went sickly forth; and take good note</l>
-        <l gn="1031" n="15" form="verse">What Caesar doth, what suitorspress to him.</l>
+        <l gn="1031" n="15" form="verse">What Caesar doth, what suitors press to him.</l>
         <l gn="1032" n="16" form="verse">Hark, boy, what noise is that?</l>
       </sp>
       <sp>
@@ -2644,7 +2653,7 @@
       <sp>
         <speaker long="Portia">POR.</speaker>
         <l gn="1034" n="17" form="verse" rend="indent(4)">Prithee listen well;</l>
-        <l gn="1035" n="18" form="verse">I heard a bustlingrumor, like a fray,</l>
+        <l gn="1035" n="18" form="verse">I heard a bustling rumor, like a fray,</l>
         <l gn="1036" n="19" form="verse">And the wind brings it from the Capitol.</l>
       </sp>
       <sp>
@@ -2718,7 +2727,7 @@
         <l gn="1058" n="40" form="verse">The heart of woman is! O Brutus,</l>
         <l gn="1059" n="41" form="verse">The heavens speed thee in thine enterprise!</l>
         <l gn="1060" n="42" form="verse">Sure the boy heard me.&#8212;Brutus hath a suit</l>
-        <l gn="1061" n="43" form="verse">That Caesar will not grant.&#8212;O, I grow faint.⁠&#8212;</l>
+        <l gn="1061" n="43" form="verse">That Caesar will not grant.&#8212;O, I grow faint.&#8288;&#8212;</l>
         <l gn="1062" n="44" form="verse">Run, Lucius, and commend me to my lord,</l>
         <l gn="1063" n="45" form="verse">Say I am merry. Come to me again,</l>
         <l gn="1064" n="46" form="verse">And bring me word what he doth say to thee.</l>
@@ -2894,7 +2903,7 @@
       <sp>
         <speaker long="Decius Brutus">DEC.</speaker>
         <l gn="1094" n="27" form="verse">Where is Metellus Cimber? Let him go</l>
-        <l gn="1095" n="28" form="verse">And presentlyprefer his suit to Caesar.</l>
+        <l gn="1095" n="28" form="verse">And presently prefer his suit to Caesar.</l>
       </sp>
       <sp>
         <speaker long="Marcus Brutus">BRU.</speaker>
@@ -2928,10 +2937,10 @@
         <l gn="1105" n="37" form="verse">Might fire the blood of ordinary men,</l>
         <l gn="1106" n="38" form="verse">And turn preordinance and first decree</l>
         <l gn="1107" n="39" form="verse">Into the law of children. Be not fond</l>
-        <l gn="1108" n="40" form="verse">To think that Caesar bears such rebelblood</l>
+        <l gn="1108" n="40" form="verse">To think that Caesar bears such rebel blood</l>
         <l gn="1109" n="41" form="verse">That will be thaw&#8217;d from the true quality</l>
         <l gn="1110" n="42" form="verse">With that which melteth fools&#8212;I mean sweet words,</l>
-        <l gn="1111" n="43" form="verse">Low-crookedcurtsies, and basespaniel fawning.</l>
+        <l gn="1111" n="43" form="verse">Low-crooked curtsies, and base spaniel fawning.</l>
         <l gn="1112" n="44" form="verse">Thy brother by decree is banished;</l>
         <l gn="1113" n="45" form="verse">If thou dost bend, and pray, and fawn for him,</l>
         <l gn="1114" n="46" form="verse">I spurn thee like a cur out of my way.</l>
@@ -2975,13 +2984,13 @@
         <l gn="1137" n="68" form="verse">Yet in the number I do know but one</l>
         <l gn="1138" n="69" form="verse">That unassailable holds on his rank,</l>
         <l gn="1139" n="70" form="verse">Unshak&#8217;d of motion; and that I am he,</l>
-        <l gn="1140" n="71" form="verse">Let me a little show it, even in this⁠&#8212;</l>
+        <l gn="1140" n="71" form="verse">Let me a little show it, even in this&#8288;&#8212;</l>
         <l gn="1141" n="72" form="verse">That I was constant Cimber should be banish&#8217;d,</l>
         <l gn="1142" n="73" form="verse">And constant do remain to keep him so.</l>
       </sp>
       <sp>
         <speaker long="Cinna">CIN.</speaker>
-        <l gn="1143" n="74" form="verse">O Caesar⁠&#8212;</l>
+        <l gn="1143" n="74" form="verse">O Caesar&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Julius Caesar">CAES.</speaker>
@@ -2989,7 +2998,7 @@
       </sp>
       <sp>
         <speaker long="Decius Brutus">DEC.</speaker>
-        <l gn="1145" n="75" form="verse">Great Caesar⁠&#8212;</l>
+        <l gn="1145" n="75" form="verse">Great Caesar&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Julius Caesar">CAES.</speaker>
@@ -3012,7 +3021,8 @@
       </stage>
       <sp>
         <speaker long="Julius Caesar">CAES.</speaker>
-        <l gn="1148" n="77" form="verse"><foreign xml:lang="la">Et tu, Brute?</foreign>&#8212;Then fall Caesar!</l>
+        <l gn="1148" n="77" form="verse">
+          <foreign xml:lang="la">Et tu, Brute?</foreign>&#8212;Then fall Caesar!</l>
       </sp>
       <stage sgn="1148.01" sn="77.01">
         <dir>Dies.</dir>
@@ -3054,7 +3064,7 @@
       <sp>
         <speaker long="Metellus Cimber">MET.</speaker>
         <l gn="1159" n="87" form="verse">Stand fast together, lest some friend of Caesar&#8217;s</l>
-        <l gn="1160" n="88" form="verse">Should chance⁠&#8212;</l>
+        <l gn="1160" n="88" form="verse">Should chance&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Marcus Brutus">BRU.</speaker>
@@ -3159,7 +3169,7 @@
         <l gn="1198" n="122" form="verse">Soft, who comes here? A friend of Antony&#8217;s.</l>
       </sp>
       <sp>
-        <speaker long="Caesar&#8217;s Servant">CAES. SERV.</speaker>
+        <speaker long="Antony&#8217;s Messenger">ANT. MESS.</speaker>
         <l gn="1199" n="123" form="verse">Thus, Brutus, did my master bid me kneel;</l>
         <l gn="1200" n="124" form="verse">Thus did Mark Antony bid me fall down;</l>
         <l gn="1201" n="125" form="verse">And being prostrate, thus he bade me say:</l>
@@ -3173,7 +3183,7 @@
         <l gn="1209" n="133" form="verse">Mark Antony shall not love Caesar dead</l>
         <l gn="1210" n="134" form="verse">So well as Brutus living; but will follow</l>
         <l gn="1211" n="135" form="verse">The fortunes and affairs of noble Brutus</l>
-        <l gn="1212" n="136" form="verse">Thorough the hazards of this untrodstate</l>
+        <l gn="1212" n="136" form="verse">Thorough the hazards of this untrod state</l>
         <l gn="1213" n="137" form="verse">With all true faith. So says my master Antony.</l>
       </sp>
       <sp>
@@ -3185,7 +3195,7 @@
         <l gn="1218" n="142" form="verse">Depart untouch&#8217;d.</l>
       </sp>
       <sp>
-        <speaker long="Caesar&#8217;s Servant">CAES. SERV.</speaker>
+        <speaker long="Antony&#8217;s Messenger">ANT. MESS.</speaker>
         <l gn="1219" n="142" form="verse" rend="indent(4)">I&#8217;ll fetch him presently.</l>
       </sp>
       <stage sgn="1219.01" sn="142.01">
@@ -3202,7 +3212,7 @@
         <speaker long="Cassius">CAS.</speaker>
         <l gn="1221" n="144" form="verse">I wish we may; but yet have I a mind</l>
         <l gn="1222" n="145" form="verse">That fears him much; and my misgiving still</l>
-        <l gn="1223" n="146" form="verse">Fallsshrewdly to the purpose.</l>
+        <l gn="1223" n="146" form="verse">Falls shrewdly to the purpose.</l>
       </sp>
       <stage sgn="1223.01" sn="146.01">
         <dir>Enter Antony.</dir>
@@ -3241,8 +3251,8 @@
         <l gn="1244" n="167" form="verse">You see we do, yet see you but our hands,</l>
         <l gn="1245" n="168" form="verse">And this the bleeding business they have done.</l>
         <l gn="1246" n="169" form="verse">Our hearts you see not, they are pitiful;</l>
-        <l gn="1247" n="170" form="verse">And pity to the general wrong of Rome⁠&#8212;</l>
-        <l gn="1248" n="171" form="verse">As fire drives out fire, so pity pity⁠&#8212;</l>
+        <l gn="1247" n="170" form="verse">And pity to the general wrong of Rome&#8288;&#8212;</l>
+        <l gn="1248" n="171" form="verse">As fire drives out fire, so pity pity&#8288;&#8212;</l>
         <l gn="1249" n="172" form="verse">Hath done this deed on Caesar. For your part,</l>
         <l gn="1250" n="173" form="verse">To you our swords have leaden points, Mark Antony;</l>
         <l gn="1251" n="174" form="verse">Our arms in strength of malice, and our hearts</l>
@@ -3295,13 +3305,13 @@
       </sp>
       <sp>
         <speaker long="Cassius">CAS.</speaker>
-        <l gn="1289" n="211" form="verse">Mark Antony⁠&#8212;</l>
+        <l gn="1289" n="211" form="verse">Mark Antony&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Mark Antony">ANT.</speaker>
         <l gn="1290" n="211" form="verse" rend="indent(3)">Pardon me, Caius Cassius!</l>
         <l gn="1291" n="212" form="verse">The enemies of Caesar shall say this:</l>
-        <l gn="1292" n="213" form="verse">Then, in a friend, it is coldmodesty.</l>
+        <l gn="1292" n="213" form="verse">Then, in a friend, it is cold modesty.</l>
       </sp>
       <sp>
         <speaker long="Cassius">CAS.</speaker>
@@ -3354,7 +3364,7 @@
       </sp>
       <sp>
         <speaker long="Marcus Brutus">BRU.</speaker>
-        <l gn="1317" n="235" form="verse" rend="indent(5)">By your pardon⁠&#8212;</l>
+        <l gn="1317" n="235" form="verse" rend="indent(5)">By your pardon&#8288;&#8212;</l>
         <l gn="1318" n="236" form="verse">I will myself into the pulpit first,</l>
         <l gn="1319" n="237" form="verse">And show the reason of our Caesar&#8217;s death.</l>
         <l gn="1320" n="238" form="verse">What Antony shall speak, I will protest</l>
@@ -3432,7 +3442,7 @@
         <l gn="1359" n="276" form="verse">You serve Octavius Caesar, do you not?</l>
       </sp>
       <sp>
-        <speaker long="Octavio&#8217;s Attendant">OCT. ATT.</speaker>
+        <speaker long="Octavius&#8217;s Attendant">OCT. ATT.</speaker>
         <l gn="1360" n="277" form="verse">I do, Mark Antony.</l>
       </sp>
       <sp>
@@ -3440,10 +3450,10 @@
         <l gn="1361" n="278" form="verse">Caesar did write for him to come to Rome.</l>
       </sp>
       <sp>
-        <speaker long="Octavio&#8217;s Attendant">OCT. ATT.</speaker>
+        <speaker long="Octavius&#8217;s Attendant">OCT. ATT.</speaker>
         <l gn="1362" n="279" form="verse">He did receive his letters, and is coming,</l>
-        <l gn="1363" n="280" form="verse">And bid me say to you by word of mouth⁠&#8212;</l>
-        <l gn="1364" n="281" form="verse">O Caesar!⁠&#8212;</l>
+        <l gn="1363" n="280" form="verse">And bid me say to you by word of mouth&#8288;&#8212;</l>
+        <l gn="1364" n="281" form="verse">O Caesar!&#8288;&#8212;</l>
       </sp>
       <stage sgn="1364.01" sn="281.01">
         <dir>Seeing the body.</dir>
@@ -3460,7 +3470,7 @@
         <l gn="1368" n="285" form="verse">Began to water. Is thy master coming?</l>
       </sp>
       <sp>
-        <speaker long="Octavio&#8217;s Attendant">OCT. ATT.</speaker>
+        <speaker long="Octavius&#8217;s Attendant">OCT. ATT.</speaker>
         <l gn="1369" n="286" form="verse">He lies tonight within seven leagues of Rome.</l>
       </sp>
       <sp>
@@ -3605,7 +3615,7 @@
       </sp>
       <sp>
         <speaker long="Marcus Brutus">BRU.</speaker>
-        <l gn="1406" n="22" form="verse" rend="indent(5)">My countrymen⁠&#8212;</l>
+        <l gn="1406" n="22" form="verse" rend="indent(5)">My countrymen&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Third Plebeian">3. PLEB.</speaker>
@@ -3678,7 +3688,7 @@
       </sp>
       <sp>
         <speaker long="Mark Antony">ANT.</speaker>
-        <l gn="1428" n="41" form="verse">You gentle Romans⁠&#8212;</l>
+        <l gn="1428" n="41" form="verse">You gentle Romans&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="All Plebeians">ALL PLEBEIANS.</speaker>
@@ -3708,7 +3718,8 @@
         <l gn="1449" n="61" form="verse">Ambition should be made of sterner stuff:</l>
         <l gn="1450" n="62" form="verse">Yet Brutus says he was ambitious,</l>
         <l gn="1451" n="63" form="verse">And Brutus is an honorable man.</l>
-        <l gn="1452" n="64" form="verse">You all did see that on the <date when="--02-15" type="holiday" subtype="Roman">Lupercal</date></l>
+        <l gn="1452" n="64" form="verse">You all did see that on the <date when="--02-15" type="holiday" subtype="Roman">Lupercal</date>
+        </l>
         <l gn="1453" n="65" form="verse">I thrice presented him a kingly crown,</l>
         <l gn="1454" n="66" form="verse">Which he did thrice refuse. Was this ambition?</l>
         <l gn="1455" n="67" form="verse">Yet Brutus says he was ambitious,</l>
@@ -3771,8 +3782,8 @@
         <l gn="1485" n="96" form="verse">Than I will wrong such honorable men.</l>
         <l gn="1486" n="97" form="verse">But here&#8217;s a parchment with the seal of Caesar,</l>
         <l gn="1487" n="98" form="verse">I found it in his closet, &#8217;tis his will.</l>
-        <l gn="1488" n="99" form="verse">Let but the commons hear this testament⁠&#8212;</l>
-        <l gn="1489" n="100" form="verse">Which, pardon me, I do not mean to read⁠&#8212;</l>
+        <l gn="1488" n="99" form="verse">Let but the commons hear this testament&#8288;&#8212;</l>
+        <l gn="1489" n="100" form="verse">Which, pardon me, I do not mean to read&#8288;&#8212;</l>
         <l gn="1490" n="101" form="verse">And they would go and kiss dead Caesar&#8217;s wounds,</l>
         <l gn="1491" n="102" form="verse">And dip their napkins in his sacred blood;</l>
         <l gn="1492" n="103" form="verse">Yea, beg a hair of him for memory,</l>
@@ -3951,7 +3962,7 @@
         <l gn="1565" n="176" form="verse">Good friends, sweet friends, let me not stir you up</l>
         <l gn="1566" n="177" form="verse">To such a sudden flood of mutiny.</l>
         <l gn="1567" n="178" form="verse">They that have done this deed are honorable.</l>
-        <l gn="1568" n="179" form="verse">What privategriefs they have, alas, I know not,</l>
+        <l gn="1568" n="179" form="verse">What private griefs they have, alas, I know not,</l>
         <l gn="1569" n="180" form="verse">That made them do it. They are wise and honorable,</l>
         <l gn="1570" n="181" form="verse">And will no doubt with reasons answer you.</l>
         <l gn="1571" n="182" form="verse">I come not, friends, to steal away your hearts.</l>
@@ -4028,7 +4039,7 @@
         <l gn="1603" n="213" form="verse">Moreover, he hath left you all his walks,</l>
         <l gn="1604" n="214" form="verse">His private arbors and new-planted orchards,</l>
         <l gn="1605" n="215" form="verse">On this side Tiber; he hath left them you,</l>
-        <l gn="1606" n="216" form="verse">And to your heirs for ever-commonpleasures,</l>
+        <l gn="1606" n="216" form="verse">And to your heirs for ever-common pleasures,</l>
         <l gn="1607" n="217" form="verse">To walk abroad and recreate yourselves.</l>
         <l gn="1608" n="218" form="verse">Here was a Caesar! When comes such another?</l>
       </sp>
@@ -4126,7 +4137,7 @@
       <sp>
         <speaker long="Cinna, a Poet">CIN. POET.</speaker>
         <l gn="1629" n="1" form="verse">I dreamt tonight that I did feast with Caesar,</l>
-        <l gn="1630" n="2" form="verse">And things unluckilycharge my fantasy.</l>
+        <l gn="1630" n="2" form="verse">And things unluckily charge my fantasy.</l>
         <l gn="1631" n="3" form="verse">I have no will to wander forth of doors,</l>
         <l gn="1632" n="4" form="verse">Yet something leads me forth.</l>
       </sp>
@@ -4266,7 +4277,7 @@
       </sp>
       <sp>
         <speaker long="M. Aemilius Lepidus">LEP.</speaker>
-        <l gn="1659" n="3" form="verse">I do consent⁠&#8212;</l>
+        <l gn="1659" n="3" form="verse">I do consent&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Octavius Caesar">OCT.</speaker>
@@ -4300,7 +4311,7 @@
       </stage>
       <sp>
         <speaker long="Mark Antony">ANT.</speaker>
-        <l gn="1669" n="12" form="verse">This is a slightunmeritable man,</l>
+        <l gn="1669" n="12" form="verse">This is a slight unmeritable man,</l>
         <l gn="1670" n="13" form="verse">Meet to be sent on errands; is it fit,</l>
         <l gn="1671" n="14" form="verse">The threefold world divided, he should stand</l>
         <l gn="1672" n="15" form="verse">One of the three to share it?</l>
@@ -4349,7 +4360,7 @@
         <l gn="1703" n="44" form="verse">Our best friends made, our means stretch&#8217;d,</l>
         <l gn="1704" n="45" form="verse">And let us presently go sit in council,</l>
         <l gn="1705" n="46" form="verse">How covert matters may be best disclos&#8217;d,</l>
-        <l gn="1706" n="47" form="verse">And open perils surestanswered.</l>
+        <l gn="1706" n="47" form="verse">And open perils surest answered.</l>
       </sp>
       <sp>
         <speaker long="Octavius Caesar">OCT.</speaker>
@@ -4382,7 +4393,8 @@
       </scenepersonae>
       <stage sgn="1710.02" sn="0.01">
         <dir>Drum. Enter Brutus, Lucilius, Lucius, and the army. Titinius and Pindarus meet them.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
         <action type="enter">
           <actor>BRU.</actor>
           <actor>LUCIL.</actor>
@@ -4439,13 +4451,14 @@
         <l gn="1730" n="18" form="verse" rend="indent(5)">Thou hast describ&#8217;d</l>
         <l gn="1731" n="19" form="verse">A hot friend cooling. Ever note, Lucilius,</l>
         <l gn="1732" n="20" form="verse">When love begins to sicken and decay</l>
-        <l gn="1733" n="21" form="verse">It useth an enforcedceremony.</l>
+        <l gn="1733" n="21" form="verse">It useth an enforced ceremony.</l>
         <l gn="1734" n="22" form="verse">There are no tricks in plain and simple faith;</l>
-        <l gn="1735" n="23" form="verse">But hollow men, like horses hotat hand,</l>
+        <l gn="1735" n="23" form="verse">But hollow men, like horses hot at hand,</l>
         <l gn="1736" n="24" form="verse">Make gallant show and promise of their mettle;</l>
         <stage sgn="1736.01" sn="24.01">
           <dir>Low march within.</dir>
-          <action type="sound"/>
+          <action type="sound">
+	</action>
         </stage>
         <l gn="1737" n="25" form="verse">But when they should endure the bloody spur,</l>
         <l gn="1738" n="26" form="verse">They fall their crests, and like deceitful jades</l>
@@ -4502,8 +4515,8 @@
       </sp>
       <sp>
         <speaker long="Cassius">CAS.</speaker>
-        <l gn="1753" n="41" form="verse">Brutus, this soberform of yours hides wrongs,</l>
-        <l gn="1754" n="42" form="verse">And when you do them⁠&#8212;</l>
+        <l gn="1753" n="41" form="verse">Brutus, this sober form of yours hides wrongs,</l>
+        <l gn="1754" n="42" form="verse">And when you do them&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Marcus Brutus">BRU.</speaker>
@@ -4629,7 +4642,7 @@
         <l gn="1798" n="29" form="verse">I&#8217;ll not endure it. You forget yourself</l>
         <l gn="1799" n="30" form="verse">To hedge me in. I am a soldier, I,</l>
         <l gn="1800" n="31" form="verse">Older in practice, abler than yourself</l>
-        <l gn="1801" n="32" form="verse">To makeconditions.</l>
+        <l gn="1801" n="32" form="verse">To make conditions.</l>
       </sp>
       <sp>
         <speaker long="Marcus Brutus">BRU.</speaker>
@@ -4672,7 +4685,7 @@
         <l gn="1814" n="43" form="verse">Go show your slaves how choleric you are,</l>
         <l gn="1815" n="44" form="verse">And make your bondmen tremble. Must I bouge?</l>
         <l gn="1816" n="45" form="verse">Must I observe you? Must I stand and crouch</l>
-        <l gn="1817" n="46" form="verse">Under your testyhumor? By the gods,</l>
+        <l gn="1817" n="46" form="verse">Under your testy humor? By the gods,</l>
         <l gn="1818" n="47" form="verse">You shall digest the venom of your spleen</l>
         <l gn="1819" n="48" form="verse">Though it do split you; for, from this day forth,</l>
         <l gn="1820" n="49" form="verse">I&#8217;ll use you for my mirth, yea, for my laughter,</l>
@@ -4687,7 +4700,7 @@
         <l gn="1823" n="51" form="verse">You say you are a better soldier:</l>
         <l gn="1824" n="52" form="verse">Let it appear so; make your vaunting true,</l>
         <l gn="1825" n="53" form="verse">And it shall please me well. For mine own part,</l>
-        <l gn="1826" n="54" form="verse">I shall be glad to learnof noble men.</l>
+        <l gn="1826" n="54" form="verse">I shall be glad to learn of noble men.</l>
       </sp>
       <sp>
         <speaker long="Cassius">CAS.</speaker>
@@ -4745,7 +4758,7 @@
         <l gn="1851" n="77" form="verse">Which you denied me. Was that done like Cassius?</l>
         <l gn="1852" n="78" form="verse">Should I have answer&#8217;d Caius Cassius so?</l>
         <l gn="1853" n="79" form="verse">When Marcus Brutus grows so covetous</l>
-        <l gn="1854" n="80" form="verse">To lock such rascalcounters from his friends,</l>
+        <l gn="1854" n="80" form="verse">To lock such rascal counters from his friends,</l>
         <l gn="1855" n="81" form="verse">Be ready, gods, with all your thunderbolts,</l>
         <l gn="1856" n="82" form="verse">Dash him to pieces!</l>
       </sp>
@@ -4817,7 +4830,7 @@
         <speaker long="Cassius">CAS.</speaker>
         <l gn="1891" n="113" form="verse" rend="indent(5)">Hath Cassius liv&#8217;d</l>
         <l gn="1892" n="114" form="verse">To be but mirth and laughter to his Brutus,</l>
-        <l gn="1893" n="115" form="verse">When grief and bloodill-temper&#8217;dvexeth him?</l>
+        <l gn="1893" n="115" form="verse">When grief and blood ill-temper&#8217;d vexeth him?</l>
       </sp>
       <sp>
         <speaker long="Marcus Brutus">BRU.</speaker>
@@ -4842,7 +4855,7 @@
       <sp>
         <speaker long="Cassius">CAS.</speaker>
         <l gn="1899" n="119" form="verse">Have not you love enough to bear with me,</l>
-        <l gn="1900" n="120" form="verse">When that rashhumor which my mother gave me</l>
+        <l gn="1900" n="120" form="verse">When that rash humor which my mother gave me</l>
         <l gn="1901" n="121" form="verse">Makes me forgetful?</l>
       </sp>
       <sp>
@@ -5143,7 +5156,7 @@
       <sp>
         <speaker long="Marcus Brutus">BRU.</speaker>
         <l gn="1985" n="196" form="verse">Well, to our work alive. What do you think</l>
-        <l gn="1986" n="197" form="verse">Of marching to Philippipresently?</l>
+        <l gn="1986" n="197" form="verse">Of marching to Philippi presently?</l>
       </sp>
       <sp>
         <speaker long="Cassius">CAS.</speaker>
@@ -5165,7 +5178,7 @@
         <speaker long="Marcus Brutus">BRU.</speaker>
         <l gn="1994" n="203" form="verse">Good reasons must of force give place to better:</l>
         <l gn="1995" n="204" form="verse">The people &#8217;twixt Philippi and this ground</l>
-        <l gn="1996" n="205" form="verse">Do stand but in a forc&#8217;daffection,</l>
+        <l gn="1996" n="205" form="verse">Do stand but in a forc&#8217;d affection,</l>
         <l gn="1997" n="206" form="verse">For they have grudg&#8217;d us contribution.</l>
         <l gn="1998" n="207" form="verse">The enemy, marching along by them,</l>
         <l gn="1999" n="208" form="verse">By them shall make a fuller number up,</l>
@@ -5361,11 +5374,12 @@
         <l gn="2068" n="266" form="verse">I will be good to thee.</l>
         <stage sgn="2068.01" sn="266.01">
           <dir>Music, and a song.</dir>
-          <action type="song"/>
+          <action type="song">
+	</action>
         </stage>
         <l gn="2069" n="267" form="verse">This is a sleepy tune. O murd&#8217;rous slumber!</l>
         <l gn="2070" n="268" form="verse">Layest thou thy leaden mace upon my boy,</l>
-        <l gn="2071" n="269" form="verse">That plays thee music? Gentleknave, good night;</l>
+        <l gn="2071" n="269" form="verse">That plays thee music? Gentle knave, good night;</l>
         <l gn="2072" n="270" form="verse">I will not do thee so much wrong to wake thee.</l>
         <l gn="2073" n="271" form="verse">If thou dost nod, thou break&#8217;st thy instrument,</l>
         <l gn="2074" n="272" form="verse">I&#8217;ll take it from thee; and, good boy, good night.</l>
@@ -5491,7 +5505,7 @@
       <sp>
         <speaker long="Marcus Brutus">BRU.</speaker>
         <l gn="2111" n="306" form="verse">Go and commend me to my brother Cassius;</l>
-        <l gn="2112" n="307" form="verse">Bid him set on his pow&#8217;rsbetimesbefore,</l>
+        <l gn="2112" n="307" form="verse">Bid him set on his pow&#8217;rs betimes before,</l>
         <l gn="2113" n="308" form="verse">And we will follow.</l>
       </sp>
       <sp>
@@ -5559,13 +5573,13 @@
         <speaker long="Messenger">MESS.</speaker>
         <l gn="2127" n="12" form="verse" rend="indent(3)">Prepare you, generals.</l>
         <l gn="2128" n="13" form="verse">The enemy comes on in gallant show;</l>
-        <l gn="2129" n="14" form="verse">Their bloodysign of battle is hung out,</l>
+        <l gn="2129" n="14" form="verse">Their bloody sign of battle is hung out,</l>
         <l gn="2130" n="15" form="verse">And something to be done immediately.</l>
       </sp>
       <sp>
         <speaker long="Mark Antony">ANT.</speaker>
-        <l gn="2131" n="16" form="verse">Octavius, lead your battlesoftly on</l>
-        <l gn="2132" n="17" form="verse">Upon the left hand of the evenfield.</l>
+        <l gn="2131" n="16" form="verse">Octavius, lead your battle softly on</l>
+        <l gn="2132" n="17" form="verse">Upon the left hand of the even field.</l>
       </sp>
       <sp>
         <speaker long="Octavius Caesar">OCT.</speaker>
@@ -5581,7 +5595,8 @@
       </sp>
       <stage sgn="2135.01" sn="20.01">
         <dir>March.</dir>
-        <action type="action"/>
+        <action type="action">
+	</action>
       </stage>
       <stage sgn="2135.02" sn="20.02">
         <dir>Drum. Enter Brutus, Cassius, and their army; Lucilius, Titinius, Messala, and others.</dir>
@@ -5715,7 +5730,7 @@
       </stage>
       <sp>
         <speaker long="Cassius">CAS.</speaker>
-        <l gn="2186" n="67" form="verse">Why now blow wind, swell billow, and swimbark!</l>
+        <l gn="2186" n="67" form="verse">Why now blow wind, swell billow, and swim bark!</l>
         <l gn="2187" n="68" form="verse">The storm is up, and all is on the hazard.</l>
       </sp>
       <sp>
@@ -5759,7 +5774,7 @@
         <l gn="2198" n="77" form="verse">You know that I held Epicurus strong,</l>
         <l gn="2199" n="78" form="verse">And his opinion; now I change my mind,</l>
         <l gn="2200" n="79" form="verse">And partly credit things that do presage.</l>
-        <l gn="2201" n="80" form="verse">Coming from Sardis, on our formerensign</l>
+        <l gn="2201" n="80" form="verse">Coming from Sardis, on our former ensign</l>
         <l gn="2202" n="81" form="verse">Two mighty eagles fell, and there they perch&#8217;d,</l>
         <l gn="2203" n="82" form="verse">Gorging and feeding from our soldiers&#8217; hands,</l>
         <l gn="2204" n="83" form="verse">Who to Philippi here consorted us.</l>
@@ -5789,7 +5804,7 @@
         <l gn="2216" n="93" form="verse" rend="indent(4)">Now, most noble Brutus,</l>
         <l gn="2217" n="94" form="verse">The gods today stand friendly, that we may,</l>
         <l gn="2218" n="95" form="verse">Lovers in peace, lead on our days to age!</l>
-        <l gn="2219" n="96" form="verse">But since the affairs of men rests stillincertain,</l>
+        <l gn="2219" n="96" form="verse">But since the affairs of men rests still incertain,</l>
         <l gn="2220" n="97" form="verse">Let&#8217;s reason with the worst that may befall.</l>
         <l gn="2221" n="98" form="verse">If we do lose this battle, then is this</l>
         <l gn="2222" n="99" form="verse">The very last time we shall speak together:</l>
@@ -5869,7 +5884,8 @@
         <l gn="2252" n="2" form="verse">Unto the legions on the other side.</l>
         <stage sgn="2252.01" sn="2.01">
           <dir>Loud alarum.</dir>
-          <action type="sound"/>
+          <action type="sound">
+	</action>
         </stage>
         <l gn="2253" n="3" form="verse">Let them set on at once; for I perceive</l>
         <l gn="2254" n="4" form="verse">But cold demeanor in Octavio&#8217;s wing,</l>
@@ -5900,7 +5916,8 @@
       </scenepersonae>
       <stage sgn="2256.02" sn="0.01">
         <dir>Alarums. Enter Cassius and Titinius.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
         <action type="enter">
           <actor>CAS.</actor>
           <actor>TIT.</actor>
@@ -5978,7 +5995,8 @@
         <speaker long="Pindarus">PIN.</speaker>
         <stage sgn="2282.01" sn="25.01">
           <dir>Above.</dir>
-          <action type="action"/>
+          <action type="action">
+	</action>
         </stage>
         <l gn="2283" n="26" form="verse">O my lord!</l>
       </sp>
@@ -5995,7 +6013,8 @@
         <l gn="2289" n="32" form="verse">He&#8217;s ta&#8217;en.</l>
         <stage sgn="2289.01" sn="32.01">
           <dir>Shout.</dir>
-          <action type="sound"/>
+          <action type="sound">
+	</action>
         </stage>
         <l gn="2290" n="33" form="verse">And hark, they shout for joy.</l>
       </sp>
@@ -6149,7 +6168,8 @@
       </stage>
       <stage sgn="2352.02" sn="92.02">
         <dir>Alarum. Enter Brutus, Messala, young Cato, Strato, Volumnius, and Lucilius.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
         <action type="enter">
           <actor>BRU.</actor>
           <actor>MES.</actor>
@@ -6183,7 +6203,8 @@
       </sp>
       <stage sgn="2359.01" sn="98.01">
         <dir>Low alarums.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
       <sp>
         <speaker long="Young Cato">CATO.</speaker>
@@ -6202,7 +6223,7 @@
         <l gn="2369" n="107" form="verse">His funerals shall not be in our camp,</l>
         <l gn="2370" n="108" form="verse">Lest it discomfort us. Lucilius, come,</l>
         <l gn="2371" n="109" form="verse">And come, young Cato, let us to the field,</l>
-        <l gn="2372" n="110" form="verse">Labio and Flavio set ourbattles on.</l>
+        <l gn="2372" n="110" form="verse">Labio and Flavio set our battles on.</l>
         <l gn="2373" n="111" form="rhyme">&#8217;Tis three o&#8217;clock, and, Romans, yet ere night</l>
         <l gn="2374" n="112" form="rhyme">We shall try fortune in a second fight.</l>
       </sp>
@@ -6462,7 +6483,8 @@
         <l gn="2434" n="23" form="verse">Our enemies have beat us to the pit.</l>
         <stage sgn="2434.01" sn="23.01">
           <dir>Low alarums.</dir>
-          <action type="sound"/>
+          <action type="sound">
+	</action>
         </stage>
         <l gn="2435" n="24" form="verse">It is more worthy to leap in ourselves</l>
         <l gn="2436" n="25" form="verse">Than tarry till they push us. Good Volumnius,</l>
@@ -6476,7 +6498,8 @@
       </sp>
       <stage sgn="2440.01" sn="29.01">
         <dir>Alarum still.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
       <sp>
         <speaker long="Clitus">CLI.</speaker>
@@ -6499,7 +6522,8 @@
       </sp>
       <stage sgn="2453.01" sn="42.01">
         <dir>Alarum. Cry within, &#8220;Fly, fly, fly!&#8221;</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
       <sp>
         <speaker long="Clitus">CLI.</speaker>
@@ -6546,7 +6570,8 @@
       </stage>
       <stage sgn="2464.02" sn="52.02">
         <dir>Alarum. Retreat. Enter Antony, Octavius, Messala, Lucilius, and the army.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
         <action type="enter">
           <actor>ANT.</actor>
           <actor>OCT.</actor>

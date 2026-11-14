@@ -33,19 +33,22 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2025">2005-2025</date>
-      <availability status="restricted">
+      <date from="2005" to="2026">2005-2026</date>
+      <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="5.4"/>
+      <edition n="6.0" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="Henry V">
     <castItem gender="male" id="e342444d-c6b7-4dc8-af8c-3e9cd448e2ac">
       <role short="K. HEN.">King Henry the Fifth</role>
-      <roleDesc>King Henry V is the same character as the Harry of <name type="title">Henry 4.1</name> and <name type="title">Henry 4.2</name>.</roleDesc>
+      <persaliases>
+        <role short="ROY." nameChange="disguise">Harry le Roy</role>
+      </persaliases>
+      <roleDesc>King Henry V is the same character as the Harry of <name type="title" rend="italic">Henry 4.1</name> and <name type="title" rend="italic">Henry 4.2</name>.</roleDesc>
     </castItem>
     <castItem gender="male" id="4649c284-d485-4127-b476-3b9e3247113c">
       <role short="CHORUS.">Chorus</role>
@@ -57,7 +60,7 @@
     </castItem>
     <castItem gender="male" id="051de0bf-12da-472b-99fb-2c96265b08a3">
       <role short="PIST.">Pistol</role>
-      <roleDesc>Pistol is the same character as the Pistol of <name type="title">Henry 4.2</name>, formerly one of Falstaff&#8217;s companions and now a soldier in Henry&#8217;s army, with the rank of Ancient (Ensign).</roleDesc>
+      <roleDesc>Pistol is the same character as the Pistol of <name type="title" rend="italic">Henry 4.2</name>, formerly one of Falstaff&#8217;s companions and now a soldier in Henry&#8217;s army, with the rank of Ancient (Ensign).</roleDesc>
     </castItem>
     <castItem gender="male" id="1b1b08be-919e-4b83-b869-234f27faf2af">
       <role short="EXE.">Duke of Exeter</role>
@@ -65,7 +68,7 @@
     </castItem>
     <castItem gender="male" id="2ff8011a-0de1-461b-a734-a707becc6ffb">
       <role short="CON.">Constable of France</role>
-      <roleDesc>The Constable of France (Charles Delabret) is a high-ranking French nobleman, one of the more cautious of the French war leaders.</roleDesc>
+      <roleDesc>The Constable of France (Charles I d&#8217;Albret) is a high-ranking French nobleman, one of the more cautious of the French war leaders.</roleDesc>
     </castItem>
     <castItem gender="male" id="e0eca2cf-24da-4c49-af89-f1519f755d70">
       <role short="FR. KING.">Charles the Sixth</role>
@@ -93,7 +96,7 @@
     </castItem>
     <castItem gender="male" id="eb54eb6f-6dfc-4161-adb3-9267a440b008">
       <role short="WILL.">Williams</role>
-      <roleDesc>Michael Williams is a soldier in the English army, a friend of Alexander of Court and John Bates.</roleDesc>
+      <roleDesc>Michael Williams is a soldier in the English army, a friend of Alexander Court and John Bates.</roleDesc>
     </castItem>
     <castItem gender="male" id="dcf18365-21ba-4a0a-8048-d78939c82596">
       <role short="GOW.">Gower</role>
@@ -113,7 +116,7 @@
     </castItem>
     <castItem gender="male" id="d261ea5c-dffd-4efd-8efb-689e19624075">
       <role short="BARD.">Bardolph</role>
-      <roleDesc>Bardolph is one of Falstaff&#8217;s old companions and now a soldier in the French army, the same character as the Bardolph of <name type="title">Henry 4.2</name>.</roleDesc>
+      <roleDesc>Bardolph is one of Falstaff&#8217;s old companions and now a soldier in the English army, the same character as the Bardolph of <name type="title" rend="italic">Henry 4.2</name>.</roleDesc>
     </castItem>
     <castItem gender="male" id="1a97985a-c333-48c5-b270-5049a96730ce">
       <role short="CAM.">Richard, Earl of Cambridge</role>
@@ -140,7 +143,7 @@
     </castItem>
     <castItem gender="male" id="1b6a3d18-0a37-489e-a4d4-47eb8874286c">
       <role short="BED.">John, Duke of Bedford</role>
-      <roleDesc>John, Duke of Bedford is King Henry&#8217;s brother, and the same as the John, Duke of Lancaster of <name type="title">Henry 4.2</name>.</roleDesc>
+      <roleDesc>John, Duke of Bedford is King Henry&#8217;s brother, and the same as the John, Duke of Lancaster of <name type="title" rend="italic">Henry 4.2</name>.</roleDesc>
     </castItem>
     <castItem gender="male" id="f031c52d-165e-464f-9d85-6a462ed14c9e">
       <role short="BATES.">Bates</role>
@@ -160,7 +163,7 @@
     </castItem>
     <castItem gender="male" id="e2a22c53-3657-4d24-a202-c64def5892c1">
       <role short="GLOU.">Humphrey, Duke of Gloucester</role>
-      <roleDesc>Humphrey, Duke of Gloucester is King Henry&#8217;s brother, the same as the Humphrey of Gloucester of <name type="title">Henry 4.2</name>.</roleDesc>
+      <roleDesc>Humphrey, Duke of Gloucester is King Henry&#8217;s brother, the same as the Humphrey of Gloucester of <name type="title" rend="italic">Henry 4.2</name>.</roleDesc>
     </castItem>
     <castItem gender="male" id="a61acd2e-9cdf-4049-b6b1-9bf35b1c2e72">
       <role short="JAMY.">Jamy</role>
@@ -192,11 +195,11 @@
     </castItem>
     <castItem gender="female" id="1cb386ee-be7e-4438-ae82-65e37c6ebdca">
       <role short="ALICE.">Alice</role>
-      <roleDesc>Alice is Catherine&#8217;s waiting-woman.</roleDesc>
+      <roleDesc>Alice is Katherine&#8217;s waiting-woman.</roleDesc>
     </castItem>
     <castItem gender="female" id="b02162ea-4203-4145-b743-ed6555cef6e9">
       <role short="HOST.">Hostess</role>
-      <roleDesc>Hostess is the same as Hostess Quickly of <name type="title">Henry 4.2</name>.</roleDesc>
+      <roleDesc>Hostess is the same as Hostess Quickly of <name type="title" rend="italic">Henry 4.2</name>.</roleDesc>
     </castItem>
     <castItem gender="male" id="94eda50b-764e-4435-b6b0-67de87d352e3">
       <role short="SCROOP.">Lord Scroop</role>
@@ -215,7 +218,7 @@
     </castItem>
     <castItem gender="male" id="f40defc7-d00d-4724-beb3-94efa0a67863">
       <role short="BOY.">Boy</role>
-      <roleDesc>Boy is in the service of Pistol, Nym, and Bardolph, and was once Falstaff&#8217;s page, in <name type="title">Henry 4.2</name>.</roleDesc>
+      <roleDesc>Boy is in the service of Pistol, Nym, and Bardolph, and was once Falstaff&#8217;s page, in <name type="title" rend="italic">Henry 4.2</name>.</roleDesc>
     </castItem>
     <castItem gender="male" id="1bf696d7-f34e-4fbb-80a4-d4c23c4e357a">
       <role short="1. AMB.">Ambassador of France</role>
@@ -239,7 +242,7 @@
     </castItem>
     <castItem gender="male" id="2fe39c6d-f3de-4403-a5d8-8f8f8f676e4c">
       <role short="CLAR.">Thomas, Duke of Clarence</role>
-      <roleDesc>Thomas, Duke of Clarence is King Henry&#8217;s brother, the same character as in <name type="title">Henry 4.2</name>.</roleDesc>
+      <roleDesc>Thomas, Duke of Clarence is King Henry&#8217;s brother, the same character as in <name type="title" rend="italic">Henry 4.2</name>.</roleDesc>
     </castItem>
     <castItem gender="male" id="b41d9209-887d-481e-8651-f066d0616f77">
       <role short="BERRI.">Duke of Berri</role>
@@ -293,7 +296,7 @@
         <l gn="6" n="6" form="verse">Assume the port of Mars, and at his heels</l>
         <l gn="7" n="7" form="verse">(Leash&#8217;d in, like hounds) should famine, sword, and fire</l>
         <l gn="8" n="8" form="verse">Crouch for employment. But pardon, gentles all,</l>
-        <l gn="9" n="9" form="verse">The flatunraised spirits that hath dar&#8217;d</l>
+        <l gn="9" n="9" form="verse">The flat unraised spirits that hath dar&#8217;d</l>
         <l gn="10" n="10" form="verse">On this unworthy scaffold to bring forth</l>
         <l gn="11" n="11" form="verse">So great an object. Can this cockpit hold</l>
         <l gn="12" n="12" form="verse">The vasty fields of France? Or may we cram</l>
@@ -401,7 +404,7 @@
         <l gn="66" n="31" form="verse">T&#8217; envelop and contain celestial spirits.</l>
         <l gn="67" n="32" form="verse">Never was such a sudden scholar made;</l>
         <l gn="68" n="33" form="verse">Never came reformation in a flood</l>
-        <l gn="69" n="34" form="verse">With such a headycurrance, scouring faults;</l>
+        <l gn="69" n="34" form="verse">With such a heady currance, scouring faults;</l>
         <l gn="70" n="35" form="verse">Nor never Hydra-headed willfulness</l>
         <l gn="71" n="36" form="verse">So soon did lose his seat (and all at once)</l>
         <l gn="72" n="37" form="verse">As in this king.</l>
@@ -422,7 +425,7 @@
         <l gn="81" n="45" form="verse">Turn him to any cause of policy,</l>
         <l gn="82" n="46" form="verse">The Gordian knot of it he will unloose,</l>
         <l gn="83" n="47" form="verse">Familiar as his garter; that, when he speaks,</l>
-        <l gn="84" n="48" form="verse">The air, a charter&#8217;dlibertine, is still,</l>
+        <l gn="84" n="48" form="verse">The air, a charter&#8217;d libertine, is still,</l>
         <l gn="85" n="49" form="verse">And the mute wonder lurketh in men&#8217;s ears</l>
         <l gn="86" n="50" form="verse">To steal his sweet and honeyed sentences;</l>
         <l gn="87" n="51" form="verse">So that the art and practic part of life</l>
@@ -480,7 +483,7 @@
         <l gn="121" n="83" form="verse">With good acceptance of his Majesty;</l>
         <l gn="122" n="84" form="verse">Save that there was not time enough to hear,</l>
         <l gn="123" n="85" form="verse">As I perceiv&#8217;d his Grace would fain have done,</l>
-        <l gn="124" n="86" form="verse">The severals and unhiddenpassages</l>
+        <l gn="124" n="86" form="verse">The severals and unhidden passages</l>
         <l gn="125" n="87" form="verse">Of his true titles to some certain dukedoms,</l>
         <l gn="126" n="88" form="verse">And generally to the crown and seat of France,</l>
         <l gn="127" n="89" form="verse">Deriv&#8217;d from Edward, his great-grandfather.</l>
@@ -589,14 +592,14 @@
         <l gn="150" n="12" form="verse">Or should, or should not, bar us in our claim;</l>
         <l gn="151" n="13" form="verse">And God forbid, my dear and faithful lord,</l>
         <l gn="152" n="14" form="verse">That you should fashion, wrest, or bow your reading,</l>
-        <l gn="153" n="15" form="verse">Or nicelycharge your understanding soul</l>
-        <l gn="154" n="16" form="verse">With opening titlesmiscreate, whose right</l>
+        <l gn="153" n="15" form="verse">Or nicely charge your understanding soul</l>
+        <l gn="154" n="16" form="verse">With opening titles miscreate, whose right</l>
         <l gn="155" n="17" form="verse">Suits not in native colors with the truth;</l>
         <l gn="156" n="18" form="verse">For God doth know how many now in health</l>
         <l gn="157" n="19" form="verse">Shall drop their blood in approbation</l>
         <l gn="158" n="20" form="verse">Of what your reverence shall incite us to.</l>
         <l gn="159" n="21" form="verse">Therefore take heed how you impawn our person,</l>
-        <l gn="160" n="22" form="verse">How you awake our sleeping sword of war⁠&#8212;</l>
+        <l gn="160" n="22" form="verse">How you awake our sleeping sword of war&#8288;&#8212;</l>
         <l gn="161" n="23" form="verse">We charge you, in the name of God, take heed;</l>
         <l gn="162" n="24" form="verse">For never two such kingdoms did contend</l>
         <l gn="163" n="25" form="verse">Without much fall of blood, whose guiltless drops</l>
@@ -747,7 +750,7 @@
       </sp>
       <sp>
         <speaker long="King Henry the Fifth">K. HEN.</speaker>
-        <l gn="281" n="143" form="verse">We do not mean the coursingsnatchers only,</l>
+        <l gn="281" n="143" form="verse">We do not mean the coursing snatchers only,</l>
         <l gn="282" n="144" form="verse">But fear the main intendment of the Scot,</l>
         <l gn="283" n="145" form="verse">Who hath been still a giddy neighbor to us;</l>
         <l gn="284" n="146" form="verse">For you shall read that my great-grandfather</l>
@@ -758,7 +761,7 @@
         <l gn="289" n="151" form="verse">Galling the gleaned land with hot assays,</l>
         <l gn="290" n="152" form="verse">Girding with grievous siege castles and towns;</l>
         <l gn="291" n="153" form="verse">That England being empty of defense,</l>
-        <l gn="292" n="154" form="verse">Hath shook and trembled at th&#8217; illneighborhood.</l>
+        <l gn="292" n="154" form="verse">Hath shook and trembled at th&#8217; ill neighborhood.</l>
       </sp>
       <sp>
         <speaker long="Archbishop of Canterbury">CANT.</speaker>
@@ -772,7 +775,7 @@
         <l gn="300" n="162" form="verse">To fill King Edward&#8217;s fame with prisoner kings,</l>
         <l gn="301" n="163" form="verse">And make her chronicle as rich with praise</l>
         <l gn="302" n="164" form="verse">As is the ooze and bottom of the sea</l>
-        <l gn="303" n="165" form="verse">With sunken wrack and sumlesstreasuries.</l>
+        <l gn="303" n="165" form="verse">With sunken wrack and sumless treasuries.</l>
       </sp>
       <sp>
         <speaker long="Bishop of Ely">ELY.</speaker>
@@ -813,7 +816,7 @@
         <l gn="328" n="190" form="verse">The act of order to a peopled kingdom.</l>
         <l gn="329" n="191" form="verse">They have a king, and officers of sorts,</l>
         <l gn="330" n="192" form="verse">Where some, like magistrates, correct at home;</l>
-        <l gn="331" n="193" form="verse">Others, like merchants, venter trade abroad;</l>
+        <l gn="331" n="193" form="verse">Others, like merchants, venture trade abroad;</l>
         <l gn="332" n="194" form="verse">Others, like soldiers, armed in their stings,</l>
         <l gn="333" n="195" form="verse">Make boot upon the summer&#8217;s velvet buds,</l>
         <l gn="334" n="196" form="verse">Which pillage they with merry march bring home</l>
@@ -828,7 +831,7 @@
         <l gn="343" n="205" form="verse">The lazy yawning drone. I this infer,</l>
         <l gn="344" n="206" form="verse">That many things, having full reference</l>
         <l gn="345" n="207" form="verse">To one consent, may work contrariously,</l>
-        <l gn="346" n="208" form="verse">As many arrows loosed severalways</l>
+        <l gn="346" n="208" form="verse">As many arrows loosed several ways</l>
         <l gn="347" n="209" form="verse">Come to one mark; as many ways meet in one town;</l>
         <l gn="348" n="210" form="verse">As many fresh streams meet in one salt sea;</l>
         <l gn="349" n="211" form="verse">As many lines close in the dial&#8217;s center;</l>
@@ -952,7 +955,7 @@
         <l gn="434" n="294" form="verse">My rightful hand in a well-hallow&#8217;d cause.</l>
         <l gn="435" n="295" form="verse">So get you hence in peace; and tell the Dauphin</l>
         <l gn="436" n="296" form="verse">His jest will savor but of shallow wit,</l>
-        <l gn="437" n="297" form="verse">When thousands weep more than did laugh at it.⁠&#8212;</l>
+        <l gn="437" n="297" form="verse">When thousands weep more than did laugh at it.&#8288;&#8212;</l>
         <l gn="438" n="298" form="verse">Convey them with safe conduct.&#8212;Fare you well.</l>
       </sp>
       <stage sgn="438.01" sn="298.01">
@@ -1024,7 +1027,7 @@
         <l gn="462" n="11" form="verse">Promis&#8217;d to Harry and his followers.</l>
         <l gn="463" n="12" form="verse">The French, advis&#8217;d by good intelligence</l>
         <l gn="464" n="13" form="verse">Of this most dreadful preparation,</l>
-        <l gn="465" n="14" form="verse">Shake in their fear, and with palepolicy</l>
+        <l gn="465" n="14" form="verse">Shake in their fear, and with pale policy</l>
         <l gn="466" n="15" form="verse">Seek to divert the English purposes.</l>
         <l gn="467" n="16" form="verse">O England! Model to thy inward greatness,</l>
         <l gn="468" n="17" form="verse">Like little body with a mighty heart,</l>
@@ -1049,7 +1052,7 @@
         <l gn="487" n="36" form="verse">There is the playhouse now, there must you sit,</l>
         <l gn="488" n="37" form="verse">And thence to France shall we convey you safe,</l>
         <l gn="489" n="38" form="verse">And bring you back, charming the Narrow Seas</l>
-        <l gn="490" n="39" form="rhyme">To give you gentlepass; for if we may,</l>
+        <l gn="490" n="39" form="rhyme">To give you gentle pass; for if we may,</l>
         <l gn="491" n="40" form="rhyme">We&#8217;ll not offend one stomach with our play.</l>
         <l gn="492" n="41" form="rhyme">But till the King come forth, and not till then,</l>
         <l gn="493" n="42" form="rhyme">Unto Southampton do we shift our scene.</l>
@@ -1133,7 +1136,7 @@
       </sp>
       <sp>
         <speaker long="Hostess">HOST.</speaker>
-        <l gn="507" n="14" form="prose">No, by my troth, not long; for we cannot lodge and board a dozen or fourteen gentlewomen that live honestly by the prick of their needles but it will be thought we keep a bawdy-housestraight.</l>
+        <l gn="507" n="14" form="prose">No, by my troth, not long; for we cannot lodge and board a dozen or fourteen gentlewomen that live honestly by the prick of their needles but it will be thought we keep a bawdy-house straight.</l>
         <stage sgn="507.01" sn="14.01">
           <dir>Nym and Pistol draw.</dir>
           <action type="action">
@@ -1207,13 +1210,13 @@
       <sp>
         <speaker long="Pistol">PIST.</speaker>
         <l gn="531" n="38" form="verse">
-          <foreign xml:lang="fr">Couple à gorge!</foreign>
+          <foreign xml:lang="fr">Couple &#224; gorge!</foreign>
         </l>
         <l gn="532" n="39" form="verse">That is the word. I thee defy again.</l>
         <l gn="533" n="40" form="verse">O hound of Crete, think&#8217;st thou my spouse to get?</l>
         <l gn="534" n="41" form="verse">No, to the spittle go,</l>
         <l gn="535" n="42" form="verse">And from the powd&#8217;ring-tub of infamy</l>
-        <l gn="536" n="43" form="verse">Fetch forth the lazarkite of Cressid&#8217;s kind,</l>
+        <l gn="536" n="43" form="verse">Fetch forth the lazar kite of Cressid&#8217;s kind,</l>
         <l gn="537" n="44" form="verse">Doll Tearsheet she by name, and her espouse.</l>
         <l gn="538" n="45" form="verse">I have, and I will hold, the quondam Quickly</l>
         <l gn="539" n="46" form="verse">For the only she; and&#8212;<foreign xml:lang="la">pauca</foreign>, there&#8217;s enough too!</l>
@@ -1327,7 +1330,7 @@
       </stage>
       <sp>
         <speaker long="Hostess">HOST.</speaker>
-        <l gn="564" n="71" form="prose">As ever you come of women, come in quickly to Sir John. Ah, poor heart! He is so shak&#8217;d of a burning quotidiantertian, that it is most lamentable to behold. Sweet men, come to him.</l>
+        <l gn="564" n="71" form="prose">As ever you come of women, come in quickly to Sir John. Ah, poor heart! He is so shak&#8217;d of a burning quotidian tertian, that it is most lamentable to behold. Sweet men, come to him.</l>
       </sp>
       <sp>
         <speaker long="Nym">NYM.</speaker>
@@ -1383,7 +1386,7 @@
       </sp>
       <sp>
         <speaker long="Duke of Exeter">EXE.</speaker>
-        <l gn="571" n="2" form="verse">They shall be apprehendedby and by.</l>
+        <l gn="571" n="2" form="verse">They shall be apprehended by and by.</l>
       </sp>
       <sp>
         <speaker long="Earl of Westmorland">WEST.</speaker>
@@ -1399,13 +1402,14 @@
       <sp>
         <speaker long="Duke of Exeter">EXE.</speaker>
         <l gn="577" n="8" form="verse">Nay, but the man that was his bedfellow,</l>
-        <l gn="578" n="9" form="verse">Whom he hath dull&#8217;d and cloy&#8217;d with gracious favors⁠&#8212;</l>
+        <l gn="578" n="9" form="verse">Whom he hath dull&#8217;d and cloy&#8217;d with gracious favors&#8288;&#8212;</l>
         <l gn="579" n="10" form="verse">That he should, for a foreign purse, so sell</l>
         <l gn="580" n="11" form="verse">His sovereign&#8217;s life to death and treachery.</l>
       </sp>
       <stage sgn="580.01" sn="11.01">
         <dir>Sound trumpets. Enter the King, Scroop, Cambridge, and Grey, with Attendants.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
         <action type="enter">
           <actor>K. HEN.</actor>
           <actor>SCROOP.</actor>
@@ -1458,7 +1462,7 @@
       </sp>
       <sp>
         <speaker long="Lord Scroop">SCROOP.</speaker>
-        <l gn="605" n="36" form="verse">So service shall with steeledsinews toil,</l>
+        <l gn="605" n="36" form="verse">So service shall with steeled sinews toil,</l>
         <l gn="606" n="37" form="verse">And labor shall refresh itself with hope</l>
         <l gn="607" n="38" form="verse">To do your Grace incessant services.</l>
       </sp>
@@ -1493,7 +1497,7 @@
       <sp>
         <speaker long="King Henry the Fifth">K. HEN.</speaker>
         <l gn="621" n="52" form="verse">Alas, your too much love and care of me</l>
-        <l gn="622" n="53" form="verse">Are heavyorisons &#8217;gainst this poor wretch!</l>
+        <l gn="622" n="53" form="verse">Are heavy orisons &#8217;gainst this poor wretch!</l>
         <l gn="623" n="54" form="verse">If little faults, proceeding on distemper,</l>
         <l gn="624" n="55" form="verse">Shall not be wink&#8217;d at, how shall we stretch our eye</l>
         <l gn="625" n="56" form="verse">When capital crimes, chew&#8217;d, swallow&#8217;d, and digested,</l>
@@ -1501,7 +1505,7 @@
         <l gn="627" n="58" form="verse">Though Cambridge, Scroop, and Grey, in their dear care</l>
         <l gn="628" n="59" form="verse">And tender preservation of our person,</l>
         <l gn="629" n="60" form="verse">Would have him punish&#8217;d. And now to our French causes.</l>
-        <l gn="630" n="61" form="verse">Who are the latecommissioners?</l>
+        <l gn="630" n="61" form="verse">Who are the late commissioners?</l>
       </sp>
       <sp>
         <speaker long="Richard, Earl of Cambridge">CAM.</speaker>
@@ -1579,7 +1583,7 @@
         <l gn="684" n="114" form="verse">And other devils that suggest by treasons</l>
         <l gn="685" n="115" form="verse">Do botch and bungle up damnation</l>
         <l gn="686" n="116" form="verse">With patches, colors, and with forms being fetch&#8217;d</l>
-        <l gn="687" n="117" form="verse">From glist&#8217;ringsemblances of piety;</l>
+        <l gn="687" n="117" form="verse">From glist&#8217;ring semblances of piety;</l>
         <l gn="688" n="118" form="verse">But he that temper&#8217;d thee, bade thee stand up,</l>
         <l gn="689" n="119" form="verse">Gave thee no instance why thou shouldst do treason,</l>
         <l gn="690" n="120" form="verse">Unless to dub thee with the name of traitor.</l>
@@ -1594,7 +1598,7 @@
         <l gn="699" n="129" form="verse">Why, so didst thou. Come they of noble family?</l>
         <l gn="700" n="130" form="verse">Why, so didst thou. Seem they religious?</l>
         <l gn="701" n="131" form="verse">Why, so didst thou. Or are they spare in diet,</l>
-        <l gn="702" n="132" form="verse">Free from grosspassion, or of mirth or anger,</l>
+        <l gn="702" n="132" form="verse">Free from gross passion, or of mirth or anger,</l>
         <l gn="703" n="133" form="verse">Constant in spirit, not swerving with the blood,</l>
         <l gn="704" n="134" form="verse">Garnish&#8217;d and deck&#8217;d in modest complement,</l>
         <l gn="705" n="135" form="verse">Not working with the eye without the ear,</l>
@@ -1726,7 +1730,7 @@
         <l gn="762" n="2" form="prose">No; for my manly heart doth ern.</l>
         <l gn="763" n="3" form="prose">Bardolph, be blithe; Nym, rouse thy vaunting veins;</l>
         <l gn="764" n="4" form="prose">Boy, bristle thy courage up; for Falstaff he is dead,</l>
-        <l gn="765" n="5" form="prose">And we must erntherefore.</l>
+        <l gn="765" n="5" form="prose">And we must ern therefore.</l>
       </sp>
       <sp>
         <speaker long="Bardolph">BARD.</speaker>
@@ -1918,7 +1922,7 @@
         <l gn="839" n="43" form="verse">In cases of defense &#8217;tis best to weigh</l>
         <l gn="840" n="44" form="verse">The enemy more mighty than he seems,</l>
         <l gn="841" n="45" form="verse">So the proportions of defense are fill&#8217;d;</l>
-        <l gn="842" n="46" form="verse">Which, of a weak and niggardlyprojection,</l>
+        <l gn="842" n="46" form="verse">Which, of a weak and niggardly projection,</l>
         <l gn="843" n="47" form="verse">Doth like a miser spoil his coat with scanting</l>
         <l gn="844" n="48" form="verse">A little cloth.</l>
       </sp>
@@ -1927,7 +1931,7 @@
         <l gn="845" n="48" form="verse" rend="indent(3)">Think we King Harry strong;</l>
         <l gn="846" n="49" form="verse">And, princes, look you strongly arm to meet him.</l>
         <l gn="847" n="50" form="verse">The kindred of him hath been flesh&#8217;d upon us;</l>
-        <l gn="848" n="51" form="verse">And he is bred out of that bloodystrain</l>
+        <l gn="848" n="51" form="verse">And he is bred out of that bloody strain</l>
         <l gn="849" n="52" form="verse">That haunted us in our familiar paths.</l>
         <l gn="850" n="53" form="verse">Witness our too much memorable shame</l>
         <l gn="851" n="54" form="verse">When Cressy battle fatally was struck,</l>
@@ -2059,7 +2063,7 @@
         <l gn="920" n="122" form="verse">Do not, in grant of all demands at large,</l>
         <l gn="921" n="123" form="verse">Sweeten the bitter mock you sent his Majesty,</l>
         <l gn="922" n="124" form="verse">He&#8217;ll call you to so hot an answer of it</l>
-        <l gn="923" n="125" form="verse">That caves and wombyvaultages of France</l>
+        <l gn="923" n="125" form="verse">That caves and womby vaultages of France</l>
         <l gn="924" n="126" form="verse">Shall chide your trespass and return your mock</l>
         <l gn="925" n="127" form="verse">In second accent of his ordinance.</l>
       </sp>
@@ -2088,7 +2092,8 @@
       </sp>
       <stage sgn="939.01" sn="141.01">
         <dir>Flourish.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
       <sp>
         <speaker long="Duke of Exeter">EXE.</speaker>
@@ -2157,7 +2162,7 @@
         <l gn="969" n="24" form="verse">These cull&#8217;d and choice-drawn cavaliers to France?</l>
         <l gn="970" n="25" form="verse">Work, work your thoughts, and therein see a siege;</l>
         <l gn="971" n="26" form="verse">Behold the ordinance on their carriages,</l>
-        <l gn="972" n="27" form="verse">With fatal mouths gaping on girdedHarfleur.</l>
+        <l gn="972" n="27" form="verse">With fatal mouths gaping on girded Harfleur.</l>
         <l gn="973" n="28" form="verse">Suppose th&#8217; ambassador from the French comes back,</l>
         <l gn="974" n="29" form="verse">Tells Harry that the King doth offer him</l>
         <l gn="975" n="30" form="verse">Katherine his daughter, and with her, to dowry,</l>
@@ -2166,8 +2171,10 @@
         <l gn="978" n="33" form="verse">With linstock now the devilish cannon touches,</l>
         <stage sgn="978.01" sn="33.01">
           <dir>Alarum, and chambers go off.</dir>
-          <action type="sound"/>
-          <action type="exit"/>
+          <action type="sound">
+	</action>
+          <action type="exit">
+	</action>
         </stage>
         <l gn="979" n="34" form="rhyme">And down goes all before them. Still be kind,</l>
         <l gn="980" n="35" form="rhyme">And eche out our performance with your mind.</l>
@@ -2406,7 +2413,7 @@
       </sp>
       <sp>
         <speaker long="Fluellen">FLU.</speaker>
-        <l gn="1043" n="29" form="prose">Captain Jamy is a marvelous<foreign xml:lang="cy">falorous</foreign> gentleman, that is certain, and of great expedition and knowledge in th&#8217; aunchiant wars, upon my particular knowledge of his directions. By <foreign xml:lang="cy">Cheshu</foreign>, he will maintain his argument as well as any military man in the world, in the disciplines of the pristine wars of the Romans.</l>
+        <l gn="1043" n="29" form="prose">Captain Jamy is a marvelous <foreign xml:lang="cy">falorous</foreign> gentleman, that is certain, and of great expedition and knowledge in th&#8217; aunchiant wars, upon my particular knowledge of his directions. By <foreign xml:lang="cy">Cheshu</foreign>, he will maintain his argument as well as any military man in the world, in the disciplines of the pristine wars of the Romans.</l>
       </sp>
       <sp>
         <speaker long="Jamy">JAMY.</speaker>
@@ -2430,7 +2437,8 @@
       </sp>
       <sp>
         <speaker long="Jamy">JAMY.</speaker>
-        <l gn="1049" n="35" form="prose">It <foreign xml:lang="gd">sall</foreign> be vary gud, gud <foreign xml:lang="gd">feith</foreign>, gud <foreign xml:lang="gd">captens</foreign><foreign xml:lang="gd">bath</foreign>, and I <foreign xml:lang="gd">sall</foreign>quit you with gud <foreign xml:lang="gd">leve</foreign>, as I may pick occasion; that sall I, mary.</l>
+        <l gn="1049" n="35" form="prose">It <foreign xml:lang="gd">sall</foreign> be vary gud, gud <foreign xml:lang="gd">feith</foreign>, gud <foreign xml:lang="gd">captens</foreign>
+          <foreign xml:lang="gd">bath</foreign>, and I <foreign xml:lang="gd">sall</foreign> quit you with gud <foreign xml:lang="gd">leve</foreign>, as I may pick occasion; that sall I, mary.</l>
       </sp>
       <sp>
         <speaker long="Macmorris">MAC.</speaker>
@@ -2442,7 +2450,7 @@
       </sp>
       <sp>
         <speaker long="Fluellen">FLU.</speaker>
-        <l gn="1052" n="38" form="prose">Captain Macmorris, I think, look you, under your correction, there is not many of your nation⁠&#8212;</l>
+        <l gn="1052" n="38" form="prose">Captain Macmorris, I think, look you, under your correction, there is not many of your nation&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Macmorris">MAC.</speaker>
@@ -2466,7 +2474,8 @@
       </sp>
       <stage sgn="1057.01" sn="43.01">
         <dir>A parley is sounded.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
       <sp>
         <speaker long="Gower">GOW.</speaker>
@@ -2505,7 +2514,7 @@
       <sp>
         <speaker long="King Henry the Fifth">K. HEN.</speaker>
         <l gn="1060" n="1" form="verse">How yet resolves the governor of the town?</l>
-        <l gn="1061" n="2" form="verse">This is the latestparle we will admit;</l>
+        <l gn="1061" n="2" form="verse">This is the latest parle we will admit;</l>
         <l gn="1062" n="3" form="verse">Therefore to our best mercy give yourselves,</l>
         <l gn="1063" n="4" form="verse">Or like to men proud of destruction,</l>
         <l gn="1064" n="5" form="verse">Defy us to our worst; for as I am a soldier,</l>
@@ -2520,7 +2529,7 @@
         <l gn="1073" n="14" form="verse">Your fresh fair virgins and your flow&#8217;ring infants.</l>
         <l gn="1074" n="15" form="verse">What is it then to me, if impious War,</l>
         <l gn="1075" n="16" form="verse">Arrayed in flames like to the prince of fiends,</l>
-        <l gn="1076" n="17" form="verse">Do with his smirch&#8217;d complexion all fellfeats</l>
+        <l gn="1076" n="17" form="verse">Do with his smirch&#8217;d complexion all fell feats</l>
         <l gn="1077" n="18" form="verse">Enlink&#8217;d to waste and desolation?</l>
         <l gn="1078" n="19" form="verse">What is&#8217;t to me, when you yourselves are cause,</l>
         <l gn="1079" n="20" form="verse">If your pure maidens fall into the hand</l>
@@ -2613,7 +2622,7 @@
       <sp>
         <speaker long="Katherine">KATH.</speaker>
         <l gn="1120" n="3" form="prose">
-          <foreign xml:lang="fr">Je te prie, m&#8217;enseignez; il faut que j&#8217;apprenne à parler. Comment appelez-vous la main en Anglois?</foreign>
+          <foreign xml:lang="fr">Je te prie, m&#8217;enseignez; il faut que j&#8217;apprenne &#224; parler. Comment appelez-vous la main en Anglois?</foreign>
         </l>
       </sp>
       <sp>
@@ -2649,7 +2658,7 @@
       <sp>
         <speaker long="Katherine">KATH.</speaker>
         <l gn="1126" n="9" form="prose">
-          <foreign xml:lang="fr">De nail&#232;s. Écoutez, dites-moi si je parle bien: de hand, de fingres, et de nail&#232;s.</foreign>
+          <foreign xml:lang="fr">De nail&#232;s. &#201;coutez, dites-moi si je parle bien: de hand, de fingres, et de nail&#232;s.</foreign>
         </l>
       </sp>
       <sp>
@@ -2685,7 +2694,7 @@
       <sp>
         <speaker long="Katherine">KATH.</speaker>
         <l gn="1132" n="15" form="prose">
-          <foreign xml:lang="fr">D&#8217; elbow. Je m&#8217;en fais la r&#233;p&#233;tition de tous les mots que vous m&#8217;avez appris d&#232;s à pr&#233;sent.</foreign>
+          <foreign xml:lang="fr">D&#8217; elbow. Je m&#8217;en fais la r&#233;p&#233;tition de tous les mots que vous m&#8217;avez appris d&#232;s &#224; pr&#233;sent.</foreign>
         </l>
       </sp>
       <sp>
@@ -2751,13 +2760,13 @@
       <sp>
         <speaker long="Alice">ALICE.</speaker>
         <l gn="1143" n="26" form="prose">
-          <foreign xml:lang="fr">N&#8217;avez vous d&#233;jà oubli&#233; ce que je vous ai enseign&#233;?</foreign>
+          <foreign xml:lang="fr">N&#8217;avez vous d&#233;j&#224; oubli&#233; ce que je vous ai enseign&#233;?</foreign>
         </l>
       </sp>
       <sp>
         <speaker long="Katherine">KATH.</speaker>
         <l gn="1144" n="27" form="prose">
-          <foreign xml:lang="fr">Non, je r&#233;citerai à vous promptement: d&#8217; hand, de fingre, de mail&#232;s&#8212;</foreign>
+          <foreign xml:lang="fr">Non, je r&#233;citerai &#224; vous promptement: d&#8217; hand, de fingre, de mail&#232;s&#8212;</foreign>
         </l>
       </sp>
       <sp>
@@ -2793,7 +2802,7 @@
       <sp>
         <speaker long="Katherine">KATH.</speaker>
         <l gn="1150" n="33" form="prose">
-          <foreign xml:lang="fr">Le foot et le count! O Seigneur Dieu! Ils sont les mots de son mauvais, corruptible, gros, et impudique, et non pour les dames de honneur d&#8217;user. Je ne voudrais prononcer ces mots devant les seigneurs de France pour tout le monde. Foh! Le foot et le count! N&#233;anmoins, je r&#233;citerai une autre fois ma leçon ensemble: d&#8217; hand, de fingre, de nail&#232;s, d&#8217; arma, d&#8217; elbow, de nick, de sin, de foot, le count.</foreign>
+          <foreign xml:lang="fr">Le foot et le count! O Seigneur Dieu! Ils sont les mots de son mauvais, corruptible, gros, et impudique, et non pour les dames de honneur d&#8217;user. Je ne voudrais prononcer ces mots devant les seigneurs de France pour tout le monde. Foh! Le foot et le count! N&#233;anmoins, je r&#233;citerai une autre fois ma le&#231;on ensemble: d&#8217; hand, de fingre, de nail&#232;s, d&#8217; arma, d&#8217; elbow, de nick, de sin, de foot, le count.</foreign>
         </l>
       </sp>
       <sp>
@@ -2805,7 +2814,7 @@
       <sp>
         <speaker long="Katherine">KATH.</speaker>
         <l gn="1152" n="35" form="prose">
-          <foreign xml:lang="fr">C&#8217;est assez pour une fois: allons-nous à dîner.</foreign>
+          <foreign xml:lang="fr">C&#8217;est assez pour une fois: allons-nous &#224; d&#238;ner.</foreign>
         </l>
       </sp>
       <stage sgn="1152.01" sn="35.01">
@@ -2846,7 +2855,8 @@
       </sp>
       <sp>
         <speaker long="The Dauphin">DAU.</speaker>
-        <l gn="1157" n="5" form="verse"><foreign xml:lang="fr">O Dieu vivant!</foreign> Shall a few sprays of us,</l>
+        <l gn="1157" n="5" form="verse">
+          <foreign xml:lang="fr">O Dieu vivant!</foreign> Shall a few sprays of us,</l>
         <l gn="1158" n="6" form="verse">The emptying of our fathers&#8217; luxury,</l>
         <l gn="1159" n="7" form="verse">Our scions, put in wild and savage stock,</l>
         <l gn="1160" n="8" form="verse">Spirt up so suddenly into the clouds</l>
@@ -2855,18 +2865,20 @@
       <sp>
         <speaker long="Duke of Britain">BRIT.</speaker>
         <l gn="1162" n="10" form="verse">Normans, but bastard Normans, Norman bastards!</l>
-        <l gn="1163" n="11" form="verse"><foreign xml:lang="fr">Mort Dieu, ma vie!</foreign> If they march along</l>
+        <l gn="1163" n="11" form="verse">
+          <foreign xml:lang="fr">Mort Dieu, ma vie!</foreign> If they march along</l>
         <l gn="1164" n="12" form="verse">Unfought withal, but I will sell my dukedom,</l>
         <l gn="1165" n="13" form="verse">To buy a slobb&#8217;ry and a dirty farm</l>
         <l gn="1166" n="14" form="verse">In that nook-shotten isle of Albion.</l>
       </sp>
       <sp>
         <speaker long="Constable of France">CON.</speaker>
-        <l gn="1167" n="15" form="verse"><foreign xml:lang="fr">Dieu de batailles!</foreign> Where have they this mettle?</l>
+        <l gn="1167" n="15" form="verse">
+          <foreign xml:lang="fr">Dieu de batailles!</foreign> Where have they this mettle?</l>
         <l gn="1168" n="16" form="verse">Is not their climate foggy, raw, and dull,</l>
         <l gn="1169" n="17" form="verse">On whom, as in despite, the sun looks pale,</l>
         <l gn="1170" n="18" form="verse">Killing their fruit with frowns? Can sodden water,</l>
-        <l gn="1171" n="19" form="verse">A drench for sur-rein&#8217;djades, their barley-broth,</l>
+        <l gn="1171" n="19" form="verse">A drench for sur-rein&#8217;d jades, their barley-broth,</l>
         <l gn="1172" n="20" form="verse">Decoct their cold blood to such valiant heat?</l>
         <l gn="1173" n="21" form="verse">And shall our quick blood, spirited with wine,</l>
         <l gn="1174" n="22" form="verse">Seem frosty? O, for honor of our land,</l>
@@ -3028,7 +3040,7 @@
         <l gn="1234" n="13" form="verse">And of buxom valor, hath by cruel fate,</l>
         <l gn="1235" n="14" form="verse">And giddy Fortune&#8217;s furious fickle wheel,</l>
         <l gn="1236" n="15" form="verse">That goddess blind,</l>
-        <l gn="1237" n="16" form="verse">That stands upon the rolling restless stone⁠&#8212;</l>
+        <l gn="1237" n="16" form="verse">That stands upon the rolling restless stone&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Fluellen">FLU.</speaker>
@@ -3037,7 +3049,7 @@
       <sp>
         <speaker long="Pistol">PIST.</speaker>
         <l gn="1239" n="18" form="verse">Fortune is Bardolph&#8217;s foe, and frowns on him;</l>
-        <l gn="1240" n="19" form="verse">For he hath stol&#8217;n a pax, and hanged must &#8217;a be⁠&#8212;</l>
+        <l gn="1240" n="19" form="verse">For he hath stol&#8217;n a pax, and hanged must &#8217;a be&#8288;&#8212;</l>
         <l gn="1241" n="20" form="verse">A damned death!</l>
         <l gn="1242" n="21" form="verse">Let gallows gape for dog, let man go free,</l>
         <l gn="1243" n="22" form="verse">And let not hemp his windpipe suffocate.</l>
@@ -3084,7 +3096,7 @@
       </sp>
       <sp>
         <speaker long="Gower">GOW.</speaker>
-        <l gn="1257" n="36" form="prose">Why, this is an arrantcounterfeit rascal, I remember him now; a bawd, a cutpurse.</l>
+        <l gn="1257" n="36" form="prose">Why, this is an arrant counterfeit rascal, I remember him now; a bawd, a cutpurse.</l>
       </sp>
       <sp>
         <speaker long="Fluellen">FLU.</speaker>
@@ -3092,14 +3104,15 @@
       </sp>
       <sp>
         <speaker long="Gower">GOW.</speaker>
-        <l gn="1259" n="38" form="prose">Why, &#8217;tis a gull, a fool, a rogue, that now and then goes to the wars, to grace himself at his return into London under the form of a soldier. And such fellows are perfit in the great commanders&#8217; names, and they will learn you by rote where services were done&#8212;at such and such a sconce, at such a breach, at such a convoy; who came offbravely, who was shot, who disgrac&#8217;d, what terms the enemy stood on; and this they con perfitly in the phrase of war, which they trick up with new-tun&#8217;d oaths; and what a beard of the general&#8217;s cut and a horrid suit of the camp will do among foaming bottles and ale-wash&#8217;d wits, is wonderful to be thought on. But you must learn to know such slanders of the age, or else you may be marvelously mistook.</l>
+        <l gn="1259" n="38" form="prose">Why, &#8217;tis a gull, a fool, a rogue, that now and then goes to the wars, to grace himself at his return into London under the form of a soldier. And such fellows are perfit in the great commanders&#8217; names, and they will learn you by rote where services were done&#8212;at such and such a sconce, at such a breach, at such a convoy; who came off bravely, who was shot, who disgrac&#8217;d, what terms the enemy stood on; and this they con perfitly in the phrase of war, which they trick up with new-tun&#8217;d oaths; and what a beard of the general&#8217;s cut and a horrid suit of the camp will do among foaming bottles and ale-wash&#8217;d wits, is wonderful to be thought on. But you must learn to know such slanders of the age, or else you may be marvelously mistook.</l>
       </sp>
       <sp>
         <speaker long="Fluellen">FLU.</speaker>
         <l gn="1260" n="39" form="prose">I tell you what, Captain Gower: I do perceive he is not the man that he would gladly make show to the world he is. If I find a hole in his coat, I will tell him my mind.</l>
         <stage sgn="1260.01" sn="39.01">
           <dir>Drum heard.</dir>
-          <action type="sound"/>
+          <action type="sound">
+	</action>
         </stage>
         <l gn="1261" n="40" form="prose">Hark you, the King is coming, and I must speak with him from the pridge.</l>
         <stage sgn="1261.01" sn="40.01">
@@ -3274,7 +3287,7 @@
       </sp>
       <sp>
         <speaker long="The Dauphin">DAU.</speaker>
-        <l gn="1315" n="7" form="prose">What a long night is this! I will not change my horse with any that treads but on four pasterns. <foreign xml:lang="fr">Ça, ha!</foreign> He bounds from the earth, as if his entrails were hairs; <foreign xml:lang="fr">le cheval volant, the Pegasus, chez les narines de feu!</foreign> When I bestride him, I soar, I am a hawk; he trots the air; the earth sings when he touches it; the basest horn of his hoof is more musical than the pipe of Hermes.</l>
+        <l gn="1315" n="7" form="prose">What a long night is this! I will not change my horse with any that treads but on four pasterns. <foreign xml:lang="fr">&#199;a, ha!</foreign> He bounds from the earth, as if his entrails were hairs; <foreign xml:lang="fr">le cheval volant, the Pegasus, chez les narines de feu!</foreign> When I bestride him, I soar, I am a hawk; he trots the air; the earth sings when he touches it; the basest horn of his hoof is more musical than the pipe of Hermes.</l>
       </sp>
       <sp>
         <speaker long="Duke of Orl&#233;ans">ORL.</speaker>
@@ -3298,7 +3311,7 @@
       </sp>
       <sp>
         <speaker long="The Dauphin">DAU.</speaker>
-        <l gn="1321" n="13" form="prose">Nay, the man hath no wit that cannot, from the rising of the lark to the lodging of the lamb, vary deserv&#8217;d praise on my palfrey. It is a theme as fluent as the sea; turn the sands into eloquent tongues, and my horse is argument for them all. &#8217;Tis a subject for a sovereign to reason on, and for a sovereign&#8217;s sovereign to ride on; and for the world, familiar to us and unknown, to lay apart their particular functions and wonder at him. I once writ a sonnet in his praise and began thus: &#8220;Wonder of nature&#8221;⁠&#8212;</l>
+        <l gn="1321" n="13" form="prose">Nay, the man hath no wit that cannot, from the rising of the lark to the lodging of the lamb, vary deserv&#8217;d praise on my palfrey. It is a theme as fluent as the sea; turn the sands into eloquent tongues, and my horse is argument for them all. &#8217;Tis a subject for a sovereign to reason on, and for a sovereign&#8217;s sovereign to ride on; and for the world, familiar to us and unknown, to lay apart their particular functions and wonder at him. I once writ a sonnet in his praise and began thus: &#8220;Wonder of nature&#8221;&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Duke of Orl&#233;ans">ORL.</speaker>
@@ -3330,7 +3343,7 @@
       </sp>
       <sp>
         <speaker long="The Dauphin">DAU.</speaker>
-        <l gn="1329" n="21" form="prose">O then belike she was old and gentle, and you rode like a kern of Ireland, your French hose off, and in your straitstrossers.</l>
+        <l gn="1329" n="21" form="prose">O then belike she was old and gentle, and you rode like a kern of Ireland, your French hose off, and in your strait strossers.</l>
       </sp>
       <sp>
         <speaker long="Constable of France">CON.</speaker>
@@ -3354,7 +3367,8 @@
       </sp>
       <sp>
         <speaker long="The Dauphin">DAU.</speaker>
-        <l gn="1335" n="27" form="prose"><foreign xml:lang="fr">&#8220;Le chien est retourn&#233; à son propre vomissement, et la truie lav&#233;e au bourbier.&#8221;</foreign> Thou mak&#8217;st use of any thing.</l>
+        <l gn="1335" n="27" form="prose">
+          <foreign xml:lang="fr">&#8220;Le chien est retourn&#233; &#224; son propre vomissement, et la truie lav&#233;e au bourbier.&#8221;</foreign> Thou mak&#8217;st use of any thing.</l>
       </sp>
       <sp>
         <speaker long="Constable of France">CON.</speaker>
@@ -3583,7 +3597,7 @@
       </stage>
       <sp>
         <speaker long="Chorus">CHORUS.</speaker>
-        <l gn="1384" n="1" form="verse">Now entertainconjecture of a time</l>
+        <l gn="1384" n="1" form="verse">Now entertain conjecture of a time</l>
         <l gn="1385" n="2" form="verse">When creeping murmur and the poring dark</l>
         <l gn="1386" n="3" form="verse">Fills the wide vessel of the universe.</l>
         <l gn="1387" n="4" form="verse">From camp to camp, through the foul womb of night,</l>
@@ -3607,8 +3621,8 @@
         <l gn="1405" n="22" form="verse">So tediously away. The poor condemned English,</l>
         <l gn="1406" n="23" form="verse">Like sacrifices, by their watchful fires</l>
         <l gn="1407" n="24" form="verse">Sit patiently and inly ruminate</l>
-        <l gn="1408" n="25" form="verse">The morning&#8217;s danger; and their gesturesad,</l>
-        <l gn="1409" n="26" form="verse">Investinglank-lean cheeks and war-worn coats,</l>
+        <l gn="1408" n="25" form="verse">The morning&#8217;s danger; and their gesture sad,</l>
+        <l gn="1409" n="26" form="verse">Investing lank-lean cheeks and war-worn coats,</l>
         <l gn="1410" n="27" form="verse">Presented them unto the gazing moon</l>
         <l gn="1411" n="28" form="verse">So many horrid ghosts. O now, who will behold</l>
         <l gn="1412" n="29" form="verse">The royal captain of this ruin&#8217;d band</l>
@@ -3621,7 +3635,7 @@
         <l gn="1419" n="36" form="verse">How dread an army hath enrounded him;</l>
         <l gn="1420" n="37" form="verse">Nor doth he dedicate one jot of color</l>
         <l gn="1421" n="38" form="verse">Unto the weary and all-watched night;</l>
-        <l gn="1422" n="39" form="verse">But freshly looks, and overbearsattaint</l>
+        <l gn="1422" n="39" form="verse">But freshly looks, and overbears attaint</l>
         <l gn="1423" n="40" form="verse">With cheerful semblance and sweet majesty;</l>
         <l gn="1424" n="41" form="verse">That every wretch, pining and pale before,</l>
         <l gn="1425" n="42" form="verse">Beholding him, plucks comfort from his looks.</l>
@@ -3632,7 +3646,7 @@
         <l gn="1430" n="47" form="verse">A little touch of Harry in the night.</l>
         <l gn="1431" n="48" form="verse">And so our scene must to the battle fly;</l>
         <l gn="1432" n="49" form="verse">Where&#8212;O for pity!&#8212;we shall much disgrace</l>
-        <l gn="1433" n="50" form="verse">With four or five most vile and raggedfoils</l>
+        <l gn="1433" n="50" form="verse">With four or five most vile and ragged foils</l>
         <l gn="1434" n="51" form="verse">(Right ill dispos&#8217;d, in brawl ridiculous)</l>
         <l gn="1435" n="52" form="rhyme">The name of Agincourt. Yet sit and see,</l>
         <l gn="1436" n="53" form="rhyme">Minding true things by what their mock&#8217;ries be.</l>
@@ -3741,7 +3755,7 @@
         </action>
       </stage>
       <sp>
-        <speaker long="King Henry the Fifth">K. HEN.</speaker>
+        <speaker long="King Henry the Fifth (as Harry le Roy)" alias="ROY.">K. HEN.</speaker>
         <l gn="1471" n="34" form="verse">God-a-mercy, old heart, thou speak&#8217;st cheerfully.</l>
       </sp>
       <stage sgn="1471.01" sn="34.01">
@@ -3753,11 +3767,11 @@
       <sp>
         <speaker long="Pistol">PIST.</speaker>
         <l gn="1472" n="35" form="prose">
-          <foreign xml:lang="fr">Qui vous là?</foreign>
+          <foreign xml:lang="fr">Qui vous l&#224;?</foreign>
         </l>
       </sp>
       <sp>
-        <speaker long="King Henry the Fifth">K. HEN.</speaker>
+        <speaker long="King Henry the Fifth (as Harry le Roy)" alias="ROY.">K. HEN.</speaker>
         <l gn="1473" n="36" form="prose">A friend.</l>
       </sp>
       <sp>
@@ -3766,7 +3780,7 @@
         <l gn="1475" n="38" form="verse">Or art thou base, common, and popular?</l>
       </sp>
       <sp>
-        <speaker long="King Henry the Fifth">K. HEN.</speaker>
+        <speaker long="King Henry the Fifth (as Harry le Roy)" alias="ROY.">K. HEN.</speaker>
         <l gn="1476" n="39" form="verse">I am a gentleman of a company.</l>
       </sp>
       <sp>
@@ -3774,7 +3788,7 @@
         <l gn="1477" n="40" form="verse">Trail&#8217;st thou the puissant pike?</l>
       </sp>
       <sp>
-        <speaker long="King Henry the Fifth">K. HEN.</speaker>
+        <speaker long="King Henry the Fifth (as Harry le Roy)" alias="ROY.">K. HEN.</speaker>
         <l gn="1478" n="41" form="verse">Even so. What are you?</l>
       </sp>
       <sp>
@@ -3782,7 +3796,7 @@
         <l gn="1479" n="42" form="verse">As good a gentleman as the Emperor.</l>
       </sp>
       <sp>
-        <speaker long="King Henry the Fifth">K. HEN.</speaker>
+        <speaker long="King Henry the Fifth (as Harry le Roy)" alias="ROY.">K. HEN.</speaker>
         <l gn="1480" n="43" form="verse">Then you are a better than the King.</l>
       </sp>
       <sp>
@@ -3794,7 +3808,7 @@
         <l gn="1485" n="48" form="verse">I love the lovely bully. What is thy name?</l>
       </sp>
       <sp>
-        <speaker long="King Henry the Fifth">K. HEN.</speaker>
+        <speaker long="King Henry the Fifth (as Harry le Roy)" alias="ROY.">K. HEN.</speaker>
         <l gn="1486" n="49" form="prose">Harry le Roy.</l>
       </sp>
       <sp>
@@ -3802,7 +3816,7 @@
         <l gn="1487" n="50" form="prose">Le Roy? A Cornish name. Art thou of Cornish crew?</l>
       </sp>
       <sp>
-        <speaker long="King Henry the Fifth">K. HEN.</speaker>
+        <speaker long="King Henry the Fifth (as Harry le Roy)" alias="ROY.">K. HEN.</speaker>
         <l gn="1488" n="51" form="prose">No, I am a Welshman.</l>
       </sp>
       <sp>
@@ -3810,7 +3824,7 @@
         <l gn="1489" n="52" form="prose">Know&#8217;st thou Fluellen?</l>
       </sp>
       <sp>
-        <speaker long="King Henry the Fifth">K. HEN.</speaker>
+        <speaker long="King Henry the Fifth (as Harry le Roy)" alias="ROY.">K. HEN.</speaker>
         <l gn="1490" n="53" form="prose">Yes.</l>
       </sp>
       <sp>
@@ -3819,7 +3833,7 @@
         <l gn="1492" n="55" form="verse">Upon Saint Davy&#8217;s day.</l>
       </sp>
       <sp>
-        <speaker long="King Henry the Fifth">K. HEN.</speaker>
+        <speaker long="King Henry the Fifth (as Harry le Roy)" alias="ROY.">K. HEN.</speaker>
         <l gn="1493" n="56" form="prose">Do not you wear your dagger in your cap that day, lest he knock that about yours.</l>
       </sp>
       <sp>
@@ -3827,7 +3841,7 @@
         <l gn="1494" n="57" form="prose">Art thou his friend?</l>
       </sp>
       <sp>
-        <speaker long="King Henry the Fifth">K. HEN.</speaker>
+        <speaker long="King Henry the Fifth (as Harry le Roy)" alias="ROY.">K. HEN.</speaker>
         <l gn="1495" n="58" form="prose">And his kinsman too.</l>
       </sp>
       <sp>
@@ -3835,7 +3849,7 @@
         <l gn="1496" n="59" form="prose">The <foreign xml:lang="es">figo</foreign> for thee then!</l>
       </sp>
       <sp>
-        <speaker long="King Henry the Fifth">K. HEN.</speaker>
+        <speaker long="King Henry the Fifth (as Harry le Roy)" alias="ROY.">K. HEN.</speaker>
         <l gn="1497" n="60" form="prose">I thank you. God be with you!</l>
       </sp>
       <sp>
@@ -3849,13 +3863,13 @@
         </action>
       </stage>
       <sp>
-        <speaker long="King Henry the Fifth">K. HEN.</speaker>
+        <speaker long="King Henry the Fifth (as Harry le Roy)" alias="ROY.">K. HEN.</speaker>
         <l gn="1499" n="62" form="prose">It sorts well with your fierceness.</l>
       </sp>
       <stage sgn="1499.01" sn="62.01">
         <dir>Manet King to one side.</dir>
         <action type="action">
-          <actor>K. HEN.</actor>
+          <actor alias="ROY.">K. HEN.</actor>
         </action>
       </stage>
       <stage sgn="1499.02" sn="62.02">
@@ -3871,7 +3885,7 @@
       </sp>
       <sp>
         <speaker long="Fluellen">FLU.</speaker>
-        <l gn="1501" n="64" form="prose">So! In the name of Jesu Christ, speak fewer. It is the greatest admiration in the universal world, when the true and aunchient<foreign xml:lang="cy">prerogatifes</foreign> and laws of the wars is not kept. If you would take the pains but to examine the wars of Pompey the Great, you shall find, I warrant you, that there is no <foreign xml:lang="cy">tiddle taddle</foreign> nor <foreign xml:lang="cy">pibble babble</foreign> in Pompey&#8217;s camp. I warrant you, you shall find the ceremonies of the wars, and the cares of it, and the forms of it, and the sobriety of it, and the modesty of it, to be otherwise.</l>
+        <l gn="1501" n="64" form="prose">So! In the name of Jesu Christ, speak fewer. It is the greatest admiration in the universal world, when the true and aunchient <foreign xml:lang="cy">prerogatifes</foreign> and laws of the wars is not kept. If you would take the pains but to examine the wars of Pompey the Great, you shall find, I warrant you, that there is no <foreign xml:lang="cy">tiddle taddle</foreign> nor <foreign xml:lang="cy">pibble babble</foreign> in Pompey&#8217;s camp. I warrant you, you shall find the ceremonies of the wars, and the cares of it, and the forms of it, and the sobriety of it, and the modesty of it, to be otherwise.</l>
       </sp>
       <sp>
         <speaker long="Gower">GOW.</speaker>
@@ -3879,7 +3893,7 @@
       </sp>
       <sp>
         <speaker long="Fluellen">FLU.</speaker>
-        <l gn="1503" n="66" form="prose">If the enemy is an ass and a fool, and a pratingcoxcomb, is it meet, think you, that we should also, look you, be an ass and a fool, and a prating coxcomb, in your own conscience now?</l>
+        <l gn="1503" n="66" form="prose">If the enemy is an ass and a fool, and a prating coxcomb, is it meet, think you, that we should also, look you, be an ass and a fool, and a prating coxcomb, in your own conscience now?</l>
       </sp>
       <sp>
         <speaker long="Gower">GOW.</speaker>
@@ -3897,7 +3911,7 @@
         </action>
       </stage>
       <sp>
-        <speaker long="King Henry the Fifth">K. HEN.</speaker>
+        <speaker long="King Henry the Fifth (as Harry le Roy)" alias="ROY.">K. HEN.</speaker>
         <l gn="1506" n="69" form="verse">Though it appear a little out of fashion,</l>
         <l gn="1507" n="70" form="verse">There is much care and valor in this Welshman.</l>
       </sp>
@@ -3922,7 +3936,7 @@
         <l gn="1510" n="73" form="prose">We see yonder the beginning of the day, but I think we shall never see the end of it. Who goes there?</l>
       </sp>
       <sp>
-        <speaker long="King Henry the Fifth">K. HEN.</speaker>
+        <speaker long="King Henry the Fifth (as Harry le Roy)" alias="ROY.">K. HEN.</speaker>
         <l gn="1511" n="74" form="prose">A friend.</l>
       </sp>
       <sp>
@@ -3930,7 +3944,7 @@
         <l gn="1512" n="75" form="prose">Under what captain serve you?</l>
       </sp>
       <sp>
-        <speaker long="King Henry the Fifth">K. HEN.</speaker>
+        <speaker long="King Henry the Fifth (as Harry le Roy)" alias="ROY.">K. HEN.</speaker>
         <l gn="1513" n="76" form="prose">Under Sir Thomas Erpingham.</l>
       </sp>
       <sp>
@@ -3938,7 +3952,7 @@
         <l gn="1514" n="77" form="prose">A good old commander and a most kind gentleman. I pray you, what thinks he of our estate?</l>
       </sp>
       <sp>
-        <speaker long="King Henry the Fifth">K. HEN.</speaker>
+        <speaker long="King Henry the Fifth (as Harry le Roy)" alias="ROY.">K. HEN.</speaker>
         <l gn="1515" n="78" form="prose">Even as men wrack&#8217;d upon a sand, that look to be wash&#8217;d off the next tide.</l>
       </sp>
       <sp>
@@ -3946,7 +3960,7 @@
         <l gn="1516" n="79" form="prose">He hath not told his thought to the King?</l>
       </sp>
       <sp>
-        <speaker long="King Henry the Fifth">K. HEN.</speaker>
+        <speaker long="King Henry the Fifth (as Harry le Roy)" alias="ROY.">K. HEN.</speaker>
         <l gn="1517" n="80" form="prose">No; nor it is not meet he should. For though I speak it to you, I think the King is but a man, as I am. The violet smells to him as it doth to me; the element shows to him as it doth to me; all his senses have but human conditions. His ceremonies laid by, in his nakedness he appears but a man; and though his affections are higher mounted than ours, yet when they stoop, they stoop with the like wing. Therefore, when he sees reason of fears, as we do, his fears, out of doubt, be of the same relish as ours are; yet in reason, no man should possess him with any appearance of fear, lest he, by showing it, should dishearten his army.</l>
       </sp>
       <sp>
@@ -3954,7 +3968,7 @@
         <l gn="1518" n="81" form="prose">He may show what outward courage he will; but I believe, as cold a night as &#8217;tis, he could wish himself in Thames up to the neck; and so I would he were, and I by him, at all adventures, so we were quit here.</l>
       </sp>
       <sp>
-        <speaker long="King Henry the Fifth">K. HEN.</speaker>
+        <speaker long="King Henry the Fifth (as Harry le Roy)" alias="ROY.">K. HEN.</speaker>
         <l gn="1519" n="82" form="prose">By my troth, I will speak my conscience of the King: I think he would not wish himself any where but where he is.</l>
       </sp>
       <sp>
@@ -3962,7 +3976,7 @@
         <l gn="1520" n="83" form="prose">Then I would he were here alone; so should he be sure to be ransom&#8217;d, and a many poor men&#8217;s lives sav&#8217;d.</l>
       </sp>
       <sp>
-        <speaker long="King Henry the Fifth">K. HEN.</speaker>
+        <speaker long="King Henry the Fifth (as Harry le Roy)" alias="ROY.">K. HEN.</speaker>
         <l gn="1521" n="84" form="prose">I dare say you love him not so ill to wish him here alone, howsoever you speak this to feel other men&#8217;s minds. Methinks I could not die any where so contented as in the King&#8217;s company, his cause being just and his quarrel honorable.</l>
       </sp>
       <sp>
@@ -3978,8 +3992,8 @@
         <l gn="1524" n="87" form="prose">But if the cause be not good, the King himself hath a heavy reckoning to make, when all those legs, and arms, and heads, chopp&#8217;d off in a battle, shall join together at the latter day and cry all, &#8220;We died at such a place&#8221;&#8212;some swearing, some crying for a surgeon, some upon their wives left poor behind them, some upon the debts they owe, some upon their children rawly left. I am afeard there are few die well that die in a battle; for how can they charitably dispose of any thing, when blood is their argument? Now, if these men do not die well, it will be a black matter for the King that led them to it; who to disobey were against all proportion of subjection.</l>
       </sp>
       <sp>
-        <speaker long="King Henry the Fifth">K. HEN.</speaker>
-        <l gn="1525" n="88" form="prose">So, if a son that is by his father sent about merchandise do sinfullymiscarry upon the sea, the imputation of his wickedness, by your rule, should be impos&#8217;d upon his father that sent him; or if a servant, under his master&#8217;s command transporting a sum of money, be assail&#8217;d by robbers and die in many irreconcil&#8217;d iniquities, you may call the business of the master the author of the servant&#8217;s damnation. But this is not so. The King is not bound to answer the particular endings of his soldiers, the father of his son, nor the master of his servant; for they purpose not their death when they purpose their services. Besides, there is no king, be his cause never so spotless, if it come to the arbitrement of swords, can try it out with all unspotted soldiers. Some, peradventure, have on them the guilt of premeditated and contriv&#8217;d murder; some, of beguiling virgins with the broken seals of perjury; some, making the wars their bulwark, that have before gor&#8217;d the gentle bosom of peace with pillage and robbery. Now, if these men have defeated the law and outrun native punishment, though they can outstrip men, they have no wings to fly from God. War is his beadle, war is his vengeance; so that here men are punish&#8217;d for before-breach of the King&#8217;s laws in now the King&#8217;s quarrel. Where they fear&#8217;d the death, they have borne life away; and where they would be safe, they perish. Then if they die unprovided, no more is the King guilty of their damnation than he was before guilty of those impieties for the which they are now visited. Every subject&#8217;s duty is the King&#8217;s, but every subject&#8217;s soul is his own. Therefore should every soldier in the wars do as every sick man in his bed, wash every mote out of his conscience; and dying so, death is to him advantage; or not dying, the time was blessedly lost wherein such preparation was gain&#8217;d; and in him that escapes, it were not sin to think that making God so free an offer, He let him outlive that day to see His greatness and to teach others how they should prepare.</l>
+        <speaker long="King Henry the Fifth (as Harry le Roy)" alias="ROY.">K. HEN.</speaker>
+        <l gn="1525" n="88" form="prose">So, if a son that is by his father sent about merchandise do sinfully miscarry upon the sea, the imputation of his wickedness, by your rule, should be impos&#8217;d upon his father that sent him; or if a servant, under his master&#8217;s command transporting a sum of money, be assail&#8217;d by robbers and die in many irreconcil&#8217;d iniquities, you may call the business of the master the author of the servant&#8217;s damnation. But this is not so. The King is not bound to answer the particular endings of his soldiers, the father of his son, nor the master of his servant; for they purpose not their death when they purpose their services. Besides, there is no king, be his cause never so spotless, if it come to the arbitrement of swords, can try it out with all unspotted soldiers. Some, peradventure, have on them the guilt of premeditated and contriv&#8217;d murder; some, of beguiling virgins with the broken seals of perjury; some, making the wars their bulwark, that have before gor&#8217;d the gentle bosom of peace with pillage and robbery. Now, if these men have defeated the law and outrun native punishment, though they can outstrip men, they have no wings to fly from God. War is his beadle, war is his vengeance; so that here men are punish&#8217;d for before-breach of the King&#8217;s laws in now the King&#8217;s quarrel. Where they fear&#8217;d the death, they have borne life away; and where they would be safe, they perish. Then if they die unprovided, no more is the King guilty of their damnation than he was before guilty of those impieties for the which they are now visited. Every subject&#8217;s duty is the King&#8217;s, but every subject&#8217;s soul is his own. Therefore should every soldier in the wars do as every sick man in his bed, wash every mote out of his conscience; and dying so, death is to him advantage; or not dying, the time was blessedly lost wherein such preparation was gain&#8217;d; and in him that escapes, it were not sin to think that making God so free an offer, He let him outlive that day to see His greatness and to teach others how they should prepare.</l>
       </sp>
       <sp>
         <speaker long="Williams">WILL.</speaker>
@@ -3990,7 +4004,7 @@
         <l gn="1527" n="90" form="prose">I do not desire he should answer for me, and yet I determine to fight lustily for him.</l>
       </sp>
       <sp>
-        <speaker long="King Henry the Fifth">K. HEN.</speaker>
+        <speaker long="King Henry the Fifth (as Harry le Roy)" alias="ROY.">K. HEN.</speaker>
         <l gn="1528" n="91" form="prose">I myself heard the King say he would not be ransom&#8217;d.</l>
       </sp>
       <sp>
@@ -3998,7 +4012,7 @@
         <l gn="1529" n="92" form="prose">Ay, he said so, to make us fight cheerfully; but when our throats are cut, he may be ransom&#8217;d, and we ne&#8217;er the wiser.</l>
       </sp>
       <sp>
-        <speaker long="King Henry the Fifth">K. HEN.</speaker>
+        <speaker long="King Henry the Fifth (as Harry le Roy)" alias="ROY.">K. HEN.</speaker>
         <l gn="1530" n="93" form="prose">If I live to see it, I will never trust his word after.</l>
       </sp>
       <sp>
@@ -4006,7 +4020,7 @@
         <l gn="1531" n="94" form="prose">You pay him then. That&#8217;s a perilous shot out of an elder-gun, that a poor and a private displeasure can do against a monarch! You may as well go about to turn the sun to ice with fanning in his face with a peacock&#8217;s feather. You&#8217;ll never trust his word after! Come, &#8217;tis a foolish saying.</l>
       </sp>
       <sp>
-        <speaker long="King Henry the Fifth">K. HEN.</speaker>
+        <speaker long="King Henry the Fifth (as Harry le Roy)" alias="ROY.">K. HEN.</speaker>
         <l gn="1532" n="95" form="prose">Your reproof is something too round, I should be angry with you, if the time were convenient.</l>
       </sp>
       <sp>
@@ -4014,7 +4028,7 @@
         <l gn="1533" n="96" form="prose">Let it be a quarrel between us, if you live.</l>
       </sp>
       <sp>
-        <speaker long="King Henry the Fifth">K. HEN.</speaker>
+        <speaker long="King Henry the Fifth (as Harry le Roy)" alias="ROY.">K. HEN.</speaker>
         <l gn="1534" n="97" form="prose">I embrace it.</l>
       </sp>
       <sp>
@@ -4022,7 +4036,7 @@
         <l gn="1535" n="98" form="prose">How shall I know thee again?</l>
       </sp>
       <sp>
-        <speaker long="King Henry the Fifth">K. HEN.</speaker>
+        <speaker long="King Henry the Fifth (as Harry le Roy)" alias="ROY.">K. HEN.</speaker>
         <l gn="1536" n="99" form="prose">Give me any gage of thine, and I will wear it in my bonnet; then if ever thou dar&#8217;st acknowledge it, I will make it my quarrel.</l>
       </sp>
       <sp>
@@ -4030,7 +4044,7 @@
         <l gn="1537" n="100" form="prose">Here&#8217;s my glove; give me another of thine.</l>
       </sp>
       <sp>
-        <speaker long="King Henry the Fifth">K. HEN.</speaker>
+        <speaker long="King Henry the Fifth (as Harry le Roy)" alias="ROY.">K. HEN.</speaker>
         <l gn="1538" n="101" form="prose">There.</l>
       </sp>
       <sp>
@@ -4038,7 +4052,7 @@
         <l gn="1539" n="102" form="prose">This will I also wear in my cap. If ever thou come to me and say, after tomorrow, &#8220;This is my glove,&#8221; by this hand I will take thee a box on the ear.</l>
       </sp>
       <sp>
-        <speaker long="King Henry the Fifth">K. HEN.</speaker>
+        <speaker long="King Henry the Fifth (as Harry le Roy)" alias="ROY.">K. HEN.</speaker>
         <l gn="1540" n="103" form="prose">If ever I live to see it, I will challenge it.</l>
       </sp>
       <sp>
@@ -4046,7 +4060,7 @@
         <l gn="1541" n="104" form="prose">Thou dar&#8217;st as well be hang&#8217;d.</l>
       </sp>
       <sp>
-        <speaker long="King Henry the Fifth">K. HEN.</speaker>
+        <speaker long="King Henry the Fifth (as Harry le Roy)" alias="ROY.">K. HEN.</speaker>
         <l gn="1542" n="105" form="prose">Well, I will do it, though I take thee in the King&#8217;s company.</l>
       </sp>
       <sp>
@@ -4103,7 +4117,7 @@
         <l gn="1578" n="141" form="verse">The intertissued robe of gold and pearl,</l>
         <l gn="1579" n="142" form="verse">The farced title running &#8217;fore the king,</l>
         <l gn="1580" n="143" form="verse">The throne he sits on, nor the tide of pomp</l>
-        <l gn="1581" n="144" form="verse">That beats upon the high shore of this world⁠&#8212;</l>
+        <l gn="1581" n="144" form="verse">That beats upon the high shore of this world&#8288;&#8212;</l>
         <l gn="1582" n="145" form="verse">No, not all these, thrice-gorgeous ceremony,</l>
         <l gn="1583" n="146" form="verse">Not all these, laid in bed majestical,</l>
         <l gn="1584" n="147" form="verse">Can sleep so soundly as the wretched slave;</l>
@@ -4220,7 +4234,8 @@
       </sp>
       <sp>
         <speaker long="The Dauphin">DAU.</speaker>
-        <l gn="1629" n="2" form="verse"><foreign xml:lang="fr">Montez à cheval!</foreign> My horse, varlot lackey! Ha!</l>
+        <l gn="1629" n="2" form="verse">
+          <foreign xml:lang="fr">Montez &#224; cheval!</foreign> My horse, varlot lackey! Ha!</l>
       </sp>
       <sp>
         <speaker long="Duke of Orl&#233;ans">ORL.</speaker>
@@ -4240,7 +4255,8 @@
       </sp>
       <sp>
         <speaker long="The Dauphin">DAU.</speaker>
-        <l gn="1633" n="6" form="verse"><foreign xml:lang="fr">Cieux!</foreign> Cousin Orl&#233;ans.</l>
+        <l gn="1633" n="6" form="verse">
+          <foreign xml:lang="fr">Cieux!</foreign> Cousin Orl&#233;ans.</l>
         <stage sgn="1633.01" sn="6.01">
           <dir>Enter Constable.</dir>
           <action type="enter">
@@ -4291,12 +4307,12 @@
         <l gn="1654" n="27" form="verse">Who in unnecessary action swarm</l>
         <l gn="1655" n="28" form="verse">About our squares of battle, were enow</l>
         <l gn="1656" n="29" form="verse">To purge this field of such a hilding foe;</l>
-        <l gn="1657" n="30" form="verse">Though we upon this mountain&#8217;s basisby</l>
-        <l gn="1658" n="31" form="verse">Took stand for idle speculation⁠&#8212;</l>
+        <l gn="1657" n="30" form="verse">Though we upon this mountain&#8217;s basis by</l>
+        <l gn="1658" n="31" form="verse">Took stand for idle speculation&#8288;&#8212;</l>
         <l gn="1659" n="32" form="verse">But that our honors must not. What&#8217;s to say?</l>
         <l gn="1660" n="33" form="verse">A very little little let us do,</l>
         <l gn="1661" n="34" form="rhyme">And all is done. Then let the trumpets sound</l>
-        <l gn="1662" n="35" form="rhyme">The tucketsonance and the note to mount;</l>
+        <l gn="1662" n="35" form="rhyme">The tucket sonance and the note to mount;</l>
         <l gn="1663" n="36" form="rhyme">For our approach shall so much dare the field,</l>
         <l gn="1664" n="37" form="rhyme">That England shall crouch down in fear, and yield.</l>
       </sp>
@@ -4310,7 +4326,7 @@
         <speaker long="Grandpr&#233;">GRAND.</speaker>
         <l gn="1665" n="38" form="verse">Why do you stay so long, my lords of France?</l>
         <l gn="1666" n="39" form="verse">Yond island carrions, desperate of their bones,</l>
-        <l gn="1667" n="40" form="verse">Ill-favoredlybecome the morning field.</l>
+        <l gn="1667" n="40" form="verse">Ill-favoredly become the morning field.</l>
         <l gn="1668" n="41" form="verse">Their ragged curtains poorly are let loose,</l>
         <l gn="1669" n="42" form="verse">And our air shakes them passing scornfully.</l>
         <l gn="1670" n="43" form="verse">Big Mars seems bankrupt in their beggar&#8217;d host,</l>
@@ -4318,7 +4334,7 @@
         <l gn="1672" n="45" form="verse">The horsemen sit like fixed candlesticks,</l>
         <l gn="1673" n="46" form="verse">With torch-staves in their hand; and their poor jades</l>
         <l gn="1674" n="47" form="verse">Lob down their heads, dropping the hides and hips,</l>
-        <l gn="1675" n="48" form="verse">The gumdown-roping from their pale-dead eyes,</l>
+        <l gn="1675" n="48" form="verse">The gum down-roping from their pale-dead eyes,</l>
         <l gn="1676" n="49" form="verse">And in their pale dull mouths the gimmal&#8217;d bit</l>
         <l gn="1677" n="50" form="verse">Lies foul with chaw&#8217;d-grass, still and motionless;</l>
         <l gn="1678" n="51" form="verse">And their executors, the knavish crows,</l>
@@ -4482,7 +4498,7 @@
         <l gn="1748" n="56" form="verse">This story shall the good man teach his son;</l>
         <l gn="1749" n="57" form="verse">And Crispin Crispian shall ne&#8217;er go by,</l>
         <l gn="1750" n="58" form="verse">From this day to the ending of the world,</l>
-        <l gn="1751" n="59" form="verse">But we in it shall be remembered⁠&#8212;</l>
+        <l gn="1751" n="59" form="verse">But we in it shall be remembered&#8288;&#8212;</l>
         <l gn="1752" n="60" form="verse">We few, we happy few, we band of brothers;</l>
         <l gn="1753" n="61" form="verse">For he today that sheds his blood with me</l>
         <l gn="1754" n="62" form="verse">Shall be my brother; be he ne&#8217;er so vile,</l>
@@ -4529,7 +4545,8 @@
       </sp>
       <stage sgn="1770.01" sn="78.01">
         <dir>Tucket. Enter Montjoy.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
         <action type="enter">
           <actor>MONT.</actor>
         </action>
@@ -4578,15 +4595,15 @@
         <l gn="1801" n="108" form="verse">Let me speak proudly: tell the Constable</l>
         <l gn="1802" n="109" form="verse">We are but warriors for the working-day;</l>
         <l gn="1803" n="110" form="verse">Our gayness and our gilt are all besmirch&#8217;d</l>
-        <l gn="1804" n="111" form="verse">With rainy marching in the painfulfield;</l>
-        <l gn="1805" n="112" form="verse">There&#8217;s not a piece of feather in our host⁠&#8212;</l>
-        <l gn="1806" n="113" form="verse">Good argument (I hope) we will not fly⁠&#8212;</l>
+        <l gn="1804" n="111" form="verse">With rainy marching in the painful field;</l>
+        <l gn="1805" n="112" form="verse">There&#8217;s not a piece of feather in our host&#8288;&#8212;</l>
+        <l gn="1806" n="113" form="verse">Good argument (I hope) we will not fly&#8288;&#8212;</l>
         <l gn="1807" n="114" form="verse">And time hath worn us into slovenry.</l>
         <l gn="1808" n="115" form="verse">But, by the mass, our hearts are in the trim;</l>
         <l gn="1809" n="116" form="verse">And my poor soldiers tell me, yet ere night,</l>
         <l gn="1810" n="117" form="verse">They&#8217;ll be in fresher robes, or they will pluck</l>
         <l gn="1811" n="118" form="verse">The gay new coats o&#8217;er the French soldiers&#8217; heads</l>
-        <l gn="1812" n="119" form="verse">And turn them out of service. If they do this⁠&#8212;</l>
+        <l gn="1812" n="119" form="verse">And turn them out of service. If they do this&#8288;&#8212;</l>
         <l gn="1813" n="120" form="verse">As, if God please, they shall&#8212;my ransom then</l>
         <l gn="1814" n="121" form="verse">Will soon be levied. Herald, save thou thy labor.</l>
         <l gn="1815" n="122" form="verse">Come thou no more for ransom, gentle herald,</l>
@@ -4667,7 +4684,8 @@
       </sp>
       <sp>
         <speaker long="Pistol">PIST.</speaker>
-        <l gn="1828" n="3" form="prose"><foreign xml:lang="fr">Qualtitie! Calen o custure me!</foreign> Art thou a gentleman? What is thy name? Discuss.</l>
+        <l gn="1828" n="3" form="prose">
+          <foreign xml:lang="fr">Qualtitie! Calen o custure me!</foreign> Art thou a gentleman? What is thy name? Discuss.</l>
       </sp>
       <sp>
         <speaker long="French Soldier">FR. SOLD.</speaker>
@@ -4722,7 +4740,7 @@
       <sp>
         <speaker long="Boy">BOY.</speaker>
         <l gn="1847" n="22" form="verse">
-          <foreign xml:lang="fr">Écoutez: comment &#234;tes-vous appel&#233;?</foreign>
+          <foreign xml:lang="fr">&#201;coutez: comment &#234;tes-vous appel&#233;?</foreign>
         </l>
       </sp>
       <sp>
@@ -4756,7 +4774,7 @@
       <sp>
         <speaker long="Boy">BOY.</speaker>
         <l gn="1854" n="29" form="prose">
-          <foreign xml:lang="fr">Il me commande à vous dire que vous faites vous pr&#234;t; car ce soldat ici est dispos&#233; tout à cette heure de couper votre gorge.</foreign>
+          <foreign xml:lang="fr">Il me commande &#224; vous dire que vous faites vous pr&#234;t; car ce soldat ici est dispos&#233; tout &#224; cette heure de couper votre gorge.</foreign>
         </l>
       </sp>
       <sp>
@@ -4793,13 +4811,13 @@
       <sp>
         <speaker long="Boy">BOY.</speaker>
         <l gn="1864" n="39" form="prose">
-          <foreign xml:lang="fr">Encore qu&#8217;il est contre son jurement de pardonner aucun prisonnier; n&#233;anmoins, pour les &#233;cus que vous lui promettez, il est content à vous donner la libert&#233;, le franchisement.</foreign>
+          <foreign xml:lang="fr">Encore qu&#8217;il est contre son jurement de pardonner aucun prisonnier; n&#233;anmoins, pour les &#233;cus que vous lui promettez, il est content &#224; vous donner la libert&#233;, le franchisement.</foreign>
         </l>
       </sp>
       <sp>
         <speaker long="French Soldier">FR. SOLD.</speaker>
         <l gn="1865" n="40" form="prose">
-          <foreign xml:lang="fr">Sur mes genoux je vous donne mille remercîments; et je m&#8217;estime heureux que je tombe entre les mains d&#8217;un chevalier, je pense, le plus brave, vaillant, et tr&#232;s distingu&#233; seigneur d&#8217;Angleterre.</foreign>
+          <foreign xml:lang="fr">Sur mes genoux je vous donne mille remerc&#238;ments; et je m&#8217;estime heureux que je tombe entre les mains d&#8217;un chevalier, je pense, le plus brave, vaillant, et tr&#232;s distingu&#233; seigneur d&#8217;Angleterre.</foreign>
         </l>
       </sp>
       <sp>
@@ -4869,12 +4887,14 @@
       </sp>
       <sp>
         <speaker long="The Dauphin">DAU.</speaker>
-        <l gn="1873" n="3" form="verse"><foreign xml:lang="fr">Mort Dieu, ma vie!</foreign> All is confounded, all!</l>
+        <l gn="1873" n="3" form="verse">
+          <foreign xml:lang="fr">Mort Dieu, ma vie!</foreign> All is confounded, all!</l>
         <l gn="1874" n="4" form="verse">Reproach and everlasting shame</l>
         <l gn="1875" n="5" form="verse">Sits mocking in our plumes.</l>
         <stage sgn="1875.01" sn="5.01">
           <dir>A short alarum.</dir>
-          <action type="sound"/>
+          <action type="sound">
+	</action>
         </stage>
         <l gn="1876" n="5" form="verse" rend="indent(6)">
           <foreign xml:lang="fr">O m&#233;chante fortune!</foreign>
@@ -4900,7 +4920,7 @@
         <l gn="1883" n="11" form="verse">Let us die! In once more! Back again!</l>
         <l gn="1884" n="12" form="verse">And he that will not follow Bourbon now,</l>
         <l gn="1885" n="13" form="verse">Let him go hence, and with his cap in hand</l>
-        <l gn="1886" n="14" form="verse">Like a basepander hold the chamber-door</l>
+        <l gn="1886" n="14" form="verse">Like a base pander hold the chamber-door</l>
         <l gn="1887" n="15" form="verse">Whilst by a slave, no gentler than my dog,</l>
         <l gn="1888" n="16" form="verse">His fairest daughter is contaminated.</l>
       </sp>
@@ -4992,11 +5012,12 @@
       <sp>
         <speaker long="King Henry the Fifth">K. HEN.</speaker>
         <l gn="1928" n="32" form="verse" rend="indent(5)">I blame you not,</l>
-        <l gn="1929" n="33" form="verse">For hearing this, I must perforcecompound</l>
+        <l gn="1929" n="33" form="verse">For hearing this, I must perforce compound</l>
         <l gn="1930" n="34" form="verse">With mistful eyes, or they will issue too.</l>
         <stage sgn="1930.01" sn="34.01">
           <dir>Alarum.</dir>
-          <action type="sound"/>
+          <action type="sound">
+	</action>
         </stage>
         <l gn="1931" n="35" form="verse">But hark, what new alarum is this same?</l>
         <l gn="1932" n="36" form="verse">The French have reinforc&#8217;d their scatter&#8217;d men.</l>
@@ -5046,7 +5067,7 @@
       </sp>
       <sp>
         <speaker long="Fluellen">FLU.</speaker>
-        <l gn="1937" n="3" form="prose">Ay, he was porn at Monmouth, Captain Gower. What call you the town&#8217;s name where Alexander the Pig was <foreign xml:lang="cy">porn</foreign>?</l>
+        <l gn="1937" n="3" form="prose">Ay, he was <foreign xml:lang="cy">porn</foreign> at Monmouth, Captain Gower. What call you the town&#8217;s name where Alexander the Pig was <foreign xml:lang="cy">porn</foreign>?</l>
       </sp>
       <sp>
         <speaker long="Gower">GOW.</speaker>
@@ -5185,7 +5206,8 @@
       </sp>
       <sp>
         <speaker long="Fluellen">FLU.</speaker>
-        <l gn="1987" n="50" form="prose">Your grandfather of famous memory, an&#8217;t please your Majesty, and your great-uncle Edward the <foreign xml:lang="cy">Plack</foreign> Prince of Wales, as I have read in the chronicles, fought a most <foreign xml:lang="cy">prave</foreign><foreign xml:lang="cy">pattle</foreign> here in France.</l>
+        <l gn="1987" n="50" form="prose">Your grandfather of famous memory, an&#8217;t please your Majesty, and your great-uncle Edward the <foreign xml:lang="cy">Plack</foreign> Prince of Wales, as I have read in the chronicles, fought a most <foreign xml:lang="cy">prave</foreign>
+          <foreign xml:lang="cy">pattle</foreign> here in France.</l>
       </sp>
       <sp>
         <speaker long="King Henry the Fifth">K. HEN.</speaker>
@@ -5222,7 +5244,7 @@
           </action>
         </stage>
         <l gn="1996" n="58" form="verse" rend="indent(4)">Our heralds go with him;</l>
-        <l gn="1997" n="59" form="verse">Bring me justnotice of the numbers dead</l>
+        <l gn="1997" n="59" form="verse">Bring me just notice of the numbers dead</l>
         <l gn="1998" n="60" form="verse">On both our parts. Call yonder fellow hither.</l>
       </sp>
       <stage sgn="1998.01" sn="60.01">
@@ -5695,7 +5717,7 @@
         <l gn="2153" n="32" form="verse">Bringing rebellion broached on his sword,</l>
         <l gn="2154" n="33" form="verse">How many would the peaceful city quit,</l>
         <l gn="2155" n="34" form="verse">To welcome him! Much more, and much more cause,</l>
-        <l gn="2156" n="35" form="verse">Did they this Harry. Now in London place him⁠&#8212;</l>
+        <l gn="2156" n="35" form="verse">Did they this Harry. Now in London place him&#8288;&#8212;</l>
         <l gn="2157" n="36" form="verse">As yet the lamentation of the French</l>
         <l gn="2158" n="37" form="verse">Invites the King of England&#8217;s stay at home;</l>
         <l gn="2159" n="38" form="verse">The Emperor&#8217;s coming in behalf of France,</l>
@@ -5704,7 +5726,7 @@
         <l gn="2162" n="41" form="verse">Till Harry&#8217;s back-return again to France.</l>
         <l gn="2163" n="42" form="verse">There must we bring him; and myself have play&#8217;d</l>
         <l gn="2164" n="43" form="verse">The interim, by rememb&#8217;ring you &#8217;tis past.</l>
-        <l gn="2165" n="44" form="rhyme">Then brookabridgment, and your eyes advance,</l>
+        <l gn="2165" n="44" form="rhyme">Then brook abridgment, and your eyes advance,</l>
         <l gn="2166" n="45" form="rhyme">After your thoughts, straight back again to France.</l>
       </sp>
       <stage sgn="2166.01" sn="45.01">
@@ -5738,7 +5760,7 @@
       </sp>
       <sp>
         <speaker long="Fluellen">FLU.</speaker>
-        <l gn="2168" n="2" form="prose">There is occasions and causes why and wherefore in all things. I will tell you <foreign xml:lang="cy">asse</foreign> my friend, Captain Gower: the rascally, scald, beggarly, lousy, <foreign xml:lang="cy">pragging</foreign>knave, Pistol, which you and yourself, and all the world, know to be no petter than a fellow, look you now, of no merits, he is come to me, and <foreign xml:lang="cy">prings</foreign> me <foreign xml:lang="cy">pread</foreign> and salt yesterday, look you, and bid me eat my leek. It was in a place where I could not breed no contention with him; but I will be so bold as to wear it in my cap till I see him once again, and then I will tell him a little piece of my desires.</l>
+        <l gn="2168" n="2" form="prose">There is occasions and causes why and wherefore in all things. I will tell you <foreign xml:lang="cy">asse</foreign> my friend, Captain Gower: the rascally, scald, beggarly, lousy, <foreign xml:lang="cy">pragging</foreign> knave, Pistol, which you and yourself, and all the world, know to be no petter than a fellow, look you now, of no merits, he is come to me, and <foreign xml:lang="cy">prings</foreign> me <foreign xml:lang="cy">pread</foreign> and salt yesterday, look you, and bid me eat my leek. It was in a place where I could not breed no contention with him; but I will be so bold as to wear it in my cap till I see him once again, and then I will tell him a little piece of my desires.</l>
       </sp>
       <stage sgn="2168.01" sn="2.01">
         <dir>Enter Pistol.</dir>
@@ -5756,7 +5778,7 @@
       </sp>
       <sp>
         <speaker long="Pistol">PIST.</speaker>
-        <l gn="2171" n="5" form="verse">Ha, art thou bedlam? Dost thou thirst, baseTroyan,</l>
+        <l gn="2171" n="5" form="verse">Ha, art thou bedlam? Dost thou thirst, base Troyan,</l>
         <l gn="2172" n="6" form="verse">To have me fold up Parca&#8217;s fatal web?</l>
         <l gn="2173" n="7" form="verse">Hence! I am qualmish at the smell of leek.</l>
       </sp>
@@ -5778,7 +5800,7 @@
             <recipient>PIST.</recipient>
           </action>
         </stage>
-        <l gn="2177" n="11" form="prose">Will you be so good, scaldknave, as eat it?</l>
+        <l gn="2177" n="11" form="prose">Will you be so good, scald knave, as eat it?</l>
       </sp>
       <sp>
         <speaker long="Pistol">PIST.</speaker>
@@ -5802,7 +5824,7 @@
       </sp>
       <sp>
         <speaker long="Fluellen">FLU.</speaker>
-        <l gn="2182" n="16" form="prose">I say, I will make him eat some part of my leek, or I will peat his pate four days. Bite, I pray you, it is good for your green wound and your <foreign xml:lang="cy">ploody</foreign>coxcomb.</l>
+        <l gn="2182" n="16" form="prose">I say, I will make him eat some part of my leek, or I will peat his pate four days. Bite, I pray you, it is good for your green wound and your <foreign xml:lang="cy">ploody</foreign> coxcomb.</l>
       </sp>
       <sp>
         <speaker long="Pistol">PIST.</speaker>
@@ -5814,7 +5836,7 @@
       </sp>
       <sp>
         <speaker long="Pistol">PIST.</speaker>
-        <l gn="2185" n="19" form="prose">By this leek, I will most horribly revenge&#8212;I eat and eat&#8212;I swear⁠&#8212;</l>
+        <l gn="2185" n="19" form="prose">By this leek, I will most horribly revenge&#8212;I eat and eat&#8212;I swear&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Fluellen">FLU.</speaker>
@@ -5948,7 +5970,7 @@
         <speaker long="Queen Isabel">Q. ISA.</speaker>
         <l gn="2218" n="12" form="verse">So happy be the issue, brother England,</l>
         <l gn="2219" n="13" form="verse">Of this good day and of this gracious meeting,</l>
-        <l gn="2220" n="14" form="verse">As we are now glad to behold your eyes⁠&#8212;</l>
+        <l gn="2220" n="14" form="verse">As we are now glad to behold your eyes&#8288;&#8212;</l>
         <l gn="2221" n="15" form="verse">Your eyes, which hitherto have borne in them</l>
         <l gn="2222" n="16" form="verse">Against the French that met them in their bent</l>
         <l gn="2223" n="17" form="verse">The fatal balls of murdering basilisks.</l>
@@ -5987,11 +6009,11 @@
         <l gn="2247" n="41" form="verse">Her vine, the merry cheerer of the heart,</l>
         <l gn="2248" n="42" form="verse">Unpruned dies; her hedges even-pleach&#8217;d,</l>
         <l gn="2249" n="43" form="verse">Like prisoners wildly overgrown with hair,</l>
-        <l gn="2250" n="44" form="verse">Put forth disorder&#8217;d twigs; her fallowleas</l>
-        <l gn="2251" n="45" form="verse">The darnel, hemlock, and rankfemetary</l>
+        <l gn="2250" n="44" form="verse">Put forth disorder&#8217;d twigs; her fallow leas</l>
+        <l gn="2251" n="45" form="verse">The darnel, hemlock, and rank femetary</l>
         <l gn="2252" n="46" form="verse">Doth root upon, while that the coulter rusts</l>
         <l gn="2253" n="47" form="verse">That should deracinate such savagery;</l>
-        <l gn="2254" n="48" form="verse">The evenmead, that erst brought sweetly forth</l>
+        <l gn="2254" n="48" form="verse">The even mead, that erst brought sweetly forth</l>
         <l gn="2255" n="49" form="verse">The freckled cowslip, burnet, and green clover,</l>
         <l gn="2256" n="50" form="verse">Wanting the scythe withal, uncorrected, rank,</l>
         <l gn="2257" n="51" form="verse">Conceives by idleness, and nothing teems</l>
@@ -6003,7 +6025,7 @@
         <l gn="2263" n="57" form="verse">Have lost, or do not learn for want of time,</l>
         <l gn="2264" n="58" form="verse">The sciences that should become our country,</l>
         <l gn="2265" n="59" form="verse">But grow like savages&#8212;as soldiers will</l>
-        <l gn="2266" n="60" form="verse">That nothing do but meditate on blood⁠&#8212;</l>
+        <l gn="2266" n="60" form="verse">That nothing do but meditate on blood&#8288;&#8212;</l>
         <l gn="2267" n="61" form="verse">To swearing and stern looks, defus&#8217;d attire,</l>
         <l gn="2268" n="62" form="verse">And every thing that seems unnatural.</l>
         <l gn="2269" n="63" form="verse">Which to reduce into our former favor</l>
@@ -6056,7 +6078,7 @@
         <speaker long="Queen Isabel">Q. ISA.</speaker>
         <l gn="2299" n="92" form="verse">Our gracious brother, I will go with them.</l>
         <l gn="2300" n="93" form="verse">Happily a woman&#8217;s voice may do some good,</l>
-        <l gn="2301" n="94" form="verse">When articles too nicelyurg&#8217;d be stood on.</l>
+        <l gn="2301" n="94" form="verse">When articles too nicely urg&#8217;d be stood on.</l>
       </sp>
       <sp>
         <speaker long="King Henry the Fifth">K. HEN.</speaker>
@@ -6099,7 +6121,8 @@
       </sp>
       <sp>
         <speaker long="Katherine">KATH.</speaker>
-        <l gn="2312" n="105" form="prose"><foreign xml:lang="fr">Pardonnez-moi</foreign>, I cannot tell wat is &#8220;like me.&#8221;</l>
+        <l gn="2312" n="105" form="prose">
+          <foreign xml:lang="fr">Pardonnez-moi</foreign>, I cannot tell wat is &#8220;like me.&#8221;</l>
       </sp>
       <sp>
         <speaker long="King Henry the Fifth">K. HEN.</speaker>
@@ -6108,7 +6131,7 @@
       <sp>
         <speaker long="Katherine">KATH.</speaker>
         <l gn="2314" n="107" form="prose">
-          <foreign xml:lang="fr">Que dit-il? Que je suis semblable à les anges?</foreign>
+          <foreign xml:lang="fr">Que dit-il? Que je suis semblable &#224; les anges?</foreign>
         </l>
       </sp>
       <sp>
@@ -6134,7 +6157,7 @@
       <sp>
         <speaker long="Alice">ALICE.</speaker>
         <l gn="2319" n="112" form="prose">
-          <foreign xml:lang="fr">Oui, dat de tongeus of de mans is be full of deceits: dat is de Princess.</foreign>
+          <foreign xml:lang="fr">Oui, dat de tongues of de mans is be full of deceits: dat is de Princess.</foreign>
         </l>
       </sp>
       <sp>
@@ -6143,7 +6166,8 @@
       </sp>
       <sp>
         <speaker long="Katherine">KATH.</speaker>
-        <l gn="2321" n="114" form="prose"><foreign xml:lang="fr">Sauf votre honneur</foreign>, me understand well.</l>
+        <l gn="2321" n="114" form="prose">
+          <foreign xml:lang="fr">Sauf votre honneur</foreign>, me understand well.</l>
       </sp>
       <sp>
         <speaker long="King Henry the Fifth">K. HEN.</speaker>
@@ -6151,7 +6175,7 @@
       </sp>
       <sp>
         <speaker long="Katherine">KATH.</speaker>
-        <l gn="2323" n="116" form="prose">Is it possible dat I sould love de ennemie of France?</l>
+        <l gn="2323" n="116" form="prose">Is it possible dat I sould love de enemy of France?</l>
       </sp>
       <sp>
         <speaker long="King Henry the Fifth">K. HEN.</speaker>
@@ -6168,7 +6192,7 @@
       <sp>
         <speaker long="Katherine">KATH.</speaker>
         <l gn="2327" n="120" form="prose">
-          <foreign xml:lang="fr">Sauf votre honneur, le François que vous parlez, il est meilleur que l&#8217;Anglois lequel je parle.</foreign>
+          <foreign xml:lang="fr">Sauf votre honneur, le Fran&#231;ois que vous parlez, il est meilleur que l&#8217;Anglois lequel je parle.</foreign>
         </l>
       </sp>
       <sp>
@@ -6197,7 +6221,7 @@
       </sp>
       <sp>
         <speaker long="King Henry the Fifth">K. HEN.</speaker>
-        <l gn="2334" n="127" form="prose">Now fie upon my false French! By mine honor, in true English, I love thee, Kate; by which honor I dare not swear thou lovest me, yet my blood begins to flatter me that thou dost&#8212;notwithstanding the poor and untempering effect of my visage. Now beshrew my father&#8217;s ambition! He was thinking of civil wars when he got me; therefore was I created with a stubborn outside, with an aspect of iron, that when I come to woo ladies, I fright them. But in faith, Kate, the elder I wax, the better I shall appear. My comfort is, that old age, that illlayer-up of beauty, can do no more spoil upon my face. Thou hast me, if thou hast me, at the worst; and thou shalt wear me, if thou wear me, better and better; and therefore tell me, most fair Katherine, will you have me? Put off your maiden blushes, avouch the thoughts of your heart with the looks of an empress, take me by the hand, and say, &#8220;Harry of England, I am thine&#8221;; which word thou shalt no sooner bless mine ear withal, but I will tell thee aloud, &#8220;England is thine, Ireland is thine, France is thine, and Henry Plantagenet is thine&#8221;; who, though I speak it before his face, if he be not fellow with the best king, thou shalt find the best king of good fellows. Come, your answer in broken music; for thy voice is music and thy English broken; therefore, queen of all, Katherine, break thy mind to me in broken English&#8212;wilt thou have me?</l>
+        <l gn="2334" n="127" form="prose">Now fie upon my false French! By mine honor, in true English, I love thee, Kate; by which honor I dare not swear thou lovest me, yet my blood begins to flatter me that thou dost&#8212;notwithstanding the poor and untempering effect of my visage. Now beshrew my father&#8217;s ambition! He was thinking of civil wars when he got me; therefore was I created with a stubborn outside, with an aspect of iron, that when I come to woo ladies, I fright them. But in faith, Kate, the elder I wax, the better I shall appear. My comfort is, that old age, that ill layer-up of beauty, can do no more spoil upon my face. Thou hast me, if thou hast me, at the worst; and thou shalt wear me, if thou wear me, better and better; and therefore tell me, most fair Katherine, will you have me? Put off your maiden blushes, avouch the thoughts of your heart with the looks of an empress, take me by the hand, and say, &#8220;Harry of England, I am thine&#8221;; which word thou shalt no sooner bless mine ear withal, but I will tell thee aloud, &#8220;England is thine, Ireland is thine, France is thine, and Henry Plantagenet is thine&#8221;; who, though I speak it before his face, if he be not fellow with the best king, thou shalt find the best king of good fellows. Come, your answer in broken music; for thy voice is music and thy English broken; therefore, queen of all, Katherine, break thy mind to me in broken English&#8212;wilt thou have me?</l>
       </sp>
       <sp>
         <speaker long="Katherine">KATH.</speaker>
@@ -6245,7 +6269,8 @@
       </sp>
       <sp>
         <speaker long="Alice">ALICE.</speaker>
-        <l gn="2345" n="138" form="prose">Your Majestee <foreign xml:lang="fr">entendre bettre que moi.</foreign></l>
+        <l gn="2345" n="138" form="prose">Your Majestee <foreign xml:lang="fr">entendre bettre que moi.</foreign>
+        </l>
       </sp>
       <sp>
         <speaker long="King Henry the Fifth">K. HEN.</speaker>
@@ -6376,7 +6401,7 @@
         <l gn="2379" n="172" form="verse">Issue to me, that the contending kingdoms</l>
         <l gn="2380" n="173" form="verse">Of France and England, whose very shores look pale</l>
         <l gn="2381" n="174" form="verse">With envy of each other&#8217;s happiness,</l>
-        <l gn="2382" n="175" form="verse">May cease their hatred; and this dearconjunction</l>
+        <l gn="2382" n="175" form="verse">May cease their hatred; and this dear conjunction</l>
         <l gn="2383" n="176" form="verse">Plant neighborhood and Christian-like accord</l>
         <l gn="2384" n="177" form="rhyme">In their sweet bosoms, that never war advance</l>
         <l gn="2385" n="178" form="rhyme">His bleeding sword &#8217;twixt England and fair France.</l>
@@ -6392,7 +6417,8 @@
       </sp>
       <stage sgn="2388.01" sn="181.01">
         <dir>Flourish.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
       <sp>
         <speaker long="Queen Isabel">Q. ISA.</speaker>
@@ -6400,7 +6426,7 @@
         <l gn="2390" n="183" form="verse">Combine your hearts in one, your realms in one!</l>
         <l gn="2391" n="184" form="verse">As man and wife, being two, are one in love,</l>
         <l gn="2392" n="185" form="verse">So be there &#8217;twixt your kingdoms such a spousal,</l>
-        <l gn="2393" n="186" form="verse">That never may illoffice, or fell jealousy,</l>
+        <l gn="2393" n="186" form="verse">That never may ill office, or fell jealousy,</l>
         <l gn="2394" n="187" form="verse">Which troubles oft the bed of blessed marriage,</l>
         <l gn="2395" n="188" form="verse">Thrust in between the paction of these kingdoms,</l>
         <l gn="2396" n="189" form="verse">To make divorce of their incorporate league;</l>
@@ -6421,7 +6447,8 @@
       </sp>
       <stage sgn="2404.01" sn="197.01">
         <dir>Sennet. Exeunt.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
         <action type="exit">
           <actor>K. HEN.</actor>
           <actor>KATH.</actor>

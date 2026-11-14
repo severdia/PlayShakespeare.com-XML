@@ -16,7 +16,7 @@
     <title type="translated" xml:lang="hi">सर थॉमस मोर</title>
     <title type="translated" xml:lang="hu">サー・トマス・モア</title>
     <title type="translated" xml:lang="it">Sir Tommaso Moro</title>
-    <title type="translated" xml:lang="ja">Japanese</title>
+    <title type="translated" xml:lang="ja">サー・トマス・モア</title>
     <title type="translated" xml:lang="lv">Sers Tomass Mors</title>
     <title type="translated" xml:lang="pt">Sir Thomas More</title>
     <title type="translated" xml:lang="sr">Ser Tomas Mur</title>
@@ -37,13 +37,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2025">2005-2025</date>
-      <availability status="restricted">
+      <date from="2005" to="2026">2005-2026</date>
+      <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="5.4"/>
+      <edition n="6.0" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="Sir Thomas More">
@@ -266,10 +266,6 @@
       <role short="CLERK.">Clerk of the Council</role>
       <roleDesc>The Clerk of the Council attends the council meetings to take notes and provide for the Lords what they need as they deliberate.</roleDesc>
     </castItem>
-    <castItem gender="male" id="ca67b80b-e13f-41cc-888e-f5428077320d">
-      <role short="ROBIN.">Robin</role>
-      <roleDesc>Robin is an apprentice, a quarrelsome teenager who likes his drink and the opportunity of getting in a scrap and beating up schoolmasters and students.</roleDesc>
-    </castItem>
     <castItem gender="male" id="af0dadab-8467-4039-8d68-c3296d2ab125">
       <role short="1. SHERIFF.">First Sheriff</role>
       <roleDesc>The First Sheriff is Thomas More&#8217;s fellow officer of the law.</roleDesc>
@@ -291,7 +287,7 @@
       <persaliases>
         <role short="ALL PLAYERS.">All Players</role>
       </persaliases>
-      <roleDesc>Player of Wit is an actor who plays the leading role in <name type="title">The Marriage of Wit and Wisdom</name>.</roleDesc>
+      <roleDesc>Player of Wit is an actor who plays the leading role in <name type="title" rend="italic">The Marriage of Wit and Wisdom</name>.</roleDesc>
     </castItem>
     <castItem gender="male" id="ffbcb471-a68c-4505-8138-7b8235928bc6">
       <role short="VANITY.">Player of Lady Vanity</role>
@@ -759,7 +755,7 @@
         <l gn="93" n="45" form="verse">Walk in the garden. How say ye, Justices?</l>
       </sp>
       <sp>
-        <speaker long="Suresby and Justices">JUSTICES.</speaker>
+        <speaker long="Justices">JUSTICES.</speaker>
         <l gn="94" n="46" form="verse">We like it well, my lord; we&#8217;ll follow ye.</l>
       </sp>
       <stage sgn="94.01" sn="46.01">
@@ -905,7 +901,7 @@
       </sp>
       <sp>
         <speaker long="Lifter">LIFTER.</speaker>
-        <l gn="159" n="111" form="verse">There be, sir, there be, if&#8217;t shall please your worship⁠&#8212;</l>
+        <l gn="159" n="111" form="verse">There be, sir, there be, if&#8217;t shall please your worship&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Justice Suresby">SURESBY.</speaker>
@@ -944,7 +940,7 @@
         <l gn="177" n="127" form="verse">This fellow, sir, perhaps will meet ye thus,</l>
         <l gn="178" n="128" form="verse">Or thus, or thus, and in kind compliment</l>
         <l gn="179" n="129" form="verse">Pretend acquaintance, somewhat doubtfully;</l>
-        <l gn="180" n="130" form="verse">And these embraces serve⁠&#8212;</l>
+        <l gn="180" n="130" form="verse">And these embraces serve&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Justice Suresby">SURESBY.</speaker>
@@ -988,7 +984,7 @@
       </sp>
       <sp>
         <speaker long="Lifter">LIFTER.</speaker>
-        <l gn="194" n="142" form="verse">Not yet, sir, fie!⁠&#8212;</l>
+        <l gn="194" n="142" form="verse">Not yet, sir, fie!&#8288;&#8212;</l>
         <stage sgn="194.01" sn="142.01">
           <dir>Aside.</dir>
           <action type="aside">
@@ -1360,14 +1356,14 @@
       <scenelocation>Cheapside.</scenelocation>
       <scenepersonae>
         <scenepersona short="HARRY.">Apprentice Harry</scenepersona>
-        <scenepersona short="ROBIN.">Apprentice Robin</scenepersona>
+        <scenepersona short="BREWER.">Apprentice Robin</scenepersona>
         <scenepersona short="KIT.">Apprentice Kit</scenepersona>
       </scenepersonae>
       <stage sgn="350.02" sn="0.01">
         <dir>Enter three or four Apprentices of trades, with a pair of cudgels.</dir>
         <action type="enter">
           <actor>HARRY.</actor>
-          <actor>ROBIN.</actor>
+          <actor>BREWER.</actor>
           <actor>KIT.</actor>
         </action>
       </stage>
@@ -1376,7 +1372,7 @@
         <l gn="351" n="1" form="prose">Come, lay down the cudgels. Ho, Robin, you met us well at Bunhill, to have you with us a Maying this morning.</l>
       </sp>
       <sp>
-        <speaker long="Robin">ROBIN.</speaker>
+        <speaker long="Robin">BREWER.</speaker>
         <l gn="352" n="2" form="prose">Faith, Harry, the head drawer at the Miter by the great Conduit called me up, and we went to breakfast into St. Anne&#8217;s Lane. But come, who begins? In good faith, I am clean out of practice. When wast at Garret&#8217;s school, Harry?</l>
       </sp>
       <sp>
@@ -1415,7 +1411,7 @@
         <dir>Exeunt.</dir>
         <action type="exit">
           <actor>HARRY.</actor>
-          <actor>ROBIN.</actor>
+          <actor>BREWER.</actor>
           <actor>KIT.</actor>
         </action>
       </stage>
@@ -1562,7 +1558,7 @@
       </stage>
       <sp>
         <speaker long="Clown Betts">CLOWN.</speaker>
-        <l gn="414" n="54" form="prose">A purchase, a purchase! We have found, we ha found⁠&#8212;</l>
+        <l gn="414" n="54" form="prose">A purchase, a purchase! We have found, we ha found&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Doll Williamson">DOLL.</speaker>
@@ -1709,7 +1705,7 @@
         <speaker long="Sir Thomas More">MORE.</speaker>
         <l gn="461" n="37" form="verse">My lords, I doubt not but we shall appease</l>
         <l gn="462" n="38" form="verse">With a calm breath this flux of discontent:</l>
-        <l gn="463" n="39" form="verse">To call them to a parley, questionless⁠&#8212;</l>
+        <l gn="463" n="39" form="verse">To call them to a parley, questionless&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Sir Thomas Palmer">PALMER.</speaker>
@@ -1757,6 +1753,7 @@
         <scenepersona short="SHREWSBURY.">Shrewsbury</scenepersona>
         <scenepersona short="MORE.">More</scenepersona>
         <scenepersona short="CROFTS.">Crofts</scenepersona>
+        <scenepersona short="PALMER.">Sir Thomas Palmer</scenepersona>
       </scenepersonae>
       <stage sgn="474.02" sn="0.01">
         <dir>Enter Lincoln, Doll, Clown, George Betts, Williamson, others; and a Sergeant at Arms.</dir>
@@ -1767,6 +1764,7 @@
           <actor>GEORGE.</actor>
           <actor>WILLIAMSON.</actor>
           <actor>SERG.</actor>
+          <actor>PALMER.</actor>
         </action>
       </stage>
       <sp>
@@ -1838,7 +1836,7 @@
       </sp>
       <sp>
         <speaker long="Earl of Surrey">SURREY.</speaker>
-        <l gn="491" n="16" form="verse" rend="indent(6)">Friends, masters, countrymen⁠&#8212;</l>
+        <l gn="491" n="16" form="verse" rend="indent(6)">Friends, masters, countrymen&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Lord Mayor">LORD MAYOR.</speaker>
@@ -1846,7 +1844,7 @@
       </sp>
       <sp>
         <speaker long="Earl of Shrewsbury">SHREWSBURY.</speaker>
-        <l gn="493" n="18" form="prose">My masters, countrymen⁠&#8212;</l>
+        <l gn="493" n="18" form="prose">My masters, countrymen&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Williamson">WILLIAMSON.</speaker>
@@ -1926,7 +1924,7 @@
       <sp>
         <speaker long="Sir Thomas More">MORE.</speaker>
         <l gn="515" n="40" form="verse">Then what a rough and riotous charge have you,</l>
-        <l gn="516" n="41" form="verse">To lead those that the dual cannot rule?⁠&#8212;</l>
+        <l gn="516" n="41" form="verse">To lead those that the dual cannot rule?&#8288;&#8212;</l>
         <l gn="517" n="42" form="verse">Good masters, hear me speak.</l>
       </sp>
       <sp>
@@ -1959,7 +1957,7 @@
         <l gn="531" n="56" form="verse">Hath chid down all the majesty of England;</l>
         <l gn="532" n="57" form="verse">Imagine that you see the wretched strangers,</l>
         <l gn="533" n="58" form="verse">Their babies at their backs and their poor luggage,</l>
-        <l gn="534" n="59" form="verse">Plodding tooth ports and costs for transportation,</l>
+        <l gn="534" n="59" form="verse">Plodding t&#8217; th&#8217; ports and coasts for transportation,</l>
         <l gn="535" n="60" form="verse">And that you sit as kings in your desires,</l>
         <l gn="536" n="61" form="verse">Authority quite silent by your brawl,</l>
         <l gn="537" n="62" form="verse">And you in ruff of your opinions clothed;</l>
@@ -2023,11 +2021,11 @@
         <l gn="580" n="105" form="verse">To slip him like a hound. Say now the king</l>
         <l gn="581" n="106" form="verse">(As he is clement, if th&#8217; offender mourn)</l>
         <l gn="582" n="107" form="verse">Should so much come to short of your great trespass</l>
-        <l gn="583" n="108" form="verse">As but to banish you, whether would you go?</l>
+        <l gn="583" n="108" form="verse">As but to banish you, whither would you go?</l>
         <l gn="584" n="109" form="verse">What country, by the nature of your error,</l>
         <l gn="585" n="110" form="verse">Should give you harbor? Go you to France or Flanders,</l>
         <l gn="586" n="111" form="verse">To any German province, to Spain or Portugal,</l>
-        <l gn="587" n="112" form="verse">Nay, any where that not adheres to England,⁠&#8212;</l>
+        <l gn="587" n="112" form="verse">Nay, any where that not adheres to England,&#8288;&#8212;</l>
         <l gn="588" n="113" form="verse">Why, you must needs be strangers. Would you be pleased</l>
         <l gn="589" n="114" form="verse">To find a nation of such barbarous temper,</l>
         <l gn="590" n="115" form="verse">That, breaking out in hideous violence,</l>
@@ -2213,7 +2211,7 @@
         <l gn="672" n="195" form="verse">Whence they first came;</l>
         <l gn="673" n="196" form="verse">To urge my imperfections in excuse,</l>
         <l gn="674" n="197" form="verse">Were all as stale as custom. No, my lord,</l>
-        <l gn="675" n="198" form="rhyme">My service is my kings; good reason why,⁠&#8212;</l>
+        <l gn="675" n="198" form="rhyme">My service is my kings; good reason why,&#8288;&#8212;</l>
         <l gn="676" n="199" form="rhyme">Since life or death hangs on our sovereign&#8217;s eye.</l>
       </sp>
       <sp>
@@ -2268,6 +2266,7 @@
           <actor>MORE.</actor>
           <actor>SHREWSBURY.</actor>
           <actor>CROFTS.</actor>
+          <actor>PALMER.</actor>
         </action>
       </stage>
     </scene>
@@ -2448,7 +2447,7 @@
         <l gn="754" n="54" form="verse">But against such as wronged us over much:</l>
         <l gn="755" n="55" form="verse">And now I can perceive it was not fit</l>
         <l gn="756" n="56" form="verse">That private men should carve out their redress,</l>
-        <l gn="757" n="57" form="verse">Which way they list; no, learn it now by me,⁠&#8212;</l>
+        <l gn="757" n="57" form="verse">Which way they list; no, learn it now by me,&#8288;&#8212;</l>
         <l gn="758" n="58" form="verse">Obedience is the best in each degree:</l>
         <l gn="759" n="59" form="verse">And asking mercy meekly of my king,</l>
         <l gn="760" n="60" form="verse">I patiently submit me to the law;</l>
@@ -2587,7 +2586,8 @@
       </sp>
       <stage sgn="828.01" sn="128.01">
         <dir>A great shout and noise, cry within &#8220;Pardon, pardon, pardon, pardon! Room for the Earl of Surrey, room there, room!&#8221;</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
       <stage sgn="828.02" sn="128.02">
         <dir>Enter Surrey.</dir>
@@ -2656,13 +2656,13 @@
         <l gn="858" n="158" form="verse">To shun such lewd assemblies as beget</l>
         <l gn="859" n="159" form="verse">Unlawful riots and such traitorous acts,</l>
         <l gn="860" n="160" form="verse">That, striking with the hand of private hate,</l>
-        <l gn="861" n="161" form="verse">Maim your dear country with a public wound:⁠&#8212;</l>
+        <l gn="861" n="161" form="verse">Maim your dear country with a public wound:&#8288;&#8212;</l>
         <l gn="862" n="162" form="verse">Oh God, that Mercy, whose majestic brow</l>
         <l gn="863" n="163" form="verse">Should be unwrinkled, and that awful Justice,</l>
         <l gn="864" n="164" form="verse">Which looketh through a vail of sufferance</l>
         <l gn="865" n="165" form="verse">Upon the frailty of the multitude,</l>
         <l gn="866" n="166" form="verse">Should with the clamors of outrageous wrongs</l>
-        <l gn="867" n="167" form="verse">Be stirred and wakened thus to punishment!⁠&#8212;</l>
+        <l gn="867" n="167" form="verse">Be stirred and wakened thus to punishment!&#8288;&#8212;</l>
         <l gn="868" n="168" form="rhyme">But your deserved death he doth forgive:</l>
         <l gn="869" n="169" form="rhyme">Who gives you life, pray all he long may live.</l>
       </sp>
@@ -2705,7 +2705,8 @@
       </scenepersonae>
       <stage sgn="871.02" sn="0.01">
         <dir>A table being covered with a green carpet, a state cushion on it, and the purse and mace lying thereon.</dir>
-        <action type="action"/>
+        <action type="action">
+	</action>
       </stage>
       <stage sgn="871.03" sn="0.02">
         <dir>Enter Sir Thomas More.</dir>
@@ -2812,7 +2813,7 @@
       </sp>
       <sp>
         <speaker long="Faulkner">FAULKNER.</speaker>
-        <l gn="922" n="51" form="prose">My lord⁠&#8212;</l>
+        <l gn="922" n="51" form="prose">My lord&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="First Sheriff">1. SHERIFF.</speaker>
@@ -2939,7 +2940,7 @@
       </sp>
       <sp>
         <speaker long="Faulkner">FAULKNER.</speaker>
-        <l gn="965" n="93" form="verse" rend="indent(7)">My lord⁠&#8212;</l>
+        <l gn="965" n="93" form="verse" rend="indent(7)">My lord&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Sir Thomas More">MORE.</speaker>
@@ -3121,7 +3122,8 @@
         <l gn="1045" n="167" form="verse" rend="indent(5)">Why, I&#8217;ll show the reason:</l>
         <l gn="1046" n="168" form="verse">This is no age for poets; they should sing</l>
         <l gn="1047" n="169" form="verse">To the loud canon <foreign xml:lang="la">heroica facta</foreign>;</l>
-        <l gn="1048" n="170" form="verse"><foreign xml:lang="la">Qui faciunt reges heroica carmina laudant</foreign>:</l>
+        <l gn="1048" n="170" form="verse">
+          <foreign xml:lang="la">Qui faciunt reges heroica carmina laudant</foreign>:</l>
         <l gn="1049" n="171" form="verse">And, as great subjects of their pen decay,</l>
         <l gn="1050" n="172" form="verse">Even so unphysicked they do melt away.</l>
         <stage sgn="1050.01" sn="172.01">
@@ -3130,7 +3132,7 @@
             <actor>MORRIS.</actor>
           </action>
         </stage>
-        <l gn="1051" n="173" form="verse">Come, will your lordship in?&#8212;My dear Erasmus⁠&#8212;</l>
+        <l gn="1051" n="173" form="verse">Come, will your lordship in?&#8212;My dear Erasmus&#8288;&#8212;</l>
         <l gn="1052" n="174" form="verse">I&#8217;ll hear you, Master Morris, presently.</l>
         <l gn="1053" n="175" form="verse">My lord, I make you master of my house:</l>
         <l gn="1054" n="176" form="verse">We&#8217;ll banquet here with fresh and staid delights,</l>
@@ -3242,7 +3244,7 @@
       <sp>
         <speaker long="Morris">MORRIS.</speaker>
         <l gn="1084" n="206" form="verse">Thou desperate knave! For that I see the devil</l>
-        <l gn="1085" n="207" form="verse">Wholly gets hold of thee⁠&#8212;</l>
+        <l gn="1085" n="207" form="verse">Wholly gets hold of thee&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Faulkner">FAULKNER.</speaker>
@@ -3491,14 +3493,18 @@
       </sp>
       <sp>
         <speaker long="Player of Inclination the Vice">INCLINATION.</speaker>
-        <l gn="1161" n="38" form="verse">Diverse, my lord. <name type="title">The Cradle of Security</name>,</l>
-        <l gn="1162" n="39" form="verse"><name type="title">Hit Nail o&#8217; the Head</name>, <name type="title">Impatient Poverty</name>,</l>
-        <l gn="1163" n="40" form="verse"><name type="title">The Play of Four Ps, Dives and Lazarus</name>,</l>
-        <l gn="1164" n="41" form="verse"><name type="title">Lusty Juventus</name>, and <name type="title">The Marriage of Wit and Wisdom</name>.</l>
+        <l gn="1161" n="38" form="verse">Diverse, my lord. <name type="title" rend="italic">The Cradle of Security</name>,</l>
+        <l gn="1162" n="39" form="verse">
+          <name type="title" rend="italic">Hit Nail o&#8217; the Head</name>, <name type="title" rend="italic">Impatient Poverty</name>,</l>
+        <l gn="1163" n="40" form="verse">
+          <name type="title" rend="italic">The Play of Four Ps, Dives and Lazarus</name>,</l>
+        <l gn="1164" n="41" form="verse">
+          <name type="title" rend="italic">Lusty Juventus</name>, and <name type="title" rend="italic">The Marriage of Wit and Wisdom</name>.</l>
       </sp>
       <sp>
         <speaker long="Sir Thomas More">MORE.</speaker>
-        <l gn="1165" n="42" form="verse"><name type="title">The Marriage of Wit and Wisdom</name>? That, my lads;</l>
+        <l gn="1165" n="42" form="verse">
+          <name type="title" rend="italic">The Marriage of Wit and Wisdom</name>? That, my lads;</l>
         <l gn="1166" n="43" form="verse">I&#8217;ll none but that; the theme is very good,</l>
         <l gn="1167" n="44" form="verse">And may maintain a liberal argument:</l>
         <l gn="1168" n="45" form="verse">To marry wit to wisdom, asks some cunning;</l>
@@ -3562,7 +3568,7 @@
         <speaker long="Sir Thomas More">MORE.</speaker>
         <l gn="1190" n="64" form="verse">Th&#8217; are welcome. Wife, I&#8217;ll tell ye one thing;</l>
         <l gn="1191" n="65" form="verse">One sport is somewhat mended; we shall have</l>
-        <l gn="1192" n="66" form="verse">A play tonight, <name type="title">The Marriage of Wit and Wisdom</name>,</l>
+        <l gn="1192" n="66" form="verse">A play tonight, <name type="title" rend="italic">The Marriage of Wit and Wisdom</name>,</l>
         <l gn="1193" n="67" form="verse">And acted by my good Lord Cardinal&#8217;s players;</l>
         <l gn="1194" n="68" form="verse">How like ye that, wife?</l>
       </sp>
@@ -3609,8 +3615,8 @@
         <l gn="1214" n="87" form="verse">That on so short a summons you would come</l>
         <l gn="1215" n="88" form="verse">To visit him that holds your kindness dear.</l>
         <l gn="1216" n="89" form="verse">Madame, you are not merry with my Lady Mayoress</l>
-        <l gn="1217" n="90" form="verse">And these fair ladies; pray ye, seat them all:⁠&#8212;</l>
-        <l gn="1218" n="91" form="verse">And here, my lord, let me appoint your place;⁠&#8212;</l>
+        <l gn="1217" n="90" form="verse">And these fair ladies; pray ye, seat them all:&#8288;&#8212;</l>
+        <l gn="1218" n="91" form="verse">And here, my lord, let me appoint your place;&#8288;&#8212;</l>
         <l gn="1219" n="92" form="rhyme">The rest to seat themselves:&#8212;nay, I&#8217;ll weary ye;</l>
         <l gn="1220" n="93" form="rhyme">You will not long in haste to visit me.</l>
       </sp>
@@ -3646,7 +3652,7 @@
         <l gn="1233" n="105" form="verse">They that would better, comes not at their feast.</l>
         <l gn="1234" n="106" form="verse">My good Lord Cardinal&#8217;s players, I thank them for it,</l>
         <l gn="1235" n="107" form="verse">Play us a play, to lengthen out your welcome:</l>
-        <l gn="1236" n="108" form="verse">They say it is <name type="title">The Marriage of Wit and Wisdom</name>,</l>
+        <l gn="1236" n="108" form="verse">They say it is <name type="title" rend="italic">The Marriage of Wit and Wisdom</name>,</l>
         <l gn="1237" n="109" form="rhyme">A theme of some import, howe&#8217;er it prove;</l>
         <l gn="1238" n="110" form="rhyme">But, if art fail, we&#8217;ll inch it out with love.</l>
         <stage sgn="1238.01" sn="110.01">
@@ -3739,7 +3745,8 @@
       </sp>
       <stage sgn="1259.01" sn="131.01">
         <dir>The trumpet sounds; enter the Prologue.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
         <action type="enter">
           <actor>PROLOGUE.</actor>
         </action>
@@ -3754,7 +3761,7 @@
         <l gn="1265" n="137" form="verse">A pretty short interlude to play at this present,</l>
         <l gn="1266" n="138" form="verse">Desiring your leave and quiet silence,</l>
         <l gn="1267" n="139" form="verse">To show the same, as is meet and expedient,</l>
-        <l gn="1268" n="140" form="verse">It is called <name type="title">The Marriage of Wit and Wisdom</name>,</l>
+        <l gn="1268" n="140" form="verse">It is called <name type="title" rend="italic">The Marriage of Wit and Wisdom</name>,</l>
         <l gn="1269" n="141" form="verse">A matter right pithy and pleasing to hear,</l>
         <l gn="1270" n="142" form="verse">Whereof in brief we will show the whole sum;</l>
         <l gn="1271" n="143" form="verse">But I must be gone, for Wit doth appear.</l>
@@ -3782,15 +3789,15 @@
         </stage>
         <l gn="1272" n="144" form="lyric" rend="indent(2)">In an arbor green, asleep whereas I lay,</l>
         <l gn="1273" n="145" form="lyric" rend="indent(2)">The birds sang sweetly in the midst of the day,</l>
-        <l gn="1274" n="146" form="lyric" rend="indent(2)">I dreamed fast of mirth and play,⁠&#8212;</l>
+        <l gn="1274" n="146" form="lyric" rend="indent(2)">I dreamed fast of mirth and play,&#8288;&#8212;</l>
         <l gn="1275" n="147" form="lyric" rend="indent(1)" lb="2">In youth is pleasure, in youth is pleasure,</l>
         <l gn="1276" n="148" form="lyric" rend="indent(2)">Methought I walked still to and fro,</l>
         <l gn="1277" n="149" form="lyric" rend="indent(2)">And from her company I could not go;</l>
-        <l gn="1278" n="150" form="lyric" rend="indent(2)">But when I waked, it was not so,⁠&#8212;</l>
+        <l gn="1278" n="150" form="lyric" rend="indent(2)">But when I waked, it was not so,&#8288;&#8212;</l>
         <l gn="1279" n="151" form="lyric" rend="indent(1)" lb="2">In youth is pleasure, in youth is pleasure.</l>
         <l gn="1280" n="152" form="lyric" rend="indent(2)">Therefore my heart is surely plight,</l>
         <l gn="1281" n="153" form="lyric" rend="indent(2)">Of her alone to have a sight,</l>
-        <l gn="1282" n="154" form="lyric" rend="indent(2)">Which is my joy and heart&#8217;s delight,⁠&#8212;</l>
+        <l gn="1282" n="154" form="lyric" rend="indent(2)">Which is my joy and heart&#8217;s delight,&#8288;&#8212;</l>
         <l gn="1283" n="155" form="lyric" rend="indent(1)">In youth is pleasure, in youth is pleasure.</l>
       </sp>
       <sp>
@@ -3866,7 +3873,7 @@
       </sp>
       <sp>
         <speaker long="Sir Thomas More">MORE.</speaker>
-        <l gn="1313" n="184" form="rhyme">This is Lady Vanity, I&#8217;ll hold my life:⁠&#8212;</l>
+        <l gn="1313" n="184" form="rhyme">This is Lady Vanity, I&#8217;ll hold my life:&#8288;&#8212;</l>
         <l gn="1314" n="185" form="rhyme">Beware, good Wit, you take not her to wife.</l>
       </sp>
       <sp>
@@ -3986,7 +3993,7 @@
         <l gn="1364" n="235" form="verse">And then they shall begin the play again,</l>
         <l gn="1365" n="236" form="verse">Which through the fellow&#8217;s absence, and by me,</l>
         <l gn="1366" n="237" form="verse">Instead of helping, hath been hindered.</l>
-        <l gn="1367" n="238" form="rhyme">Prepare against we come. Lights there, I say!⁠&#8212;</l>
+        <l gn="1367" n="238" form="rhyme">Prepare against we come. Lights there, I say!&#8288;&#8212;</l>
         <l gn="1368" n="239" form="rhyme">Thus fools oft times do help to mar the play.</l>
       </sp>
       <stage sgn="1368.01" sn="239.01">
@@ -4073,7 +4080,7 @@
       <sp>
         <speaker long="Sir Thomas More">MORE.</speaker>
         <l gn="1390" n="260" form="verse">In haste to counsel! What&#8217;s the business now,</l>
-        <l gn="1391" n="261" form="verse">That all so late his highness sends for me?⁠&#8212;</l>
+        <l gn="1391" n="261" form="verse">That all so late his highness sends for me?&#8288;&#8212;</l>
         <l gn="1392" n="262" form="verse">What seek&#8217;st thou, fellow?</l>
       </sp>
       <sp>
@@ -4123,7 +4130,7 @@
       </sp>
       <sp>
         <speaker long="Player of Inclination the Vice">INCLINATION.</speaker>
-        <l gn="1413" n="282" form="prose">Well, a kind man, and more loving than many other. But I think we ha&#8217; met with the first⁠&#8212;</l>
+        <l gn="1413" n="282" form="prose">Well, a kind man, and more loving than many other. But I think we ha&#8217; met with the first&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Luggins">LUGGINS.</speaker>
@@ -4238,7 +4245,7 @@
         <l gn="1434" n="18" form="verse">Now by choice diet, anon by letting blood;</l>
         <l gn="1435" n="19" form="verse">Our toil and careful watching brings the king</l>
         <l gn="1436" n="20" form="verse">In league with slumbers, to which peace doth sing.</l>
-        <l gn="1437" n="21" form="verse">Avoid the room there!⁠&#8212;</l>
+        <l gn="1437" n="21" form="verse">Avoid the room there!&#8288;&#8212;</l>
         <l gn="1438" n="22" form="verse">What business, lords, today?</l>
       </sp>
       <sp>
@@ -4281,7 +4288,7 @@
       </sp>
       <sp>
         <speaker long="Bishop of Rochester">ROCHESTER.</speaker>
-        <l gn="1468" n="51" form="verse">Yet, my good lord⁠&#8212;</l>
+        <l gn="1468" n="51" form="verse">Yet, my good lord&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Earl of Shrewsbury">SHREWSBURY.</speaker>
@@ -4579,7 +4586,7 @@
         <speaker long="Sir Thomas More">MORE.</speaker>
         <l gn="1586" n="50" form="verse">As seamen, having passed a troubled storm,</l>
         <l gn="1587" n="51" form="verse">Dance on the pleasant shore; so I&#8212;oh, I could speak</l>
-        <l gn="1588" n="52" form="verse">Now like a poet! Now, afore God, I am passing light!⁠&#8212;</l>
+        <l gn="1588" n="52" form="verse">Now like a poet! Now, afore God, I am passing light!&#8288;&#8212;</l>
         <l gn="1589" n="53" form="verse">Wife, give me kind welcome. Thou wast wont to blame</l>
         <l gn="1590" n="54" form="verse">My kissing when my beard was in the stubble;</l>
         <l gn="1591" n="55" form="verse">But I have been trimmed of late; I have had</l>
@@ -4706,7 +4713,7 @@
         <scenepersona short="3. WARDER.">Third Warder of the Tower</scenepersona>
       </scenepersonae>
       <stage sgn="1630.02" sn="0.01">
-        <dir>Enter the Bishop of Rochester, Surrey, Shrewsbury, Lieutenant of the Tower, and Warders with weapons</dir>
+        <dir>Enter the Bishop of Rochester, Surrey, Shrewsbury, Lieutenant of the Tower, and Warders with weapons.</dir>
         <action type="enter">
           <actor>ROCHESTER.</actor>
           <actor>SURREY.</actor>
@@ -4723,7 +4730,7 @@
         <l gn="1632" n="2" form="verse">I can but thank ye for; but in this breast</l>
         <l gn="1633" n="3" form="rhyme">There lives a soul that aims at higher things</l>
         <l gn="1634" n="4" form="rhyme">Than temporary pleasing earthly kings.</l>
-        <l gn="1635" n="5" form="rhyme">God bless his highness even with all my heart!⁠&#8212;</l>
+        <l gn="1635" n="5" form="rhyme">God bless his highness even with all my heart!&#8288;&#8212;</l>
         <l gn="1636" n="6" form="rhyme">We shall meet one day, though that now we part.</l>
       </sp>
       <sp>
@@ -4818,7 +4825,8 @@
         <l gn="1661" n="2" form="verse">Sit, good madame,</l>
         <stage sgn="1661.01" sn="2.01">
           <dir>Low stools.</dir>
-          <action type="action"/>
+          <action type="action">
+	</action>
         </stage>
         <l gn="1662" n="3" form="rhyme">Upon an humble seat; the time so craves;</l>
         <l gn="1663" n="4" form="rhyme">Rest your good heart on earth, the roof of graves:</l>
@@ -4851,7 +4859,7 @@
       </sp>
       <sp>
         <speaker long="Sir Thomas More">MORE.</speaker>
-        <l gn="1681" n="20" form="verse" rend="indent(5)">True, son,⁠&#8212;</l>
+        <l gn="1681" n="20" form="verse" rend="indent(5)">True, son,&#8288;&#8212;</l>
         <l gn="1682" n="21" form="verse">Nor does the wanton tongue here screw itself</l>
         <l gn="1683" n="22" form="verse">Into the ear, that like a vise drinks up</l>
         <l gn="1684" n="23" form="verse">The iron instrument.</l>
@@ -4886,7 +4894,7 @@
       </sp>
       <sp>
         <speaker long="Lady More">LADY MORE.</speaker>
-        <l gn="1695" n="31" form="verse">Oh, but, dear husband⁠&#8212;</l>
+        <l gn="1695" n="31" form="verse">Oh, but, dear husband&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Sir Thomas More">MORE.</speaker>
@@ -5418,7 +5426,8 @@
       </sp>
       <sp>
         <speaker long="Lieutenant of the Tower">LIEU.</speaker>
-        <l gn="1904" n="56" form="verse"><foreign xml:lang="fr">Adieu</foreign>, most honored lords.</l>
+        <l gn="1904" n="56" form="verse">
+          <foreign xml:lang="fr">Adieu</foreign>, most honored lords.</l>
       </sp>
       <stage sgn="1904.01" sn="56.01">
         <dir>Exeunt Lords.</dir>
@@ -5458,7 +5467,7 @@
     </scene>
     <scene actnum="5" num="2">
       <scenetitle>Scene 2</scenetitle>
-      <scenelocation>More&#8217;s house.</scenelocation>
+      <scenelocation>Chelsea. More&#8217;s house.</scenelocation>
       <scenepersonae>
         <scenepersona short="BUTLER.">Butler</scenepersona>
         <scenepersona short="PORTER.">Porter</scenepersona>
@@ -5514,7 +5523,7 @@
       </sp>
       <sp>
         <speaker long="Ned">BUTLER.</speaker>
-        <l gn="1927" n="10" form="prose">I much mistrust it; when they go to &#8216;raigning once, there&#8217;s ever foul weather for a great while after. But soft; here comes Master Gough and Master Catesby. Now we shall hear more.</l>
+        <l gn="1927" n="10" form="prose">I much mistrust it; when they go to &#8217;raigning once, there&#8217;s ever foul weather for a great while after. But soft; here comes Master Gough and Master Catesby. Now we shall hear more.</l>
       </sp>
       <stage sgn="1927.01" sn="10.01">
         <dir>Enter Gough and Catesby with a paper.</dir>
@@ -5748,7 +5757,7 @@
       </stage>
       <sp>
         <speaker long="Lieutenant of the Tower">LIEU.</speaker>
-        <l gn="2024" n="64" form="verse">Oh, noble More!⁠&#8212;</l>
+        <l gn="2024" n="64" form="verse">Oh, noble More!&#8288;&#8212;</l>
         <l gn="2025" n="65" form="verse">My lord, your wife, your son-in-law, and daughters.</l>
       </sp>
       <sp>
@@ -5785,7 +5794,7 @@
         <speaker long="Sir Thomas More">MORE.</speaker>
         <l gn="2044" n="84" form="verse">Wife, so I have; and I do leave you all</l>
         <l gn="2045" n="85" form="verse">To his protection hath the power to keep you</l>
-        <l gn="2046" n="86" form="verse">Safer than I can,⁠&#8212;</l>
+        <l gn="2046" n="86" form="verse">Safer than I can,&#8288;&#8212;</l>
         <l gn="2047" n="87" form="verse">The father of the widow and the orphans.</l>
       </sp>
       <sp>
@@ -5862,7 +5871,7 @@
       </sp>
       <sp>
         <speaker long="Sir Thomas More">MORE.</speaker>
-        <l gn="2084" n="123" form="verse">I must be gone&#8212;God bless you!⁠&#8212;</l>
+        <l gn="2084" n="123" form="verse">I must be gone&#8212;God bless you!&#8288;&#8212;</l>
         <l gn="2085" n="124" form="verse">To talk with God, who now doth call.</l>
       </sp>
       <sp>
@@ -5994,7 +6003,7 @@
       </sp>
       <sp>
         <speaker long="Lieutenant of the Tower">LIEU.</speaker>
-        <l gn="2117" n="27" form="verse">God and his blessed angels be about ye!⁠&#8212;</l>
+        <l gn="2117" n="27" form="verse">God and his blessed angels be about ye!&#8288;&#8212;</l>
         <l gn="2118" n="28" form="verse">Here, Master Sheriffs, receive your prisoner.</l>
       </sp>
       <sp>

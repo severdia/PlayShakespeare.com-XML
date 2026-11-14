@@ -1,0 +1,2085 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="venus-and-adonis" type="ps-poems" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="common">Venus and Adonis</title>
+        <title type="main">Venus and Adonis</title>
+        <title type="short">Venus &amp;#38; Adonis</title>
+        <title type="abbr">Ven</title>
+        <title type="translated" xml:lang="ar">فينوس وأدونيس</title>
+        <title type="translated" xml:lang="zh">维纳斯和阿多尼斯</title>
+        <title type="translated" xml:lang="cs">Venuše a Adónis</title>
+        <title type="translated" xml:lang="da">Venus og Adonis</title>
+        <title type="translated" xml:lang="nl">Venus en Adonis</title>
+        <title type="translated" xml:lang="fr">Vénus et Adonis</title>
+        <title type="translated" xml:lang="de">Venus und Adonis</title>
+        <title type="translated" xml:lang="el">Αφροδίτη και Άδωνις</title>
+        <title type="translated" xml:lang="hi">वीनस और एडोनिस</title>
+        <title type="translated" xml:lang="hu">Vénusz és Adonisz</title>
+        <title type="translated" xml:lang="it">Venere e Adone</title>
+        <title type="translated" xml:lang="ja">ヴィーナスとアドーニス</title>
+        <title type="translated" xml:lang="lv">Venēra un Adonīds</title>
+        <title type="translated" xml:lang="pt">Vênus e Adônis</title>
+        <title type="translated" xml:lang="sr">Venera i Adonis</title>
+        <title type="translated" xml:lang="sk">Venuše a Adonis</title>
+        <title type="translated" xml:lang="sw">Venus na Adonis</title>
+        <title type="translated" xml:lang="es">Venus y Adonis</title>
+        <title type="translated" xml:lang="uk">Венера і Адоніс</title>
+        <author>William Shakespeare</author>
+        <respStmt>
+          <resp>editor</resp>
+          <persName>Ron Severdia</persName>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="6.0">PlayShakespeare.com edition</edition>
+      </editionStmt>
+      <publicationStmt>
+        <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
+        <address>
+          <addrLine><email>william at playshakespeare.com</email></addrLine>
+        </address>
+        <date from="2005" to="2026">2005-2026</date>
+        <availability status="free">
+          <licence>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listBibl type="editions">
+          <bibl>PlayShakespeare.com digital edition</bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <listPrefixDef>
+        <prefixDef ident="psg" matchPattern="([0-9]+)" replacementPattern="https://www.playshakespeare.com/glossary/$1">
+          <p>Shakespeare’s Words glossary entries.</p>
+        </prefixDef>
+      </listPrefixDef>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="en">en</language>
+        <language ident="fr">fr</language>
+        <language ident="la">la</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <front>
+      <epigraph>
+        <cit>
+          <quote><lg><l xml:id="l1">
+        <foreign xml:lang="la">Vilia miretur vulgus: mihi flauus Apollo</foreign>
+      </l><l xml:id="l2">
+        <foreign xml:lang="la">Pocula Castalia plena ministret aqua.</foreign>
+      </l></lg></quote>
+        </cit>
+      </epigraph>
+      <div type="dedication">
+        <lg>
+          <l xml:id="l3">To the Right Honorable Henry Wriothesley,</l>
+          <l xml:id="l4">Earl of Southampton, and Baron of Titchfield.</l>
+          <l xml:id="l5">Right Honorable, I know not how I shall offend in dedicating my unpolished lines to your Lordship, nor how the world will censor me for choosing so strong a prop to support so weak a burden, only if your Honor seem but pleased, I account myself highly praised, and vow to take advantage of all idle hours, until I have honored you with some graver labor. But if the first heir of my invention prove deformed, I shall be sorry it had so noble a godfather: and neverafter hear so barren a land, for fear it yield me still so bad a harvest. I leave it to your honorable survey, and your honor to your hearts content, which I wish may always answer your own wish, and the world’s hopeful expectation.</l>
+          <l xml:id="l6">Your honors in all duty,</l>
+        </lg>
+        <closer><signed>William Shakespeare.</signed></closer>
+      </div>
+    </front>
+    <body>
+      <div type="poem">
+        <lg type="stanza" n="1">
+          <l n="1" rhyme="a" xml:id="l7">Even as the sun with purple-color’d face</l>
+          <l n="2" rhyme="b" xml:id="l8">Had ta’en his last leave of the weeping morn,</l>
+          <l n="3" rhyme="a" xml:id="l9">Rose-cheek’d Adonis hied him to the chase;</l>
+          <l n="4" rhyme="b" xml:id="l10">Hunting he lov’d, but love he laugh’d to scorn.</l>
+          <lg type="couplet">
+            <l n="5" rend="indent(2)" rhyme="c" xml:id="l11">Sick-thoughted Venus makes amain unto him,</l>
+            <l n="6" rend="indent(2)" rhyme="c" xml:id="l12">And like a bold-fac’d suitor gins to woo him.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="2">
+          <l n="7" rhyme="a" xml:id="l13">“Thrice fairer than myself,” thus she began,</l>
+          <l n="8" rhyme="b" xml:id="l14">“The field’s chief flower, sweet above compare,</l>
+          <l n="9" rhyme="a" xml:id="l15">Stain to all nymphs, more lovely than a man,</l>
+          <l n="10" rhyme="b" xml:id="l16">More white and red than doves or roses are,</l>
+          <lg type="couplet">
+            <l n="11" rend="indent(2)" rhyme="c" xml:id="l17">Nature, that made thee with herself at strife,</l>
+            <l n="12" rend="indent(2)" rhyme="c" xml:id="l18">Saith that the world hath ending with thy life.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="3">
+          <l n="13" rhyme="a" xml:id="l19">Vouchsafe, thou wonder, to alight thy steed,</l>
+          <l n="14" rhyme="b" xml:id="l20">And rein his proud head to the saddle-bow;</l>
+          <l n="15" rhyme="a" xml:id="l21">If thou wilt deign this favor, for thy meed</l>
+          <l n="16" rhyme="b" xml:id="l22">A thousand honey secrets shalt thou know.</l>
+          <lg type="couplet">
+            <l n="17" rend="indent(2)" rhyme="c" xml:id="l23">Here come and sit, where never serpent hisses,</l>
+            <l n="18" rend="indent(2)" rhyme="c" xml:id="l24">And being set, I’ll smother thee with kisses;</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="4">
+          <l n="19" rhyme="a" xml:id="l25">And yet not cloy thy lips with loath’d satiety,</l>
+          <l n="20" rhyme="b" xml:id="l26">But rather famish them amid their plenty,</l>
+          <l n="21" rhyme="a" xml:id="l27">Making them red, and pale, with fresh variety⁠—</l>
+          <l n="22" rhyme="b" xml:id="l28">Ten kisses short as one, one long as twenty.</l>
+          <lg type="couplet">
+            <l n="23" rend="indent(2)" rhyme="c" xml:id="l29">A summer’s day will seem an hour but short,</l>
+            <l n="24" rend="indent(2)" rhyme="c" xml:id="l30">Being wasted in such time-beguiling sport.”</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="5">
+          <l n="25" rhyme="a" xml:id="l31">With this she seizeth on his sweating palm,</l>
+          <l n="26" rhyme="b" xml:id="l32">The precedent of pith and livelihood,</l>
+          <l n="27" rhyme="a" xml:id="l33">And trembling in her passion, calls it balm,</l>
+          <l n="28" rhyme="b" xml:id="l34">Earth’s sovereign salve, to do a goddess good.</l>
+          <lg type="couplet">
+            <l n="29" rend="indent(2)" rhyme="c" xml:id="l35">Being so enrag’d, desire doth lend her force</l>
+            <l n="30" rend="indent(2)" rhyme="c" xml:id="l36">Courageously to pluck him from his horse.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="6">
+          <l n="31" rhyme="a" xml:id="l37">Over one arm the lusty courser’s rein,</l>
+          <l n="32" rhyme="b" xml:id="l38">Under her other was the tender boy,</l>
+          <l n="33" rhyme="a" xml:id="l39">Who blush’d, and pouted in a dull disdain,</l>
+          <l n="34" rhyme="b" xml:id="l40">With leaden appetite, unapt to toy;</l>
+          <lg type="couplet">
+            <l n="35" rend="indent(2)" rhyme="c" xml:id="l41">She red and hot as coals of glowing fire,</l>
+            <l n="36" rend="indent(2)" rhyme="c" xml:id="l42">He red for shame, but frosty in desire.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="7">
+          <l n="37" rhyme="a" xml:id="l43">The studded bridle on a ragged bough</l>
+          <l n="38" rhyme="b" xml:id="l44">Nimbly she fastens (O how quick is love!);</l>
+          <l n="39" rhyme="a" xml:id="l45">The steed is stalled up, and even now</l>
+          <l n="40" rhyme="b" xml:id="l46">To tie the rider she begins to prove.</l>
+          <lg type="couplet">
+            <l n="41" rend="indent(2)" rhyme="c" xml:id="l47">Backward she push’d him, as she would be thrust,</l>
+            <l n="42" rend="indent(2)" rhyme="c" xml:id="l48">And govern’d him in strength, though not in lust.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="8">
+          <l n="43" rhyme="a" xml:id="l49">So soon was she along as he was down,</l>
+          <l n="44" rhyme="b" xml:id="l50">Each leaning on their elbows and their hips.</l>
+          <l n="45" rhyme="a" xml:id="l51">Now doth she stroke his cheek, now doth he frown,</l>
+          <l n="46" rhyme="b" xml:id="l52">And gins to chide, but soon she stops his lips,</l>
+          <lg type="couplet">
+            <l n="47" rend="indent(2)" rhyme="c" xml:id="l53">And kissing speaks, with lustful language broken,</l>
+            <l n="48" rend="indent(2)" rhyme="c" xml:id="l54">“If thou wilt chide, thy lips shall never open.”</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="9">
+          <l n="49" rhyme="a" xml:id="l55">He burns with bashful shame, she with her tears</l>
+          <l n="50" rhyme="b" xml:id="l56">Doth quench the maiden burning of his cheeks;</l>
+          <l n="51" rhyme="a" xml:id="l57">Then with her windy sighs and golden hairs</l>
+          <l n="52" rhyme="b" xml:id="l58">To fan and blow them dry again she seeks.</l>
+          <lg type="couplet">
+            <l n="53" rend="indent(2)" rhyme="c" xml:id="l59">He saith she is immodest, blames her miss;</l>
+            <l n="54" rend="indent(2)" rhyme="c" xml:id="l60">What follows more, she murders with a kiss.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="10">
+          <l n="55" rhyme="a" xml:id="l61">Even as an empty eagle, sharp by fast,</l>
+          <l n="56" rhyme="b" xml:id="l62">Tires with her beak on feathers, flesh, and bone,</l>
+          <l n="57" rhyme="a" xml:id="l63">Shaking her wings, devouring all in haste,</l>
+          <l n="58" rhyme="b" xml:id="l64">Till either gorge be stuff’d, or prey be gone;</l>
+          <lg type="couplet">
+            <l n="59" rend="indent(2)" rhyme="c" xml:id="l65">Even so she kiss’d his brow, his cheek, his chin,</l>
+            <l n="60" rend="indent(2)" rhyme="c" xml:id="l66">And where she ends, she doth anew begin.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="11">
+          <l n="61" rhyme="a" xml:id="l67">Forc’d to content, but never to obey,</l>
+          <l n="62" rhyme="b" xml:id="l68">Panting he lies, and breatheth in her face.</l>
+          <l n="63" rhyme="a" xml:id="l69">She feedeth on the steam, as on a prey,</l>
+          <l n="64" rhyme="b" xml:id="l70">And calls it heavenly moisture, air of grace,</l>
+          <lg type="couplet">
+            <l n="65" rend="indent(2)" rhyme="c" xml:id="l71">Wishing her cheeks were gardens full of flowers,</l>
+            <l n="66" rend="indent(2)" rhyme="c" xml:id="l72">So they were dew’d with such distilling showers.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="12">
+          <l n="67" rhyme="a" xml:id="l73">Look how a bird lies tangled in a net,</l>
+          <l n="68" rhyme="b" xml:id="l74">So fast’ned in her arms Adonis lies;</l>
+          <l n="69" rhyme="a" xml:id="l75">Pure shame and aw’d resistance made him fret,</l>
+          <l n="70" rhyme="b" xml:id="l76">Which bred more beauty in his angry eyes.</l>
+          <lg type="couplet">
+            <l n="71" rend="indent(2)" rhyme="c" xml:id="l77">Rain added to a river that is rank</l>
+            <l n="72" rend="indent(2)" rhyme="c" xml:id="l78">Perforce will force it overflow the bank.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="13">
+          <l n="73" rhyme="a" xml:id="l79">Still she entreats, and prettily entreats,</l>
+          <l n="74" rhyme="b" xml:id="l80">For to a pretty ear she tunes her tale.</l>
+          <l n="75" rhyme="a" xml:id="l81">Still is he sullen, still he low’rs and frets,</l>
+          <l n="76" rhyme="b" xml:id="l82">’Twixt crimson shame and anger ashy-pale.</l>
+          <lg type="couplet">
+            <l n="77" rend="indent(2)" rhyme="c" xml:id="l83">Being red, she loves him best, and being white,</l>
+            <l n="78" rend="indent(2)" rhyme="c" xml:id="l84">Her best is better’d with a more delight.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="14">
+          <l n="79" rhyme="a" xml:id="l85">Look how he can, she cannot choose but love,</l>
+          <l n="80" rhyme="b" xml:id="l86">And by her fair immortal hand she swears</l>
+          <l n="81" rhyme="a" xml:id="l87">From his soft bosom never to remove</l>
+          <l n="82" rhyme="b" xml:id="l88">Till he take truce with her contending tears,</l>
+          <lg type="couplet">
+            <l n="83" rend="indent(2)" rhyme="c" xml:id="l89">Which long have rain’d, making her cheeks all wet,</l>
+            <l n="84" rend="indent(2)" rhyme="c" xml:id="l90">And one sweet kiss shall pay this comptless debt.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="15">
+          <l n="85" rhyme="a" xml:id="l91">Upon this promise did he raise his chin,</l>
+          <l n="86" rhyme="b" xml:id="l92">Like a dive-dapper peering through a wave,</l>
+          <l n="87" rhyme="a" xml:id="l93">Who being look’d on, ducks as quickly in;</l>
+          <l n="88" rhyme="b" xml:id="l94">So offers he to give what she did crave,</l>
+          <lg type="couplet">
+            <l n="89" rend="indent(2)" rhyme="c" xml:id="l95">But when her lips were ready for his pay,</l>
+            <l n="90" rend="indent(2)" rhyme="c" xml:id="l96">He winks, and turns his lips another way.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="16">
+          <l n="91" rhyme="a" xml:id="l97">Never did passenger in summer’s heat</l>
+          <l n="92" rhyme="b" xml:id="l98">More thirst for drink than she for this good turn.</l>
+          <l n="93" rhyme="a" xml:id="l99">Her help she sees, but help she cannot get,</l>
+          <l n="94" rhyme="b" xml:id="l100">She bathes in water, yet her fire must burn.</l>
+          <lg type="couplet">
+            <l n="95" rend="indent(2)" rhyme="c" xml:id="l101">“O, pity,” gan she cry, “flint-hearted boy,</l>
+            <l n="96" rend="indent(2)" rhyme="c" xml:id="l102">’Tis but a kiss I beg, why art thou coy?</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="17">
+          <l n="97" rhyme="a" xml:id="l103">I have been wooed, as I entreat thee now,</l>
+          <l n="98" rhyme="b" xml:id="l104">Even by the stern and direful god of war,</l>
+          <l n="99" rhyme="a" xml:id="l105">Whose sinewy neck in battle ne’er did bow,</l>
+          <l n="100" rhyme="b" xml:id="l106">Who conquers where he comes in every jar,</l>
+          <lg type="couplet">
+            <l n="101" rend="indent(2)" rhyme="c" xml:id="l107">Yet hath he been my captive, and my slave,</l>
+            <l n="102" rend="indent(2)" rhyme="c" xml:id="l108">And begg’d for that which thou unask’d shalt have.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="18">
+          <l n="103" rhyme="a" xml:id="l109">Over my altars hath he hung his lance,</l>
+          <l n="104" rhyme="b" xml:id="l110">His batt’red shield, his uncontrolled crest,</l>
+          <l n="105" rhyme="a" xml:id="l111">And for my sake hath learn’d to sport and dance,</l>
+          <l n="106" rhyme="b" xml:id="l112">To toy, to wanton, dally, smile, and jest,</l>
+          <lg type="couplet">
+            <l n="107" rend="indent(2)" rhyme="c" xml:id="l113">Scorning his churlish drum, and ensign red,</l>
+            <l n="108" rend="indent(2)" rhyme="c" xml:id="l114">Making my arms his field, his tent my bed.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="19">
+          <l n="109" rhyme="a" xml:id="l115">Thus he that overrul’d I overswayed,</l>
+          <l n="110" rhyme="b" xml:id="l116">Leading him prisoner in a red rose chain;</l>
+          <l n="111" rhyme="a" xml:id="l117">Strong-temper’d steel his stronger strength obeyed,</l>
+          <l n="112" rhyme="b" xml:id="l118">Yet was he servile to my coy disdain.</l>
+          <lg type="couplet">
+            <l n="113" rend="indent(2)" rhyme="c" xml:id="l119">O, be not proud, nor brag not of thy might,</l>
+            <l n="114" rend="indent(2)" rhyme="c" xml:id="l120">For mast’ring her that foil’d the god of fight.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="20">
+          <l n="115" rhyme="a" xml:id="l121">Touch but my lips with those fair lips of thine⁠—</l>
+          <l n="116" rhyme="b" xml:id="l122">Though mine be not so fair, yet are they red⁠—</l>
+          <l n="117" rhyme="a" xml:id="l123">The kiss shall be thine own as well as mine.</l>
+          <l n="118" rhyme="b" xml:id="l124">What seest thou in the ground? Hold up thy head,</l>
+          <lg type="couplet">
+            <l n="119" rend="indent(2)" rhyme="c" xml:id="l125">Look in mine eyeballs, there thy beauty lies;</l>
+            <l n="120" rend="indent(2)" rhyme="c" xml:id="l126">Then why not lips on lips, since eyes in eyes?</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="21">
+          <l n="121" rhyme="a" xml:id="l127">Art thou asham’d to kiss? Then wink again,</l>
+          <l n="122" rhyme="b" xml:id="l128">And I will wink, so shall the day seem night.</l>
+          <l n="123" rhyme="a" xml:id="l129">Love keeps his revels where there are but twain;</l>
+          <l n="124" rhyme="b" xml:id="l130">Be bold to play, our sport is not in sight;</l>
+          <lg type="couplet">
+            <l n="125" rend="indent(2)" rhyme="c" xml:id="l131">These blue-vein’d violets whereon we lean</l>
+            <l n="126" rend="indent(2)" rhyme="c" xml:id="l132">Never can blab, nor know not what we mean.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="22">
+          <l n="127" rhyme="a" xml:id="l133">The tender spring upon thy tempting lip</l>
+          <l n="128" rhyme="b" xml:id="l134">Shows thee unripe; yet mayst thou well be tasted.</l>
+          <l n="129" rhyme="a" xml:id="l135">Make use of time, let not advantage slip,</l>
+          <l n="130" rhyme="b" xml:id="l136">Beauty within itself should not be wasted.</l>
+          <lg type="couplet">
+            <l n="131" rend="indent(2)" rhyme="c" xml:id="l137">Fair flowers that are not gath’red in their prime</l>
+            <l n="132" rend="indent(2)" rhyme="c" xml:id="l138">Rot, and consume themselves in little time.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="23">
+          <l n="133" rhyme="a" xml:id="l139">Were I hard-favor’d, foul, or wrinkled old,</l>
+          <l n="134" rhyme="b" xml:id="l140">Ill-nurtur’d, crooked, churlish, harsh in voice,</l>
+          <l n="135" rhyme="a" xml:id="l141">O’erworn, despised, rheumatic, and cold,</l>
+          <l n="136" rhyme="b" xml:id="l142">Thick-sighted, barren, lean, and lacking juice,</l>
+          <lg type="couplet">
+            <l n="137" rend="indent(2)" rhyme="c" xml:id="l143">Then mightst thou pause, for then I were not for thee,</l>
+            <l n="138" rend="indent(2)" rhyme="c" xml:id="l144">But having no defects, why dost abhor me?</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="24">
+          <l n="139" rhyme="a" xml:id="l145">Thou canst not see one wrinkle in my brow,</l>
+          <l n="140" rhyme="b" xml:id="l146">Mine eyes are grey, and bright, and quick in turning;</l>
+          <l n="141" rhyme="a" xml:id="l147">My beauty as the spring doth yearly grow,</l>
+          <l n="142" rhyme="b" xml:id="l148">My flesh is soft and plump, my marrow burning,</l>
+          <lg type="couplet">
+            <l n="143" rend="indent(2)" rhyme="c" xml:id="l149">My smooth moist hand, were it with thy hand felt,</l>
+            <l n="144" rend="indent(2)" rhyme="c" xml:id="l150">Would in thy palm dissolve, or seem to melt.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="25">
+          <l n="145" rhyme="a" xml:id="l151">Bid me discourse, I will enchant thine ear,</l>
+          <l n="146" rhyme="b" xml:id="l152">Or like a fairy, trip upon the green,</l>
+          <l n="147" rhyme="a" xml:id="l153">Or like a nymph, with long disheveled hair,</l>
+          <l n="148" rhyme="b" xml:id="l154">Dance on the sands, and yet no footing seen.</l>
+          <lg type="couplet">
+            <l n="149" rend="indent(2)" rhyme="c" xml:id="l155">Love is a spirit all compact of fire,</l>
+            <l n="150" rend="indent(2)" rhyme="c" xml:id="l156">Not gross to sink, but light, and will aspire.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="26">
+          <l n="151" rhyme="a" xml:id="l157">Witness this primrose bank whereon I lie,</l>
+          <l n="152" rhyme="b" xml:id="l158">These forceless flowers like sturdy trees support me;</l>
+          <l n="153" rhyme="a" xml:id="l159">Two strengthless doves will draw me through the sky,</l>
+          <l n="154" rhyme="b" xml:id="l160">From morn till night, even where I list to sport me.</l>
+          <lg type="couplet">
+            <l n="155" rend="indent(2)" rhyme="c" xml:id="l161">Is love so light, sweet boy, and may it be</l>
+            <l n="156" rend="indent(2)" rhyme="c" xml:id="l162">That thou should think it heavy unto thee?</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="27">
+          <l n="157" rhyme="a" xml:id="l163">Is thine own heart to thine own face affected?</l>
+          <l n="158" rhyme="b" xml:id="l164">Can thy right hand seize love upon thy left?</l>
+          <l n="159" rhyme="a" xml:id="l165">Then woo thyself, be of thyself rejected;</l>
+          <l n="160" rhyme="b" xml:id="l166">Steal thine own freedom, and complain on theft.</l>
+          <lg type="couplet">
+            <l n="161" rend="indent(2)" rhyme="c" xml:id="l167">Narcissus so himself himself forsook,</l>
+            <l n="162" rend="indent(2)" rhyme="c" xml:id="l168">And died to kiss his shadow in the brook.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="28">
+          <l n="163" rhyme="a" xml:id="l169">Torches are made to light, jewels to wear,</l>
+          <l n="164" rhyme="b" xml:id="l170">Dainties to taste, fresh beauty for the use,</l>
+          <l n="165" rhyme="a" xml:id="l171">Herbs for their smell, and sappy plants to bear:</l>
+          <l n="166" rhyme="b" xml:id="l172">Things growing to themselves are growth’s abuse.</l>
+          <lg type="couplet">
+            <l n="167" rend="indent(2)" rhyme="c" xml:id="l173">Seeds spring from seeds, and beauty breedeth beauty;</l>
+            <l n="168" rend="indent(2)" rhyme="c" xml:id="l174">Thou wast begot, to get it is thy duty.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="29">
+          <l n="169" rhyme="a" xml:id="l175">Upon the earth’s increase why shouldst thou feed,</l>
+          <l n="170" rhyme="b" xml:id="l176">Unless the earth with thy increase be fed?</l>
+          <l n="171" rhyme="a" xml:id="l177">By law of nature thou art bound to breed,</l>
+          <l n="172" rhyme="b" xml:id="l178">That thine may live, when thou thyself art dead;</l>
+          <lg type="couplet">
+            <l n="173" rend="indent(2)" rhyme="c" xml:id="l179">And so in spite of death thou dost survive,</l>
+            <l n="174" rend="indent(2)" rhyme="c" xml:id="l180">In that thy likeness still is left alive.”</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="30">
+          <l n="175" rhyme="a" xml:id="l181">By this the love-sick queen began to sweat,</l>
+          <l n="176" rhyme="b" xml:id="l182">For where they lay the shadow had forsook them,</l>
+          <l n="177" rhyme="a" xml:id="l183">And Titan, tired in the midday heat,</l>
+          <l n="178" rhyme="b" xml:id="l184">With burning eye did hotly overlook them,</l>
+          <lg type="couplet">
+            <l n="179" rend="indent(2)" rhyme="c" xml:id="l185">Wishing Adonis had his team to guide,</l>
+            <l n="180" rend="indent(2)" rhyme="c" xml:id="l186">So he were like him, and by Venus’ side.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="31">
+          <l n="181" rhyme="a" xml:id="l187">And now Adonis, with a lazy sprite,</l>
+          <l n="182" rhyme="b" xml:id="l188">And with a heavy, dark, disliking eye,</l>
+          <l n="183" rhyme="a" xml:id="l189">His low’ring brows o’erwhelming his fair sight,</l>
+          <l n="184" rhyme="b" xml:id="l190">Like misty vapors when they blot the sky,</l>
+          <lg type="couplet">
+            <l n="185" rend="indent(2)" rhyme="c" xml:id="l191">Souring his cheeks, cries, “Fie, no more of love!</l>
+            <l n="186" rend="indent(2)" rhyme="c" xml:id="l192">The sun doth burn my face, I must remove.”</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="32">
+          <l n="187" rhyme="a" xml:id="l193">“Ay me,” quoth Venus, “young, and so unkind,</l>
+          <l n="188" rhyme="b" xml:id="l194">What bare excuses mak’st thou to be gone!</l>
+          <l n="189" rhyme="a" xml:id="l195">I’ll sigh celestial breath, whose gentle wind</l>
+          <l n="190" rhyme="b" xml:id="l196">Shall cool the heat of this descending sun;</l>
+          <lg type="couplet">
+            <l n="191" rend="indent(2)" rhyme="c" xml:id="l197">I’ll make a shadow for thee of my hairs;</l>
+            <l n="192" rend="indent(2)" rhyme="c" xml:id="l198">If they burn too, I’ll quench them with my tears.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="33">
+          <l n="193" rhyme="a" xml:id="l199">The sun that shines from heaven shines but warm,</l>
+          <l n="194" rhyme="b" xml:id="l200">And lo I lie between that sun and thee;</l>
+          <l n="195" rhyme="a" xml:id="l201">The heat I have from thence doth little harm,</l>
+          <l n="196" rhyme="b" xml:id="l202">Thine eye darts forth the fire that burneth me,</l>
+          <lg type="couplet">
+            <l n="197" rend="indent(2)" rhyme="c" xml:id="l203">And were I not immortal, life were done,</l>
+            <l n="198" rend="indent(2)" rhyme="c" xml:id="l204">Between this heavenly and earthly sun.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="34">
+          <l n="199" rhyme="a" xml:id="l205">Art thou obdurate, flinty, hard as steel?</l>
+          <l n="200" rhyme="b" xml:id="l206">Nay, more than flint, for stone at rain relenteth.</l>
+          <l n="201" rhyme="a" xml:id="l207">Art thou a woman’s son and canst not feel</l>
+          <l n="202" rhyme="b" xml:id="l208">What ’tis to love, how want of love tormenteth?</l>
+          <lg type="couplet">
+            <l n="203" rend="indent(2)" rhyme="c" xml:id="l209">O, had thy mother borne so hard a mind,</l>
+            <l n="204" rend="indent(2)" rhyme="c" xml:id="l210">She had not brought forth thee, but died unkind.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="35">
+          <l n="205" rhyme="a" xml:id="l211">What am I that thou shouldst contemn me this?</l>
+          <l n="206" rhyme="b" xml:id="l212">Or what great danger dwells upon my suit?</l>
+          <l n="207" rhyme="a" xml:id="l213">What were thy lips the worse for one poor kiss?</l>
+          <l n="208" rhyme="b" xml:id="l214">Speak, fair, but speak fair words, or else be mute.</l>
+          <lg type="couplet">
+            <l n="209" rend="indent(2)" rhyme="c" xml:id="l215">Give me one kiss, I’ll give it thee again,</l>
+            <l n="210" rend="indent(2)" rhyme="c" xml:id="l216">And one for int’rest, if thou wilt have twain.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="36">
+          <l n="211" rhyme="a" xml:id="l217">Fie, lifeless picture, cold and senseless stone,</l>
+          <l n="212" rhyme="b" xml:id="l218">Well-painted idol, image dull and dead,</l>
+          <l n="213" rhyme="a" xml:id="l219">Statue contenting but the eye alone,</l>
+          <l n="214" rhyme="b" xml:id="l220">Thing like a man, but of no woman bred!</l>
+          <lg type="couplet">
+            <l n="215" rend="indent(2)" rhyme="c" xml:id="l221">Thou art no man, though of a man’s complexion,</l>
+            <l n="216" rend="indent(2)" rhyme="c" xml:id="l222">For men will kiss even by their own direction.”</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="37">
+          <l n="217" rhyme="a" xml:id="l223">This said, impatience chokes her pleading tongue,</l>
+          <l n="218" rhyme="b" xml:id="l224">And swelling passion doth provoke a pause.</l>
+          <l n="219" rhyme="a" xml:id="l225">Red cheeks and fiery eyes blaze forth her wrong;</l>
+          <l n="220" rhyme="b" xml:id="l226">Being judge in love, she cannot right her cause.</l>
+          <lg type="couplet">
+            <l n="221" rend="indent(2)" rhyme="c" xml:id="l227">And now she weeps, and now she fain would speak,</l>
+            <l n="222" rend="indent(2)" rhyme="c" xml:id="l228">And now her sobs do her intendments break.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="38">
+          <l n="223" rhyme="a" xml:id="l229">Sometime she shakes her head, and then his hand,</l>
+          <l n="224" rhyme="b" xml:id="l230">Now gazeth she on him, now on the ground;</l>
+          <l n="225" rhyme="a" xml:id="l231">Sometime her arms infold him like a band:</l>
+          <l n="226" rhyme="b" xml:id="l232">She would, he will not in her arms be bound;</l>
+          <lg type="couplet">
+            <l n="227" rend="indent(2)" rhyme="c" xml:id="l233">And when from thence he struggles to be gone,</l>
+            <l n="228" rend="indent(2)" rhyme="c" xml:id="l234">She locks her lily fingers one in one.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="39">
+          <l n="229" rhyme="a" xml:id="l235">“Fondling,” she saith, “since I have hemm’d thee here</l>
+          <l n="230" rhyme="b" xml:id="l236">Within the circuit of this ivory pale,</l>
+          <l n="231" rhyme="a" xml:id="l237">I’ll be a park, and thou shalt be my deer:</l>
+          <l n="232" rhyme="b" xml:id="l238">Feed where thou wilt, on mountain, or in dale;</l>
+          <lg type="couplet">
+            <l n="233" rend="indent(2)" rhyme="c" xml:id="l239">Graze on my lips, and if those hills be dry,</l>
+            <l n="234" rend="indent(2)" rhyme="c" xml:id="l240">Stray lower, where the pleasant fountains lie.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="40">
+          <l n="235" rhyme="a" xml:id="l241">Within this limit is relief enough,</l>
+          <l n="236" rhyme="b" xml:id="l242">Sweet bottom grass and high delightful plain,</l>
+          <l n="237" rhyme="a" xml:id="l243">Round rising hillocks, brakes obscure and rough,</l>
+          <l n="238" rhyme="b" xml:id="l244">To shelter thee from tempest and from rain;</l>
+          <lg type="couplet">
+            <l n="239" rend="indent(2)" rhyme="c" xml:id="l245">Then be my deer, since I am such a park,</l>
+            <l n="240" rend="indent(2)" rhyme="c" xml:id="l246">No dog shall rouse thee, though a thousand bark.”</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="41">
+          <l n="241" rhyme="a" xml:id="l247">At this Adonis smiles as in disdain,</l>
+          <l n="242" rhyme="b" xml:id="l248">That in each cheek appears a pretty dimple;</l>
+          <l n="243" rhyme="a" xml:id="l249">Love made those hollows, if himself were slain,</l>
+          <l n="244" rhyme="b" xml:id="l250">He might be buried in a tomb so simple,</l>
+          <lg type="couplet">
+            <l n="245" rend="indent(2)" rhyme="c" xml:id="l251">Foreknowing well, if there he came to lie,</l>
+            <l n="246" rend="indent(2)" rhyme="c" xml:id="l252">Why, there Love liv’d, and there he could not die.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="42">
+          <l n="247" rhyme="a" xml:id="l253">These lovely caves, these round enchanting pits,</l>
+          <l n="248" rhyme="b" xml:id="l254">Open’d their mouths to swallow Venus’ liking.</l>
+          <l n="249" rhyme="a" xml:id="l255">Being mad before, how doth she now for wits?</l>
+          <l n="250" rhyme="b" xml:id="l256">Struck dead at first, what needs a second striking?</l>
+          <lg type="couplet">
+            <l n="251" rend="indent(2)" rhyme="c" xml:id="l257">Poor queen of love, in thine own law forlorn,</l>
+            <l n="252" rend="indent(2)" rhyme="c" xml:id="l258">To love a cheek that smiles at thee in scorn!</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="43">
+          <l n="253" rhyme="a" xml:id="l259">Now which way shall she turn? What shall she say?</l>
+          <l n="254" rhyme="b" xml:id="l260">Her words are done, her woes the more increasing;</l>
+          <l n="255" rhyme="a" xml:id="l261">The time is spent, her object will away,</l>
+          <l n="256" rhyme="b" xml:id="l262">And from her twining arms doth urge releasing.</l>
+          <lg type="couplet">
+            <l n="257" rend="indent(2)" rhyme="c" xml:id="l263">“Pity,” she cries, “some favor, some remorse!”</l>
+            <l n="258" rend="indent(2)" rhyme="c" xml:id="l264">Away he springs, and hasteth to his horse.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="44">
+          <l n="259" rhyme="a" xml:id="l265">But lo from forth a copse that neighbors by,</l>
+          <l n="260" rhyme="b" xml:id="l266">A breeding jennet, lusty, young, and proud,</l>
+          <l n="261" rhyme="a" xml:id="l267">Adonis’ trampling courser doth espy;</l>
+          <l n="262" rhyme="b" xml:id="l268">And forth she rushes, snorts, and neighs aloud.</l>
+          <lg type="couplet">
+            <l n="263" rend="indent(2)" rhyme="c" xml:id="l269">The strong-neck’d steed, being tied unto a tree,</l>
+            <l n="264" rend="indent(2)" rhyme="c" xml:id="l270">Breaketh his rein, and to her straight goes he.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="45">
+          <l n="265" rhyme="a" xml:id="l271">Imperiously he leaps, he neighs, he bounds,</l>
+          <l n="266" rhyme="b" xml:id="l272">And now his woven girths he breaks asunder;</l>
+          <l n="267" rhyme="a" xml:id="l273">The bearing earth with his hard hoof he wounds,</l>
+          <l n="268" rhyme="b" xml:id="l274">Whose hollow womb resounds like heaven’s thunder;</l>
+          <lg type="couplet">
+            <l n="269" rend="indent(2)" rhyme="c" xml:id="l275">The iron bit he crusheth ’tween his teeth,</l>
+            <l n="270" rend="indent(2)" rhyme="c" xml:id="l276">Controlling what he was controlled with.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="46">
+          <l n="271" rhyme="a" xml:id="l277">His ears up-prick’d, his braided hanging mane</l>
+          <l n="272" rhyme="b" xml:id="l278">Upon his compass’d crest now stand on end,</l>
+          <l n="273" rhyme="a" xml:id="l279">His nostrils drink the air, and forth again</l>
+          <l n="274" rhyme="b" xml:id="l280">As from a furnace, vapors doth he send;</l>
+          <lg type="couplet">
+            <l n="275" rend="indent(2)" rhyme="c" xml:id="l281">His eye, which scornfully glisters like fire,</l>
+            <l n="276" rend="indent(2)" rhyme="c" xml:id="l282">Shows his hot courage and his high desire.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="47">
+          <l n="277" rhyme="a" xml:id="l283">Sometime he trots, as if he told the steps,</l>
+          <l n="278" rhyme="b" xml:id="l284">With gentle majesty and modest pride;</l>
+          <l n="279" rhyme="a" xml:id="l285">Anon he rears upright, curvets, and leaps,</l>
+          <l n="280" rhyme="b" xml:id="l286">As who should say, “Lo thus my strength is tried;</l>
+          <lg type="couplet">
+            <l n="281" rend="indent(2)" rhyme="c" xml:id="l287">And this I do to captivate the eye</l>
+            <l n="282" rend="indent(2)" rhyme="c" xml:id="l288">Of the fair breeder that is standing by.”</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="48">
+          <l n="283" rhyme="a" xml:id="l289">What recketh he his rider’s angry stir,</l>
+          <l n="284" rhyme="b" xml:id="l290">His flattering “Holla,” or his “Stand, I say”?</l>
+          <l n="285" rhyme="a" xml:id="l291">What cares he now for curb, or pricking spur,</l>
+          <l n="286" rhyme="b" xml:id="l292">For rich caparisons, or trappings gay?</l>
+          <lg type="couplet">
+            <l n="287" rend="indent(2)" rhyme="c" xml:id="l293">He sees his love, and nothing else he sees,</l>
+            <l n="288" rend="indent(2)" rhyme="c" xml:id="l294">For nothing else with his proud sight agrees.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="49">
+          <l n="289" rhyme="a" xml:id="l295">Look when a painter would surpass the life</l>
+          <l n="290" rhyme="b" xml:id="l296">In limning out a well-proportioned steed,</l>
+          <l n="291" rhyme="a" xml:id="l297">His art with nature’s workmanship at strife,</l>
+          <l n="292" rhyme="b" xml:id="l298">As if the dead the living should exceed;</l>
+          <lg type="couplet">
+            <l n="293" rend="indent(2)" rhyme="c" xml:id="l299">So did this horse excel a common one,</l>
+            <l n="294" rend="indent(2)" rhyme="c" xml:id="l300">In shape, in courage, color, pace, and bone.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="50">
+          <l n="295" rhyme="a" xml:id="l301">Round-hoof’d, short-jointed, fetlocks shag and long,</l>
+          <l n="296" rhyme="b" xml:id="l302">Broad breast, full eye, small head, and nostril wide,</l>
+          <l n="297" rhyme="a" xml:id="l303">High crest, short ears, straight legs and passing strong,</l>
+          <l n="298" rhyme="b" xml:id="l304">Thin mane, thick tail, broad buttock, tender hide:</l>
+          <lg type="couplet">
+            <l n="299" rend="indent(2)" rhyme="c" xml:id="l305">Look what a horse should have he did not lack,</l>
+            <l n="300" rend="indent(2)" rhyme="c" xml:id="l306">Save a proud rider on so proud a back.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="51">
+          <l n="301" rhyme="a" xml:id="l307">Sometime he scuds far off, and there he stares,</l>
+          <l n="302" rhyme="b" xml:id="l308">Anon he starts at stirring of a feather;</l>
+          <l n="303" rhyme="a" xml:id="l309">To bid the wind a base he now prepares,</l>
+          <l n="304" rhyme="b" xml:id="l310">And whe’er he run, or fly, they know not whether;</l>
+          <lg type="couplet">
+            <l n="305" rend="indent(2)" rhyme="c" xml:id="l311">For through his mane and tail the high wind sings,</l>
+            <l n="306" rend="indent(2)" rhyme="c" xml:id="l312">Fanning the hairs, who wave like feath’red wings.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="52">
+          <l n="307" rhyme="a" xml:id="l313">He looks upon his love, and neighs unto her,</l>
+          <l n="308" rhyme="b" xml:id="l314">She answers him, as if she knew his mind;</l>
+          <l n="309" rhyme="a" xml:id="l315">Being proud as females are, to see him woo her,</l>
+          <l n="310" rhyme="b" xml:id="l316">She puts on outward strangeness, seems unkind,</l>
+          <lg type="couplet">
+            <l n="311" rend="indent(2)" rhyme="c" xml:id="l317">Spurns at his love, and scorns the heat he feels,</l>
+            <l n="312" rend="indent(2)" rhyme="c" xml:id="l318">Beating his kind embracements with her heels.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="53">
+          <l n="313" rhyme="a" xml:id="l319">Then like a melancholy malcontent,</l>
+          <l n="314" rhyme="b" xml:id="l320">He vails his tail that like a falling plume</l>
+          <l n="315" rhyme="a" xml:id="l321">Cool shadow to his melting buttock lent;</l>
+          <l n="316" rhyme="b" xml:id="l322">He stamps, and bites the poor flies in his fume.</l>
+          <lg type="couplet">
+            <l n="317" rend="indent(2)" rhyme="c" xml:id="l323">His love, perceiving how he was enrag’d,</l>
+            <l n="318" rend="indent(2)" rhyme="c" xml:id="l324">Grew kinder, and his fury was assuag’d.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="54">
+          <l n="319" rhyme="a" xml:id="l325">His testy master goeth about to take him,</l>
+          <l n="320" rhyme="b" xml:id="l326">When lo the unback’d breeder, full of fear,</l>
+          <l n="321" rhyme="a" xml:id="l327">Jealous of catching, swiftly doth forsake him,</l>
+          <l n="322" rhyme="b" xml:id="l328">With her the horse, and left Adonis there.</l>
+          <lg type="couplet">
+            <l n="323" rend="indent(2)" rhyme="c" xml:id="l329">As they were mad unto the wood they hie them,</l>
+            <l n="324" rend="indent(2)" rhyme="c" xml:id="l330">Outstripping crows that strive to overfly them.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="55">
+          <l n="325" rhyme="a" xml:id="l331">All swoll’n with chafing, down Adonis sits,</l>
+          <l n="326" rhyme="b" xml:id="l332">Banning his boist’rous and unruly beast;</l>
+          <l n="327" rhyme="a" xml:id="l333">And now the happy season once more fits</l>
+          <l n="328" rhyme="b" xml:id="l334">That love-sick Love by pleading may be blest;</l>
+          <lg type="couplet">
+            <l n="329" rend="indent(2)" rhyme="c" xml:id="l335">For lovers say, the heart hath treble wrong</l>
+            <l n="330" rend="indent(2)" rhyme="c" xml:id="l336">When it is barr’d the aidance of the tongue.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="56">
+          <l n="331" rhyme="a" xml:id="l337">An oven that is stopp’d, or river stay’d,</l>
+          <l n="332" rhyme="b" xml:id="l338">Burneth more hotly, swelleth with more rage;</l>
+          <l n="333" rhyme="a" xml:id="l339">So of concealed sorrow may be said,</l>
+          <l n="334" rhyme="b" xml:id="l340">Free vent of words love’s fire doth assuage,</l>
+          <lg type="couplet">
+            <l n="335" rend="indent(2)" rhyme="c" xml:id="l341">But when the heart’s attorney once is mute,</l>
+            <l n="336" rend="indent(2)" rhyme="c" xml:id="l342">The client breaks, as desperate in his suit.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="57">
+          <l n="337" rhyme="a" xml:id="l343">He sees her coming, and begins to glow,</l>
+          <l n="338" rhyme="b" xml:id="l344">Even as a dying coal revives with wind,</l>
+          <l n="339" rhyme="a" xml:id="l345">And with his bonnet hides his angry brow,</l>
+          <l n="340" rhyme="b" xml:id="l346">Looks on the dull earth with disturbed mind,</l>
+          <lg type="couplet">
+            <l n="341" rend="indent(2)" rhyme="c" xml:id="l347">Taking no notice that she is so nigh,</l>
+            <l n="342" rend="indent(2)" rhyme="c" xml:id="l348">For all askance he holds her in his eye.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="58">
+          <l n="343" rhyme="a" xml:id="l349">O what a sight it was wistly to view,</l>
+          <l n="344" rhyme="b" xml:id="l350">How she came stealing to the wayward boy,</l>
+          <l n="345" rhyme="a" xml:id="l351">To note the fighting conflict of her hue,</l>
+          <l n="346" rhyme="b" xml:id="l352">How white and red each other did destroy!</l>
+          <lg type="couplet">
+            <l n="347" rend="indent(2)" rhyme="c" xml:id="l353">But now her cheek was pale, and by and by</l>
+            <l n="348" rend="indent(2)" rhyme="c" xml:id="l354">It flash’d forth fire, as lightning from the sky.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="59">
+          <l n="349" rhyme="a" xml:id="l355">Now was she just before him as he sat,</l>
+          <l n="350" rhyme="b" xml:id="l356">And like a lowly lover down she kneels;</l>
+          <l n="351" rhyme="a" xml:id="l357">With one fair hand she heaveth up his hat,</l>
+          <l n="352" rhyme="b" xml:id="l358">Her other tender hand his fair cheek feels:</l>
+          <lg type="couplet">
+            <l n="353" rend="indent(2)" rhyme="c" xml:id="l359">His tend’rer cheek receives her soft hand’s print,</l>
+            <l n="354" rend="indent(2)" rhyme="c" xml:id="l360">As apt as new-fall’n snow takes any dint.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="60">
+          <l n="355" rhyme="a" xml:id="l361">O what a war of looks was then between them!</l>
+          <l n="356" rhyme="b" xml:id="l362">Her eyes petitioners to his eyes suing,</l>
+          <l n="357" rhyme="a" xml:id="l363">His eyes saw her eyes as they had not seen them,</l>
+          <l n="358" rhyme="b" xml:id="l364">Her eyes wooed still, his eyes disdain’d the wooing;</l>
+          <lg type="couplet">
+            <l n="359" rend="indent(2)" rhyme="c" xml:id="l365">And all this dumb play had his acts made plain</l>
+            <l n="360" rend="indent(2)" rhyme="c" xml:id="l366">With tears which chorus-like her eyes did rain.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="61">
+          <l n="361" rhyme="a" xml:id="l367">Full gently now she takes him by the hand,</l>
+          <l n="362" rhyme="b" xml:id="l368">A lily prison’d in a jail of snow,</l>
+          <l n="363" rhyme="a" xml:id="l369">Or ivory in an alabaster band,</l>
+          <l n="364" rhyme="b" xml:id="l370">So white a friend engirts so white a foe:</l>
+          <lg type="couplet">
+            <l n="365" rend="indent(2)" rhyme="c" xml:id="l371">This beauteous combat, willful and unwilling,</l>
+            <l n="366" rend="indent(2)" rhyme="c" xml:id="l372">Showed like two silver doves that sit a-billing.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="62">
+          <l n="367" rhyme="a" xml:id="l373">Once more the engine of her thoughts began:</l>
+          <l n="368" rhyme="b" xml:id="l374">“O fairest mover on this mortal round,</l>
+          <l n="369" rhyme="a" xml:id="l375">Would thou wert as I am, and I a man,</l>
+          <l n="370" rhyme="b" xml:id="l376">My heart all whole as thine, thy heart my wound!</l>
+          <lg type="couplet">
+            <l n="371" rend="indent(2)" rhyme="c" xml:id="l377">For one sweet look thy help I would assure thee,</l>
+            <l n="372" rend="indent(2)" rhyme="c" xml:id="l378">Though nothing but my body’s bane would cure thee.”</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="63">
+          <l n="373" rhyme="a" xml:id="l379">“Give me my hand,” saith he, “why dost thou feel it?”</l>
+          <l n="374" rhyme="b" xml:id="l380">“Give me my heart,” saith she, “and thou shalt have it.</l>
+          <l n="375" rhyme="a" xml:id="l381">O, give it me, lest thy hard heart do steel it,</l>
+          <l n="376" rhyme="b" xml:id="l382">And being steel’d, soft sighs can never grave it.</l>
+          <lg type="couplet">
+            <l n="377" rend="indent(2)" rhyme="c" xml:id="l383">Then love’s deep groans I never shall regard,</l>
+            <l n="378" rend="indent(2)" rhyme="c" xml:id="l384">Because Adonis’ heart hath made mine hard.”</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="64">
+          <l n="379" rhyme="a" xml:id="l385">“For shame,” he cries, “let go, and let me go,</l>
+          <l n="380" rhyme="b" xml:id="l386">My day’s delight is past, my horse is gone,</l>
+          <l n="381" rhyme="a" xml:id="l387">And ’tis your fault I am bereft him so.</l>
+          <l n="382" rhyme="b" xml:id="l388">I pray you hence, and leave me here alone,</l>
+          <lg type="couplet">
+            <l n="383" rend="indent(2)" rhyme="c" xml:id="l389">For all my mind, my thought, my busy care,</l>
+            <l n="384" rend="indent(2)" rhyme="c" xml:id="l390">Is how to get my palfrey from the mare.”</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="65">
+          <l n="385" rhyme="a" xml:id="l391">Thus she replies: “Thy palfrey, as he should,</l>
+          <l n="386" rhyme="b" xml:id="l392">Welcomes the warm approach of sweet desire;</l>
+          <l n="387" rhyme="a" xml:id="l393">Affection is a coal that must be cool’d,</l>
+          <l n="388" rhyme="b" xml:id="l394">Else suffer’d it will set the heart on fire.</l>
+          <lg type="couplet">
+            <l n="389" rend="indent(2)" rhyme="c" xml:id="l395">The sea hath bounds, but deep desire hath none,</l>
+            <l n="390" rend="indent(2)" rhyme="c" xml:id="l396">Therefore no marvel though thy horse be gone.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="66">
+          <l n="391" rhyme="a" xml:id="l397">How like a jade he stood, tied to the tree,</l>
+          <l n="392" rhyme="b" xml:id="l398">Servilely master’d with a leathern rein!</l>
+          <l n="393" rhyme="a" xml:id="l399">But when he saw his love, his youth’s fair fee,</l>
+          <l n="394" rhyme="b" xml:id="l400">He held such petty bondage in disdain,</l>
+          <lg type="couplet">
+            <l n="395" rend="indent(2)" rhyme="c" xml:id="l401">Throwing the base thong from his bending crest,</l>
+            <l n="396" rend="indent(2)" rhyme="c" xml:id="l402">Enfranchising his mouth, his back, his breast.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="67">
+          <l n="397" rhyme="a" xml:id="l403">Who sees his true-love in her naked bed,</l>
+          <l n="398" rhyme="b" xml:id="l404">Teaching the sheets a whiter hue than white,</l>
+          <l n="399" rhyme="a" xml:id="l405">But when his glutton eye so full hath fed,</l>
+          <l n="400" rhyme="b" xml:id="l406">His other agents aim at like delight?</l>
+          <lg type="couplet">
+            <l n="401" rend="indent(2)" rhyme="c" xml:id="l407">Who is so faint that dares not be so bold</l>
+            <l n="402" rend="indent(2)" rhyme="c" xml:id="l408">To touch the fire, the weather being cold?</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="68">
+          <l n="403" rhyme="a" xml:id="l409">Let me excuse thy courser, gentle boy,</l>
+          <l n="404" rhyme="b" xml:id="l410">And learn of him, I heartily beseech thee,</l>
+          <l n="405" rhyme="a" xml:id="l411">To take advantage on presented joy;</l>
+          <l n="406" rhyme="b" xml:id="l412">Though I were dumb, yet his proceedings teach thee.</l>
+          <lg type="couplet">
+            <l n="407" rend="indent(2)" rhyme="c" xml:id="l413">O, learn to love, the lesson is but plain,</l>
+            <l n="408" rend="indent(2)" rhyme="c" xml:id="l414">And once made perfect, never lost again.”</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="69">
+          <l n="409" rhyme="a" xml:id="l415">“I know not love,” quoth he, “nor will not know it,</l>
+          <l n="410" rhyme="b" xml:id="l416">Unless it be a boar, and then I chase it;</l>
+          <l n="411" rhyme="a" xml:id="l417">’Tis much to borrow, and I will not owe it;</l>
+          <l n="412" rhyme="b" xml:id="l418">My love to love is love but to disgrace it,</l>
+          <lg type="couplet">
+            <l n="413" rend="indent(2)" rhyme="c" xml:id="l419">For I have heard it is a life in death,</l>
+            <l n="414" rend="indent(2)" rhyme="c" xml:id="l420">That laughs and weeps, and all but with a breath.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="70">
+          <l n="415" rhyme="a" xml:id="l421">Who wears a garment shapeless and unfinish’d?</l>
+          <l n="416" rhyme="b" xml:id="l422">Who plucks the bud before one leaf put forth?</l>
+          <l n="417" rhyme="a" xml:id="l423">If springing things be any jot diminish’d,</l>
+          <l n="418" rhyme="b" xml:id="l424">They wither in their prime, prove nothing worth;</l>
+          <lg type="couplet">
+            <l n="419" rend="indent(2)" rhyme="c" xml:id="l425">The colt that’s back’d and burden’d being young,</l>
+            <l n="420" rend="indent(2)" rhyme="c" xml:id="l426">Loseth his pride, and never waxeth strong.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="71">
+          <l n="421" rhyme="a" xml:id="l427">You hurt my hand with wringing, let us part,</l>
+          <l n="422" rhyme="b" xml:id="l428">And leave this idle theme, this bootless chat;</l>
+          <l n="423" rhyme="a" xml:id="l429">Remove your siege from my unyielding heart,</l>
+          <l n="424" rhyme="b" xml:id="l430">To love’s alarms it will not ope the gate;</l>
+          <lg type="couplet">
+            <l n="425" rend="indent(2)" rhyme="c" xml:id="l431">Dismiss your vows, your feigned tears, your flatt’ry,</l>
+            <l n="426" rend="indent(2)" rhyme="c" xml:id="l432">For where a heart is hard they make no batt’ry.”</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="72">
+          <l n="427" rhyme="a" xml:id="l433">“What, canst thou talk?” quoth she, “hast thou a tongue?</l>
+          <l n="428" rhyme="b" xml:id="l434">O would thou hadst not, or I had no hearing!</l>
+          <l n="429" rhyme="a" xml:id="l435">Thy mermaid’s voice hath done me double wrong;</l>
+          <l n="430" rhyme="b" xml:id="l436">I had my load before, now press’d with bearing:</l>
+          <lg type="couplet">
+            <l n="431" rend="indent(2)" rhyme="c" xml:id="l437">Melodious discord, heavenly tune harsh sounding,</l>
+            <l n="432" rend="indent(2)" rhyme="c" xml:id="l438">Ears’ deep sweet music, and heart’s deep sore wounding.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="73">
+          <l n="433" rhyme="a" xml:id="l439">Had I no eyes but ears, my ears would love</l>
+          <l n="434" rhyme="b" xml:id="l440">That inward beauty and invisible,</l>
+          <l n="435" rhyme="a" xml:id="l441">Or were I deaf, thy outward parts would move</l>
+          <l n="436" rhyme="b" xml:id="l442">Each part in me that were but sensible;</l>
+          <lg type="couplet">
+            <l n="437" rend="indent(2)" rhyme="c" xml:id="l443">Though neither eyes nor ears to hear nor see,</l>
+            <l n="438" rend="indent(2)" rhyme="c" xml:id="l444">Yet should I be in love by touching thee.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="74">
+          <l n="439" rhyme="a" xml:id="l445">Say that the sense of feeling were bereft me,</l>
+          <l n="440" rhyme="b" xml:id="l446">And that I could not see, nor hear, nor touch,</l>
+          <l n="441" rhyme="a" xml:id="l447">And nothing but the very smell were left me,</l>
+          <l n="442" rhyme="b" xml:id="l448">Yet would my love to thee be still as much,</l>
+          <lg type="couplet">
+            <l n="443" rend="indent(2)" rhyme="c" xml:id="l449">For from the stillitory of thy face excelling</l>
+            <l n="444" rend="indent(2)" rhyme="c" xml:id="l450">Comes breath perfum’d, that breedeth love by smelling.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="75">
+          <l n="445" rhyme="a" xml:id="l451">But O, what banquet wert thou to the taste,</l>
+          <l n="446" rhyme="b" xml:id="l452">Being nurse and feeder of the other four!</l>
+          <l n="447" rhyme="a" xml:id="l453">Would they not wish the feast might ever last,</l>
+          <l n="448" rhyme="b" xml:id="l454">And bid Suspicion double-lock the door,</l>
+          <lg type="couplet">
+            <l n="449" rend="indent(2)" rhyme="c" xml:id="l455">Lest Jealousy, that sour unwelcome guest,</l>
+            <l n="450" rend="indent(2)" rhyme="c" xml:id="l456">Should by his stealing in disturb the feast?”</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="76">
+          <l n="451" rhyme="a" xml:id="l457">Once more the ruby-color’d portal open’d,</l>
+          <l n="452" rhyme="b" xml:id="l458">Which to his speech did honey passage yield,</l>
+          <l n="453" rhyme="a" xml:id="l459">Like a red morn, that ever yet betoken’d</l>
+          <l n="454" rhyme="b" xml:id="l460">Wrack to the seaman, tempest to the field,</l>
+          <lg type="couplet">
+            <l n="455" rend="indent(2)" rhyme="c" xml:id="l461">Sorrow to shepherds, woe unto the birds,</l>
+            <l n="456" rend="indent(2)" rhyme="c" xml:id="l462">Gusts and foul flaws to herdmen and to herds.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="77">
+          <l n="457" rhyme="a" xml:id="l463">This ill presage advisedly she marketh:</l>
+          <l n="458" rhyme="b" xml:id="l464">Even as the wind is hush’d before it raineth,</l>
+          <l n="459" rhyme="a" xml:id="l465">Or as the wolf doth grin before he barketh,</l>
+          <l n="460" rhyme="b" xml:id="l466">Or as the berry breaks before it staineth,</l>
+          <lg type="couplet">
+            <l n="461" rend="indent(2)" rhyme="c" xml:id="l467">Or like the deadly bullet of a gun,</l>
+            <l n="462" rend="indent(2)" rhyme="c" xml:id="l468">His meaning struck her ere his words begun.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="78">
+          <l n="463" rhyme="a" xml:id="l469">And at his look she flatly falleth down,</l>
+          <l n="464" rhyme="b" xml:id="l470">For looks kill love, and love by looks reviveth:</l>
+          <l n="465" rhyme="a" xml:id="l471">A smile recures the wounding of a frown.</l>
+          <l n="466" rhyme="b" xml:id="l472">But blessed bankrupt that by love so thriveth!</l>
+          <lg type="couplet">
+            <l n="467" rend="indent(2)" rhyme="c" xml:id="l473">The silly boy, believing she is dead,</l>
+            <l n="468" rend="indent(2)" rhyme="c" xml:id="l474">Claps her pale cheek, till clapping makes it red;</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="79">
+          <l n="469" rhyme="a" xml:id="l475">And all amaz’d, brake off his late intent,</l>
+          <l n="470" rhyme="b" xml:id="l476">For sharply he did think to reprehend her,</l>
+          <l n="471" rhyme="a" xml:id="l477">Which cunning Love did wittily prevent:</l>
+          <l n="472" rhyme="b" xml:id="l478">Fair fall the wit that can so well defend her!</l>
+          <lg type="couplet">
+            <l n="473" rend="indent(2)" rhyme="c" xml:id="l479">For on the grass she lies as she were slain,</l>
+            <l n="474" rend="indent(2)" rhyme="c" xml:id="l480">Till his breath breatheth life in her again.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="80">
+          <l n="475" rhyme="a" xml:id="l481">He wrings her nose, he strikes her on the cheeks,</l>
+          <l n="476" rhyme="b" xml:id="l482">He bends her fingers, holds her pulses hard,</l>
+          <l n="477" rhyme="a" xml:id="l483">He chafes her lips, a thousand ways he seeks</l>
+          <l n="478" rhyme="b" xml:id="l484">To mend the hurt that his unkindness marr’d,</l>
+          <lg type="couplet">
+            <l n="479" rend="indent(2)" rhyme="c" xml:id="l485">He kisses her, and she by her good will</l>
+            <l n="480" rend="indent(2)" rhyme="c" xml:id="l486">Will never rise, so he will kiss her still.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="81">
+          <l n="481" rhyme="a" xml:id="l487">The night of sorrow now is turn’d to day:</l>
+          <l n="482" rhyme="b" xml:id="l488">Her two blue windows faintly she upheaveth,</l>
+          <l n="483" rhyme="a" xml:id="l489">Like the fair sun, when in his fresh array</l>
+          <l n="484" rhyme="b" xml:id="l490">He cheers the morn, and all the earth relieveth;</l>
+          <lg type="couplet">
+            <l n="485" rend="indent(2)" rhyme="c" xml:id="l491">And as the bright sun glorifies the sky,</l>
+            <l n="486" rend="indent(2)" rhyme="c" xml:id="l492">So is her face illumin’d with her eye,</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="82">
+          <l n="487" rhyme="a" xml:id="l493">Whose beams upon his hairless face are fix’d,</l>
+          <l n="488" rhyme="b" xml:id="l494">As if from thence they borrowed all their shine.</l>
+          <l n="489" rhyme="a" xml:id="l495">Were never four such lamps together mix’d,</l>
+          <l n="490" rhyme="b" xml:id="l496">Had not his clouded with his brow’s repine;</l>
+          <lg type="couplet">
+            <l n="491" rend="indent(2)" rhyme="c" xml:id="l497">But hers, which through the crystal tears gave light,</l>
+            <l n="492" rend="indent(2)" rhyme="c" xml:id="l498">Shone like the moon in water seen by night.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="83">
+          <l n="493" rhyme="a" xml:id="l499">“O, where am I?” quoth she, “in earth or heaven,</l>
+          <l n="494" rhyme="b" xml:id="l500">Or in the ocean drench’d, or in the fire?</l>
+          <l n="495" rhyme="a" xml:id="l501">What hour is this? Or morn or weary even?</l>
+          <l n="496" rhyme="b" xml:id="l502">Do I delight to die, or life desire?</l>
+          <lg type="couplet">
+            <l n="497" rend="indent(2)" rhyme="c" xml:id="l503">But now I liv’d, and life was death’s annoy,</l>
+            <l n="498" rend="indent(2)" rhyme="c" xml:id="l504">But now I died, and death was lively joy.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="84">
+          <l n="499" rhyme="a" xml:id="l505">O, thou didst kill me, kill me once again.</l>
+          <l n="500" rhyme="b" xml:id="l506">Thy eyes’ shrewd tutor, that hard heart of thine,</l>
+          <l n="501" rhyme="a" xml:id="l507">Hath taught them scornful tricks, and such disdain</l>
+          <l n="502" rhyme="b" xml:id="l508">That they have murd’red this poor heart of mine,</l>
+          <lg type="couplet">
+            <l n="503" rend="indent(2)" rhyme="c" xml:id="l509">And these mine eyes, true leaders to their queen,</l>
+            <l n="504" rend="indent(2)" rhyme="c" xml:id="l510">But for thy piteous lips no more had seen.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="85">
+          <l n="505" rhyme="a" xml:id="l511">Long may they kiss each other for this cure!</l>
+          <l n="506" rhyme="b" xml:id="l512">O, never let their crimson liveries wear!</l>
+          <l n="507" rhyme="a" xml:id="l513">And as they last, their verdour still endure,</l>
+          <l n="508" rhyme="b" xml:id="l514">To drive infection from the dangerous year!</l>
+          <lg type="couplet">
+            <l n="509" rend="indent(2)" rhyme="c" xml:id="l515">That the star-gazers, having writ on death,</l>
+            <l n="510" rend="indent(2)" rhyme="c" xml:id="l516">May say, the plague is banish’d by thy breath.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="86">
+          <l n="511" rhyme="a" xml:id="l517">Pure lips, sweet seals in my soft lips imprinted,</l>
+          <l n="512" rhyme="b" xml:id="l518">What bargains may I make, still to be sealing?</l>
+          <l n="513" rhyme="a" xml:id="l519">To sell myself I can be well contented,</l>
+          <l n="514" rhyme="b" xml:id="l520">So thou wilt buy, and pay, and use good dealing,</l>
+          <lg type="couplet">
+            <l n="515" rend="indent(2)" rhyme="c" xml:id="l521">Which purchase if thou make, for fear of slips,</l>
+            <l n="516" rend="indent(2)" rhyme="c" xml:id="l522">Set thy seal manual on my wax-red lips.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="87">
+          <l n="517" rhyme="a" xml:id="l523">A thousand kisses buys my heart from me,</l>
+          <l n="518" rhyme="b" xml:id="l524">And pay them at thy leisure, one by one.</l>
+          <l n="519" rhyme="a" xml:id="l525">What is ten hundred touches unto thee?</l>
+          <l n="520" rhyme="b" xml:id="l526">Are they not quickly told, and quickly gone?</l>
+          <lg type="couplet">
+            <l n="521" rend="indent(2)" rhyme="c" xml:id="l527">Say for non-payment that the debt should double,</l>
+            <l n="522" rend="indent(2)" rhyme="c" xml:id="l528">Is twenty hundred kisses such a trouble?”</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="88">
+          <l n="523" rhyme="a" xml:id="l529">“Fair queen,” quoth he, “if any love you owe me,</l>
+          <l n="524" rhyme="b" xml:id="l530">Measure my strangeness with my unripe years;</l>
+          <l n="525" rhyme="a" xml:id="l531">Before I know myself, seek not to know me,</l>
+          <l n="526" rhyme="b" xml:id="l532">No fisher but the ungrown fry forbears;</l>
+          <lg type="couplet">
+            <l n="527" rend="indent(2)" rhyme="c" xml:id="l533">The mellow plum doth fall, the green sticks fast,</l>
+            <l n="528" rend="indent(2)" rhyme="c" xml:id="l534">Or being early pluck’d, is sour to taste.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="89">
+          <l n="529" rhyme="a" xml:id="l535">Look the world’s comforter with weary gait</l>
+          <l n="530" rhyme="b" xml:id="l536">His day’s hot task hath ended in the west;</l>
+          <l n="531" rhyme="a" xml:id="l537">The owl (night’s herald) shrieks, ’tis very late;</l>
+          <l n="532" rhyme="b" xml:id="l538">The sheep are gone to fold, birds to their nest,</l>
+          <lg type="couplet">
+            <l n="533" rend="indent(2)" rhyme="c" xml:id="l539">And coal-black clouds that shadow heaven’s light</l>
+            <l n="534" rend="indent(2)" rhyme="c" xml:id="l540">Do summon us to part, and bid good night.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="90">
+          <l n="535" rhyme="a" xml:id="l541">Now let me say ‘Good night,’ and so say you;</l>
+          <l n="536" rhyme="b" xml:id="l542">If you will say so, you shall have a kiss.”</l>
+          <l n="537" rhyme="a" xml:id="l543">“Good night,” quoth she, and ere he says “<foreign xml:lang="fr">Adieu</foreign>,”</l>
+          <l n="538" rhyme="b" xml:id="l544">The honey fee of parting tend’red is;</l>
+          <lg type="couplet">
+            <l n="539" rend="indent(2)" rhyme="c" xml:id="l545">Her arms do lend his neck a sweet embrace;</l>
+            <l n="540" rend="indent(2)" rhyme="c" xml:id="l546">Incorporate then they seem, face grows to face;</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="91">
+          <l n="541" rhyme="a" xml:id="l547">Till breathless he disjoin’d, and backward drew</l>
+          <l n="542" rhyme="b" xml:id="l548">The heavenly moisture, that sweet coral mouth,</l>
+          <l n="543" rhyme="a" xml:id="l549">Whose precious taste her thirsty lips well knew,</l>
+          <l n="544" rhyme="b" xml:id="l550">Whereon they surfeit, yet complain on drouth;</l>
+          <lg type="couplet">
+            <l n="545" rend="indent(2)" rhyme="c" xml:id="l551">He with her plenty press’d, she faint with dearth,</l>
+            <l n="546" rend="indent(2)" rhyme="c" xml:id="l552">Their lips together glued, fall to the earth.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="92">
+          <l n="547" rhyme="a" xml:id="l553">Now quick desire hath caught the yielding prey,</l>
+          <l n="548" rhyme="b" xml:id="l554">And glutton-like she feeds, yet never filleth;</l>
+          <l n="549" rhyme="a" xml:id="l555">Her lips are conquerors, his lips obey,</l>
+          <l n="550" rhyme="b" xml:id="l556">Paying what ransom the insulter willeth;</l>
+          <lg type="couplet">
+            <l n="551" rend="indent(2)" rhyme="c" xml:id="l557">Whose vulture thought doth pitch the price so high</l>
+            <l n="552" rend="indent(2)" rhyme="c" xml:id="l558">That she will draw his lips’ rich treasure dry.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="93">
+          <l n="553" rhyme="a" xml:id="l559">And having felt the sweetness of the spoil,</l>
+          <l n="554" rhyme="b" xml:id="l560">With blindfold fury she begins to forage;</l>
+          <l n="555" rhyme="a" xml:id="l561">Her face doth reek and smoke, her blood doth boil,</l>
+          <l n="556" rhyme="b" xml:id="l562">And careless lust stirs up a desperate courage,</l>
+          <lg type="couplet">
+            <l n="557" rend="indent(2)" rhyme="c" xml:id="l563">Planting oblivion, beating reason back,</l>
+            <l n="558" rend="indent(2)" rhyme="c" xml:id="l564">Forgetting shame’s pure blush and honor’s wrack.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="94">
+          <l n="559" rhyme="a" xml:id="l565">Hot, faint, and weary, with her hard embracing,</l>
+          <l n="560" rhyme="b" xml:id="l566">Like a wild bird being tam’d with too much handling,</l>
+          <l n="561" rhyme="a" xml:id="l567">Or as the fleet-foot roe that’s tir’d with chasing,</l>
+          <l n="562" rhyme="b" xml:id="l568">Or like the froward infant still’d with dandling,</l>
+          <lg type="couplet">
+            <l n="563" rend="indent(2)" rhyme="c" xml:id="l569">He now obeys, and now no more resisteth,</l>
+            <l n="564" rend="indent(2)" rhyme="c" xml:id="l570">While she takes all she can, not all she listeth.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="95">
+          <l n="565" rhyme="a" xml:id="l571">What wax so frozen but dissolves with temp’ring,</l>
+          <l n="566" rhyme="b" xml:id="l572">And yields at last to every light impression?</l>
+          <l n="567" rhyme="a" xml:id="l573">Things out of hope are compass’d oft with vent’ring,</l>
+          <l n="568" rhyme="b" xml:id="l574">Chiefly in love, whose leave exceeds commission;</l>
+          <lg type="couplet">
+            <l n="569" rend="indent(2)" rhyme="c" xml:id="l575">Affection faints not like a pale-fac’d coward,</l>
+            <l n="570" rend="indent(2)" rhyme="c" xml:id="l576">But then woos best when most his choice is froward.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="96">
+          <l n="571" rhyme="a" xml:id="l577">When he did frown, O had she then gave over,</l>
+          <l n="572" rhyme="b" xml:id="l578">Such nectar from his lips she had not suck’d.</l>
+          <l n="573" rhyme="a" xml:id="l579">Foul words and frowns must not repel a lover;</l>
+          <l n="574" rhyme="b" xml:id="l580">What though the rose have prickles, yet ’tis pluck’d!</l>
+          <lg type="couplet">
+            <l n="575" rend="indent(2)" rhyme="c" xml:id="l581">Were beauty under twenty locks kept fast,</l>
+            <l n="576" rend="indent(2)" rhyme="c" xml:id="l582">Yet love breaks through, and picks them all at last.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="97">
+          <l n="577" rhyme="a" xml:id="l583">For pity now she can no more detain him;</l>
+          <l n="578" rhyme="b" xml:id="l584">The poor fool prays her that he may depart.</l>
+          <l n="579" rhyme="a" xml:id="l585">She is resolv’d no longer to restrain him,</l>
+          <l n="580" rhyme="b" xml:id="l586">Bids him farewell, and look well to her heart,</l>
+          <lg type="couplet">
+            <l n="581" rend="indent(2)" rhyme="c" xml:id="l587">The which, by Cupid’s bow she doth protest,</l>
+            <l n="582" rend="indent(2)" rhyme="c" xml:id="l588">He carries thence incaged in his breast.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="98">
+          <l n="583" rhyme="a" xml:id="l589">“Sweet boy,” she says, “this night I’ll waste in sorrow,</l>
+          <l n="584" rhyme="b" xml:id="l590">For my sick heart commands mine eyes to watch.</l>
+          <l n="585" rhyme="a" xml:id="l591">Tell me, Love’s master, shall we meet tomorrow?</l>
+          <l n="586" rhyme="b" xml:id="l592">Say, shall we, shall we? Wilt thou make the match?”</l>
+          <lg type="couplet">
+            <l n="587" rend="indent(2)" rhyme="c" xml:id="l593">He tells her no, tomorrow he intends</l>
+            <l n="588" rend="indent(2)" rhyme="c" xml:id="l594">To hunt the boar with certain of his friends.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="99">
+          <l n="589" rhyme="a" xml:id="l595">“The boar!” quoth she, whereat a sudden pale,</l>
+          <l n="590" rhyme="b" xml:id="l596">Like lawn being spread upon the blushing rose,</l>
+          <l n="591" rhyme="a" xml:id="l597">Usurps her cheek; she trembles at his tale,</l>
+          <l n="592" rhyme="b" xml:id="l598">And on his neck her yoking arms she throws.</l>
+          <lg type="couplet">
+            <l n="593" rend="indent(2)" rhyme="c" xml:id="l599">She sinketh down, still hanging by his neck,</l>
+            <l n="594" rend="indent(2)" rhyme="c" xml:id="l600">He on her belly falls, she on her back.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="100">
+          <l n="595" rhyme="a" xml:id="l601">Now is she in the very lists of love,</l>
+          <l n="596" rhyme="b" xml:id="l602">Her champion mounted for the hot encounter;</l>
+          <l n="597" rhyme="a" xml:id="l603">All is imaginary she doth prove,</l>
+          <l n="598" rhyme="b" xml:id="l604">He will not manage her, although he mount her,</l>
+          <lg type="couplet">
+            <l n="599" rend="indent(2)" rhyme="c" xml:id="l605">That worse than Tantalus’ is her annoy,</l>
+            <l n="600" rend="indent(2)" rhyme="c" xml:id="l606">To clip Elysium and to lack her joy.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="101">
+          <l n="601" rhyme="a" xml:id="l607">Even so poor birds, deceiv’d with painted grapes,</l>
+          <l n="602" rhyme="b" xml:id="l608">Do surfeit by the eye and pine the maw;</l>
+          <l n="603" rhyme="a" xml:id="l609">Even so she languisheth in her mishaps,</l>
+          <l n="604" rhyme="b" xml:id="l610">As those poor birds that helpless berries saw.</l>
+          <lg type="couplet">
+            <l n="605" rend="indent(2)" rhyme="c" xml:id="l611">The warm effects which she in him finds missing</l>
+            <l n="606" rend="indent(2)" rhyme="c" xml:id="l612">She seeks to kindle with continual kissing.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="102">
+          <l n="607" rhyme="a" xml:id="l613">But all in vain, good queen, it will not be;</l>
+          <l n="608" rhyme="b" xml:id="l614">She hath assay’d as much as may be prov’d.</l>
+          <l n="609" rhyme="a" xml:id="l615">Her pleading hath deserv’d a greater fee;</l>
+          <l n="610" rhyme="b" xml:id="l616">She’s Love, she loves, and yet she is not lov’d.</l>
+          <lg type="couplet">
+            <l n="611" rend="indent(2)" rhyme="c" xml:id="l617">“Fie, fie,” he says, “you crush me, let me go,</l>
+            <l n="612" rend="indent(2)" rhyme="c" xml:id="l618">You have no reason to withhold me so.”</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="103">
+          <l n="613" rhyme="a" xml:id="l619">“Thou hadst been gone,” quoth she, “sweet boy, ere this,</l>
+          <l n="614" rhyme="b" xml:id="l620">But that thou toldst me thou wouldst hunt the boar.</l>
+          <l n="615" rhyme="a" xml:id="l621">O, be advis’d, thou know’st not what it is</l>
+          <l n="616" rhyme="b" xml:id="l622">With javeling’s point a churlish swine to gore,</l>
+          <lg type="couplet">
+            <l n="617" rend="indent(2)" rhyme="c" xml:id="l623">Whose tushes never sheath’d he whetteth still,</l>
+            <l n="618" rend="indent(2)" rhyme="c" xml:id="l624">Like to a mortal butcher bent to kill.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="104">
+          <l n="619" rhyme="a" xml:id="l625">On his bow-back he hath a battle set</l>
+          <l n="620" rhyme="b" xml:id="l626">Of bristly pikes that ever threat his foes,</l>
+          <l n="621" rhyme="a" xml:id="l627">His eyes like glow-worms shine when he doth fret,</l>
+          <l n="622" rhyme="b" xml:id="l628">His snout digs sepulchers where e’er he goes;</l>
+          <lg type="couplet">
+            <l n="623" rend="indent(2)" rhyme="c" xml:id="l629">Being mov’d, he strikes, what e’er is in his way,</l>
+            <l n="624" rend="indent(2)" rhyme="c" xml:id="l630">And whom he strikes his crooked tushes slay.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="105">
+          <l n="625" rhyme="a" xml:id="l631">His brawny sides, with hairy bristles armed,</l>
+          <l n="626" rhyme="b" xml:id="l632">Are better proof than thy spear’s point can enter;</l>
+          <l n="627" rhyme="a" xml:id="l633">His short thick neck cannot be easily harmed;</l>
+          <l n="628" rhyme="b" xml:id="l634">Being ireful, on the lion he will venture.</l>
+          <lg type="couplet">
+            <l n="629" rend="indent(2)" rhyme="c" xml:id="l635">The thorny brambles and embracing bushes,</l>
+            <l n="630" rend="indent(2)" rhyme="c" xml:id="l636">As fearful of him, part, through whom he rushes.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="106">
+          <l n="631" rhyme="a" xml:id="l637">Alas, he nought esteems that face of thine,</l>
+          <l n="632" rhyme="b" xml:id="l638">To which Love’s eyes pays tributary gazes,</l>
+          <l n="633" rhyme="a" xml:id="l639">Nor thy soft hands, sweet lips, and crystal eyne,</l>
+          <l n="634" rhyme="b" xml:id="l640">Whose full perfection all the world amazes,</l>
+          <lg type="couplet">
+            <l n="635" rend="indent(2)" rhyme="c" xml:id="l641">But having thee at vantage (wondrous dread!)</l>
+            <l n="636" rend="indent(2)" rhyme="c" xml:id="l642">Would root these beauties as he roots the mead.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="107">
+          <l n="637" rhyme="a" xml:id="l643">O, let him keep his loathsome cabin still!</l>
+          <l n="638" rhyme="b" xml:id="l644">Beauty hath nought to do with such foul fiends.</l>
+          <l n="639" rhyme="a" xml:id="l645">Come not within his danger by thy will,</l>
+          <l n="640" rhyme="b" xml:id="l646">They that thrive well take counsel of their friends.</l>
+          <lg type="couplet">
+            <l n="641" rend="indent(2)" rhyme="c" xml:id="l647">When thou didst name the boar, not to dissemble,</l>
+            <l n="642" rend="indent(2)" rhyme="c" xml:id="l648">I fear’d thy fortune, and my joints did tremble.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="108">
+          <l n="643" rhyme="a" xml:id="l649">Didst thou not mark my face? Was it not white?</l>
+          <l n="644" rhyme="b" xml:id="l650">Sawest thou not signs of fear lurk in mine eye?</l>
+          <l n="645" rhyme="a" xml:id="l651">Grew I not faint, and fell I not downright?</l>
+          <l n="646" rhyme="b" xml:id="l652">Within my bosom, whereon thou dost lie,</l>
+          <lg type="couplet">
+            <l n="647" rend="indent(2)" rhyme="c" xml:id="l653">My boding heart pants, beats, and takes no rest,</l>
+            <l n="648" rend="indent(2)" rhyme="c" xml:id="l654">But like an earthquake, shakes thee on my breast.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="109">
+          <l n="649" rhyme="a" xml:id="l655">For where Love reigns, disturbing Jealousy</l>
+          <l n="650" rhyme="b" xml:id="l656">Doth call himself Affection’s sentinel,</l>
+          <l n="651" rhyme="a" xml:id="l657">Gives false alarms, suggesteth mutiny,</l>
+          <l n="652" rhyme="b" xml:id="l658">And in a peaceful hour doth cry, “Kill, kill!”</l>
+          <lg type="couplet">
+            <l n="653" rend="indent(2)" rhyme="c" xml:id="l659">Distemp’ring gentle Love in his desire,</l>
+            <l n="654" rend="indent(2)" rhyme="c" xml:id="l660">As air and water do abate the fire.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="110">
+          <l n="655" rhyme="a" xml:id="l661">This sour informer, this bate-breeding spy,</l>
+          <l n="656" rhyme="b" xml:id="l662">This canker that eats up Love’s tender spring,</l>
+          <l n="657" rhyme="a" xml:id="l663">This carry-tale, dissentious Jealousy,</l>
+          <l n="658" rhyme="b" xml:id="l664">That sometime true news, sometime false doth bring,</l>
+          <lg type="couplet">
+            <l n="659" rend="indent(2)" rhyme="c" xml:id="l665">Knocks at my heart, and whispers in mine ear,</l>
+            <l n="660" rend="indent(2)" rhyme="c" xml:id="l666">That if I love thee, I thy death should fear;</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="111">
+          <l n="661" rhyme="a" xml:id="l667">And more than so, presenteth to mine eye</l>
+          <l n="662" rhyme="b" xml:id="l668">The picture of an angry chafing boar,</l>
+          <l n="663" rhyme="a" xml:id="l669">Under whose sharp fangs, on his back doth lie</l>
+          <l n="664" rhyme="b" xml:id="l670">An image like thyself, all stain’d with gore,</l>
+          <lg type="couplet">
+            <l n="665" rend="indent(2)" rhyme="c" xml:id="l671">Whose blood upon the fresh flowers being shed,</l>
+            <l n="666" rend="indent(2)" rhyme="c" xml:id="l672">Doth make them droop with grief and hang the head.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="112">
+          <l n="667" rhyme="a" xml:id="l673">What should I do, seeing thee so indeed,</l>
+          <l n="668" rhyme="b" xml:id="l674">That tremble at th’ imagination?</l>
+          <l n="669" rhyme="a" xml:id="l675">The thought of it doth make my faint heart bleed,</l>
+          <l n="670" rhyme="b" xml:id="l676">And fear doth teach it divination:</l>
+          <lg type="couplet">
+            <l n="671" rend="indent(2)" rhyme="c" xml:id="l677">I prophesy thy death, my living sorrow,</l>
+            <l n="672" rend="indent(2)" rhyme="c" xml:id="l678">If thou encounter with the boar tomorrow.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="113">
+          <l n="673" rhyme="a" xml:id="l679">But if thou needs wilt hunt, be rul’d by me,</l>
+          <l n="674" rhyme="b" xml:id="l680">Uncouple at the timorous flying hare,</l>
+          <l n="675" rhyme="a" xml:id="l681">Or at the fox which lives by subtlety,</l>
+          <l n="676" rhyme="b" xml:id="l682">Or at the roe which no encounter dare;</l>
+          <lg type="couplet">
+            <l n="677" rend="indent(2)" rhyme="c" xml:id="l683">Pursue these fearful creatures o’er the downs,</l>
+            <l n="678" rend="indent(2)" rhyme="c" xml:id="l684">And on thy well-breath’d horse keep with thy hounds.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="114">
+          <l n="679" rhyme="a" xml:id="l685">And when thou hast on foot the purblind hare,</l>
+          <l n="680" rhyme="b" xml:id="l686">Mark the poor wretch, to overshut his troubles,</l>
+          <l n="681" rhyme="a" xml:id="l687">How he outruns the wind, and with what care</l>
+          <l n="682" rhyme="b" xml:id="l688">He cranks and crosses with a thousand doubles:</l>
+          <lg type="couplet">
+            <l n="683" rend="indent(2)" rhyme="c" xml:id="l689">The many musits through the which he goes</l>
+            <l n="684" rend="indent(2)" rhyme="c" xml:id="l690">Are like a labyrinth to amaze his foes.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="115">
+          <l n="685" rhyme="a" xml:id="l691">Sometime he runs among a flock of sheep,</l>
+          <l n="686" rhyme="b" xml:id="l692">To make the cunning hounds mistake their smell,</l>
+          <l n="687" rhyme="a" xml:id="l693">And sometime where earth-delving conies keep,</l>
+          <l n="688" rhyme="b" xml:id="l694">To stop the loud pursuers in their yell,</l>
+          <lg type="couplet">
+            <l n="689" rend="indent(2)" rhyme="c" xml:id="l695">And sometime sorteth with a herd of deer:</l>
+            <l n="690" rend="indent(2)" rhyme="c" xml:id="l696">Danger deviseth shifts, wit waits on fear.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="116">
+          <l n="691" rhyme="a" xml:id="l697">For there his smell with others being mingled,</l>
+          <l n="692" rhyme="b" xml:id="l698">The hot scent-snuffing hounds are driven to doubt,</l>
+          <l n="693" rhyme="a" xml:id="l699">Ceasing their clamorous cry till they have singled</l>
+          <l n="694" rhyme="b" xml:id="l700">With much ado the cold fault cleanly out;</l>
+          <lg type="couplet">
+            <l n="695" rend="indent(2)" rhyme="c" xml:id="l701">Then do they spend their mouths: echo replies,</l>
+            <l n="696" rend="indent(2)" rhyme="c" xml:id="l702">As if another chase were in the skies.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="117">
+          <l n="697" rhyme="a" xml:id="l703">By this, poor Wat, far off upon a hill,</l>
+          <l n="698" rhyme="b" xml:id="l704">Stands on his hinder-legs with list’ning ear,</l>
+          <l n="699" rhyme="a" xml:id="l705">To hearken if his foes pursue him still.</l>
+          <l n="700" rhyme="b" xml:id="l706">Anon their loud alarums he doth hear,</l>
+          <lg type="couplet">
+            <l n="701" rend="indent(2)" rhyme="c" xml:id="l707">And now his grief may be compared well</l>
+            <l n="702" rend="indent(2)" rhyme="c" xml:id="l708">To one sore sick that hears the passing bell.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="118">
+          <l n="703" rhyme="a" xml:id="l709">Then shalt thou see the dew-bedabbled wretch</l>
+          <l n="704" rhyme="b" xml:id="l710">Turn, and return, indenting with the way;</l>
+          <l n="705" rhyme="a" xml:id="l711">Each envious brier his weary legs do scratch,</l>
+          <l n="706" rhyme="b" xml:id="l712">Each shadow makes him stop, each murmur stay,</l>
+          <lg type="couplet">
+            <l n="707" rend="indent(2)" rhyme="c" xml:id="l713">For misery is trodden on by many,</l>
+            <l n="708" rend="indent(2)" rhyme="c" xml:id="l714">And being low, never reliev’d by any.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="119">
+          <l n="709" rhyme="a" xml:id="l715">Lie quietly, and hear a little more,</l>
+          <l n="710" rhyme="b" xml:id="l716">Nay, do not struggle, for thou shalt not rise.</l>
+          <l n="711" rhyme="a" xml:id="l717">To make thee hate the hunting of the boar,</l>
+          <l n="712" rhyme="b" xml:id="l718">Unlike myself thou hear’st me moralize,</l>
+          <lg type="couplet">
+            <l n="713" rend="indent(2)" rhyme="c" xml:id="l719">Applying this to that, and so to so,</l>
+            <l n="714" rend="indent(2)" rhyme="c" xml:id="l720">For love can comment upon every woe.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="120">
+          <l n="715" rhyme="a" xml:id="l721">Where did I leave?” “No matter where,” quoth he,</l>
+          <l n="716" rhyme="b" xml:id="l722">“Leave me, and then the story aptly ends;</l>
+          <l n="717" rhyme="a" xml:id="l723">The night is spent.” “Why, what of that?” quoth she.</l>
+          <l n="718" rhyme="b" xml:id="l724">“I am,” quoth he, “expected of my friends,</l>
+          <lg type="couplet">
+            <l n="719" rend="indent(2)" rhyme="c" xml:id="l725">And now ’tis dark, and going I shall fall.”</l>
+            <l n="720" rend="indent(2)" rhyme="c" xml:id="l726">“In night,” quoth she, “desire sees best of all.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="121">
+          <l n="721" rhyme="a" xml:id="l727">But if thou fall, O then imagine this,</l>
+          <l n="722" rhyme="b" xml:id="l728">The earth, in love with thee, thy footing trips,</l>
+          <l n="723" rhyme="a" xml:id="l729">And all is but to rob thee of a kiss.</l>
+          <l n="724" rhyme="b" xml:id="l730">Rich preys make true men thieves; so do thy lips</l>
+          <lg type="couplet">
+            <l n="725" rend="indent(2)" rhyme="c" xml:id="l731">Make modest Dian cloudy and forlorn,</l>
+            <l n="726" rend="indent(2)" rhyme="c" xml:id="l732">Lest she should steal a kiss and die forsworn.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="122">
+          <l n="727" rhyme="a" xml:id="l733">Now of this dark night I perceive the reason:</l>
+          <l n="728" rhyme="b" xml:id="l734">Cynthia for shame obscures her silver shine,</l>
+          <l n="729" rhyme="a" xml:id="l735">Till forging Nature be condemn’d of treason,</l>
+          <l n="730" rhyme="b" xml:id="l736">For stealing moulds from heaven that were divine,</l>
+          <lg type="couplet">
+            <l n="731" rend="indent(2)" rhyme="c" xml:id="l737">Wherein she fram’d thee, in high heaven’s despite,</l>
+            <l n="732" rend="indent(2)" rhyme="c" xml:id="l738">To shame the sun by day, and her by night.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="123">
+          <l n="733" rhyme="a" xml:id="l739">And therefore hath she brib’d the Destinies</l>
+          <l n="734" rhyme="b" xml:id="l740">To cross the curious workmanship of Nature,</l>
+          <l n="735" rhyme="a" xml:id="l741">To mingle beauty with infirmities,</l>
+          <l n="736" rhyme="b" xml:id="l742">And pure perfection with impure defeature,</l>
+          <lg type="couplet">
+            <l n="737" rend="indent(2)" rhyme="c" xml:id="l743">Making it subject to the tyranny</l>
+            <l n="738" rend="indent(2)" rhyme="c" xml:id="l744">Of mad mischances and much misery:</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="124">
+          <l n="739" rhyme="a" xml:id="l745">As burning fevers, agues pale and faint,</l>
+          <l n="740" rhyme="b" xml:id="l746">Life-poisoning pestilence, and frenzies wood,</l>
+          <l n="741" rhyme="a" xml:id="l747">The marrow-eating sickness, whose attaint</l>
+          <l n="742" rhyme="b" xml:id="l748">Disorder breeds by heating of the blood;</l>
+          <lg type="couplet">
+            <l n="743" rend="indent(2)" rhyme="c" xml:id="l749">Surfeits, impostumes, grief, and damn’d despair</l>
+            <l n="744" rend="indent(2)" rhyme="c" xml:id="l750">Swear Nature’s death for framing thee so fair.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="125">
+          <l n="745" rhyme="a" xml:id="l751">And not the least of all these maladies</l>
+          <l n="746" rhyme="b" xml:id="l752">But in one minute’s fight brings beauty under;</l>
+          <l n="747" rhyme="a" xml:id="l753">Both favor, savor, hue, and qualities,</l>
+          <l n="748" rhyme="b" xml:id="l754">Whereat th’ impartial gazer late did wonder,</l>
+          <lg type="couplet">
+            <l n="749" rend="indent(2)" rhyme="c" xml:id="l755">Are on the sudden wasted, thaw’d, and done,</l>
+            <l n="750" rend="indent(2)" rhyme="c" xml:id="l756">As mountain snow melts with the midday sun.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="126">
+          <l n="751" rhyme="a" xml:id="l757">Therefore despite of fruitless chastity,</l>
+          <l n="752" rhyme="b" xml:id="l758">Love-lacking vestals, and self-loving nuns,</l>
+          <l n="753" rhyme="a" xml:id="l759">That on the earth would breed a scarcity</l>
+          <l n="754" rhyme="b" xml:id="l760">And barren dearth of daughters and of sons,</l>
+          <lg type="couplet">
+            <l n="755" rend="indent(2)" rhyme="c" xml:id="l761">Be prodigal: the lamp that burns by night</l>
+            <l n="756" rend="indent(2)" rhyme="c" xml:id="l762">Dries up his oil to lend the world his light.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="127">
+          <l n="757" rhyme="a" xml:id="l763">What is thy body but a swallowing grave,</l>
+          <l n="758" rhyme="b" xml:id="l764">Seeming to bury that posterity</l>
+          <l n="759" rhyme="a" xml:id="l765">Which by the rights of time thou needs must have,</l>
+          <l n="760" rhyme="b" xml:id="l766">If thou destroy them not in dark obscurity?</l>
+          <lg type="couplet">
+            <l n="761" rend="indent(2)" rhyme="c" xml:id="l767">If so, the world will hold thee in disdain,</l>
+            <l n="762" rend="indent(2)" rhyme="c" xml:id="l768">Sith in thy pride so fair a hope is slain.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="128">
+          <l n="763" rhyme="a" xml:id="l769">So in thyself thyself art made away,</l>
+          <l n="764" rhyme="b" xml:id="l770">A mischief worse than civil home-bred strife,</l>
+          <l n="765" rhyme="a" xml:id="l771">Or theirs whose desperate hands themselves do slay,</l>
+          <l n="766" rhyme="b" xml:id="l772">Or butcher sire that reaves his son of life.</l>
+          <lg type="couplet">
+            <l n="767" rend="indent(2)" rhyme="c" xml:id="l773">Foul cank’ring rust the hidden treasure frets,</l>
+            <l n="768" rend="indent(2)" rhyme="c" xml:id="l774">But gold that’s put to use more gold begets.”</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="129">
+          <l n="769" rhyme="a" xml:id="l775">“Nay then,” quoth Adon, “you will fall again</l>
+          <l n="770" rhyme="b" xml:id="l776">Into your idle over-handled theme.</l>
+          <l n="771" rhyme="a" xml:id="l777">The kiss I gave you is bestow’d in vain,</l>
+          <l n="772" rhyme="b" xml:id="l778">And all in vain you strive against the stream,</l>
+          <lg type="couplet">
+            <l n="773" rend="indent(2)" rhyme="c" xml:id="l779">For by this black-fac’d night, desire’s foul nurse,</l>
+            <l n="774" rend="indent(2)" rhyme="c" xml:id="l780">Your treatise makes me like you worse and worse.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="130">
+          <l n="775" rhyme="a" xml:id="l781">If love have lent you twenty thousand tongues,</l>
+          <l n="776" rhyme="b" xml:id="l782">And every tongue more moving than your own,</l>
+          <l n="777" rhyme="a" xml:id="l783">Bewitching like the wanton mermaids’ songs,</l>
+          <l n="778" rhyme="b" xml:id="l784">Yet from mine ear the tempting tune is blown;</l>
+          <lg type="couplet">
+            <l n="779" rend="indent(2)" rhyme="c" xml:id="l785">For know my heart stands armed in mine ear,</l>
+            <l n="780" rend="indent(2)" rhyme="c" xml:id="l786">And will not let a false sound enter there,</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="131">
+          <l n="781" rhyme="a" xml:id="l787">Lest the deceiving harmony should run</l>
+          <l n="782" rhyme="b" xml:id="l788">Into the quiet closure of my breast,</l>
+          <l n="783" rhyme="a" xml:id="l789">And then my little heart were quite undone,</l>
+          <l n="784" rhyme="b" xml:id="l790">In his bedchamber to be barr’d of rest.</l>
+          <lg type="couplet">
+            <l n="785" rend="indent(2)" rhyme="c" xml:id="l791">No, lady, no, my heart longs not to groan,</l>
+            <l n="786" rend="indent(2)" rhyme="c" xml:id="l792">But soundly sleeps, while now it sleeps alone.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="132">
+          <l n="787" rhyme="a" xml:id="l793">What have you urg’d that I cannot reprove?</l>
+          <l n="788" rhyme="b" xml:id="l794">The path is smooth that leadeth on to danger.</l>
+          <l n="789" rhyme="a" xml:id="l795">I hate not love, but your device in love,</l>
+          <l n="790" rhyme="b" xml:id="l796">That lends embracements unto every stranger.</l>
+          <lg type="couplet">
+            <l n="791" rend="indent(2)" rhyme="c" xml:id="l797">You do it for increase: O strange excuse!</l>
+            <l n="792" rend="indent(2)" rhyme="c" xml:id="l798">When reason is the bawd to lust’s abuse.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="133">
+          <l n="793" rhyme="a" xml:id="l799">Call it not love, for Love to heaven is fled,</l>
+          <l n="794" rhyme="b" xml:id="l800">Since sweating Lust on earth usurp’d his name,</l>
+          <l n="795" rhyme="a" xml:id="l801">Under whose simple semblance he hath fed</l>
+          <l n="796" rhyme="b" xml:id="l802">Upon fresh beauty, blotting it with blame;</l>
+          <lg type="couplet">
+            <l n="797" rend="indent(2)" rhyme="c" xml:id="l803">Which the hot tyrant stains, and soon bereaves,</l>
+            <l n="798" rend="indent(2)" rhyme="c" xml:id="l804">As caterpillars do the tender leaves.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="134">
+          <l n="799" rhyme="a" xml:id="l805">Love comforteth like sunshine after rain,</l>
+          <l n="800" rhyme="b" xml:id="l806">But Lust’s effect is tempest after sun;</l>
+          <l n="801" rhyme="a" xml:id="l807">Love’s gentle spring doth always fresh remain,</l>
+          <l n="802" rhyme="b" xml:id="l808">Lust’s winter comes ere summer half be done;</l>
+          <lg type="couplet">
+            <l n="803" rend="indent(2)" rhyme="c" xml:id="l809">Love surfeits not, Lust like a glutton dies;</l>
+            <l n="804" rend="indent(2)" rhyme="c" xml:id="l810">Love is all truth, Lust full of forged lies.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="135">
+          <l n="805" rhyme="a" xml:id="l811">More I could tell, but more I dare not say,</l>
+          <l n="806" rhyme="b" xml:id="l812">The text is old, the orator too green,</l>
+          <l n="807" rhyme="a" xml:id="l813">Therefore in sadness, now I will away;</l>
+          <l n="808" rhyme="b" xml:id="l814">My face is full of shame, my heart of teen,</l>
+          <lg type="couplet">
+            <l n="809" rend="indent(2)" rhyme="c" xml:id="l815">Mine ears, that to your wanton talk attended,</l>
+            <l n="810" rend="indent(2)" rhyme="c" xml:id="l816">Do burn themselves for having so offended.”</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="136">
+          <l n="811" rhyme="a" xml:id="l817">With this he breaketh from the sweet embrace</l>
+          <l n="812" rhyme="b" xml:id="l818">Of those fair arms which bound him to her breast,</l>
+          <l n="813" rhyme="a" xml:id="l819">And homeward through the dark laund runs apace,</l>
+          <l n="814" rhyme="b" xml:id="l820">Leaves Love upon her back, deeply distress’d.</l>
+          <lg type="couplet">
+            <l n="815" rend="indent(2)" rhyme="c" xml:id="l821">Look how a bright star shooteth from the sky,</l>
+            <l n="816" rend="indent(2)" rhyme="c" xml:id="l822">So glides he in the night from Venus’ eye,</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="137">
+          <l n="817" rhyme="a" xml:id="l823">Which after him she darts, as one on shore</l>
+          <l n="818" rhyme="b" xml:id="l824">Gazing upon a late embarked friend,</l>
+          <l n="819" rhyme="a" xml:id="l825">Till the wild waves will have him seen no more,</l>
+          <l n="820" rhyme="b" xml:id="l826">Whose ridges with the meeting clouds contend;</l>
+          <lg type="couplet">
+            <l n="821" rend="indent(2)" rhyme="c" xml:id="l827">So did the merciless and pitchy night</l>
+            <l n="822" rend="indent(2)" rhyme="c" xml:id="l828">Fold in the object that did feed her sight.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="138">
+          <l n="823" rhyme="a" xml:id="l829">Whereat amaz’d as one that unaware</l>
+          <l n="824" rhyme="b" xml:id="l830">Hath dropp’d a precious jewel in the flood,</l>
+          <l n="825" rhyme="a" xml:id="l831">Or stonish’d as night-wand’rers often are,</l>
+          <l n="826" rhyme="b" xml:id="l832">Their light blown out in some mistrustful wood,</l>
+          <lg type="couplet">
+            <l n="827" rend="indent(2)" rhyme="c" xml:id="l833">Even so confounded in the dark she lay,</l>
+            <l n="828" rend="indent(2)" rhyme="c" xml:id="l834">Having lost the fair discovery of her way.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="139">
+          <l n="829" rhyme="a" xml:id="l835">And now she beats her heart, whereat it groans,</l>
+          <l n="830" rhyme="b" xml:id="l836">That all the neighbor caves, as seeming troubled,</l>
+          <l n="831" rhyme="a" xml:id="l837">Make verbal repetition of her moans;</l>
+          <l n="832" rhyme="b" xml:id="l838">Passion on passion deeply is redoubled:</l>
+          <lg type="couplet">
+            <l n="833" rend="indent(2)" rhyme="c" xml:id="l839">“Ay me!” she cries, and twenty times, “Woe, woe!”</l>
+            <l n="834" rend="indent(2)" rhyme="c" xml:id="l840">And twenty echoes twenty times cry so.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="140">
+          <l n="835" rhyme="a" xml:id="l841">She marking them begins a wailing note,</l>
+          <l n="836" rhyme="b" xml:id="l842">And sings extemporally a woeful ditty,</l>
+          <l n="837" rhyme="a" xml:id="l843">How love makes young men thrall, and old men dote,</l>
+          <l n="838" rhyme="b" xml:id="l844">How love is wise in folly, foolish witty.</l>
+          <lg type="couplet">
+            <l n="839" rend="indent(2)" rhyme="c" xml:id="l845">Her heavy anthem still concludes in woe,</l>
+            <l n="840" rend="indent(2)" rhyme="c" xml:id="l846">And still the choir of echoes answer so.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="141">
+          <l n="841" rhyme="a" xml:id="l847">Her song was tedious, and outwore the night,</l>
+          <l n="842" rhyme="b" xml:id="l848">For lovers’ hours are long, though seeming short;</l>
+          <l n="843" rhyme="a" xml:id="l849">If pleas’d themselves, others they think delight</l>
+          <l n="844" rhyme="b" xml:id="l850">In such-like circumstance, with such-like sport.</l>
+          <lg type="couplet">
+            <l n="845" rend="indent(2)" rhyme="c" xml:id="l851">Their copious stories, oftentimes begun,</l>
+            <l n="846" rend="indent(2)" rhyme="c" xml:id="l852">End without audience, and are never done.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="142">
+          <l n="847" rhyme="a" xml:id="l853">For who hath she to spend the night withal,</l>
+          <l n="848" rhyme="b" xml:id="l854">But idle sounds resembling parasites,</l>
+          <l n="849" rhyme="a" xml:id="l855">Like shrill-tongu’d tapsters answering every call,</l>
+          <l n="850" rhyme="b" xml:id="l856">Soothing the humor of fantastic wits?</l>
+          <lg type="couplet">
+            <l n="851" rend="indent(2)" rhyme="c" xml:id="l857">She says, “’Tis so,” they answer all, “’Tis so,”</l>
+            <l n="852" rend="indent(2)" rhyme="c" xml:id="l858">And would say after her, if she said “No.”</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="143">
+          <l n="853" rhyme="a" xml:id="l859">Lo here the gentle lark, weary of rest,</l>
+          <l n="854" rhyme="b" xml:id="l860">From his moist cabinet mounts up on high,</l>
+          <l n="855" rhyme="a" xml:id="l861">And wakes the morning, from whose silver breast</l>
+          <l n="856" rhyme="b" xml:id="l862">The sun ariseth in his majesty,</l>
+          <lg type="couplet">
+            <l n="857" rend="indent(2)" rhyme="c" xml:id="l863">Who doth the world so gloriously behold</l>
+            <l n="858" rend="indent(2)" rhyme="c" xml:id="l864">That cedar tops and hills seem burnish’d gold.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="144">
+          <l n="859" rhyme="a" xml:id="l865">Venus salutes him with this fair good morrow:</l>
+          <l n="860" rhyme="b" xml:id="l866">“O thou clear god, and patron of all light,</l>
+          <l n="861" rhyme="a" xml:id="l867">From whom each lamp and shining star doth borrow</l>
+          <l n="862" rhyme="b" xml:id="l868">The beauteous influence that makes him bright,</l>
+          <lg type="couplet">
+            <l n="863" rend="indent(2)" rhyme="c" xml:id="l869">There lives a son that suck’d an earthly mother,</l>
+            <l n="864" rend="indent(2)" rhyme="c" xml:id="l870">May lend thee light, as thou dost lend to other.”</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="145">
+          <l n="865" rhyme="a" xml:id="l871">This said, she hasteth to a myrtle grove,</l>
+          <l n="866" rhyme="b" xml:id="l872">Musing the morning is so much o’erworn,</l>
+          <l n="867" rhyme="a" xml:id="l873">And yet she hears no tidings of her love.</l>
+          <l n="868" rhyme="b" xml:id="l874">She hearkens for his hounds and for his horn;</l>
+          <lg type="couplet">
+            <l n="869" rend="indent(2)" rhyme="c" xml:id="l875">Anon she hears them chaunt it lustily,</l>
+            <l n="870" rend="indent(2)" rhyme="c" xml:id="l876">And all in haste she coasteth to the cry.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="146">
+          <l n="871" rhyme="a" xml:id="l877">And as she runs, the bushes in the way,</l>
+          <l n="872" rhyme="b" xml:id="l878">Some catch her by the neck, some kiss her face,</l>
+          <l n="873" rhyme="a" xml:id="l879">Some twin’d about her thigh to make her stay.</l>
+          <l n="874" rhyme="b" xml:id="l880">She wildly breaketh from their strict embrace,</l>
+          <lg type="couplet">
+            <l n="875" rend="indent(2)" rhyme="c" xml:id="l881">Like a milch doe, whose swelling dugs do ache,</l>
+            <l n="876" rend="indent(2)" rhyme="c" xml:id="l882">Hasting to feed her fawn hid in some brake.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="147">
+          <l n="877" rhyme="a" xml:id="l883">By this she hears the hounds are at a bay,</l>
+          <l n="878" rhyme="b" xml:id="l884">Whereat she starts like one that spies an adder</l>
+          <l n="879" rhyme="a" xml:id="l885">Wreath’d up in fatal folds just in his way,</l>
+          <l n="880" rhyme="b" xml:id="l886">The fear whereof doth make him shake and shudder;</l>
+          <lg type="couplet">
+            <l n="881" rend="indent(2)" rhyme="c" xml:id="l887">Even so the timorous yelping of the hounds</l>
+            <l n="882" rend="indent(2)" rhyme="c" xml:id="l888">Appalls her senses, and her spirit confounds.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="148">
+          <l n="883" rhyme="a" xml:id="l889">For now she knows it is no gentle chase,</l>
+          <l n="884" rhyme="b" xml:id="l890">But the blunt boar, rough bear, or lion proud,</l>
+          <l n="885" rhyme="a" xml:id="l891">Because the cry remaineth in one place,</l>
+          <l n="886" rhyme="b" xml:id="l892">Where fearfully the dogs exclaim aloud;</l>
+          <lg type="couplet">
+            <l n="887" rend="indent(2)" rhyme="c" xml:id="l893">Finding their enemy to be so curst,</l>
+            <l n="888" rend="indent(2)" rhyme="c" xml:id="l894">They all strain court’sy who shall cope him first.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="149">
+          <l n="889" rhyme="a" xml:id="l895">This dismal cry rings sadly in her ear,</l>
+          <l n="890" rhyme="b" xml:id="l896">Through which it enters to surprise her heart,</l>
+          <l n="891" rhyme="a" xml:id="l897">Who overcome by doubt, and bloodless fear,</l>
+          <l n="892" rhyme="b" xml:id="l898">With cold-pale weakness numbs each feeling part:</l>
+          <lg type="couplet">
+            <l n="893" rend="indent(2)" rhyme="c" xml:id="l899">Like soldiers when their captain once doth yield,</l>
+            <l n="894" rend="indent(2)" rhyme="c" xml:id="l900">They basely fly, and dare not stay the field.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="150">
+          <l n="895" rhyme="a" xml:id="l901">Thus stands she in a trembling ecstasy,</l>
+          <l n="896" rhyme="b" xml:id="l902">Till cheering up her senses all dismay’d,</l>
+          <l n="897" rhyme="a" xml:id="l903">She tells them ’tis a causeless fantasy,</l>
+          <l n="898" rhyme="b" xml:id="l904">And childish error that they are afraid;</l>
+          <lg type="couplet">
+            <l n="899" rend="indent(2)" rhyme="c" xml:id="l905">Bids them leave quaking, bids them fear no more⁠—</l>
+            <l n="900" rend="indent(2)" rhyme="c" xml:id="l906">And with that word, she spied the hunted boar,</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="151">
+          <l n="901" rhyme="a" xml:id="l907">Whose frothy mouth bepainted all with red,</l>
+          <l n="902" rhyme="b" xml:id="l908">Like milk and blood being mingled both together,</l>
+          <l n="903" rhyme="a" xml:id="l909">A second fear through all her sinews spread,</l>
+          <l n="904" rhyme="b" xml:id="l910">Which madly hurries her she knows not whither;</l>
+          <lg type="couplet">
+            <l n="905" rend="indent(2)" rhyme="c" xml:id="l911">This way she runs, and now she will no further,</l>
+            <l n="906" rend="indent(2)" rhyme="c" xml:id="l912">But back retires to rate the boar for murder.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="152">
+          <l n="907" rhyme="a" xml:id="l913">A thousand spleens bear her a thousand ways,</l>
+          <l n="908" rhyme="b" xml:id="l914">She treads the path that she untreads again;</l>
+          <l n="909" rhyme="a" xml:id="l915">Her more than haste is mated with delays,</l>
+          <l n="910" rhyme="b" xml:id="l916">Like the proceedings of a drunken brain,</l>
+          <lg type="couplet">
+            <l n="911" rend="indent(2)" rhyme="c" xml:id="l917">Full of respects, yet nought at all respecting,</l>
+            <l n="912" rend="indent(2)" rhyme="c" xml:id="l918">In hand with all things, nought at all effecting.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="153">
+          <l n="913" rhyme="a" xml:id="l919">Here kennell’d in a brake she finds a hound,</l>
+          <l n="914" rhyme="b" xml:id="l920">And asks the weary caitiff for his master,</l>
+          <l n="915" rhyme="a" xml:id="l921">And there another licking of his wound,</l>
+          <l n="916" rhyme="b" xml:id="l922">’Gainst venom’d sores the only sovereign plaster,</l>
+          <lg type="couplet">
+            <l n="917" rend="indent(2)" rhyme="c" xml:id="l923">And here she meets another sadly scowling,</l>
+            <l n="918" rend="indent(2)" rhyme="c" xml:id="l924">To whom she speaks, and he replies with howling.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="154">
+          <l n="919" rhyme="a" xml:id="l925">When he hath ceas’d his ill-resounding noise,</l>
+          <l n="920" rhyme="b" xml:id="l926">Another flap-mouth’d mourner, black and grim,</l>
+          <l n="921" rhyme="a" xml:id="l927">Against the welkin volleys out his voice;</l>
+          <l n="922" rhyme="b" xml:id="l928">Another, and another, answer him,</l>
+          <lg type="couplet">
+            <l n="923" rend="indent(2)" rhyme="c" xml:id="l929">Clapping their proud tails to the ground below,</l>
+            <l n="924" rend="indent(2)" rhyme="c" xml:id="l930">Shaking their scratch’d ears, bleeding as they go.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="155">
+          <l n="925" rhyme="a" xml:id="l931">Look how the world’s poor people are amazed</l>
+          <l n="926" rhyme="b" xml:id="l932">At apparitions, signs, and prodigies,</l>
+          <l n="927" rhyme="a" xml:id="l933">Whereon with fearful eyes they long have gazed,</l>
+          <l n="928" rhyme="b" xml:id="l934">Infusing them with dreadful prophecies;</l>
+          <lg type="couplet">
+            <l n="929" rend="indent(2)" rhyme="c" xml:id="l935">So she at these sad signs draws up her breath,</l>
+            <l n="930" rend="indent(2)" rhyme="c" xml:id="l936">And sighing it again, exclaims on Death.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="156">
+          <l n="931" rhyme="a" xml:id="l937">“Hard-favor’d tyrant, ugly, meager, lean,</l>
+          <l n="932" rhyme="b" xml:id="l938">Hateful divorce of love”—thus chides she Death⁠—</l>
+          <l n="933" rhyme="a" xml:id="l939">“Grim-grinning ghost, earth’s worm, what dost thou mean</l>
+          <l n="934" rhyme="b" xml:id="l940">To stifle beauty, and to steal his breath?</l>
+          <lg type="couplet">
+            <l n="935" rend="indent(2)" rhyme="c" xml:id="l941">Who when he liv’d, his breath and beauty set</l>
+            <l n="936" rend="indent(2)" rhyme="c" xml:id="l942">Gloss on the rose, smell to the violet.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="157">
+          <l n="937" rhyme="a" xml:id="l943">If he be dead—O no, it cannot be,</l>
+          <l n="938" rhyme="b" xml:id="l944">Seeing his beauty, thou shouldst strike at it:</l>
+          <l n="939" rhyme="a" xml:id="l945">O yes, it may, thou hast no eyes to see,</l>
+          <l n="940" rhyme="b" xml:id="l946">But hatefully at random dost thou hit.</l>
+          <lg type="couplet">
+            <l n="941" rend="indent(2)" rhyme="c" xml:id="l947">Thy mark is feeble age, but thy false dart</l>
+            <l n="942" rend="indent(2)" rhyme="c" xml:id="l948">Mistakes that aim, and cleaves an infant’s heart.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="158">
+          <l n="943" rhyme="a" xml:id="l949">Hadst thou but bid beware, then he had spoke,</l>
+          <l n="944" rhyme="b" xml:id="l950">And hearing him, thy power had lost his power.</l>
+          <l n="945" rhyme="a" xml:id="l951">The Destinies will curse thee for this stroke:</l>
+          <l n="946" rhyme="b" xml:id="l952">They bid thee crop a weed, thou pluck’st a flower.</l>
+          <lg type="couplet">
+            <l n="947" rend="indent(2)" rhyme="c" xml:id="l953">Love’s golden arrow at him should have fled,</l>
+            <l n="948" rend="indent(2)" rhyme="c" xml:id="l954">And not Death’s ebon dart to strike him dead.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="159">
+          <l n="949" rhyme="a" xml:id="l955">Dost thou drink tears, that thou provok’st such weeping?</l>
+          <l n="950" rhyme="b" xml:id="l956">What may a heavy groan advantage thee?</l>
+          <l n="951" rhyme="a" xml:id="l957">Why hast thou cast into eternal sleeping</l>
+          <l n="952" rhyme="b" xml:id="l958">Those eyes that taught all other eyes to see?</l>
+          <lg type="couplet">
+            <l n="953" rend="indent(2)" rhyme="c" xml:id="l959">Now Nature cares not for thy mortal vigor,</l>
+            <l n="954" rend="indent(2)" rhyme="c" xml:id="l960">Since her best work is ruin’d with thy rigor.”</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="160">
+          <l n="955" rhyme="a" xml:id="l961">Here overcome, as one full of despair,</l>
+          <l n="956" rhyme="b" xml:id="l962">She vail’d her eyelids, who like sluices stopp’d</l>
+          <l n="957" rhyme="a" xml:id="l963">The crystal tide that from her two cheeks fair</l>
+          <l n="958" rhyme="b" xml:id="l964">In the sweet channel of her bosom dropp’d;</l>
+          <lg type="couplet">
+            <l n="959" rend="indent(2)" rhyme="c" xml:id="l965">But through the flood-gates breaks the silver rain,</l>
+            <l n="960" rend="indent(2)" rhyme="c" xml:id="l966">And with his strong course opens them again.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="161">
+          <l n="961" rhyme="a" xml:id="l967">O how her eyes and tears did lend and borrow!</l>
+          <l n="962" rhyme="b" xml:id="l968">Her eye seen in the tears, tears in her eye,</l>
+          <l n="963" rhyme="a" xml:id="l969">Both crystals, where they view’d each other’s sorrow,</l>
+          <l n="964" rhyme="b" xml:id="l970">Sorrow that friendly sighs sought still to dry;</l>
+          <lg type="couplet">
+            <l n="965" rend="indent(2)" rhyme="c" xml:id="l971">But like a stormy day, now wind, now rain,</l>
+            <l n="966" rend="indent(2)" rhyme="c" xml:id="l972">Sighs dry her cheeks, tears make them wet again.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="162">
+          <l n="967" rhyme="a" xml:id="l973">Variable passions throng her constant woe,</l>
+          <l n="968" rhyme="b" xml:id="l974">As striving who should best become her grief;</l>
+          <l n="969" rhyme="a" xml:id="l975">All entertain’d, each passion labors so,</l>
+          <l n="970" rhyme="b" xml:id="l976">That every present sorrow seemeth chief,</l>
+          <lg type="couplet">
+            <l n="971" rend="indent(2)" rhyme="c" xml:id="l977">But none is best; then join they all together,</l>
+            <l n="972" rend="indent(2)" rhyme="c" xml:id="l978">Like many clouds consulting for foul weather.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="163">
+          <l n="973" rhyme="a" xml:id="l979">By this, far off, she hears some huntsman hallow;</l>
+          <l n="974" rhyme="b" xml:id="l980">A nurse’s song ne’er pleas’d her babe so well.</l>
+          <l n="975" rhyme="a" xml:id="l981">The dire imagination she did follow</l>
+          <l n="976" rhyme="b" xml:id="l982">This sound of hope doth labor to expel,</l>
+          <lg type="couplet">
+            <l n="977" rend="indent(2)" rhyme="c" xml:id="l983">For now reviving joy bids her rejoice,</l>
+            <l n="978" rend="indent(2)" rhyme="c" xml:id="l984">And flatters her it is Adonis’ voice.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="164">
+          <l n="979" rhyme="a" xml:id="l985">Whereat her tears began to turn their tide,</l>
+          <l n="980" rhyme="b" xml:id="l986">Being prison’d in her eye, like pearls in glass,</l>
+          <l n="981" rhyme="a" xml:id="l987">Yet sometimes falls an orient drop beside,</l>
+          <l n="982" rhyme="b" xml:id="l988">Which her cheek melts, as scorning it should pass</l>
+          <lg type="couplet">
+            <l n="983" rend="indent(2)" rhyme="c" xml:id="l989">To wash the foul face of the sluttish ground,</l>
+            <l n="984" rend="indent(2)" rhyme="c" xml:id="l990">Who is but drunken when she seemeth drown’d.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="165">
+          <l n="985" rhyme="a" xml:id="l991">O hard-believing love, how strange it seems!</l>
+          <l n="986" rhyme="b" xml:id="l992">Not to believe, and yet too credulous:</l>
+          <l n="987" rhyme="a" xml:id="l993">Thy weal and woe are both of them extremes;</l>
+          <l n="988" rhyme="b" xml:id="l994">Despair and hope makes thee ridiculous:</l>
+          <lg type="couplet">
+            <l n="989" rend="indent(2)" rhyme="c" xml:id="l995">The one doth flatter thee in thoughts unlikely,</l>
+            <l n="990" rend="indent(2)" rhyme="c" xml:id="l996">In likely thoughts the other kills thee quickly.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="166">
+          <l n="991" rhyme="a" xml:id="l997">Now she unweaves the web that she hath wrought,</l>
+          <l n="992" rhyme="b" xml:id="l998">Adonis lives, and Death is not to blame;</l>
+          <l n="993" rhyme="a" xml:id="l999">It was not she that call’d him all to naught;</l>
+          <l n="994" rhyme="b" xml:id="l1000">Now she adds honors to his hateful name:</l>
+          <lg type="couplet">
+            <l n="995" rend="indent(2)" rhyme="c" xml:id="l1001">She clepes him king of graves, and grave for kings,</l>
+            <l n="996" rend="indent(2)" rhyme="c" xml:id="l1002">Imperious supreme of all mortal things.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="167">
+          <l n="997" rhyme="a" xml:id="l1003">“No, no,” quoth she, “sweet Death, I did but jest,</l>
+          <l n="998" rhyme="b" xml:id="l1004">Yet pardon me, I felt a kind of fear</l>
+          <l n="999" rhyme="a" xml:id="l1005">When as I met the boar, that bloody beast,</l>
+          <l n="1000" rhyme="b" xml:id="l1006">Which knows no pity, but is still severe;</l>
+          <lg type="couplet">
+            <l n="1001" rend="indent(2)" rhyme="c" xml:id="l1007">Then, gentle shadow (truth I must confess),</l>
+            <l n="1002" rend="indent(2)" rhyme="c" xml:id="l1008">I rail’d on thee, fearing my love’s decesse.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="168">
+          <l n="1003" rhyme="a" xml:id="l1009">’Tis not my fault, the boar provok’d my tongue,</l>
+          <l n="1004" rhyme="b" xml:id="l1010">Be wreak’d on him, invisible commander;</l>
+          <l n="1005" rhyme="a" xml:id="l1011">’Tis he, foul creature, that hath done thee wrong,</l>
+          <l n="1006" rhyme="b" xml:id="l1012">I did but act, he’s author of thy slander.</l>
+          <lg type="couplet">
+            <l n="1007" rend="indent(2)" rhyme="c" xml:id="l1013">Grief hath two tongues, and never woman yet</l>
+            <l n="1008" rend="indent(2)" rhyme="c" xml:id="l1014">Could rule them both without ten women’s wit.”</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="169">
+          <l n="1009" rhyme="a" xml:id="l1015">Thus hoping that Adonis is alive,</l>
+          <l n="1010" rhyme="b" xml:id="l1016">Her rash suspect she doth extenuate,</l>
+          <l n="1011" rhyme="a" xml:id="l1017">And that his beauty may the better thrive,</l>
+          <l n="1012" rhyme="b" xml:id="l1018">With Death she humbly doth insinuate;</l>
+          <lg type="couplet">
+            <l n="1013" rend="indent(2)" rhyme="c" xml:id="l1019">Tells him of trophies, statues, tombs, and stories</l>
+            <l n="1014" rend="indent(2)" rhyme="c" xml:id="l1020">His victories, his triumphs, and his glories.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="170">
+          <l n="1015" rhyme="a" xml:id="l1021">“O Jove,” quoth she, “how much a fool was I,</l>
+          <l n="1016" rhyme="b" xml:id="l1022">To be of such a weak and silly mind,</l>
+          <l n="1017" rhyme="a" xml:id="l1023">To wail his death who lives, and must not die</l>
+          <l n="1018" rhyme="b" xml:id="l1024">Till mutual overthrow of mortal kind!</l>
+          <lg type="couplet">
+            <l n="1019" rend="indent(2)" rhyme="c" xml:id="l1025">For he being dead, with him is beauty slain,</l>
+            <l n="1020" rend="indent(2)" rhyme="c" xml:id="l1026">And beauty dead, black chaos comes again.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="171">
+          <l n="1021" rhyme="a" xml:id="l1027">Fie, fie, fond love, thou art as full of fear</l>
+          <l n="1022" rhyme="b" xml:id="l1028">As one with treasure laden, hemm’d with thieves;</l>
+          <l n="1023" rhyme="a" xml:id="l1029">Trifles, unwitnessed with eye or ear,</l>
+          <l n="1024" rhyme="b" xml:id="l1030">Thy coward heart with false bethinking grieves.”</l>
+          <lg type="couplet">
+            <l n="1025" rend="indent(2)" rhyme="c" xml:id="l1031">Even at this word she hears a merry horn,</l>
+            <l n="1026" rend="indent(2)" rhyme="c" xml:id="l1032">Whereat she leaps, that was but late forlorn.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="172">
+          <l n="1027" rhyme="a" xml:id="l1033">As falcons to the lure, away she flies,</l>
+          <l n="1028" rhyme="b" xml:id="l1034">The grass stoops not, she treads on it so light,</l>
+          <l n="1029" rhyme="a" xml:id="l1035">And in her haste unfortunately spies</l>
+          <l n="1030" rhyme="b" xml:id="l1036">The foul boar’s conquest on her fair delight,</l>
+          <lg type="couplet">
+            <l n="1031" rend="indent(2)" rhyme="c" xml:id="l1037">Which seen, her eyes as murd’red with the view,</l>
+            <l n="1032" rend="indent(2)" rhyme="c" xml:id="l1038">Like stars asham’d of day, themselves withdrew;</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="173">
+          <l n="1033" rhyme="a" xml:id="l1039">Or as the snail, whose tender horns being hit,</l>
+          <l n="1034" rhyme="b" xml:id="l1040">Shrinks backward in his shelly cave with pain,</l>
+          <l n="1035" rhyme="a" xml:id="l1041">And there, all smoth’red up, in shade doth sit,</l>
+          <l n="1036" rhyme="b" xml:id="l1042">Long after fearing to creep forth again;</l>
+          <lg type="couplet">
+            <l n="1037" rend="indent(2)" rhyme="c" xml:id="l1043">So at his bloody view her eyes are fled</l>
+            <l n="1038" rend="indent(2)" rhyme="c" xml:id="l1044">Into the deep-dark cabins of her head,</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="174">
+          <l n="1039" rhyme="a" xml:id="l1045">Where they resign their office, and their light,</l>
+          <l n="1040" rhyme="b" xml:id="l1046">To the disposing of her troubled brain,</l>
+          <l n="1041" rhyme="a" xml:id="l1047">Who bids them still consort with ugly night,</l>
+          <l n="1042" rhyme="b" xml:id="l1048">And never wound the heart with looks again,</l>
+          <lg type="couplet">
+            <l n="1043" rend="indent(2)" rhyme="c" xml:id="l1049">Who like a king perplexed in his throne,</l>
+            <l n="1044" rend="indent(2)" rhyme="c" xml:id="l1050">By their suggestion, gives a deadly groan.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="175">
+          <l n="1045" rhyme="a" xml:id="l1051">Whereat each tributary subject quakes,</l>
+          <l n="1046" rhyme="b" xml:id="l1052">As when the wind imprison’d in the ground,</l>
+          <l n="1047" rhyme="a" xml:id="l1053">Struggling for passage, earth’s foundation shakes,</l>
+          <l n="1048" rhyme="b" xml:id="l1054">Which with cold terror doth men’s minds confound.</l>
+          <lg type="couplet">
+            <l n="1049" rend="indent(2)" rhyme="c" xml:id="l1055">This mutiny each part doth so surprise</l>
+            <l n="1050" rend="indent(2)" rhyme="c" xml:id="l1056">That from their dark beds once more leap her eyes,</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="176">
+          <l n="1051" rhyme="a" xml:id="l1057">And being open’d, threw unwilling light</l>
+          <l n="1052" rhyme="b" xml:id="l1058">Upon the wide wound that the boar had trench’d</l>
+          <l n="1053" rhyme="a" xml:id="l1059">In his soft flank, whose wonted lily white</l>
+          <l n="1054" rhyme="b" xml:id="l1060">With purple tears, that his wound wept, was drench’d.</l>
+          <lg type="couplet">
+            <l n="1055" rend="indent(2)" rhyme="c" xml:id="l1061">No flow’r was nigh, no grass, herb, leaf, or weed,</l>
+            <l n="1056" rend="indent(2)" rhyme="c" xml:id="l1062">But stole his blood, and seem’d with him to bleed.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="177">
+          <l n="1057" rhyme="a" xml:id="l1063">This solemn sympathy poor Venus noteth,</l>
+          <l n="1058" rhyme="b" xml:id="l1064">Over one shoulder doth she hang her head;</l>
+          <l n="1059" rhyme="a" xml:id="l1065">Dumbly she passions, franticly she doteth,</l>
+          <l n="1060" rhyme="b" xml:id="l1066">She thinks he could not die, he is not dead;</l>
+          <lg type="couplet">
+            <l n="1061" rend="indent(2)" rhyme="c" xml:id="l1067">Her voice is stopp’d, her joints forget to bow,</l>
+            <l n="1062" rend="indent(2)" rhyme="c" xml:id="l1068">Her eyes are mad that they have wept till now.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="178">
+          <l n="1063" rhyme="a" xml:id="l1069">Upon his hurt she looks so steadfastly,</l>
+          <l n="1064" rhyme="b" xml:id="l1070">That her sight dazzling makes the wound seem three,</l>
+          <l n="1065" rhyme="a" xml:id="l1071">And then she reprehends her mangling eye,</l>
+          <l n="1066" rhyme="b" xml:id="l1072">That makes more gashes where no breach should be.</l>
+          <lg type="couplet">
+            <l n="1067" rend="indent(2)" rhyme="c" xml:id="l1073">His face seems twain, each several limb is doubled,</l>
+            <l n="1068" rend="indent(2)" rhyme="c" xml:id="l1074">For oft the eye mistakes, the brain being troubled.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="179">
+          <l n="1069" rhyme="a" xml:id="l1075">“My tongue cannot express my grief for one,</l>
+          <l n="1070" rhyme="b" xml:id="l1076">And yet,” quoth she, “behold two Adons dead!</l>
+          <l n="1071" rhyme="a" xml:id="l1077">My sighs are blown away, my salt tears gone,</l>
+          <l n="1072" rhyme="b" xml:id="l1078">Mine eyes are turn’d to fire, my heart to lead:</l>
+          <lg type="couplet">
+            <l n="1073" rend="indent(2)" rhyme="c" xml:id="l1079">Heavy heart’s lead, melt at mine eyes’ red fire,</l>
+            <l n="1074" rend="indent(2)" rhyme="c" xml:id="l1080">So shall I die by drops of hot desire.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="180">
+          <l n="1075" rhyme="a" xml:id="l1081">Alas, poor world, what treasure hast thou lost!</l>
+          <l n="1076" rhyme="b" xml:id="l1082">What face remains alive that’s worth the viewing?</l>
+          <l n="1077" rhyme="a" xml:id="l1083">Whose tongue is music now? What canst thou boast</l>
+          <l n="1078" rhyme="b" xml:id="l1084">Of things long since, or any thing ensuing?</l>
+          <lg type="couplet">
+            <l n="1079" rend="indent(2)" rhyme="c" xml:id="l1085">The flowers are sweet, their colors fresh and trim,</l>
+            <l n="1080" rend="indent(2)" rhyme="c" xml:id="l1086">But true sweet beauty liv’d and died with him.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="181">
+          <l n="1081" rhyme="a" xml:id="l1087">Bonnet nor veil henceforth no creature wear!</l>
+          <l n="1082" rhyme="b" xml:id="l1088">Nor sun nor wind will ever strive to kiss you:</l>
+          <l n="1083" rhyme="a" xml:id="l1089">Having no fair to lose, you need not fear,</l>
+          <l n="1084" rhyme="b" xml:id="l1090">The sun doth scorn you, and the wind doth hiss you.</l>
+          <lg type="couplet">
+            <l n="1085" rend="indent(2)" rhyme="c" xml:id="l1091">But when Adonis liv’d, sun and sharp air</l>
+            <l n="1086" rend="indent(2)" rhyme="c" xml:id="l1092">Lurk’d like two thieves, to rob him of his fair.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="182">
+          <l n="1087" rhyme="a" xml:id="l1093">And therefore would he put his bonnet on,</l>
+          <l n="1088" rhyme="b" xml:id="l1094">Under whose brim the gaudy sun would peep;</l>
+          <l n="1089" rhyme="a" xml:id="l1095">The wind would blow it off, and being gone,</l>
+          <l n="1090" rhyme="b" xml:id="l1096">Play with his locks; then would Adonis weep;</l>
+          <lg type="couplet">
+            <l n="1091" rend="indent(2)" rhyme="c" xml:id="l1097">And straight, in pity of his tender years,</l>
+            <l n="1092" rend="indent(2)" rhyme="c" xml:id="l1098">They both would strive who first should dry his tears.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="183">
+          <l n="1093" rhyme="a" xml:id="l1099">To see his face the lion walk’d along</l>
+          <l n="1094" rhyme="b" xml:id="l1100">Behind some hedge, because he would not fear him;</l>
+          <l n="1095" rhyme="a" xml:id="l1101">To recreate himself when he hath song,</l>
+          <l n="1096" rhyme="b" xml:id="l1102">The tiger would be tame, and gently hear him;</l>
+          <lg type="couplet">
+            <l n="1097" rend="indent(2)" rhyme="c" xml:id="l1103">If he had spoke, the wolf would leave his prey,</l>
+            <l n="1098" rend="indent(2)" rhyme="c" xml:id="l1104">And never fright the silly lamb that day.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="184">
+          <l n="1099" rhyme="a" xml:id="l1105">When he beheld his shadow in the brook,</l>
+          <l n="1100" rhyme="b" xml:id="l1106">The fishes spread on it their golden gills;</l>
+          <l n="1101" rhyme="a" xml:id="l1107">When he was by, the birds such pleasure took,</l>
+          <l n="1102" rhyme="b" xml:id="l1108">That some would sing, some other in their bills</l>
+          <lg type="couplet">
+            <l n="1103" rend="indent(2)" rhyme="c" xml:id="l1109">Would bring him mulberries and ripe-red cherries:</l>
+            <l n="1104" rend="indent(2)" rhyme="c" xml:id="l1110">He fed them with his sight, they him with berries.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="185">
+          <l n="1105" rhyme="a" xml:id="l1111">But this foul, grim, and urchin-snouted boar,</l>
+          <l n="1106" rhyme="b" xml:id="l1112">Whose downward eye still looketh for a grave,</l>
+          <l n="1107" rhyme="a" xml:id="l1113">Ne’er saw the beauteous livery that he wore⁠—</l>
+          <l n="1108" rhyme="b" xml:id="l1114">Witness the entertainment that he gave.</l>
+          <lg type="couplet">
+            <l n="1109" rend="indent(2)" rhyme="c" xml:id="l1115">If he did see his face, why then I know</l>
+            <l n="1110" rend="indent(2)" rhyme="c" xml:id="l1116">He thought to kiss him, and hath kill’d him so.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="186">
+          <l n="1111" rhyme="a" xml:id="l1117">’Tis true, ’tis true, thus was Adonis slain:</l>
+          <l n="1112" rhyme="b" xml:id="l1118">He ran upon the boar with his sharp spear,</l>
+          <l n="1113" rhyme="a" xml:id="l1119">Who did not whet his teeth at him again,</l>
+          <l n="1114" rhyme="b" xml:id="l1120">But by a kiss thought to persuade him there;</l>
+          <lg type="couplet">
+            <l n="1115" rend="indent(2)" rhyme="c" xml:id="l1121">And nousling in his flank, the loving swine</l>
+            <l n="1116" rend="indent(2)" rhyme="c" xml:id="l1122">Sheath’d unaware the tusk in his soft groin.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="187">
+          <l n="1117" rhyme="a" xml:id="l1123">Had I been tooth’d like him, I must confess,</l>
+          <l n="1118" rhyme="b" xml:id="l1124">With kissing him I should have kill’d him first,</l>
+          <l n="1119" rhyme="a" xml:id="l1125">But he is dead, and never did he bless</l>
+          <l n="1120" rhyme="b" xml:id="l1126">My youth with his, the more am I accurs’d.”</l>
+          <lg type="couplet">
+            <l n="1121" rend="indent(2)" rhyme="c" xml:id="l1127">With this she falleth in the place she stood,</l>
+            <l n="1122" rend="indent(2)" rhyme="c" xml:id="l1128">And stains her face with his congealed blood.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="188">
+          <l n="1123" rhyme="a" xml:id="l1129">She looks upon his lips, and they are pale,</l>
+          <l n="1124" rhyme="b" xml:id="l1130">She takes him by the hand, and that is cold,</l>
+          <l n="1125" rhyme="a" xml:id="l1131">She whispers in his ears a heavy tale,</l>
+          <l n="1126" rhyme="b" xml:id="l1132">As if they heard the woeful words she told;</l>
+          <lg type="couplet">
+            <l n="1127" rend="indent(2)" rhyme="c" xml:id="l1133">She lifts the coffer-lids that close his eyes,</l>
+            <l n="1128" rend="indent(2)" rhyme="c" xml:id="l1134">Where lo, two lamps burnt out in darkness lies;</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="189">
+          <l n="1129" rhyme="a" xml:id="l1135">Two glasses, where herself herself beheld</l>
+          <l n="1130" rhyme="b" xml:id="l1136">A thousand times, and now no more reflect,</l>
+          <l n="1131" rhyme="a" xml:id="l1137">Their virtue lost, wherein they late excell’d,</l>
+          <l n="1132" rhyme="b" xml:id="l1138">And every beauty robb’d of his effect.</l>
+          <lg type="couplet">
+            <l n="1133" rend="indent(2)" rhyme="c" xml:id="l1139">“Wonder of time,” quoth she, “this is my spite,</l>
+            <l n="1134" rend="indent(2)" rhyme="c" xml:id="l1140">That thou being dead, the day should yet be light.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="190">
+          <l n="1135" rhyme="a" xml:id="l1141">Since thou art dead, lo here I prophesy,</l>
+          <l n="1136" rhyme="b" xml:id="l1142">Sorrow on love hereafter shall attend;</l>
+          <l n="1137" rhyme="a" xml:id="l1143">It shall be waited on with jealousy,</l>
+          <l n="1138" rhyme="b" xml:id="l1144">Find sweet beginning, but unsavory end;</l>
+          <lg type="couplet">
+            <l n="1139" rend="indent(2)" rhyme="c" xml:id="l1145">Ne’er settled equally, but high or low,</l>
+            <l n="1140" rend="indent(2)" rhyme="c" xml:id="l1146">That all love’s pleasure shall not match his woe.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="191">
+          <l n="1141" rhyme="a" xml:id="l1147">It shall be fickle, false, and full of fraud,</l>
+          <l n="1142" rhyme="b" xml:id="l1148">Bud, and be blasted, in a breathing while,</l>
+          <l n="1143" rhyme="a" xml:id="l1149">The bottom poison, and the top o’erstraw’d</l>
+          <l n="1144" rhyme="b" xml:id="l1150">With sweets that shall the truest sight beguile;</l>
+          <lg type="couplet">
+            <l n="1145" rend="indent(2)" rhyme="c" xml:id="l1151">The strongest body shall it make most weak,</l>
+            <l n="1146" rend="indent(2)" rhyme="c" xml:id="l1152">Strike the wise dumb, and teach the fool to speak.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="192">
+          <l n="1147" rhyme="a" xml:id="l1153">It shall be sparing, and too full of riot,</l>
+          <l n="1148" rhyme="b" xml:id="l1154">Teaching decrepit age to tread the measures;</l>
+          <l n="1149" rhyme="a" xml:id="l1155">The staring ruffian shall it keep in quiet,</l>
+          <l n="1150" rhyme="b" xml:id="l1156">Pluck down the rich, enrich the poor with treasures;</l>
+          <lg type="couplet">
+            <l n="1151" rend="indent(2)" rhyme="c" xml:id="l1157">It shall be raging mad, and silly mild,</l>
+            <l n="1152" rend="indent(2)" rhyme="c" xml:id="l1158">Make the young old, the old become a child.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="193">
+          <l n="1153" rhyme="a" xml:id="l1159">It shall suspect where is no cause of fear,</l>
+          <l n="1154" rhyme="b" xml:id="l1160">It shall not fear where it should most mistrust,</l>
+          <l n="1155" rhyme="a" xml:id="l1161">It shall be merciful, and too severe,</l>
+          <l n="1156" rhyme="b" xml:id="l1162">And most deceiving when it seems most just;</l>
+          <lg type="couplet">
+            <l n="1157" rend="indent(2)" rhyme="c" xml:id="l1163">Perverse it shall be, where it shows most toward,</l>
+            <l n="1158" rend="indent(2)" rhyme="c" xml:id="l1164">Put fear to valor, courage to the coward.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="194">
+          <l n="1159" rhyme="a" xml:id="l1165">It shall be cause of war and dire events,</l>
+          <l n="1160" rhyme="b" xml:id="l1166">And set dissension ’twixt the son and sire,</l>
+          <l n="1161" rhyme="a" xml:id="l1167">Subject and servile to all discontents,</l>
+          <l n="1162" rhyme="b" xml:id="l1168">As dry combustious matter is to fire.</l>
+          <lg type="couplet">
+            <l n="1163" rend="indent(2)" rhyme="c" xml:id="l1169">Sith in his prime, Death doth my love destroy,</l>
+            <l n="1164" rend="indent(2)" rhyme="c" xml:id="l1170">They that love best, their loves shall not enjoy.”</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="195">
+          <l n="1165" rhyme="a" xml:id="l1171">By this the boy that by her side lay kill’d</l>
+          <l n="1166" rhyme="b" xml:id="l1172">Was melted like a vapor from her sight,</l>
+          <l n="1167" rhyme="a" xml:id="l1173">And in his blood that on the ground lay spill’d,</l>
+          <l n="1168" rhyme="b" xml:id="l1174">A purple flow’r sprung up, check’red with white,</l>
+          <lg type="couplet">
+            <l n="1169" rend="indent(2)" rhyme="c" xml:id="l1175">Resembling well his pale cheeks and the blood</l>
+            <l n="1170" rend="indent(2)" rhyme="c" xml:id="l1176">Which in round drops upon their whiteness stood.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="196">
+          <l n="1171" rhyme="a" xml:id="l1177">She bows her head, the new-sprung flow’r to smell,</l>
+          <l n="1172" rhyme="b" xml:id="l1178">Comparing it to her Adonis’ breath,</l>
+          <l n="1173" rhyme="a" xml:id="l1179">And says within her bosom it shall dwell,</l>
+          <l n="1174" rhyme="b" xml:id="l1180">Since he himself is reft from her by death.</l>
+          <lg type="couplet">
+            <l n="1175" rend="indent(2)" rhyme="c" xml:id="l1181">She crops the stalk, and in the breach appears</l>
+            <l n="1176" rend="indent(2)" rhyme="c" xml:id="l1182">Green-dropping sap, which she compares to tears.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="197">
+          <l n="1177" rhyme="a" xml:id="l1183">“Poor flow’r,” quoth she, “this was thy father’s guise⁠—</l>
+          <l n="1178" rhyme="b" xml:id="l1184">Sweet issue of a more sweet-smelling sire⁠—</l>
+          <l n="1179" rhyme="a" xml:id="l1185">For every little grief to wet his eyes;</l>
+          <l n="1180" rhyme="b" xml:id="l1186">To grow unto himself was his desire,</l>
+          <lg type="couplet">
+            <l n="1181" rend="indent(2)" rhyme="c" xml:id="l1187">And so ’tis thine, but know it is as good</l>
+            <l n="1182" rend="indent(2)" rhyme="c" xml:id="l1188">To wither in my breast as in his blood.</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="198">
+          <l n="1183" rhyme="a" xml:id="l1189">Here was thy father’s bed, here in my breast;</l>
+          <l n="1184" rhyme="b" xml:id="l1190">Thou art the next of blood, and ’tis thy right.</l>
+          <l n="1185" rhyme="a" xml:id="l1191">Lo in this hollow cradle take thy rest,</l>
+          <l n="1186" rhyme="b" xml:id="l1192">My throbbing heart shall rock thee day and night;</l>
+          <lg type="couplet">
+            <l n="1187" rend="indent(2)" rhyme="c" xml:id="l1193">There shall not be one minute in an hour</l>
+            <l n="1188" rend="indent(2)" rhyme="c" xml:id="l1194">Wherein I will not kiss my sweet love’s flow’r.”</l>
+          </lg>
+        </lg>
+        <lg type="stanza" n="199">
+          <l n="1189" rhyme="a" xml:id="l1195">Thus weary of the world, away she hies,</l>
+          <l n="1190" rhyme="b" xml:id="l1196">And yokes her silver doves, by whose swift aid</l>
+          <l n="1191" rhyme="a" xml:id="l1197">Their mistress mounted through the empty skies,</l>
+          <l n="1192" rhyme="b" xml:id="l1198">In her light chariot, quickly is convey’d,</l>
+          <lg type="couplet">
+            <l n="1193" rend="indent(2)" rhyme="c" xml:id="l1199">Holding their course to Paphos, where their queen</l>
+            <l n="1194" rend="indent(2)" rhyme="c" xml:id="l1200">Means to immure herself, and not be seen.</l>
+          </lg>
+        </lg>
+      </div>
+    </body>
+  </text>
+</TEI>

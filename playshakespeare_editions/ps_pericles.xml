@@ -7,10 +7,10 @@
     <title type="abbr">Per</title>
     <title type="translated" xml:lang="ar">بيرسيليس، أمير تير</title>
     <title type="translated" xml:lang="zh">佩力克里斯</title>
-    <title type="translated" xml:lang="cs">Perikles, kníže Tyrsk&#253;</title>
+    <title type="translated" xml:lang="cs">Perikles, kníže Tyrský</title>
     <title type="translated" xml:lang="da">Perikles</title>
     <title type="translated" xml:lang="nl">Pericles</title>
-    <title type="translated" xml:lang="fr">P&#233;ricl&#232;s</title>
+    <title type="translated" xml:lang="fr">Périclès</title>
     <title type="translated" xml:lang="de">Perikles</title>
     <title type="translated" xml:lang="el">Περικλής</title>
     <title type="translated" xml:lang="hi">पेरिकल्स</title>
@@ -18,7 +18,7 @@
     <title type="translated" xml:lang="it">Pericle</title>
     <title type="translated" xml:lang="ja">ペリクリーズ</title>
     <title type="translated" xml:lang="lv">Perikls</title>
-    <title type="translated" xml:lang="pt">P&#233;ricles</title>
+    <title type="translated" xml:lang="pt">Péricles</title>
     <title type="translated" xml:lang="sr">Perkile</title>
     <title type="translated" xml:lang="sk">Perikles</title>
     <title type="translated" xml:lang="sw">Pericles</title>
@@ -34,20 +34,20 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2025">2005-2025</date>
-      <availability status="restricted">
+      <date from="2005" to="2026">2005-2026</date>
+      <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="5.4"/>
+      <edition n="6.0" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="Pericles">
     <castItem gender="male" id="c9c5dd35-8b1d-4502-aa36-07cf8e734d46">
       <role short="PER.">Pericles</role>
       <persaliases>
-        <role short="BOTH THAI., PER.">Both Thaliard and Pericles</role>
+        <role short="BOTH THAI., PER.">Both Thaisa and Pericles</role>
       </persaliases>
       <roleDesc>Pericles is the Prince and King of Tyre.</roleDesc>
     </castItem>
@@ -96,9 +96,6 @@
     </castItem>
     <castItem gender="male" id="03110633-6078-41a4-9170-6b67c7857649">
       <role short="THAL.">Thaliard</role>
-      <persaliases>
-        <role short="BOTH THAI., PER.">Both Thaliard and Pericles</role>
-      </persaliases>
       <roleDesc>Thaliard is a lord of Antioch who is ordered by Antiochus to poison Pericles, on pain of his own execution.</roleDesc>
     </castItem>
     <castItem gender="male" id="cea51ead-c41b-4894-ac4f-0c1a4045df88">
@@ -114,6 +111,9 @@
     </castItem>
     <castItem gender="female" id="e06337dd-e877-4e1f-8d5b-1a1eaccff68b">
       <role short="MAR.">Marina</role>
+      <persaliases>
+        <role short="INFANT.">Infant</role>
+      </persaliases>
       <roleDesc>Marina is Pericles and Thaisa&#8217;s daughter, born at sea in the middle of a storm.</roleDesc>
     </castItem>
     <castItem gender="female" id="6703646e-938c-4ead-8fdb-51411c1586c2">
@@ -125,6 +125,9 @@
     </castItem>
     <castItem gender="female" id="efdbe0f9-a00f-4355-a83b-02afb792edfb">
       <role short="THAI.">Thaisa</role>
+      <persaliases>
+        <role short="BOTH THAI., PER.">Both Thaisa and Pericles</role>
+      </persaliases>
       <roleDesc>Thaisa is Simonides&#8217;s daughter.</roleDesc>
     </castItem>
     <castItem gender="female" id="44761d72-20f5-41b7-89d4-18b324661fd6">
@@ -308,7 +311,7 @@
     </castItem>
     <castItem gender="male" id="a61e0c8b-a150-4546-a420-57070e8a17c5">
       <role short="MYT. SAIL.">Sailor of Mytilene</role>
-      <roleDesc>Sailor of Mytilene (mute tole) brings Lysimachus to Pericles&#8217;s ship to find out whose it is.</roleDesc>
+      <roleDesc>Sailor of Mytilene brings Lysimachus to Pericles&#8217;s ship to find out whose it is.</roleDesc>
     </castItem>
     <castItem gender="male" id="50ea967a-347f-4de9-9450-6eb7113d226b">
       <role short="MAN.">Man</role>
@@ -378,7 +381,9 @@
         <l gn="7" n="7" form="rhyme">And lords and ladies in their lives</l>
         <l gn="8" n="8" form="rhyme">Have read it for restoratives.</l>
         <l gn="9" n="9" form="rhyme">The purchase is to make men glorious,</l>
-        <l gn="10" n="10" form="rhyme"><foreign xml:lang="la">Et bonum quo antiquius, eo melius</foreign>.</l>
+        <l gn="10" n="10" form="rhyme">
+          <foreign xml:lang="la">Et bonum quo antiquius, eo melius.</foreign>
+        </l>
         <l gn="11" n="11" form="rhyme">If you, born in those latter times,</l>
         <l gn="12" n="12" form="rhyme">When wit&#8217;s more ripe, accept my rhymes,</l>
         <l gn="13" n="13" form="rhyme">And that to hear an old man sing</l>
@@ -387,14 +392,14 @@
         <l gn="16" n="16" form="rhyme">Waste it for you like taper-light.</l>
         <l gn="17" n="17" form="rhyme">This&#8217; Antioch, then; Antiochus the Great</l>
         <l gn="18" n="18" form="rhyme">Built up this city for his chiefest seat,</l>
-        <l gn="19" n="19" form="rhyme">The fairest in all Syria⁠&#8212;</l>
+        <l gn="19" n="19" form="rhyme">The fairest in all Syria&#8288;&#8212;</l>
         <l gn="20" n="20" form="rhyme">I tell you what mine authors say.</l>
         <l gn="21" n="21" form="rhyme">This king unto him took a peer,</l>
         <l gn="22" n="22" form="rhyme">Who died and left a female heir,</l>
         <l gn="23" n="23" form="rhyme">So buxom, blithe, and full of face</l>
         <l gn="24" n="24" form="rhyme">As heaven had lent her all his grace;</l>
         <l gn="25" n="25" form="rhyme">With whom the father liking took,</l>
-        <l gn="26" n="26" form="rhyme">And her to incest did provoke⁠&#8212;</l>
+        <l gn="26" n="26" form="rhyme">And her to incest did provoke&#8288;&#8212;</l>
         <l gn="27" n="27" form="rhyme">Bad child, worse father, to entice his own</l>
         <l gn="28" n="28" form="rhyme">To evil should be done by none.</l>
         <l gn="29" n="29" form="rhyme">But custom what they did begin</l>
@@ -446,7 +451,7 @@
       </stage>
       <sp>
         <speaker long="Antiochus">ANT.</speaker>
-        <l gn="43" n="1" form="verse">Young Prince of Tyre, you have at largereceived</l>
+        <l gn="43" n="1" form="verse">Young Prince of Tyre, you have at large received</l>
         <l gn="44" n="2" form="verse">The danger of the task you undertake.</l>
       </sp>
       <sp>
@@ -457,7 +462,8 @@
       </sp>
       <stage sgn="47.01" sn="5.01">
         <dir>Music.</dir>
-        <action type="song"/>
+        <action type="song">
+	</action>
       </stage>
       <sp>
         <speaker long="Antiochus">ANT.</speaker>
@@ -492,7 +498,7 @@
       </sp>
       <sp>
         <speaker long="Antiochus">ANT.</speaker>
-        <l gn="67" n="25" form="verse">Prince Pericles⁠&#8212;</l>
+        <l gn="67" n="25" form="verse">Prince Pericles&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Pericles">PER.</speaker>
@@ -563,8 +569,9 @@
           </action>
         </stage>
         <stage sgn="105.02" sn="63.02">
-          <dir>The Riddle</dir>
-          <action type="read"/>
+          <dir>The Riddle.</dir>
+          <action type="read">
+	</action>
         </stage>
         <l gn="106" n="64" form="rhyme">
           <recite>I am no viper, yet I feed</recite>
@@ -858,9 +865,9 @@
         <l gn="243" n="26" form="verse">Amazement shall drive courage from the state,</l>
         <l gn="244" n="27" form="verse">Our men be vanquish&#8217;d ere they do resist,</l>
         <l gn="245" n="28" form="verse">And subjects punish&#8217;d that ne&#8217;er thought offense:</l>
-        <l gn="246" n="29" form="verse">Which care of them, not pity of myself⁠&#8212;</l>
+        <l gn="246" n="29" form="verse">Which care of them, not pity of myself&#8288;&#8212;</l>
         <l gn="247" n="30" form="verse">Who am no more but as the tops of trees,</l>
-        <l gn="248" n="31" form="verse">Which fence the roots they grow by and defend them⁠&#8212;</l>
+        <l gn="248" n="31" form="verse">Which fence the roots they grow by and defend them&#8288;&#8212;</l>
         <l gn="249" n="32" form="rhyme">Makes both my body pine and soul to languish,</l>
         <l gn="250" n="33" form="rhyme">And punish that before that he would punish.</l>
       </sp>
@@ -890,7 +897,7 @@
         <l gn="258" n="41" form="verse">To which that blast gives heat and stronger glowing;</l>
         <l gn="259" n="42" form="verse">Whereas reproof, obedient and in order,</l>
         <l gn="260" n="43" form="verse">Fits kings as they are men, for they may err.</l>
-        <l gn="261" n="44" form="verse">When <foreign xml:lang="it">Signior</foreign>Sooth here does proclaim peace,</l>
+        <l gn="261" n="44" form="verse">When <foreign xml:lang="it">Signior</foreign> Sooth here does proclaim peace,</l>
         <l gn="262" n="45" form="verse">He flatters you, makes war upon your life.</l>
         <l gn="263" n="46" form="rhyme">Prince, pardon me, or strike me, if you please,</l>
         <l gn="264" n="47" form="rhyme">I cannot be much lower than my knees.</l>
@@ -903,7 +910,7 @@
       </stage>
       <sp>
         <speaker long="Pericles">PER.</speaker>
-        <l gn="265" n="48" form="verse">All leave us else; but let your careso&#8217;erlook</l>
+        <l gn="265" n="48" form="verse">All leave us else; but let your cares o&#8217;erlook</l>
         <l gn="266" n="49" form="verse">What shipping and what lading&#8217;s in our haven,</l>
         <l gn="267" n="50" form="verse">And then return to us.</l>
         <stage sgn="267.01" sn="50.01">
@@ -978,13 +985,13 @@
         <l gn="306" n="86" form="verse">And should he doubt &#8217;t, as no doubt he doth,</l>
         <l gn="307" n="87" form="verse">That I should open to the list&#8217;ning air</l>
         <l gn="308" n="88" form="verse">How many worthy princes&#8217; bloods were shed</l>
-        <l gn="309" n="89" form="verse">To keep his bed of blackness unlaidope,</l>
+        <l gn="309" n="89" form="verse">To keep his bed of blackness unlaid ope,</l>
         <l gn="310" n="90" form="verse">To lop that doubt, he&#8217;ll fill this land with arms,</l>
         <l gn="311" n="91" form="verse">And make pretense of wrong that I have done him;</l>
         <l gn="312" n="92" form="verse">When all, for mine, if I may call offense,</l>
         <l gn="313" n="93" form="verse">Must feel war&#8217;s blow, who spares not innocence:</l>
         <l gn="314" n="94" form="verse">Which love to all, of which thyself art one,</l>
-        <l gn="315" n="95" form="verse">Who now reprov&#8217;dst me for&#8217;t⁠&#8212;</l>
+        <l gn="315" n="95" form="verse">Who now reprov&#8217;dst me for&#8217;t&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Helicanus">HEL.</speaker>
@@ -1091,7 +1098,7 @@
         <l gn="352" n="7" form="verse">If further yet you will be satisfied</l>
         <l gn="353" n="8" form="verse">Why (as it were unlicens&#8217;d of your loves)</l>
         <l gn="354" n="9" form="verse">He would depart, I&#8217;ll give some light unto you.</l>
-        <l gn="355" n="10" form="verse">Being at Antioch⁠&#8212;</l>
+        <l gn="355" n="10" form="verse">Being at Antioch&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Thaliard">THAL.</speaker>
@@ -1252,7 +1259,7 @@
         <speaker long="Cleon">CLE.</speaker>
         <l gn="429" n="52" form="verse">O, let those cities that of plenty&#8217;s cup</l>
         <l gn="430" n="53" form="verse">And her prosperities so largely taste,</l>
-        <l gn="431" n="54" form="verse">With their superfluousriots, hear these tears!</l>
+        <l gn="431" n="54" form="verse">With their superfluous riots, hear these tears!</l>
         <l gn="432" n="55" form="verse">The misery of Tharsus may be theirs.</l>
       </sp>
       <stage sgn="432.01" sn="55.01">
@@ -1274,7 +1281,7 @@
       <sp>
         <speaker long="Lord of Tarsus">LORD. TAR.</speaker>
         <l gn="437" n="60" form="verse">We have descried, upon our neighboring shore,</l>
-        <l gn="438" n="61" form="verse">A portlysail of ships make hitherward.</l>
+        <l gn="438" n="61" form="verse">A portly sail of ships make hitherward.</l>
       </sp>
       <sp>
         <speaker long="Cleon">CLE.</speaker>
@@ -1360,7 +1367,7 @@
         <l gn="480" n="102" form="verse">Or pay you with unthankfulness in thought,</l>
         <l gn="481" n="103" form="verse">Be it our wives, our children, or ourselves,</l>
         <l gn="482" n="104" form="verse">The curse of heaven and men succeed their evils!</l>
-        <l gn="483" n="105" form="verse">Till when&#8212;the which I hope shall ne&#8217;er be seen⁠&#8212;</l>
+        <l gn="483" n="105" form="verse">Till when&#8212;the which I hope shall ne&#8217;er be seen&#8288;&#8212;</l>
         <l gn="484" n="106" form="verse">Your Grace is welcome to our town and us.</l>
       </sp>
       <sp>
@@ -1416,7 +1423,8 @@
         <l gn="502" n="16" form="rhyme">Are brought your eyes; what need speak I?</l>
         <stage sgn="502.01" sn="16.01">
           <dir>Dumb Show.</dir>
-          <action type="dumbshow"/>
+          <action type="dumbshow">
+	</action>
         </stage>
         <stage sgn="502.02" sn="16.02">
           <dir>Enter at one door Pericles talking with Cleon; all the Train with them. Enter at another door the First Tyrian Messenger with a letter to Pericles. Pericles shows the letter to Cleon. Pericles gives the Messenger a reward and knights him. Exit Pericles at one door and Cleon at another.</dir>
@@ -1460,7 +1468,7 @@
         <l gn="519" n="33" form="rhyme">And he, good prince, having all lost,</l>
         <l gn="520" n="34" form="rhyme">By waves from coast to coast is toss&#8217;d.</l>
         <l gn="521" n="35" form="rhyme">All perishen of man, of pelf,</l>
-        <l gn="522" n="36" form="rhyme">Neaught escapend but himself;</l>
+        <l gn="522" n="36" form="rhyme">Ne aught escapend but himself;</l>
         <l gn="523" n="37" form="rhyme">Till Fortune, tir&#8217;d with doing bad,</l>
         <l gn="524" n="38" form="rhyme">Threw him ashore, to give him glad.</l>
         <l gn="525" n="39" form="rhyme">And here he comes. What shall be next,</l>
@@ -1566,7 +1574,7 @@
       </sp>
       <sp>
         <speaker long="Third Fisherman">3. FISH.</speaker>
-        <l gn="550" n="24" form="prose">Because he should have swallow&#8217;d me too, and when I had been in his belly, I would have kept such a jangling of the bells, that he should never have left till he cast bells, steeple, church, and parish up again. But if the good King Simonides were of my mind⁠&#8212;</l>
+        <l gn="550" n="24" form="prose">Because he should have swallow&#8217;d me too, and when I had been in his belly, I would have kept such a jangling of the bells, that he should never have left till he cast bells, steeple, church, and parish up again. But if the good King Simonides were of my mind&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Pericles">PER.</speaker>
@@ -1590,10 +1598,10 @@
             <actor>PER.</actor>
           </action>
         </stage>
-        <l gn="553" n="27" form="verse">How from the finnysubject of the sea</l>
+        <l gn="553" n="27" form="verse">How from the finny subject of the sea</l>
         <l gn="554" n="28" form="verse">These fishers tell the infirmities of men,</l>
         <l gn="555" n="29" form="rhyme">And from their wat&#8217;ry empire recollect</l>
-        <l gn="556" n="30" form="rhyme">All that may men approve or men detect!⁠&#8212;</l>
+        <l gn="556" n="30" form="rhyme">All that may men approve or men detect!&#8288;&#8212;</l>
         <l gn="557" n="31" form="verse">Peace be at your labor, honest fishermen.</l>
       </sp>
       <sp>
@@ -1602,7 +1610,7 @@
       </sp>
       <sp>
         <speaker long="Pericles">PER.</speaker>
-        <l gn="559" n="33" form="verse">May see the sea hath cast upon your coast⁠&#8212;</l>
+        <l gn="559" n="33" form="verse">May see the sea hath cast upon your coast&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Second Fisherman">2. FISH.</speaker>
@@ -1742,8 +1750,8 @@
         <l gn="598" n="72" form="verse">Which my dead father did bequeath to me,</l>
         <l gn="599" n="73" form="verse">With this strict charge, even as he left his life,</l>
         <l gn="600" n="74" form="verse">&#8220;Keep it, my Pericles, it hath been a shield</l>
-        <l gn="601" n="75" form="verse">&#8217;Twixt me and death&#8221;&#8212;and pointed to this brace⁠&#8212;</l>
-        <l gn="602" n="76" form="verse">&#8220;For that it sav&#8217;d me, keep it. In like necessity⁠&#8212;</l>
+        <l gn="601" n="75" form="verse">&#8217;Twixt me and death&#8221;&#8212;and pointed to this brace&#8288;&#8212;</l>
+        <l gn="602" n="76" form="verse">&#8220;For that it sav&#8217;d me, keep it. In like necessity&#8288;&#8212;</l>
         <l gn="603" n="77" form="verse">The which the gods protect thee from!&#8212;may defend thee.&#8221;</l>
         <l gn="604" n="78" form="verse">It kept where I kept, I so dearly lov&#8217;d it,</l>
         <l gn="605" n="79" form="verse">Till the rough seas, that spares not any man,</l>
@@ -1758,7 +1766,7 @@
       <sp>
         <speaker long="Pericles">PER.</speaker>
         <l gn="610" n="84" form="verse">To beg of you, kind friends, this coat of worth,</l>
-        <l gn="611" n="85" form="verse">For it was sometimetarget to a king;</l>
+        <l gn="611" n="85" form="verse">For it was sometime target to a king;</l>
         <l gn="612" n="86" form="verse">I know it by this mark. He loved me dearly,</l>
         <l gn="613" n="87" form="verse">And for his sake I wish the having of it;</l>
         <l gn="614" n="88" form="verse">And that you&#8217;d guide me to your sovereign&#8217;s court,</l>
@@ -1933,7 +1941,8 @@
         <l gn="657" n="24" form="verse">A prince of Macedon, my royal father,</l>
         <l gn="658" n="25" form="verse">And the device he bears upon his shield</l>
         <l gn="659" n="26" form="verse">Is an armed knight that&#8217;s conquered by a lady;</l>
-        <l gn="660" n="27" form="verse">The motto thus, in Spanish: <foreign xml:lang="it">&#8220;Piu per dolcera que per forsa.&#8221;</foreign></l>
+        <l gn="660" n="27" form="verse">The motto thus, in Spanish: <foreign xml:lang="it">&#8220;Piu per dolcera que per forsa.&#8221;</foreign>
+        </l>
       </sp>
       <stage sgn="660.01" sn="27.01">
         <dir>Third Knight passes by.</dir>
@@ -1976,7 +1985,7 @@
         <l gn="665" n="31" form="verse">What is the fourth?</l>
       </sp>
       <sp>
-        <speaker long="Thaliard">THAL.</speaker>
+        <speaker long="Thaisa">THAI.</speaker>
         <l gn="666" n="32" form="verse">A burning torch that&#8217;s turned upside down;</l>
         <l gn="667" n="33" form="verse">The word: &#8220;<foreign xml:lang="la">Qui me alit, me extinguit</foreign>.&#8221;</l>
       </sp>
@@ -2038,7 +2047,7 @@
       <sp>
         <speaker long="First Lord of Pentapolis">1. LORD. PENT.</speaker>
         <l gn="682" n="48" form="verse">He had need mean better than his outward show</l>
-        <l gn="683" n="49" form="verse">Can any way speak in his justcommend;</l>
+        <l gn="683" n="49" form="verse">Can any way speak in his just commend;</l>
         <l gn="684" n="50" form="verse">For by his rusty outside he appears</l>
         <l gn="685" n="51" form="verse">To have practic&#8217;d more the whipstock than the lance.</l>
       </sp>
@@ -2071,7 +2080,8 @@
       </stage>
       <stage sgn="693.02" sn="59.02">
         <dir>Great shouts within, and all cry. &#8220;The mean knight!&#8221;</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
     </scene>
     <scene actnum="2" num="3">
@@ -2081,6 +2091,7 @@
         <scenepersona short="SIM.">King Simonides</scenepersona>
         <scenepersona short="THAI.">Thaisa</scenepersona>
         <scenepersona short="MARSHAL.">Marshal</scenepersona>
+        <scenepersona short="PER.">Pericles</scenepersona>
         <scenepersona short="LORDS.">Lords</scenepersona>
         <scenepersona short="LADIES.">Ladies</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
@@ -2088,7 +2099,8 @@
       </scenepersonae>
       <stage sgn="693.03" sn="0.01">
         <dir>A banquet prepared.</dir>
-        <action type="action"/>
+        <action type="action">
+	</action>
       </stage>
       <stage sgn="693.04" sn="0.02">
         <dir>Enter the King Simonides, Thaisa, Marshal, Lords, Ladies, Attendants, and Knights, from tilting.</dir>
@@ -2114,8 +2126,8 @@
         <l gn="696" n="3" form="verse">To place upon the volume of your deeds,</l>
         <l gn="697" n="4" form="verse">As in a title-page, your worth in arms,</l>
         <l gn="698" n="5" form="verse">Were more than you expect, or more than&#8217;s fit,</l>
-        <l gn="699" n="6" form="verse">Since every worth in showcommends itself.</l>
-        <l gn="700" n="7" form="verse">Prepare for mirth, for mirthbecomes a feast.</l>
+        <l gn="699" n="6" form="verse">Since every worth in show commends itself.</l>
+        <l gn="700" n="7" form="verse">Prepare for mirth, for mirth becomes a feast.</l>
         <l gn="701" n="8" form="verse">You are princes and my guests.</l>
       </sp>
       <sp>
@@ -2134,7 +2146,7 @@
         <l gn="707" n="14" form="verse">And here, I hope, is none that envies it.</l>
         <l gn="708" n="15" form="rhyme">In framing an artist, art hath thus decreed,</l>
         <l gn="709" n="16" form="rhyme">To make some good, but others to exceed,</l>
-        <l gn="710" n="17" form="verse">And you are her labor&#8217;dscholar. Come, queen a&#8217; th&#8217; feast⁠&#8212;</l>
+        <l gn="710" n="17" form="verse">And you are her labor&#8217;d scholar. Come, queen a&#8217; th&#8217; feast&#8288;&#8212;</l>
         <l gn="711" n="18" form="rhyme">For, daughter, so you are&#8212;here take your place.</l>
         <stage sgn="711.01" sn="18.01">
           <dir>To the Marshal.</dir>
@@ -2182,7 +2194,7 @@
           </action>
         </stage>
         <l gn="723" n="28" form="verse">By Jove, I wonder, that is king of thoughts,</l>
-        <l gn="724" n="29" form="verse">These catesresist me, he not thought upon.</l>
+        <l gn="724" n="29" form="verse">These cates resist me, he not thought upon.</l>
       </sp>
       <sp>
         <speaker long="Thaisa">THAI.</speaker>
@@ -2257,8 +2269,8 @@
       </sp>
       <sp>
         <speaker long="Simonides">SIM.</speaker>
-        <l gn="746" n="50" form="verse">Here, with a cup that&#8217;s stor&#8217;d unto the brim⁠&#8212;</l>
-        <l gn="747" n="51" form="verse">As do you love, fill to your mistress&#8217; lips⁠&#8212;</l>
+        <l gn="746" n="50" form="verse">Here, with a cup that&#8217;s stor&#8217;d unto the brim&#8288;&#8212;</l>
+        <l gn="747" n="51" form="verse">As do you love, fill to your mistress&#8217; lips&#8288;&#8212;</l>
         <l gn="748" n="52" form="verse">We drink this health to you.</l>
       </sp>
       <sp>
@@ -2318,7 +2330,7 @@
       </sp>
       <sp>
         <speaker long="Thaisa">THAI.</speaker>
-        <l gn="774" n="75" form="verse">The King my father, sir, has drunk to you⁠&#8212;</l>
+        <l gn="774" n="75" form="verse">The King my father, sir, has drunk to you&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Pericles">PER.</speaker>
@@ -2365,10 +2377,11 @@
         <l gn="797" n="98" form="rhyme">Since they love men in arms as well as beds.</l>
         <stage sgn="797.01" sn="98.01">
           <dir>They dance.</dir>
-          <action type="song"/>
+          <action type="song">
+	</action>
         </stage>
         <l gn="798" n="99" form="verse">So, this was well ask&#8217;d, &#8217;twas so well perform&#8217;d.</l>
-        <l gn="799" n="100" form="verse">Come, sir, here&#8217;s a lady that wantsbreathing too,</l>
+        <l gn="799" n="100" form="verse">Come, sir, here&#8217;s a lady that wants breathing too,</l>
         <l gn="800" n="101" form="verse">And I have heard you knights of Tyre</l>
         <l gn="801" n="102" form="verse">Are excellent in making ladies trip,</l>
         <l gn="802" n="103" form="verse">And that their measures are as excellent.</l>
@@ -2531,7 +2544,7 @@
       <sp>
         <speaker long="Second Lord of Tyre">2. LORD. TYRE.</speaker>
         <l gn="851" n="34" form="verse">Whose death indeed the strongest in our censure,</l>
-        <l gn="852" n="35" form="verse">And knowing this kingdom is without a head⁠&#8212;</l>
+        <l gn="852" n="35" form="verse">And knowing this kingdom is without a head&#8288;&#8212;</l>
         <l gn="853" n="36" form="verse">Like goodly buildings left without a roof</l>
         <l gn="854" n="37" form="verse">Soon fall to ruin&#8212;your noble self,</l>
         <l gn="855" n="38" form="rhyme">That best know how to rule and how to reign,</l>
@@ -2587,12 +2600,17 @@
         <scenepersona short="KNIGHTS.">Knights</scenepersona>
         <scenepersona short="PER.">Pericles</scenepersona>
         <scenepersona short="THAI.">Thaisa</scenepersona>
+        <scenepersona short="1. KNIGHT.">First Knight</scenepersona>
+        <scenepersona short="2. KNIGHT.">Second Knight</scenepersona>
+        <scenepersona short="3. KNIGHT.">Third Knight</scenepersona>
       </scenepersonae>
       <stage sgn="875.02" sn="0.01">
         <dir>Enter the King Simonides, reading of a letter, at one door; the Knights meet him.</dir>
         <action type="enter">
           <actor>SIM.</actor>
-          <actor>Knights</actor>
+          <actor>1. KNIGHT.</actor>
+          <actor>2. KNIGHT.</actor>
+          <actor>3. KNIGHT.</actor>
         </action>
       </stage>
       <sp>
@@ -2626,7 +2644,9 @@
       <stage sgn="888.01" sn="13.01">
         <dir>Exeunt Knights.</dir>
         <action type="exit">
-          <actor>Knights</actor>
+          <actor>1. KNIGHT.</actor>
+          <actor>2. KNIGHT.</actor>
+          <actor>3. KNIGHT.</actor>
         </action>
       </stage>
       <sp>
@@ -2713,7 +2733,7 @@
         </stage>
         <l gn="918" n="42" form="verse">What&#8217;s here?</l>
         <l gn="919" n="43" form="verse">A letter that she loves the knight of Tyre!</l>
-        <l gn="920" n="44" form="verse">&#8217;Tis the King&#8217;s subtlety to have my life.⁠&#8212;</l>
+        <l gn="920" n="44" form="verse">&#8217;Tis the King&#8217;s subtlety to have my life.&#8288;&#8212;</l>
         <l gn="921" n="45" form="verse">O, seek not to entrap me, gracious lord,</l>
         <l gn="922" n="46" form="verse">A stranger and distressed gentleman,</l>
         <l gn="923" n="47" form="verse">That never aim&#8217;d so high to love your daughter,</l>
@@ -2745,7 +2765,7 @@
       </sp>
       <sp>
         <speaker long="Pericles">PER.</speaker>
-        <l gn="934" n="56" form="verse">Even in his throat&#8212;unless it be the King⁠&#8212;</l>
+        <l gn="934" n="56" form="verse">Even in his throat&#8212;unless it be the King&#8288;&#8212;</l>
         <l gn="935" n="57" form="verse">That calls me traitor, I return the lie.</l>
       </sp>
       <sp>
@@ -2799,7 +2819,7 @@
             <actor>SIM.</actor>
           </action>
         </stage>
-        <l gn="952" n="74" form="verse">I am glad on&#8217;t with all my heart.⁠&#8212;</l>
+        <l gn="952" n="74" form="verse">I am glad on&#8217;t with all my heart.&#8288;&#8212;</l>
         <l gn="953" n="75" form="verse">I&#8217;ll tame you; I&#8217;ll bring you in subjection.</l>
         <l gn="954" n="76" form="verse">Will you, not having my consent,</l>
         <l gn="955" n="77" form="verse">Bestow your love and your affections</l>
@@ -2812,10 +2832,10 @@
         </stage>
         <l gn="957" n="78" form="verse" rend="indent(4)">Who, for aught I know,</l>
         <l gn="958" n="79" form="verse">May be (nor can I think the contrary)</l>
-        <l gn="959" n="80" form="verse">As great in blood as I myself.⁠&#8212;</l>
+        <l gn="959" n="80" form="verse">As great in blood as I myself.&#8288;&#8212;</l>
         <l gn="960" n="81" form="verse">Therefore hear you, mistress, either frame</l>
-        <l gn="961" n="82" form="verse">Your will to mine&#8212;and you, sir, hear you⁠&#8212;</l>
-        <l gn="962" n="83" form="verse">Either be rul&#8217;d by me, or I&#8217;ll make you⁠&#8212;</l>
+        <l gn="961" n="82" form="verse">Your will to mine&#8212;and you, sir, hear you&#8288;&#8212;</l>
+        <l gn="962" n="83" form="verse">Either be rul&#8217;d by me, or I&#8217;ll make you&#8288;&#8212;</l>
         <l gn="963" n="84" form="verse">Man and wife.</l>
         <l gn="964" n="85" form="verse">Nay come, your hands and lips must seal it too;</l>
         <l gn="965" n="86" form="verse">And being join&#8217;d, I&#8217;ll thus your hopes destroy,</l>
@@ -2835,7 +2855,7 @@
         <l gn="970" n="90" form="verse">What, are you both agreed?</l>
       </sp>
       <sp>
-        <speaker long="Both Thaliard and Pericles">BOTH THAI., PER.</speaker>
+        <speaker long="Both Thaisa and Pericles">BOTH THAI., PER.</speaker>
         <l gn="971" n="91" form="verse">Yes, if&#8217;t please your Majesty.</l>
       </sp>
       <sp>
@@ -2887,11 +2907,12 @@
         <l gn="983" n="10" form="rhyme">Where, by the loss of maidenhead,</l>
         <l gn="984" n="11" form="rhyme">A babe is molded. Be attent,</l>
         <l gn="985" n="12" form="rhyme">And time that is so briefly spent</l>
-        <l gn="986" n="13" form="rhyme">With your fine fanciesquaintlyeche:</l>
+        <l gn="986" n="13" form="rhyme">With your fine fancies quaintly eche:</l>
         <l gn="987" n="14" form="rhyme">What&#8217;s dumb in show I&#8217;ll plain with speech.</l>
         <stage sgn="987.01" sn="14.01">
           <dir>Dumb Show.</dir>
-          <action type="dumbshow"/>
+          <action type="dumbshow">
+	</action>
         </stage>
         <stage sgn="987.02" sn="14.02">
           <dir>Enter Pericles and Simonides, at one door, with Attendants. The Second Tyrian Messenger meets them, kneels, and gives Pericles a letter. Pericles shows it Simonides; the Lords kneel to him. Then enter Thaisa with child, with Lychorida, a nurse. The King shows her the letter; she rejoices. She and Pericles take leave of her father, and depart with Lychorida and their Attendants. Then exeunt Simonides and the rest.</dir>
@@ -2934,9 +2955,9 @@
             <actor>Attendants</actor>
           </action>
         </stage>
-        <l gn="988" n="15" form="rhyme">By many a dern and painfulperch,</l>
+        <l gn="988" n="15" form="rhyme">By many a dern and painful perch,</l>
         <l gn="989" n="16" form="rhyme">Of Pericles the careful search,</l>
-        <l gn="990" n="17" form="rhyme">By the four opposingcoigns</l>
+        <l gn="990" n="17" form="rhyme">By the four opposing coigns</l>
         <l gn="991" n="18" form="rhyme">Which the world together joins,</l>
         <l gn="992" n="19" form="rhyme">Is made with all due diligence</l>
         <l gn="993" n="20" form="rhyme">That horse and sail and high expense</l>
@@ -2955,11 +2976,11 @@
         <l gn="1006" n="33" form="rhyme">Will take the crown. The sum of this,</l>
         <l gn="1007" n="34" form="rhyme">Brought hither to Pentapolis,</l>
         <l gn="1008" n="35" form="rhyme">Yravished the regions round,</l>
-        <l gn="1009" n="36" form="rhyme">And every one with claps cansound,</l>
+        <l gn="1009" n="36" form="rhyme">And every one with claps can sound,</l>
         <l gn="1010" n="37" form="rhyme">&#8220;Our heir-apparent is a king!</l>
         <l gn="1011" n="38" form="rhyme">Who dreamt? Who thought of such a thing?&#8221;</l>
         <l gn="1012" n="39" form="rhyme">Brief, he must hence depart to Tyre:</l>
-        <l gn="1013" n="40" form="rhyme">His queen, with child, makes her desire⁠&#8212;</l>
+        <l gn="1013" n="40" form="rhyme">His queen, with child, makes her desire&#8288;&#8212;</l>
         <l gn="1014" n="41" form="rhyme">Which who shall cross?&#8212;along to go.</l>
         <l gn="1015" n="42" form="rhyme">Omit we all their dole and woe.</l>
         <l gn="1016" n="43" form="rhyme">Lychorida, her nurse, she takes,</l>
@@ -2994,6 +3015,7 @@
       <scenepersonae>
         <scenepersona short="PER.">Pericles</scenepersona>
         <scenepersona short="LYC.">Lychorida</scenepersona>
+        <scenepersona short="INFANT.">Infant</scenepersona>
         <scenepersona short="1. SAIL.">First Sailor</scenepersona>
         <scenepersona short="2. SAIL.">Second Sailor</scenepersona>
       </scenepersonae>
@@ -3024,6 +3046,7 @@
         <dir>Enter Lychorida with an infant.</dir>
         <action type="enter">
           <actor>LYC.</actor>
+          <recipient>INFANT.</recipient>
         </action>
       </stage>
       <sp>
@@ -3067,7 +3090,7 @@
         <l gn="1069" n="32" form="verse">Thou hast as chiding a nativity</l>
         <l gn="1070" n="33" form="verse">As fire, air, water, earth, and heaven can make</l>
         <l gn="1071" n="34" form="verse">To herald thee from the womb. Even at the first</l>
-        <l gn="1072" n="35" form="verse">Thy loss is more than can thy portagequit</l>
+        <l gn="1072" n="35" form="verse">Thy loss is more than can thy portage quit</l>
         <l gn="1073" n="36" form="verse">With all thou canst find here. Now the good gods</l>
         <l gn="1074" n="37" form="verse">Throw their best eyes upon&#8217;t!</l>
       </sp>
@@ -3138,6 +3161,7 @@
         <dir>Exit Lychorida.</dir>
         <action type="exit">
           <actor>LYC.</actor>
+          <recipient>INFANT.</recipient>
         </action>
       </stage>
       <sp>
@@ -3278,7 +3302,7 @@
         <l gn="1128" n="15" form="verse">Our lodgings, standing bleak upon the sea,</l>
         <l gn="1129" n="16" form="verse">Shook as the earth did quake;</l>
         <l gn="1130" n="17" form="verse">The very principals did seem to rend,</l>
-        <l gn="1131" n="18" form="verse">And all to topple. Puresurprise and fear</l>
+        <l gn="1131" n="18" form="verse">And all to topple. Pure surprise and fear</l>
         <l gn="1132" n="19" form="verse">Made me to quit the house.</l>
       </sp>
       <sp>
@@ -3310,7 +3334,7 @@
         <l gn="1148" n="33" form="verse">Have studied physic; through which secret art,</l>
         <l gn="1149" n="34" form="verse">By turning o&#8217;er authorities, I have,</l>
         <l gn="1150" n="35" form="verse">Together with my practice, made familiar</l>
-        <l gn="1151" n="36" form="verse">To me and to my aid the blestinfusions</l>
+        <l gn="1151" n="36" form="verse">To me and to my aid the blest infusions</l>
         <l gn="1152" n="37" form="verse">That dwells in vegetives, in metals, stones;</l>
         <l gn="1153" n="38" form="verse">And can speak of the disturbances</l>
         <l gn="1154" n="39" form="verse">That nature works, and of her cures; which doth give me</l>
@@ -3326,7 +3350,7 @@
         <l gn="1161" n="46" form="verse">Your creatures, who by you have been restored;</l>
         <l gn="1162" n="47" form="verse">And not your knowledge, your personal pain, but even</l>
         <l gn="1163" n="48" form="verse">Your purse, still open, hath built Lord Cerimon</l>
-        <l gn="1164" n="49" form="verse">Such strong renown as time shall never⁠&#8212;</l>
+        <l gn="1164" n="49" form="verse">Such strong renown as time shall never&#8288;&#8212;</l>
       </sp>
       <stage sgn="1164.01" sn="49.01">
         <dir>Enter two or three of Cerimon&#8217;s Servants with a chest.</dir>
@@ -3418,7 +3442,7 @@
           <recite>I, King Pericles, have lost</recite>
         </l>
         <l gn="1193" n="72" form="rhyme">
-          <recite>This queen, worth all our mundanecost.</recite>
+          <recite>This queen, worth all our mundane cost.</recite>
         </l>
         <l gn="1194" n="73" form="rhyme">
           <recite>Who finds her, give her burying,</recite>
@@ -3433,7 +3457,7 @@
           <recite>The gods requite his charity!&#8221;</recite>
         </l>
         <l gn="1198" n="77" form="verse">If thou livest, Pericles, thou hast a heart</l>
-        <l gn="1199" n="78" form="verse">That ever cracks for woe! This chanc&#8217;dtonight.</l>
+        <l gn="1199" n="78" form="verse">That ever cracks for woe! This chanc&#8217;d tonight.</l>
       </sp>
       <sp>
         <speaker long="Second Gentleman of Ephesus">2. GENT. EPH.</speaker>
@@ -3658,11 +3682,11 @@
         <speaker long="Thaisa">THAI.</speaker>
         <l gn="1290" n="4" form="verse">It is my lord&#8217;s.</l>
         <l gn="1291" n="5" form="verse">That I was shipp&#8217;d at sea I well remember,</l>
-        <l gn="1292" n="6" form="verse">Even on my eaning time, but whether there</l>
+        <l gn="1292" n="6" form="verse">Even on my bearing time, but whether there</l>
         <l gn="1293" n="7" form="verse">Delivered, by the holy gods</l>
         <l gn="1294" n="8" form="verse">I cannot rightly say. But since King Pericles,</l>
         <l gn="1295" n="9" form="verse">My wedded lord, I ne&#8217;er shall see again,</l>
-        <l gn="1296" n="10" form="verse">A vestallivery will I take me to,</l>
+        <l gn="1296" n="10" form="verse">A vestal livery will I take me to,</l>
         <l gn="1297" n="11" form="verse">And never more have joy.</l>
       </sp>
       <sp>
@@ -3728,7 +3752,7 @@
         <l gn="1328" n="24" form="rhyme">The cambric, which she made more sound</l>
         <l gn="1329" n="25" form="rhyme">By hurting it; or when to th&#8217; lute</l>
         <l gn="1330" n="26" form="rhyme">She sung, and made the night-bird mute,</l>
-        <l gn="1331" n="27" form="rhyme">That stillrecords with moan; or when</l>
+        <l gn="1331" n="27" form="rhyme">That still records with moan; or when</l>
         <l gn="1332" n="28" form="rhyme">She would with rich and constant pen</l>
         <l gn="1333" n="29" form="rhyme">Vail to her mistress Dian; still</l>
         <l gn="1334" n="30" form="rhyme">This Philoten contends in skill</l>
@@ -3738,7 +3762,7 @@
         <l gn="1338" n="34" form="rhyme">All praises, which are paid as debts,</l>
         <l gn="1339" n="35" form="rhyme">And not as given. This so darks</l>
         <l gn="1340" n="36" form="rhyme">In Philoten all graceful marks,</l>
-        <l gn="1341" n="37" form="rhyme">That Cleon&#8217;s wife, with envyrare,</l>
+        <l gn="1341" n="37" form="rhyme">That Cleon&#8217;s wife, with envy rare,</l>
         <l gn="1342" n="38" form="rhyme">A present murderer does prepare</l>
         <l gn="1343" n="39" form="rhyme">For good Marina, that her daughter</l>
         <l gn="1344" n="40" form="rhyme">Might stand peerless by this slaughter.</l>
@@ -4076,7 +4100,7 @@
       </sp>
       <sp>
         <speaker long="Bawd">BAWD.</speaker>
-        <l gn="1472" n="6" form="prose">Thou say&#8217;st true. &#8217;Tis not our bringing up of poor bastards&#8212;as I think, I have brought up some eleven⁠&#8212;</l>
+        <l gn="1472" n="6" form="prose">Thou say&#8217;st true. &#8217;Tis not our bringing up of poor bastards&#8212;as I think, I have brought up some eleven&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Boult">BOULT.</speaker>
@@ -4321,7 +4345,7 @@
       </sp>
       <sp>
         <speaker long="Boult">BOULT.</speaker>
-        <l gn="1526" n="60" form="prose">Faith, some do, and some do not. But, mistress, if I have bargain&#8217;d for the joint⁠&#8212;</l>
+        <l gn="1526" n="60" form="prose">Faith, some do, and some do not. But, mistress, if I have bargain&#8217;d for the joint&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Bawd">BAWD.</speaker>
@@ -4510,8 +4534,8 @@
         <l gn="1597" n="3" form="rhyme">Making, to take our imagination,</l>
         <l gn="1598" n="4" form="rhyme">From bourn to bourn, region to region.</l>
         <l gn="1599" n="5" form="rhyme">By you being pardoned, we commit no crime</l>
-        <l gn="1600" n="6" form="rhyme">To use one language in each severalclime</l>
-        <l gn="1601" n="7" form="rhyme">Where our scenesseems to live. I do beseech you</l>
+        <l gn="1600" n="6" form="rhyme">To use one language in each several clime</l>
+        <l gn="1601" n="7" form="rhyme">Where our scenes seems to live. I do beseech you</l>
         <l gn="1602" n="8" form="rhyme">To learn of me, who stand i&#8217; th&#8217; gaps to teach you,</l>
         <l gn="1603" n="9" form="rhyme">The stages of our story. Pericles</l>
         <l gn="1604" n="10" form="rhyme">Is now again thwarting the wayward seas,</l>
@@ -4523,13 +4547,14 @@
         <l gn="1610" n="16" form="rhyme">Advanc&#8217;d in time to great and high estate.</l>
         <l gn="1611" n="17" form="rhyme">Well-sailing ships and bounteous winds have brought</l>
         <l gn="1612" n="18" form="rhyme">This king to Tharsus&#8212;think his pilot thought,</l>
-        <l gn="1613" n="19" form="rhyme">So with his steerage shall your thoughts grow on⁠&#8212;</l>
+        <l gn="1613" n="19" form="rhyme">So with his steerage shall your thoughts grow on&#8288;&#8212;</l>
         <l gn="1614" n="20" form="rhyme">To fetch his daughter home, who first is gone.</l>
         <l gn="1615" n="21" form="rhyme">Like motes and shadows see them move a while,</l>
         <l gn="1616" n="22" form="rhyme">Your ears unto your eyes I&#8217;ll reconcile.</l>
         <stage sgn="1616.01" sn="22.01">
           <dir>Dumb Show.</dir>
-          <action type="dumbshow"/>
+          <action type="dumbshow">
+	</action>
         </stage>
         <stage sgn="1616.02" sn="22.02">
           <dir>Enter Pericles at one door with all his Train; Cleon and Dionyza at the other. Cleon shows Pericles the tomb; whereat Pericles makes lamentation, puts on sackcloth, and in a mighty passion departs. Then exeunt Cleon and Dionyza.</dir>
@@ -4550,8 +4575,8 @@
             <actor>DION.</actor>
           </action>
         </stage>
-        <l gn="1617" n="23" form="rhyme">See how belief may suffer by foulshow!</l>
-        <l gn="1618" n="24" form="rhyme">This borrowedpassion stands for true old woe;</l>
+        <l gn="1617" n="23" form="rhyme">See how belief may suffer by foul show!</l>
+        <l gn="1618" n="24" form="rhyme">This borrowed passion stands for true old woe;</l>
         <l gn="1619" n="25" form="rhyme">And Pericles, in sorrow all devour&#8217;d,</l>
         <l gn="1620" n="26" form="rhyme">With sighs shot through and biggest tears o&#8217;ershow&#8217;r&#8217;d,</l>
         <l gn="1621" n="27" form="rhyme">Leaves Tharsus and again embarks. He swears</l>
@@ -4602,7 +4627,7 @@
         <l gn="1640" n="46" form="rhyme">Let Pericles believe his daughter&#8217;s dead,</l>
         <l gn="1641" n="47" form="rhyme">And bear his courses to be ordered</l>
         <l gn="1642" n="48" form="rhyme">By Lady Fortune, while our scene must play</l>
-        <l gn="1643" n="49" form="rhyme">His daughter&#8217;s woe and heavywell-a-day</l>
+        <l gn="1643" n="49" form="rhyme">His daughter&#8217;s woe and heavy well-a-day</l>
         <l gn="1644" n="50" form="rhyme">In her unholy service. Patience then,</l>
         <l gn="1645" n="51" form="rhyme">And think you now are all in Mytilene.</l>
       </sp>
@@ -4717,7 +4742,7 @@
       </sp>
       <sp>
         <speaker long="Lysimachus">LYS.</speaker>
-        <l gn="1660" n="10" form="prose">You may so, &#8217;tis the better for you that your resorters stand upon sound legs. How now? Wholesomeiniquity have you, that a man may deal withal and defy the surgeon?</l>
+        <l gn="1660" n="10" form="prose">You may so, &#8217;tis the better for you that your resorters stand upon sound legs. How now? Wholesome iniquity have you, that a man may deal withal and defy the surgeon?</l>
       </sp>
       <sp>
         <speaker long="Bawd">BAWD.</speaker>
@@ -4737,7 +4762,7 @@
       </sp>
       <sp>
         <speaker long="Boult">BOULT.</speaker>
-        <l gn="1665" n="15" form="prose">For flesh and blood, sir, white and red, you shall see a rose, and she were a rose indeed, if she had but⁠&#8212;</l>
+        <l gn="1665" n="15" form="prose">For flesh and blood, sir, white and red, you shall see a rose, and she were a rose indeed, if she had but&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Lysimachus">LYS.</speaker>
@@ -4784,7 +4809,7 @@
       <sp>
         <speaker long="Bawd">BAWD.</speaker>
         <stage sgn="1673.01" sn="23.01">
-          <dir>Aside to Marina</dir>
+          <dir>Aside to Marina.</dir>
           <action type="aside">
             <actor>BAWD.</actor>
             <recipient>MAR.</recipient>
@@ -4895,7 +4920,7 @@
         <l gn="1699" n="48" form="verse" rend="indent(10)">For me,</l>
         <l gn="1700" n="49" form="verse">That am a maid, though most ungentle fortune</l>
         <l gn="1701" n="50" form="verse">Have plac&#8217;d me in this sty, where since I came,</l>
-        <l gn="1702" n="51" form="verse">Diseases have been sold dearer than physic⁠&#8212;</l>
+        <l gn="1702" n="51" form="verse">Diseases have been sold dearer than physic&#8288;&#8212;</l>
         <l gn="1703" n="52" form="verse">That the gods</l>
         <l gn="1704" n="53" form="verse">Would set me free from this unhallowed place,</l>
         <l gn="1705" n="54" form="verse">Though they did change me to the meanest bird</l>
@@ -4917,7 +4942,7 @@
       <sp>
         <speaker long="Lysimachus">LYS.</speaker>
         <l gn="1714" n="61" form="verse">For me, be you thoughten</l>
-        <l gn="1715" n="62" form="verse">That I came with no illintent, for to me</l>
+        <l gn="1715" n="62" form="verse">That I came with no ill intent, for to me</l>
         <l gn="1716" n="63" form="verse">The very doors and windows savor vilely.</l>
         <l gn="1717" n="64" form="verse">Fare thee well, thou art a piece of virtue, and</l>
         <l gn="1718" n="65" form="verse">I doubt not but thy training hath been noble.</l>
@@ -5050,7 +5075,7 @@
         <l gn="1750" n="97" form="verse">Of hell would not in reputation change.</l>
         <l gn="1751" n="98" form="verse">Thou art the damned door-keeper to every</l>
         <l gn="1752" n="99" form="verse">Custrel that comes inquiring for his Tib.</l>
-        <l gn="1753" n="100" form="verse">To the cholericfisting of every rogue</l>
+        <l gn="1753" n="100" form="verse">To the choleric fisting of every rogue</l>
         <l gn="1754" n="101" form="verse">Thy ear is liable; thy food is such</l>
         <l gn="1755" n="102" form="verse">As hath been belch&#8217;d on by infected lungs.</l>
       </sp>
@@ -5061,7 +5086,7 @@
       <sp>
         <speaker long="Marina">MAR.</speaker>
         <l gn="1757" n="104" form="verse">Do any thing but this thou doest. Empty</l>
-        <l gn="1758" n="105" form="verse">Old receptacles, or commonshores, of filth,</l>
+        <l gn="1758" n="105" form="verse">Old receptacles, or common shores, of filth,</l>
         <l gn="1759" n="106" form="verse">Serve by indenture to the common hangman:</l>
         <l gn="1760" n="107" form="verse">Any of these ways are yet better than this;</l>
         <l gn="1761" n="108" form="verse">For what thou professest, a baboon, could he speak,</l>
@@ -5082,7 +5107,7 @@
       <sp>
         <speaker long="Marina">MAR.</speaker>
         <l gn="1772" n="119" form="verse">Prove that I cannot, take me home again</l>
-        <l gn="1773" n="120" form="verse">And prostitute me to the basestgroom</l>
+        <l gn="1773" n="120" form="verse">And prostitute me to the basest groom</l>
         <l gn="1774" n="121" form="verse">That doth frequent your house.</l>
       </sp>
       <sp>
@@ -5125,7 +5150,7 @@
         <l gn="1779" n="2" form="rhyme">Into an honest house, our story says.</l>
         <l gn="1780" n="3" form="rhyme">She sings like one immortal, and she dances</l>
         <l gn="1781" n="4" form="rhyme">As goddess-like to her admired lays.</l>
-        <l gn="1782" n="5" form="rhyme">Deepclerks she dumbs, and with her neele composes</l>
+        <l gn="1782" n="5" form="rhyme">Deep clerks she dumbs, and with her neele composes</l>
         <l gn="1783" n="6" form="rhyme">Nature&#8217;s own shape of bud, bird, branch, or berry,</l>
         <l gn="1784" n="7" form="rhyme">That even her art sisters the natural roses;</l>
         <l gn="1785" n="8" form="rhyme">Her inkle, silk, twin with the rubied cherry,</l>
@@ -5168,6 +5193,7 @@
         <scenepersona short="MAR.">Marina</scenepersona>
         <scenepersona short="MAR. LADY">Marina&#8217;s Lady</scenepersona>
         <scenepersona short="DIA.">Diana</scenepersona>
+        <scenepersona short="LORD. MYT.">Lord of Mytilene</scenepersona>
       </scenepersonae>
       <stage sgn="1801.02" sn="0.01">
         <dir>On board Pericles&#8217; ship, off Mytilene. A close pavilion on deck, with a curtain before it; Pericles within it, reclined on a couch.</dir>
@@ -5196,7 +5222,7 @@
           </action>
         </stage>
         <l gn="1802" n="1" form="verse">Where is Lord Helicanus? He can resolve you.</l>
-        <l gn="1803" n="2" form="verse">O, here he is.⁠&#8212;</l>
+        <l gn="1803" n="2" form="verse">O, here he is.&#8288;&#8212;</l>
         <l gn="1804" n="3" form="verse">Sir, there is a barge put off from Mytilene,</l>
         <l gn="1805" n="4" form="verse">And in it is Lysimachus the governor,</l>
         <l gn="1806" n="5" form="verse">Who craves to come aboard. What is your will?</l>
@@ -5212,7 +5238,7 @@
       <stage sgn="1808.01" sn="7.01">
         <dir>Enter two or three Gentlemen.</dir>
         <action type="enter">
-          <actor>Gentlemen</actor>
+          <actor>GENTLEMEN.</actor>
           <actor>1. GENT. TYRE.</actor>
         </action>
       </stage>
@@ -5228,7 +5254,7 @@
       <stage sgn="1811.01" sn="10.01">
         <dir>Exeunt Gentlemen, Sailor of Tyre and Sailor of Mytilene.</dir>
         <action type="exit">
-          <actor>Gentlemen</actor>
+          <actor>GENTLEMEN.</actor>
           <actor>1. GENT. TYRE.</actor>
           <actor>TYR. SAIL.</actor>
           <actor>MYT. SAIL.</actor>
@@ -5238,9 +5264,11 @@
         <dir>Enter Lysimachus and Lords with the Gentlemen and the Tyrian Sailor.</dir>
         <action type="enter">
           <actor>LYS.</actor>
-          <actor>Lord</actor>
-          <actor>Gentlemen</actor>
+          <actor>LORDS.</actor>
+          <actor>GENTLEMEN.</actor>
+          <actor>1. GENT. TYRE.</actor>
           <actor>TYR. SAIL.</actor>
+          <actor>LORD. MYT.</actor>
         </action>
       </stage>
       <sp>
@@ -5349,10 +5377,12 @@
         <dir>Gives an order to a Lord, who goes out.</dir>
         <action type="action">
           <actor>LYS.</actor>
-          <recipient>Lord</recipient>
+          <recipient>LORD. MYT.</recipient>
+          <recipient>LORDS.</recipient>
         </action>
         <action type="exit">
-          <actor>Lord</actor>
+          <actor>LORD. MYT.</actor>
+          <actor>LORDS.</actor>
         </action>
       </stage>
       <sp>
@@ -5381,7 +5411,7 @@
       <stage sgn="1869.01" sn="63.01">
         <dir>Enter Lord with Marina and a young Lady.</dir>
         <action type="enter">
-          <actor>Lord</actor>
+          <actor>LORDS.</actor>
           <actor>MAR.</actor>
           <actor>MAR. LADY</actor>
         </action>
@@ -5390,7 +5420,7 @@
         <speaker long="Lysimachus">LYS.</speaker>
         <l gn="1870" n="64" form="verse">O, here&#8217;s</l>
         <l gn="1871" n="65" form="verse">The lady that I sent for. Welcome, fair one!</l>
-        <l gn="1872" n="66" form="verse">&#8212;Is&#8217;t not a goodlypresence?</l>
+        <l gn="1872" n="66" form="verse">&#8212;Is&#8217;t not a goodly presence?</l>
       </sp>
       <sp>
         <speaker long="Helicanus">HEL.</speaker>
@@ -5399,11 +5429,11 @@
       <sp>
         <speaker long="Lysimachus">LYS.</speaker>
         <l gn="1874" n="67" form="verse">She&#8217;s such a one that were I well assur&#8217;d</l>
-        <l gn="1875" n="68" form="verse">Came of a gentlekind and noble stock,</l>
+        <l gn="1875" n="68" form="verse">Came of a gentle kind and noble stock,</l>
         <l gn="1876" n="69" form="verse">I&#8217;d wish no better choice, and think me rarely to wed.</l>
         <l gn="1877" n="70" form="verse">Fair one, all goodness that consists in beauty,</l>
         <l gn="1878" n="71" form="verse">Expect even here, where is a kingly patient,</l>
-        <l gn="1879" n="72" form="verse">If that thy prosperous and artificialfeat</l>
+        <l gn="1879" n="72" form="verse">If that thy prosperous and artificial feat</l>
         <l gn="1880" n="73" form="verse">Can draw him but to answer thee in aught,</l>
         <l gn="1881" n="74" form="verse">Thy sacred physic shall receive such pay</l>
         <l gn="1882" n="75" form="verse">As thy desires can wish.</l>
@@ -5425,7 +5455,7 @@
         <action type="action">
           <actor>LYS.</actor>
           <actor>HEL.</actor>
-          <actor>Lord</actor>
+          <actor>LORDS.</actor>
           <actor>MAR. LADY</actor>
         </action>
         <action type="song">
@@ -5476,7 +5506,7 @@
         <l gn="1900" n="91" form="verse">My derivation was from ancestors</l>
         <l gn="1901" n="92" form="verse">Who stood equivalent with mighty kings,</l>
         <l gn="1902" n="93" form="verse">But time hath rooted out my parentage,</l>
-        <l gn="1903" n="94" form="verse">And to the world and awkwardcasualties</l>
+        <l gn="1903" n="94" form="verse">And to the world and awkward casualties</l>
         <l gn="1904" n="95" form="verse">Bound me in servitude.</l>
         <stage sgn="1904.01" sn="95.01">
           <dir>Aside.</dir>
@@ -5490,7 +5520,7 @@
       </sp>
       <sp>
         <speaker long="Pericles">PER.</speaker>
-        <l gn="1908" n="98" form="verse">My fortunes&#8212;parentage&#8212;good parentage⁠&#8212;</l>
+        <l gn="1908" n="98" form="verse">My fortunes&#8212;parentage&#8212;good parentage&#8288;&#8212;</l>
         <l gn="1909" n="99" form="verse">To equal mine&#8212;was it not thus? What say you?</l>
       </sp>
       <sp>
@@ -5514,7 +5544,7 @@
         <speaker long="Pericles">PER.</speaker>
         <l gn="1918" n="107" form="verse">I am great with woe, and shall deliver weeping.</l>
         <l gn="1919" n="108" form="verse">My dearest wife was like this maid, and such a one</l>
-        <l gn="1920" n="109" form="verse">My daughter might have been. My queen&#8217;s squarebrows,</l>
+        <l gn="1920" n="109" form="verse">My daughter might have been. My queen&#8217;s square brows,</l>
         <l gn="1921" n="110" form="verse">Her stature to an inch, as wand-like straight,</l>
         <l gn="1922" n="111" form="verse">As silver-voic&#8217;d, her eyes as jewel-like</l>
         <l gn="1923" n="112" form="verse">And cas&#8217;d as richly, in pace another Juno;</l>
@@ -5546,7 +5576,7 @@
         <l gn="1937" n="124" form="verse">And make my senses credit thy relation</l>
         <l gn="1938" n="125" form="verse">To points that seem impossible, for thou lookest</l>
         <l gn="1939" n="126" form="verse">Like one I lov&#8217;d indeed. What were thy friends?</l>
-        <l gn="1940" n="127" form="verse">Didst thou not say, when I did push thee back⁠&#8212;</l>
+        <l gn="1940" n="127" form="verse">Didst thou not say, when I did push thee back&#8288;&#8212;</l>
         <l gn="1941" n="128" form="verse">Which was when I perceiv&#8217;d thee&#8212;that thou cam&#8217;st</l>
         <l gn="1942" n="129" form="verse">From good descending?</l>
       </sp>
@@ -5809,8 +5839,8 @@
         <action type="exit">
           <actor>HEL.</actor>
           <actor>LYS.</actor>
-          <actor>Lords</actor>
-          <actor>Gentlemen</actor>
+          <actor>LORDS.</actor>
+          <actor>GENTLEMEN.</actor>
           <actor>TYR. SAIL.</actor>
           <actor>MAR.</actor>
           <actor>MAR. LADY</actor>
@@ -5944,7 +5974,7 @@
         <l gn="2110" n="12" form="rhyme">Till he had done his sacrifice,</l>
         <l gn="2111" n="13" form="rhyme">As Dian bade; whereto being bound,</l>
         <l gn="2112" n="14" form="rhyme">The interim, pray you, all confound.</l>
-        <l gn="2113" n="15" form="rhyme">In feather&#8217;dbriefness sails are fill&#8217;d,</l>
+        <l gn="2113" n="15" form="rhyme">In feather&#8217;d briefness sails are fill&#8217;d,</l>
         <l gn="2114" n="16" form="rhyme">And wishes fall out as they&#8217;re will&#8217;d.</l>
         <l gn="2115" n="17" form="rhyme">At Ephesus the temple see,</l>
         <l gn="2116" n="18" form="rhyme">Our King and all his company.</l>
@@ -5975,6 +6005,7 @@
         <scenepersona short="MAR. LADY">Marina&#8217;s Lady</scenepersona>
         <scenepersona short="VIRGINS">Virgins</scenepersona>
         <scenepersona short="CER.">Cerimon</scenepersona>
+        <scenepersona short="GOW.">Gower</scenepersona>
       </scenepersonae>
       <stage sgn="2118.02" sn="0.01">
         <action type="enter">

@@ -10,14 +10,14 @@
     <title type="translated" xml:lang="cs">Bouře</title>
     <title type="translated" xml:lang="da">Stormen</title>
     <title type="translated" xml:lang="nl">De storm</title>
-    <title type="translated" xml:lang="fr">La Temp&#234;te</title>
+    <title type="translated" xml:lang="fr">La Tempête</title>
     <title type="translated" xml:lang="de">Der Sturm</title>
     <title type="translated" xml:lang="el">Η Τρικυμία</title>
     <title type="translated" xml:lang="hi">टेम्पेस्ट (आँधी)</title>
     <title type="translated" xml:lang="hu">A vihar</title>
     <title type="translated" xml:lang="it">La Tempesta</title>
     <title type="translated" xml:lang="ja">テンペスト</title>
-    <title type="translated" xml:lang="lv">V&#275;tra</title>
+    <title type="translated" xml:lang="lv">Vētra</title>
     <title type="translated" xml:lang="pt">A Tempestade</title>
     <title type="translated" xml:lang="sr">Bura</title>
     <title type="translated" xml:lang="sk">Búrka</title>
@@ -33,13 +33,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2025">2005-2025</date>
-      <availability status="restricted">
+      <date from="2005" to="2026">2005-2026</date>
+      <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="5.4"/>
+      <edition n="6.0" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="The Tempest">
@@ -152,9 +152,10 @@
       </scenepersonae>
       <stage sgn="0.01" sn="0.01">
         <dir>A tempestuous noise of thunder and lightning heard.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
-      <stage sgn="0.02" sn="0.01">
+      <stage sgn="0.02" sn="0.02">
         <dir>Enter a Ship-Master and a Boatswain.</dir>
         <action type="enter">
           <actor>MAST.</actor>
@@ -239,7 +240,7 @@
       </stage>
       <sp>
         <speaker long="Gonzalo">GON.</speaker>
-        <l gn="13" n="13" form="prose">I have great comfort from this fellow. Methinks he hath no drowning mark upon him, his complexion is perfectgallows. Stand fast, good Fate, to his hanging, make the rope of his destiny our cable, for our own doth little advantage. If he be not born to be hang&#8217;d, our case is miserable.</l>
+        <l gn="13" n="13" form="prose">I have great comfort from this fellow. Methinks he hath no drowning mark upon him, his complexion is perfect gallows. Stand fast, good Fate, to his hanging, make the rope of his destiny our cable, for our own doth little advantage. If he be not born to be hang&#8217;d, our case is miserable.</l>
       </sp>
       <stage sgn="13.01" sn="13.01">
         <dir>Exeunt.</dir>
@@ -294,7 +295,7 @@
       </sp>
       <sp>
         <speaker long="Gonzalo">GON.</speaker>
-        <l gn="20" n="20" form="prose">I&#8217;ll warrant him for drowning, though the ship were no stronger than a nutshell, and as leaky as an unstanch&#8217;dwench.</l>
+        <l gn="20" n="20" form="prose">I&#8217;ll warrant him for drowning, though the ship were no stronger than a nutshell, and as leaky as an unstanch&#8217;d wench.</l>
       </sp>
       <sp>
         <speaker long="Boatswain">BOATS.</speaker>
@@ -342,10 +343,11 @@
         <l gn="32" n="30" form="verse">And gape at wid&#8217;st to glut him.</l>
         <stage sgn="32.01" sn="30.01">
           <dir>A confused noise within:</dir>
-          <action type="sound"/>
+          <action type="sound">
+	</action>
         </stage>
-        <l gn="33" n="31" form="prose">&#8220;Mercy on us!&#8221;⁠&#8212;</l>
-        <l gn="34" n="32" form="prose">&#8220;We split, we split!&#8221;&#8212;&#8220;Farewell, my wife and children!&#8221;⁠&#8212;</l>
+        <l gn="33" n="31" form="prose">&#8220;Mercy on us!&#8221;&#8288;&#8212;</l>
+        <l gn="34" n="32" form="prose">&#8220;We split, we split!&#8221;&#8212;&#8220;Farewell, my wife and children!&#8221;&#8288;&#8212;</l>
         <l gn="35" n="33" form="prose">&#8220;Farewell, brother!&#8221;&#8212;&#8220;We split, we split, we split!&#8221;</l>
       </sp>
       <stage sgn="35.01" sn="33.01">
@@ -453,7 +455,7 @@
         <l gn="69" n="26" form="verse">The direful spectacle of the wrack, which touch&#8217;d</l>
         <l gn="70" n="27" form="verse">The very virtue of compassion in thee,</l>
         <l gn="71" n="28" form="verse">I have with such provision in mine art</l>
-        <l gn="72" n="29" form="verse">So safely ordered that there is no soul⁠&#8212;</l>
+        <l gn="72" n="29" form="verse">So safely ordered that there is no soul&#8288;&#8212;</l>
         <l gn="73" n="30" form="verse">No, not so much perdition as an hair</l>
         <l gn="74" n="31" form="verse">Betid to any creature in the vessel</l>
         <l gn="75" n="32" form="verse">Which thou heardst cry, which thou saw&#8217;st sink. Sit down,</l>
@@ -463,7 +465,7 @@
         <speaker long="Miranda">MIR.</speaker>
         <l gn="77" n="33" form="verse" rend="indent(7)">You have often</l>
         <l gn="78" n="34" form="verse">Begun to tell me what I am, but stopp&#8217;d</l>
-        <l gn="79" n="35" form="verse">And left me to a bootlessinquisition,</l>
+        <l gn="79" n="35" form="verse">And left me to a bootless inquisition,</l>
         <l gn="80" n="36" form="verse">Concluding, &#8220;Stay: not yet.&#8221;</l>
       </sp>
       <sp>
@@ -489,7 +491,7 @@
         <speaker long="Miranda">MIR.</speaker>
         <l gn="91" n="44" form="verse" rend="indent(7)">&#8217;Tis far off;</l>
         <l gn="92" n="45" form="verse">And rather like a dream than an assurance</l>
-        <l gn="93" n="46" form="verse">That my remembrancewarrants. Had I not</l>
+        <l gn="93" n="46" form="verse">That my remembrance warrants. Had I not</l>
         <l gn="94" n="47" form="verse">Four, or five, women once that tended me?</l>
       </sp>
       <sp>
@@ -541,7 +543,7 @@
       </sp>
       <sp>
         <speaker long="Prospero">PROS.</speaker>
-        <l gn="118" n="66" form="verse">My brother and thy uncle, call&#8217;d Antonio⁠&#8212;</l>
+        <l gn="118" n="66" form="verse">My brother and thy uncle, call&#8217;d Antonio&#8288;&#8212;</l>
         <l gn="119" n="67" form="verse">I pray thee mark me&#8212;that a brother should</l>
         <l gn="120" n="68" form="verse">Be so perfidious!&#8212;he whom next thyself</l>
         <l gn="121" n="69" form="verse">Of all the world I lov&#8217;d, and to him put</l>
@@ -552,7 +554,7 @@
         <l gn="126" n="74" form="verse">Without a parallel; those being all my study,</l>
         <l gn="127" n="75" form="verse">The government I cast upon my brother,</l>
         <l gn="128" n="76" form="verse">And to my state grew stranger, being transported</l>
-        <l gn="129" n="77" form="verse">And rapt in secret studies. Thy false uncle⁠&#8212;</l>
+        <l gn="129" n="77" form="verse">And rapt in secret studies. Thy false uncle&#8288;&#8212;</l>
         <l gn="130" n="78" form="verse">Dost thou attend me?</l>
       </sp>
       <sp>
@@ -586,7 +588,7 @@
         <l gn="148" n="94" form="verse">Like a good parent, did beget of him</l>
         <l gn="149" n="95" form="verse">A falsehood in its contrary, as great</l>
         <l gn="150" n="96" form="verse">As my trust was, which had indeed no limit,</l>
-        <l gn="151" n="97" form="verse">A confidence sansbound. He being thus lorded,</l>
+        <l gn="151" n="97" form="verse">A confidence sans bound. He being thus lorded,</l>
         <l gn="152" n="98" form="verse">Not only with what my revenue yielded,</l>
         <l gn="153" n="99" form="verse">But what my power might else exact&#8212;like one</l>
         <l gn="154" n="100" form="verse">Who having into truth, by telling of it,</l>
@@ -594,7 +596,7 @@
         <l gn="156" n="102" form="verse">To credit his own lie&#8212;he did believe</l>
         <l gn="157" n="103" form="verse">He was indeed the Duke, out o&#8217; th&#8217; substitution,</l>
         <l gn="158" n="104" form="verse">And executing th&#8217; outward face of royalty</l>
-        <l gn="159" n="105" form="verse">With all prerogative. Hence his ambition growing⁠&#8212;</l>
+        <l gn="159" n="105" form="verse">With all prerogative. Hence his ambition growing&#8288;&#8212;</l>
         <l gn="160" n="106" form="verse">Dost thou hear?</l>
       </sp>
       <sp>
@@ -606,7 +608,7 @@
         <l gn="162" n="107" form="verse">To have no screen between this part he play&#8217;d</l>
         <l gn="163" n="108" form="verse">And him he play&#8217;d it for, he needs will be</l>
         <l gn="164" n="109" form="verse">Absolute Milan&#8212;me (poor man) my library</l>
-        <l gn="165" n="110" form="verse">Was dukedom large enough: of temporalroyalties</l>
+        <l gn="165" n="110" form="verse">Was dukedom large enough: of temporal royalties</l>
         <l gn="166" n="111" form="verse">He thinks me now incapable; confederates</l>
         <l gn="167" n="112" form="verse">(So dry he was for sway) wi&#8217; th&#8217; King of Naples</l>
         <l gn="168" n="113" form="verse">To give him annual tribute, do him homage,</l>
@@ -636,7 +638,7 @@
         <l gn="180" n="122" form="verse">To me inveterate, hearkens my brother&#8217;s suit,</l>
         <l gn="181" n="123" form="verse">Which was, that he in lieu o&#8217; th&#8217; premises,</l>
         <l gn="182" n="124" form="verse">Of homage, and I know not how much tribute,</l>
-        <l gn="183" n="125" form="verse">Should presentlyextirpate me and mine</l>
+        <l gn="183" n="125" form="verse">Should presently extirpate me and mine</l>
         <l gn="184" n="126" form="verse">Out of the dukedom, and confer fair Milan</l>
         <l gn="185" n="127" form="verse">With all the honors on my brother; whereon,</l>
         <l gn="186" n="128" form="verse">A treacherous army levied, one midnight</l>
@@ -692,7 +694,7 @@
         <l gn="218" n="154" form="verse">Infused with a fortitude from heaven,</l>
         <l gn="219" n="155" form="verse">When I have deck&#8217;d the sea with drops full salt,</l>
         <l gn="220" n="156" form="verse">Under my burden groan&#8217;d, which rais&#8217;d in me</l>
-        <l gn="221" n="157" form="verse">An undergoingstomach, to bear up</l>
+        <l gn="221" n="157" form="verse">An undergoing stomach, to bear up</l>
         <l gn="222" n="158" form="verse">Against what should ensue.</l>
       </sp>
       <sp>
@@ -783,9 +785,9 @@
         <l gn="264" n="195" form="verse">To every article.</l>
         <l gn="265" n="196" form="verse">I boarded the King&#8217;s ship; now on the beak,</l>
         <l gn="266" n="197" form="verse">Now in the waist, the deck, in every cabin,</l>
-        <l gn="267" n="198" form="verse">I flam&#8217;damazement. Sometime I&#8217;ld divide,</l>
+        <l gn="267" n="198" form="verse">I flam&#8217;d amazement. Sometime I&#8217;ld divide,</l>
         <l gn="268" n="199" form="verse">And burn in many places; on the topmast,</l>
-        <l gn="269" n="200" form="verse">The yards and boresprit, would I flamedistinctly,</l>
+        <l gn="269" n="200" form="verse">The yards and boresprit, would I flame distinctly,</l>
         <l gn="270" n="201" form="verse">Then meet and join. Jove&#8217;s lightning, the precursors</l>
         <l gn="271" n="202" form="verse">O&#8217; th&#8217; dreadful thunder-claps, more momentary</l>
         <l gn="272" n="203" form="verse">And sight-outrunning were not; the fire and cracks</l>
@@ -831,7 +833,7 @@
         <l gn="294" n="220" form="verse">In troops I have dispers&#8217;d them &#8217;bout the isle.</l>
         <l gn="295" n="221" form="verse">The King&#8217;s son have I landed by himself,</l>
         <l gn="296" n="222" form="verse">Whom I left cooling of the air with sighs,</l>
-        <l gn="297" n="223" form="verse">In an oddangle of the isle, and sitting,</l>
+        <l gn="297" n="223" form="verse">In an odd angle of the isle, and sitting,</l>
         <l gn="298" n="224" form="verse">His arms in this sad knot.</l>
       </sp>
       <sp>
@@ -845,7 +847,7 @@
         <l gn="302" n="226" form="verse" rend="indent(5)">Safely in harbor</l>
         <l gn="303" n="227" form="verse">Is the King&#8217;s ship, in the deep nook, where once</l>
         <l gn="304" n="228" form="verse">Thou call&#8217;dst me up at midnight to fetch dew</l>
-        <l gn="305" n="229" form="verse">From the still-vex&#8217;dBermoothes, there she&#8217;s hid;</l>
+        <l gn="305" n="229" form="verse">From the still-vex&#8217;d Bermoothes, there she&#8217;s hid;</l>
         <l gn="306" n="230" form="verse">The mariners all under hatches stowed,</l>
         <l gn="307" n="231" form="verse">Who, with a charm join&#8217;d to their suff&#8217;red labor,</l>
         <l gn="308" n="232" form="verse">I have left asleep; and for the rest o&#8217; th&#8217; fleet</l>
@@ -958,7 +960,7 @@
         <l gn="358" n="272" form="verse">And for thou wast a spirit too delicate</l>
         <l gn="359" n="273" form="verse">To act her earthy and abhorr&#8217;d commands,</l>
         <l gn="360" n="274" form="verse">Refusing her grand hests, she did confine thee,</l>
-        <l gn="361" n="275" form="verse">By help of her more potentministers,</l>
+        <l gn="361" n="275" form="verse">By help of her more potent ministers,</l>
         <l gn="362" n="276" form="verse">And in her most unmitigable rage,</l>
         <l gn="363" n="277" form="verse">Into a cloven pine, within which rift</l>
         <l gn="364" n="278" form="verse">Imprison&#8217;d, thou didst painfully remain</l>
@@ -999,7 +1001,7 @@
         <speaker long="Ariel">ARI.</speaker>
         <l gn="385" n="296" form="verse" rend="indent(8)">Pardon, master,</l>
         <l gn="386" n="297" form="verse">I will be correspondent to command</l>
-        <l gn="387" n="298" form="verse">And do my spritinggently.</l>
+        <l gn="387" n="298" form="verse">And do my spriting gently.</l>
       </sp>
       <sp>
         <speaker long="Prospero">PROS.</speaker>
@@ -1097,7 +1099,7 @@
       <sp>
         <speaker long="Caliban">CAL.</speaker>
         <l gn="418" n="322" form="verse">As wicked dew as e&#8217;er my mother brush&#8217;d</l>
-        <l gn="419" n="323" form="verse">With raven&#8217;s feather from unwholesomefen</l>
+        <l gn="419" n="323" form="verse">With raven&#8217;s feather from unwholesome fen</l>
         <l gn="420" n="324" form="verse">Drop on you both! A south-west blow on ye,</l>
         <l gn="421" n="325" form="verse">And blister you all o&#8217;er!</l>
       </sp>
@@ -1144,7 +1146,7 @@
       </sp>
       <sp>
         <speaker long="Miranda">MIR.</speaker>
-        <l gn="451" n="352" form="verse" rend="indent(5)">Abhorredslave,</l>
+        <l gn="451" n="352" form="verse" rend="indent(5)">Abhorred slave,</l>
         <l gn="452" n="353" form="verse">Which any print of goodness wilt not take,</l>
         <l gn="453" n="354" form="verse">Being capable of all ill! I pitied thee,</l>
         <l gn="454" n="355" form="verse">Took pains to make thee speak, taught thee each hour</l>
@@ -1204,7 +1206,7 @@
         </action>
       </stage>
       <stage sgn="477.03" sn="375.03">
-        <dir>Ariel&#8217;s Song</dir>
+        <dir>Ariel&#8217;s Song.</dir>
         <action type="song">
           <actor>ARI.</actor>
         </action>
@@ -1212,28 +1214,31 @@
       <sp>
         <speaker long="Ariel">ARI.</speaker>
         <l gn="478" n="376" form="lyric" rend="indent(1)">Come unto these yellow sands,</l>
-        <l gn="479" n="377" form="lyric" rend="indent(2">And then take hands:</l>
+        <l gn="479" n="377" form="lyric" rend="indent(2)">And then take hands:</l>
         <l gn="480" n="378" form="lyric" rend="indent(1)">Curtsied when you have, and kiss&#8217;d,</l>
         <l gn="481" n="379" form="lyric" rend="indent(2)">The wild waves whist:</l>
-        <l gn="482" n="380" form="lyric" rend="indent(1)">Foot itfeatly here and there,</l>
+        <l gn="482" n="380" form="lyric" rend="indent(1)">Foot it featly here and there,</l>
         <l gn="483" n="381" form="lyric" rend="indent(1)">And, sweet sprites, the burden bear.</l>
         <l gn="484" n="382" form="lyric" rend="indent(1)">Hark, hark!</l>
         <stage sgn="484.01" sn="382.01">
           <dir>Burden, dispersedly, within.</dir>
-          <action type="action"/>
+          <action type="action">
+	</action>
         </stage>
         <l gn="485" n="383" form="lyric" rend="indent(1)">Bow-wow.</l>
         <l gn="486" n="384" form="lyric" rend="indent(1)">The watch-dogs bark!</l>
         <stage sgn="486.01" sn="384.01">
           <dir>Burden, dispersedly, within.</dir>
-          <action type="action"/>
+          <action type="action">
+	</action>
         </stage>
         <l gn="487" n="385" form="lyric" rend="indent(1)">Bow-wow.</l>
         <l gn="488" n="386" form="lyric" rend="indent(1)">Hark, hark, I hear</l>
         <l gn="489" n="387" form="lyric" rend="indent(1)">The strain of strutting chanticleer:</l>
         <stage sgn="489.01" sn="387.01">
           <dir>Cry within.</dir>
-          <action type="sound"/>
+          <action type="sound">
+	</action>
         </stage>
         <l gn="490" n="388" form="lyric" rend="indent(1)">Cock-a-diddle-dow.</l>
       </sp>
@@ -1250,7 +1255,7 @@
         <l gn="499" n="397" form="verse">No, it begins again.</l>
       </sp>
       <stage sgn="499.01" sn="397.01">
-        <dir>Ariel&#8217;s Song</dir>
+        <dir>Ariel&#8217;s Song.</dir>
         <action type="song">
           <actor>ARI.</actor>
         </action>
@@ -1266,7 +1271,8 @@
         <l gn="506" n="404" form="lyric" rend="indent(1)">Sea-nymphs hourly ring his knell:</l>
         <stage sgn="506.01" sn="404.01">
           <dir>Burden within.</dir>
-          <action type="action"/>
+          <action type="action">
+	</action>
         </stage>
         <l gn="507" n="405" form="lyric" rend="indent(1)">Ding-dong.</l>
         <l gn="508" n="406" form="lyric" rend="indent(1)">Hark now I hear them&#8212;ding-dong bell.</l>
@@ -1274,7 +1280,7 @@
       <sp>
         <speaker long="Ferdinand">FER.</speaker>
         <l gn="509" n="407" form="verse">The ditty does remember my drown&#8217;d father.</l>
-        <l gn="510" n="408" form="verse">This is no mortalbusiness, nor no sound</l>
+        <l gn="510" n="408" form="verse">This is no mortal business, nor no sound</l>
         <l gn="511" n="409" form="verse">That the earth owes. I hear it now above me.</l>
       </sp>
       <sp>
@@ -1286,7 +1292,7 @@
         <speaker long="Miranda">MIR.</speaker>
         <l gn="514" n="411" form="verse" rend="indent(6)">What, is&#8217;t a spirit?</l>
         <l gn="515" n="412" form="verse">Lord, how it looks about! Believe me, sir,</l>
-        <l gn="516" n="413" form="verse">It carries a braveform. But &#8217;tis a spirit.</l>
+        <l gn="516" n="413" form="verse">It carries a brave form. But &#8217;tis a spirit.</l>
       </sp>
       <sp>
         <speaker long="Prospero">PROS.</speaker>
@@ -1318,7 +1324,7 @@
       <sp>
         <speaker long="Ferdinand">FER.</speaker>
         <l gn="529" n="423" form="verse" rend="indent(5)">Most sure, the goddess</l>
-        <l gn="530" n="424" form="verse">On whom these airsattend! Vouchsafe my pray&#8217;r</l>
+        <l gn="530" n="424" form="verse">On whom these airs attend! Vouchsafe my pray&#8217;r</l>
         <l gn="531" n="425" form="verse">May know if you remain upon this island,</l>
         <l gn="532" n="426" form="verse">And that you will some good instruction give</l>
         <l gn="533" n="427" form="verse">How I may bear me here. My prime request,</l>
@@ -1369,7 +1375,7 @@
         <l gn="551" n="440" form="verse" rend="indent(7)">The Duke of Milan</l>
         <l gn="552" n="441" form="verse">And his more braver daughter could control thee,</l>
         <l gn="553" n="442" form="verse">If now &#8217;twere fit to do&#8217;t. At the first sight</l>
-        <l gn="554" n="443" form="verse">They have chang&#8217;deyes. Delicate Ariel,</l>
+        <l gn="554" n="443" form="verse">They have chang&#8217;d eyes. Delicate Ariel,</l>
         <l gn="555" n="444" form="verse">I&#8217;ll set thee free for this.&#8212;A word, good sir,</l>
         <l gn="556" n="445" form="verse">I fear you have done yourself some wrong; a word.</l>
       </sp>
@@ -1415,7 +1421,7 @@
       </sp>
       <sp>
         <speaker long="Prospero">PROS.</speaker>
-        <l gn="576" n="461" form="verse" rend="indent(8)">Follow me.⁠&#8212;</l>
+        <l gn="576" n="461" form="verse" rend="indent(8)">Follow me.&#8288;&#8212;</l>
         <l gn="577" n="462" form="verse">Speak not you for him; he&#8217;s a traitor.&#8212;Come,</l>
         <l gn="578" n="463" form="verse">I&#8217;ll manacle thy neck and feet together.</l>
         <l gn="579" n="464" form="verse">Sea-water shalt thou drink; thy food shall be</l>
@@ -1519,7 +1525,7 @@
             <recipient>FER.</recipient>
           </action>
         </stage>
-        <l gn="621" n="496" form="verse" rend="indent(8)">Come on.⁠&#8212;</l>
+        <l gn="621" n="496" form="verse" rend="indent(8)">Come on.&#8288;&#8212;</l>
         <l gn="622" n="497" form="verse">Thou hast done well, fine Ariel!</l>
         <stage sgn="622.01" sn="497.01">
           <dir>To Ferdinand.</dir>
@@ -1605,7 +1611,6 @@
           <actor>ALON.</actor>
           <actor>SEB.</actor>
           <actor>ANT.</actor>
-          <actor>FER.</actor>
           <actor>GON.</actor>
           <actor>ADR.</actor>
           <actor>FRAN.</actor>
@@ -1641,7 +1646,7 @@
       </sp>
       <sp>
         <speaker long="Gonzalo">GON.</speaker>
-        <l gn="648" n="13" form="prose">Sir⁠&#8212;</l>
+        <l gn="648" n="13" form="prose">Sir&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Sebastian">SEB.</speaker>
@@ -1650,7 +1655,7 @@
       <sp>
         <speaker long="Gonzalo">GON.</speaker>
         <l gn="650" n="15" form="verse">When every grief is entertain&#8217;d that&#8217;s offer&#8217;d,</l>
-        <l gn="651" n="16" form="verse">Comes to th&#8217; entertainer⁠&#8212;</l>
+        <l gn="651" n="16" form="verse">Comes to th&#8217; entertainer&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Sebastian">SEB.</speaker>
@@ -1666,7 +1671,7 @@
       </sp>
       <sp>
         <speaker long="Gonzalo">GON.</speaker>
-        <l gn="655" n="20" form="prose">Therefore, my lord⁠&#8212;</l>
+        <l gn="655" n="20" form="prose">Therefore, my lord&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Antonio">ANT.</speaker>
@@ -1678,7 +1683,7 @@
       </sp>
       <sp>
         <speaker long="Gonzalo">GON.</speaker>
-        <l gn="658" n="23" form="prose">Well, I have done. But yet⁠&#8212;</l>
+        <l gn="658" n="23" form="prose">Well, I have done. But yet&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Sebastian">SEB.</speaker>
@@ -1710,7 +1715,7 @@
       </sp>
       <sp>
         <speaker long="Adrian">ADR.</speaker>
-        <l gn="666" n="31" form="prose">Though this island seem to be desert⁠&#8212;</l>
+        <l gn="666" n="31" form="prose">Though this island seem to be desert&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Sebastian">SEB.</speaker>
@@ -1722,15 +1727,15 @@
       </sp>
       <sp>
         <speaker long="Adrian">ADR.</speaker>
-        <l gn="669" n="34" form="prose">Uninhabitable, and almost inaccessible⁠&#8212;</l>
+        <l gn="669" n="34" form="prose">Uninhabitable, and almost inaccessible&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Sebastian">SEB.</speaker>
-        <l gn="670" n="35" form="prose">Yet⁠&#8212;</l>
+        <l gn="670" n="35" form="prose">Yet&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Adrian">ADR.</speaker>
-        <l gn="671" n="36" form="prose">Yet⁠&#8212;</l>
+        <l gn="671" n="36" form="prose">Yet&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Antonio">ANT.</speaker>
@@ -1738,11 +1743,11 @@
       </sp>
       <sp>
         <speaker long="Adrian">ADR.</speaker>
-        <l gn="673" n="38" form="prose">It must needs be of subtle, tender, and delicatetemperance.</l>
+        <l gn="673" n="38" form="prose">It must needs be of subtle, tender, and delicate temperance.</l>
       </sp>
       <sp>
         <speaker long="Antonio">ANT.</speaker>
-        <l gn="674" n="39" form="prose">Temperance was a delicatewench.</l>
+        <l gn="674" n="39" form="prose">Temperance was a delicate wench.</l>
       </sp>
       <sp>
         <speaker long="Sebastian">SEB.</speaker>
@@ -1794,7 +1799,7 @@
       </sp>
       <sp>
         <speaker long="Gonzalo">GON.</speaker>
-        <l gn="687" n="52" form="prose">But the rarity of it is&#8212;which is indeed almost beyond credit⁠&#8212;</l>
+        <l gn="687" n="52" form="prose">But the rarity of it is&#8212;which is indeed almost beyond credit&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Sebastian">SEB.</speaker>
@@ -1985,7 +1990,7 @@
       </sp>
       <sp>
         <speaker long="Sebastian">SEB.</speaker>
-        <l gn="758" n="117" form="verse" rend="indent(4)">Fowl weather?</l>
+        <l gn="758" n="117" form="verse" rend="indent(4)">Foul weather?</l>
       </sp>
       <sp>
         <speaker long="Antonio">ANT.</speaker>
@@ -1993,7 +1998,7 @@
       </sp>
       <sp>
         <speaker long="Gonzalo">GON.</speaker>
-        <l gn="760" n="118" form="verse">Had I plantation of this isle, my lord⁠&#8212;</l>
+        <l gn="760" n="118" form="verse">Had I plantation of this isle, my lord&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Antonio">ANT.</speaker>
@@ -2022,7 +2027,7 @@
         <l gn="771" n="128" form="verse">No use of metal, corn, or wine, or oil;</l>
         <l gn="772" n="129" form="verse">No occupation, all men idle, all;</l>
         <l gn="773" n="130" form="verse">And women too, but innocent and pure;</l>
-        <l gn="774" n="131" form="verse">No sovereignty⁠&#8212;</l>
+        <l gn="774" n="131" form="verse">No sovereignty&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Sebastian">SEB.</speaker>
@@ -2072,7 +2077,7 @@
       </sp>
       <sp>
         <speaker long="Gonzalo">GON.</speaker>
-        <l gn="791" n="145" form="prose">I do well believe your Highness, and did it to ministeroccasion to these gentlemen, who are of such sensible and nimble lungs that they always use to laugh at nothing.</l>
+        <l gn="791" n="145" form="prose">I do well believe your Highness, and did it to minister occasion to these gentlemen, who are of such sensible and nimble lungs that they always use to laugh at nothing.</l>
       </sp>
       <sp>
         <speaker long="Antonio">ANT.</speaker>
@@ -2119,7 +2124,6 @@
       <stage sgn="800.01" sn="154.01">
         <dir>All sleep except Alonso, Sebastian, and Antonio.</dir>
         <action type="action">
-          <actor>FER.</actor>
           <actor>GON.</actor>
           <actor>ADR.</actor>
           <actor>FRAN.</actor>
@@ -2134,7 +2138,7 @@
       <sp>
         <speaker long="Sebastian">SEB.</speaker>
         <l gn="804" n="157" form="verse" rend="indent(5)">Please you, sir,</l>
-        <l gn="805" n="158" form="verse">Do not omit the heavyoffer of it.</l>
+        <l gn="805" n="158" form="verse">Do not omit the heavy offer of it.</l>
         <l gn="806" n="159" form="verse">It seldom visits sorrow; when it doth,</l>
         <l gn="807" n="160" form="verse">It is a comforter.</l>
       </sp>
@@ -2179,9 +2183,9 @@
         <l gn="817" n="166" form="verse" rend="indent(5)">Nor I, my spirits are nimble.</l>
         <l gn="818" n="167" form="verse">They fell together all, as by consent;</l>
         <l gn="819" n="168" form="verse">They dropp&#8217;d, as by a thunder-stroke. What might,</l>
-        <l gn="820" n="169" form="verse">Worthy Sebastian, O, what might&#8212;? No more⁠&#8212;</l>
+        <l gn="820" n="169" form="verse">Worthy Sebastian, O, what might&#8212;? No more&#8288;&#8212;</l>
         <l gn="821" n="170" form="verse">And yet methinks I see it in thy face,</l>
-        <l gn="822" n="171" form="verse">What thou shouldst be. Th&#8217; occasionspeaks thee, and</l>
+        <l gn="822" n="171" form="verse">What thou shouldst be. Th&#8217; occasion speaks thee, and</l>
         <l gn="823" n="172" form="verse">My strong imagination sees a crown</l>
         <l gn="824" n="173" form="verse">Dropping upon thy head.</l>
       </sp>
@@ -2199,7 +2203,7 @@
         <l gn="828" n="175" form="verse">It is a sleepy language, and thou speak&#8217;st</l>
         <l gn="829" n="176" form="verse">Out of thy sleep. What is it thou didst say?</l>
         <l gn="830" n="177" form="verse">This is a strange repose, to be asleep</l>
-        <l gn="831" n="178" form="verse">With eyes wide open&#8212;standing, speaking, moving⁠&#8212;</l>
+        <l gn="831" n="178" form="verse">With eyes wide open&#8212;standing, speaking, moving&#8288;&#8212;</l>
         <l gn="832" n="179" form="verse">And yet so fast asleep.</l>
       </sp>
       <sp>
@@ -2270,7 +2274,7 @@
         <l gn="866" n="204" form="verse">What great hope have you! No hope, that way, is</l>
         <l gn="867" n="205" form="verse">Another way so high a hope that even</l>
         <l gn="868" n="206" form="verse">Ambition cannot pierce a wink beyond,</l>
-        <l gn="869" n="207" form="verse">But doubtdiscovery there. Will you grant with me</l>
+        <l gn="869" n="207" form="verse">But doubt discovery there. Will you grant with me</l>
         <l gn="870" n="208" form="verse">That Ferdinand is drown&#8217;d?</l>
       </sp>
       <sp>
@@ -2290,7 +2294,7 @@
         <speaker long="Antonio">ANT.</speaker>
         <l gn="875" n="210" form="verse">She that is Queen of Tunis; she that dwells</l>
         <l gn="876" n="211" form="verse">Ten leagues beyond man&#8217;s life; she that from Naples</l>
-        <l gn="877" n="212" form="verse">Can have no note, unless the sun were post⁠&#8212;</l>
+        <l gn="877" n="212" form="verse">Can have no note, unless the sun were post&#8288;&#8212;</l>
         <l gn="878" n="213" form="verse">The Man i&#8217; th&#8217; Moon&#8217;s too slow&#8212;till new-born chins</l>
         <l gn="879" n="214" form="verse">Be rough and razorable; she that from whom</l>
         <l gn="880" n="215" form="verse">We all were sea-swallow&#8217;d, though some cast again</l>
@@ -2316,7 +2320,7 @@
         <l gn="894" n="227" form="verse">As well as he that sleeps; lords that can prate</l>
         <l gn="895" n="228" form="verse">As amply and unnecessarily</l>
         <l gn="896" n="229" form="verse">As this Gonzalo; I myself could make</l>
-        <l gn="897" n="230" form="verse">A chough of as deepchat. O that you bore</l>
+        <l gn="897" n="230" form="verse">A chough of as deep chat. O that you bore</l>
         <l gn="898" n="231" form="verse">The mind that I do! What a sleep were this</l>
         <l gn="899" n="232" form="verse">For your advancement! Do you understand me?</l>
       </sp>
@@ -2366,7 +2370,7 @@
       <sp>
         <speaker long="Sebastian">SEB.</speaker>
         <l gn="925" n="254" form="verse" rend="indent(5)">Thy case, dear friend,</l>
-        <l gn="926" n="255" form="verse">Shall be my president: as thou got&#8217;st Milan,</l>
+        <l gn="926" n="255" form="verse">Shall be my precedent: as thou got&#8217;st Milan,</l>
         <l gn="927" n="256" form="verse">I&#8217;ll come by Naples. Draw thy sword. One stroke</l>
         <l gn="928" n="257" form="verse">Shall free thee from the tribute which thou payest,</l>
         <l gn="929" n="258" form="verse">And I the King shall love thee.</l>
@@ -2499,7 +2503,6 @@
           <actor>ALON.</actor>
           <actor>SEB.</actor>
           <actor>ANT.</actor>
-          <actor>FER.</actor>
           <actor>GON.</actor>
           <actor>ADR.</actor>
           <actor>FRAN.</actor>
@@ -2523,7 +2526,8 @@
       </stage>
       <stage sgn="970.03" sn="0.02">
         <dir>A noise of thunder heard.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
       <sp>
         <speaker long="Caliban">CAL.</speaker>
@@ -2554,10 +2558,11 @@
       </sp>
       <sp>
         <speaker long="Trinculo">TRIN.</speaker>
-        <l gn="989" n="19" form="prose">Here&#8217;s neither bush nor shrub to bear off any weather at all. And another storm brewing, I hear it sing i&#8217; th&#8217; wind. Yond same black cloud, yond huge one, looks like a foul bumbard that would shed his liquor. If it should thunder as it did before, I know not where to hide my head. Yond same cloud cannot choose but fall by pailfuls. What have we here? A man or a fish? Dead or alive? A fish, he smells like a fish; a very ancient and fish-like smell; a kind of, not-of-the-newest poor-John. A strange fish! Were I in England now (as once I was) and had but this fish painted, not a holiday fool there but would give a piece of silver. There would this monster make a man; any strange beast there makes a man. When they will not give a doit to relieve a lame beggar, they will lay out ten to see a dead Indian. Legg&#8217;d like a man; and his fins like arms! Warm, o&#8217; my troth! I do now let loose my opinion, hold it no longer: this is no fish, but an islander, that hath latelysuffer&#8217;d by a thunderbolt.</l>
+        <l gn="989" n="19" form="prose">Here&#8217;s neither bush nor shrub to bear off any weather at all. And another storm brewing, I hear it sing i&#8217; th&#8217; wind. Yond same black cloud, yond huge one, looks like a foul bumbard that would shed his liquor. If it should thunder as it did before, I know not where to hide my head. Yond same cloud cannot choose but fall by pailfuls. What have we here? A man or a fish? Dead or alive? A fish, he smells like a fish; a very ancient and fish-like smell; a kind of, not-of-the-newest poor-John. A strange fish! Were I in England now (as once I was) and had but this fish painted, not a holiday fool there but would give a piece of silver. There would this monster make a man; any strange beast there makes a man. When they will not give a doit to relieve a lame beggar, they will lay out ten to see a dead Indian. Legg&#8217;d like a man; and his fins like arms! Warm, o&#8217; my troth! I do now let loose my opinion, hold it no longer: this is no fish, but an islander, that hath lately suffer&#8217;d by a thunderbolt.</l>
         <stage sgn="989.01" sn="19.01">
           <dir>Thunder.</dir>
-          <action type="sound"/>
+          <action type="sound">
+	</action>
         </stage>
         <l gn="990" n="20" form="prose">Alas, the storm is come again! My best way is to creep under his gaberdine; there is no other shelter hereabout. Misery acquaints a man with strange bedfellows; I will here shroud till the dregs of the storm be past.</l>
       </sp>
@@ -2772,7 +2777,7 @@
       </sp>
       <sp>
         <speaker long="Trinculo">TRIN.</speaker>
-        <l gn="1044" n="74" form="prose">I shall laugh myself to death at this puppy-headed monster. A most scurvy monster! I could find in my heart to beat him⁠&#8212;</l>
+        <l gn="1044" n="74" form="prose">I shall laugh myself to death at this puppy-headed monster. A most scurvy monster! I could find in my heart to beat him&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Stephano">STE.</speaker>
@@ -2799,7 +2804,7 @@
         <l gn="1053" n="83" form="verse">I prithee let me bring thee where crabs grow;</l>
         <l gn="1054" n="84" form="verse">And I with my long nails will dig thee pig-nuts,</l>
         <l gn="1055" n="85" form="verse">Show thee a jay&#8217;s nest, and instruct thee how</l>
-        <l gn="1056" n="86" form="verse">To snare the nimble marmazet. I&#8217;ll bring thee</l>
+        <l gn="1056" n="86" form="verse">To snare the nimble marmoset. I&#8217;ll bring thee</l>
         <l gn="1057" n="87" form="verse">To clust&#8217;ring filberts, and sometimes I&#8217;ll get thee</l>
         <l gn="1058" n="88" form="verse">Young scamels from the rock. Wilt thou go with me?</l>
       </sp>
@@ -2873,9 +2878,9 @@
         <l gn="1077" n="8" form="verse">Ten times more gentle than her father&#8217;s crabbed;</l>
         <l gn="1078" n="9" form="verse">And he&#8217;s compos&#8217;d of harshness. I must remove</l>
         <l gn="1079" n="10" form="verse">Some thousands of these logs, and pile them up,</l>
-        <l gn="1080" n="11" form="verse">Upon a soreinjunction. My sweet mistress</l>
+        <l gn="1080" n="11" form="verse">Upon a sore injunction. My sweet mistress</l>
         <l gn="1081" n="12" form="verse">Weeps when she sees me work, and says such baseness</l>
-        <l gn="1082" n="13" form="verse">Had never likeexecutor. I forget;</l>
+        <l gn="1082" n="13" form="verse">Had never like executor. I forget;</l>
         <l gn="1083" n="14" form="verse">But these sweet thoughts do even refresh my labors,</l>
         <l gn="1084" n="15" form="verse">Most busil&#8217;est when I do it.</l>
       </sp>
@@ -2940,8 +2945,8 @@
       <sp>
         <speaker long="Ferdinand">FER.</speaker>
         <l gn="1109" n="33" form="verse">No, noble mistress, &#8217;tis fresh morning with me</l>
-        <l gn="1110" n="34" form="verse">When you are by at night. I do beseech you⁠&#8212;</l>
-        <l gn="1111" n="35" form="verse">Chiefly that I might set it in my prayers⁠&#8212;</l>
+        <l gn="1110" n="34" form="verse">When you are by at night. I do beseech you&#8288;&#8212;</l>
+        <l gn="1111" n="35" form="verse">Chiefly that I might set it in my prayers&#8288;&#8212;</l>
         <l gn="1112" n="36" form="verse">What is your name?</l>
       </sp>
       <sp>
@@ -2985,7 +2990,7 @@
         <l gn="1140" n="60" form="verse">A prince, Miranda; I do think, a king</l>
         <l gn="1141" n="61" form="verse">(I would, not so!), and would no more endure</l>
         <l gn="1142" n="62" form="verse">This wooden slavery than to suffer</l>
-        <l gn="1143" n="63" form="verse">The flesh-flyblow my mouth. Hear my soul speak:</l>
+        <l gn="1143" n="63" form="verse">The flesh-fly blow my mouth. Hear my soul speak:</l>
         <l gn="1144" n="64" form="verse">The very instant that I saw you, did</l>
         <l gn="1145" n="65" form="verse">My heart fly to your service, there resides,</l>
         <l gn="1146" n="66" form="verse">To make me slave to it, and for your sake</l>
@@ -2998,7 +3003,7 @@
       <sp>
         <speaker long="Ferdinand">FER.</speaker>
         <l gn="1149" n="68" form="verse">O heaven, O earth, bear witness to this sound,</l>
-        <l gn="1150" n="69" form="verse">And crown what I profess with kindevent</l>
+        <l gn="1150" n="69" form="verse">And crown what I profess with kind event</l>
         <l gn="1151" n="70" form="verse">If I speak true! If hollowly, invert</l>
         <l gn="1152" n="71" form="verse">What best is boded me to mischief! I,</l>
         <l gn="1153" n="72" form="verse">Beyond all limit of what else i&#8217; th&#8217; world,</l>
@@ -3207,7 +3212,7 @@
         <l gn="1211" n="27" form="verse">I say by sorcery he got this isle;</l>
         <l gn="1212" n="28" form="verse">From me he got it. If thy greatness will</l>
         <l gn="1213" n="29" form="verse">Revenge it on him&#8212;for I know thou dar&#8217;st,</l>
-        <l gn="1214" n="30" form="verse">But this thing dare not⁠&#8212;</l>
+        <l gn="1214" n="30" form="verse">But this thing dare not&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Stephano">STE.</speaker>
@@ -3232,11 +3237,11 @@
       </sp>
       <sp>
         <speaker long="Caliban">CAL.</speaker>
-        <l gn="1221" n="37" form="verse">What a piedninny&#8217;s this! Thou scurvypatch!</l>
+        <l gn="1221" n="37" form="verse">What a pied ninny&#8217;s this! Thou scurvy patch!</l>
         <l gn="1222" n="38" form="verse">I do beseech thy greatness, give him blows,</l>
         <l gn="1223" n="39" form="verse">And take his bottle from him. When that&#8217;s gone,</l>
         <l gn="1224" n="40" form="verse">He shall drink nought but brine, for I&#8217;ll not show him</l>
-        <l gn="1225" n="41" form="verse">Where the quickfreshes are.</l>
+        <l gn="1225" n="41" form="verse">Where the quick freshes are.</l>
       </sp>
       <sp>
         <speaker long="Stephano">STE.</speaker>
@@ -3298,7 +3303,7 @@
         <l gn="1244" n="59" form="verse">He&#8217;s but a sot, as I am; nor hath not</l>
         <l gn="1245" n="60" form="verse">One spirit to command: they all do hate him</l>
         <l gn="1246" n="61" form="verse">As rootedly as I. Burn but his books.</l>
-        <l gn="1247" n="62" form="verse">He has braveutensils (for so he calls them)</l>
+        <l gn="1247" n="62" form="verse">He has brave utensils (for so he calls them)</l>
         <l gn="1248" n="63" form="verse">Which when he has a house, he&#8217;ll deck withal.</l>
         <l gn="1249" n="64" form="verse">And that most deeply to consider is</l>
         <l gn="1250" n="65" form="verse">The beauty of his daughter. He himself</l>
@@ -3489,7 +3494,7 @@
       <sp>
         <speaker long="Antonio">ANT.</speaker>
         <stage sgn="1305.01" sn="10.01">
-          <dir>Aside to Sebastian</dir>
+          <dir>Aside to Sebastian.</dir>
           <action type="aside">
             <actor>ANT.</actor>
             <recipient>SEB.</recipient>
@@ -3502,7 +3507,7 @@
       <sp>
         <speaker long="Sebastian">SEB.</speaker>
         <stage sgn="1308.01" sn="13.01">
-          <dir>Aside to Antonio</dir>
+          <dir>Aside to Antonio.</dir>
           <action type="aside">
             <actor>SEB.</actor>
             <recipient>ANT.</recipient>
@@ -3514,7 +3519,7 @@
       <sp>
         <speaker long="Antonio">ANT.</speaker>
         <stage sgn="1310.01" sn="14.01">
-          <dir>Aside to Sebastian</dir>
+          <dir>Aside to Sebastian.</dir>
           <action type="aside">
             <actor>ANT.</actor>
             <recipient>SEB.</recipient>
@@ -3528,7 +3533,7 @@
       <sp>
         <speaker long="Sebastian">SEB.</speaker>
         <stage sgn="1314.01" sn="17.01">
-          <dir>Aside to Antonio</dir>
+          <dir>Aside to Antonio.</dir>
           <action type="aside">
             <actor>SEB.</actor>
             <recipient>ANT.</recipient>
@@ -3538,7 +3543,8 @@
       </sp>
       <stage sgn="1315.01" sn="17.02">
         <dir>Solemn and strange music.</dir>
-        <action type="song"/>
+        <action type="song">
+	</action>
       </stage>
       <stage sgn="1315.02" sn="17.03">
         <dir>Prospero on the top, invisible.</dir>
@@ -3580,7 +3586,7 @@
       <sp>
         <speaker long="Antonio">ANT.</speaker>
         <l gn="1323" n="24" form="verse" rend="indent(5)">I&#8217;ll believe both;</l>
-        <l gn="1324" n="25" form="verse">And what does else wantcredit, come to me,</l>
+        <l gn="1324" n="25" form="verse">And what does else want credit, come to me,</l>
         <l gn="1325" n="26" form="verse">And I&#8217;ll be sworn &#8217;tis true. Travelers ne&#8217;er did lie,</l>
         <l gn="1326" n="27" form="verse">Though fools at home condemn &#8217;em.</l>
       </sp>
@@ -3657,10 +3663,11 @@
       </sp>
       <stage sgn="1358.01" sn="52.01">
         <dir>Thunder and lightning.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
       <stage sgn="1358.02" sn="52.02">
-        <dir>Enter Ariel, like a harpy, claps his wings upon the table, and with a quaintdevice the banquet vanishes.</dir>
+        <dir>Enter Ariel, like a harpy, claps his wings upon the table, and with a quaint device the banquet vanishes.</dir>
         <action type="enter">
           <actor>ARI.</actor>
         </action>
@@ -3708,7 +3715,7 @@
         <l gn="1383" n="76" form="verse">They have bereft; and do pronounce by me</l>
         <l gn="1384" n="77" form="verse">Ling&#8217;ring perdition (worse than any death</l>
         <l gn="1385" n="78" form="verse">Can be at once) shall step by step attend</l>
-        <l gn="1386" n="79" form="verse">You and your ways, whose wraths to guard you from⁠&#8212;</l>
+        <l gn="1386" n="79" form="verse">You and your ways, whose wraths to guard you from&#8288;&#8212;</l>
         <l gn="1387" n="80" form="verse">Which here, in this most desolate isle, else falls</l>
         <l gn="1388" n="81" form="verse">Upon your heads&#8212;is nothing but heart&#8217;s sorrow,</l>
         <l gn="1389" n="82" form="verse">And a clear life ensuing.</l>
@@ -3731,8 +3738,8 @@
         <l gn="1391" n="84" form="verse">Perform&#8217;d, my Ariel; a grace it had, devouring.</l>
         <l gn="1392" n="85" form="verse">Of my instruction hast thou nothing bated</l>
         <l gn="1393" n="86" form="verse">In what thou hadst to say; so with good life,</l>
-        <l gn="1394" n="87" form="verse">And observationstrange, my meanerministers</l>
-        <l gn="1395" n="88" form="verse">Their severalkinds have done. My high charms work,</l>
+        <l gn="1394" n="87" form="verse">And observation strange, my meaner ministers</l>
+        <l gn="1395" n="88" form="verse">Their several kinds have done. My high charms work,</l>
         <l gn="1396" n="89" form="verse">And these, mine enemies, are all knit up</l>
         <l gn="1397" n="90" form="verse">In their distractions. They now are in my pow&#8217;r;</l>
         <l gn="1398" n="91" form="verse">And in these fits I leave them, while I visit</l>
@@ -3869,10 +3876,10 @@
       <sp>
         <speaker long="Ferdinand">FER.</speaker>
         <l gn="1445" n="23" form="verse" rend="indent(7)">As I hope</l>
-        <l gn="1446" n="24" form="verse">For quiet days, fairissue, and long life,</l>
+        <l gn="1446" n="24" form="verse">For quiet days, fair issue, and long life,</l>
         <l gn="1447" n="25" form="verse">With such love as &#8217;tis now, the murkiest den,</l>
         <l gn="1448" n="26" form="verse">The most opportune place, the strong&#8217;st suggestion</l>
-        <l gn="1449" n="27" form="verse">Our worsergeniuscan, shall never melt</l>
+        <l gn="1449" n="27" form="verse">Our worser genius can, shall never melt</l>
         <l gn="1450" n="28" form="verse">Mine honor into lust, to take away</l>
         <l gn="1451" n="29" form="verse">The edge of that day&#8217;s celebration,</l>
         <l gn="1452" n="30" form="verse">When I shall think or Phoebus&#8217; steeds are founder&#8217;d</l>
@@ -3899,7 +3906,7 @@
         <l gn="1458" n="35" form="verse">Thou and thy meaner fellows your last service</l>
         <l gn="1459" n="36" form="verse">Did worthily perform; and I must use you</l>
         <l gn="1460" n="37" form="verse">In such another trick. Go bring the rabble</l>
-        <l gn="1461" n="38" form="verse">( o&#8217;er whom I give thee pow&#8217;r) here to this place.</l>
+        <l gn="1461" n="38" form="verse">(o&#8217;er whom I give thee pow&#8217;r) here to this place.</l>
         <l gn="1462" n="39" form="verse">Incite them to quick motion, for I must</l>
         <l gn="1463" n="40" form="verse">Bestow upon the eyes of this young couple</l>
         <l gn="1464" n="41" form="verse">Some vanity of mine art. It is my promise,</l>
@@ -3958,7 +3965,8 @@
       </sp>
       <stage sgn="1486.01" sn="59.01">
         <dir>Soft music.</dir>
-        <action type="song"/>
+        <action type="song">
+	</action>
       </stage>
       <stage sgn="1486.02" sn="59.02">
         <dir>Enter Iris.</dir>
@@ -3972,8 +3980,8 @@
         <l gn="1488" n="61" form="verse">Of wheat, rye, barley, fetches, oats, and pease;</l>
         <l gn="1489" n="62" form="verse">Thy turfy mountains, where live nibbling sheep,</l>
         <l gn="1490" n="63" form="verse">And flat meads thatch&#8217;d with stover, them to keep;</l>
-        <l gn="1491" n="64" form="verse">Thy banks with pioned and twilledbrims,</l>
-        <l gn="1492" n="65" form="verse">Which spungy April at thy hestbetrims,</l>
+        <l gn="1491" n="64" form="verse">Thy banks with pioned and twilled brims,</l>
+        <l gn="1492" n="65" form="verse">Which spungy April at thy hest betrims,</l>
         <l gn="1493" n="66" form="verse">To make cold nymphs chaste crowns; and thy broom-groves,</l>
         <l gn="1494" n="67" form="verse">Whose shadow the dismissed bachelor loves,</l>
         <l gn="1495" n="68" form="verse">Being lass-lorn; thy pole-clipt vineyard,</l>
@@ -4004,7 +4012,7 @@
         <l gn="1505" n="78" form="verse">Who with thy saffron wings upon my flow&#8217;rs</l>
         <l gn="1506" n="79" form="verse">Diffusest honey-drops, refreshing show&#8217;rs,</l>
         <l gn="1507" n="80" form="verse">And with each end of thy blue bow dost crown</l>
-        <l gn="1508" n="81" form="verse">My bosky acres and my unshrubb&#8217;ddown,</l>
+        <l gn="1508" n="81" form="verse">My bosky acres and my unshrubb&#8217;d down,</l>
         <l gn="1509" n="82" form="verse">Rich scarf to my proud earth&#8212;why hath thy Queen</l>
         <l gn="1510" n="83" form="verse">Summon&#8217;d me hither, to this short-grass&#8217;d green?</l>
       </sp>
@@ -4019,7 +4027,7 @@
         <l gn="1514" n="86" form="verse" rend="indent(4)">Tell me, heavenly bow,</l>
         <l gn="1515" n="87" form="verse">If Venus or her son, as thou dost know,</l>
         <l gn="1516" n="88" form="verse">Do now attend the Queen? Since they did plot</l>
-        <l gn="1517" n="89" form="verse">The means that duskyDis my daughter got,</l>
+        <l gn="1517" n="89" form="verse">The means that dusky Dis my daughter got,</l>
         <l gn="1518" n="90" form="verse">Her and her blind boy&#8217;s scandall&#8217;d company</l>
         <l gn="1519" n="91" form="verse">I have forsworn.</l>
       </sp>
@@ -4032,7 +4040,7 @@
         <l gn="1524" n="95" form="verse">Some wanton charm upon this man and maid,</l>
         <l gn="1525" n="96" form="verse">Whose vows are, that no bed-right shall be paid</l>
         <l gn="1526" n="97" form="verse">Till Hymen&#8217;s torch be lighted; but in vain,</l>
-        <l gn="1527" n="98" form="verse">Mars&#8217;s hotminion is return&#8217;d again;</l>
+        <l gn="1527" n="98" form="verse">Mars&#8217;s hot minion is return&#8217;d again;</l>
         <l gn="1528" n="99" form="verse">Her waspish-headed son has broke his arrows,</l>
         <l gn="1529" n="100" form="verse">Swears he will shoot no more, but play with sparrows,</l>
         <l gn="1530" n="101" form="verse">And be a boy right out.</l>
@@ -4188,7 +4196,7 @@
       </sp>
       <sp>
         <speaker long="Prospero">PROS.</speaker>
-        <l gn="1581" n="146" form="verse">You do look, my son, in a mov&#8217;dsort,</l>
+        <l gn="1581" n="146" form="verse">You do look, my son, in a mov&#8217;d sort,</l>
         <l gn="1582" n="147" form="verse">As if you were dismay&#8217;d; be cheerful, sir.</l>
         <l gn="1583" n="148" form="verse">Our revels now are ended. These our actors</l>
         <l gn="1584" n="149" form="verse">(As I foretold you) were all spirits, and</l>
@@ -4197,7 +4205,7 @@
         <l gn="1587" n="152" form="verse">The cloud-capp&#8217;d tow&#8217;rs, the gorgeous palaces,</l>
         <l gn="1588" n="153" form="verse">The solemn temples, the great globe itself,</l>
         <l gn="1589" n="154" form="verse">Yea, all which it inherit, shall dissolve,</l>
-        <l gn="1590" n="155" form="verse">And like this insubstantialpageant faded</l>
+        <l gn="1590" n="155" form="verse">And like this insubstantial pageant faded</l>
         <l gn="1591" n="156" form="verse">Leave not a rack behind. We are such stuff</l>
         <l gn="1592" n="157" form="verse">As dreams are made on; and our little life</l>
         <l gn="1593" n="158" form="verse">Is rounded with a sleep. Sir, I am vex&#8217;d;</l>
@@ -4307,7 +4315,7 @@
         <l gn="1633" n="192" form="verse">So his mind cankers. I will plague them all,</l>
         <l gn="1634" n="193" form="verse">Even to roaring.</l>
         <stage sgn="1634.01" sn="193.01">
-          <dir>Enter Ariel, loaden with glisteringapparel, etc.</dir>
+          <dir>Enter Ariel, loaden with glistering apparel, etc.</dir>
           <action type="enter">
             <actor>ARI.</actor>
           </action>
@@ -4344,7 +4352,7 @@
       </sp>
       <sp>
         <speaker long="Stephano">STE.</speaker>
-        <l gn="1640" n="199" form="prose">So is mine. Do you hear, monster? If I should take a displeasure against you, look you⁠&#8212;</l>
+        <l gn="1640" n="199" form="prose">So is mine. Do you hear, monster? If I should take a displeasure against you, look you&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Trinculo">TRIN.</speaker>
@@ -4359,7 +4367,7 @@
       </sp>
       <sp>
         <speaker long="Trinculo">TRIN.</speaker>
-        <l gn="1646" n="205" form="prose">Ay, but to lose our bottles in the pool⁠&#8212;</l>
+        <l gn="1646" n="205" form="prose">Ay, but to lose our bottles in the pool&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Stephano">STE.</speaker>
@@ -4423,7 +4431,7 @@
       </sp>
       <sp>
         <speaker long="Stephano">STE.</speaker>
-        <l gn="1668" n="227" form="prose">I thank thee for that jest; here&#8217;s a garment for&#8217;t. Wit shall not go unrewarded while I am king of this country. &#8217;Steal by line and level&#8217; is an excellent pass of pate; there&#8217;s another garment for&#8217;t.</l>
+        <l gn="1668" n="227" form="prose">I thank thee for that jest; here&#8217;s a garment for&#8217;t. Wit shall not go unrewarded while I am king of this country. &#8216;Steal by line and level&#8217; is an excellent pass of pate; there&#8217;s another garment for&#8217;t.</l>
       </sp>
       <sp>
         <speaker long="Trinculo">TRIN.</speaker>
@@ -4449,7 +4457,8 @@
       </sp>
       <stage sgn="1675.01" sn="234.01">
         <dir>A noise of hunters heard. Enter diverse Spirits in shape of dogs and hounds, hunting them about; Prospero and Ariel setting them on.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
         <action type="enter">
           <actor>Spirits</actor>
         </action>
@@ -4563,7 +4572,7 @@
         <l gn="1704" n="14" form="verse">Brimful of sorrow and dismay; but chiefly</l>
         <l gn="1705" n="15" form="verse">Him that you term&#8217;d, sir, &#8220;the good old Lord Gonzalo,&#8221;</l>
         <l gn="1706" n="16" form="verse">His tears runs down his beard like winter&#8217;s drops</l>
-        <l gn="1707" n="17" form="verse">From eaves of reeds. Your charm so stronglyworks &#8217;em</l>
+        <l gn="1707" n="17" form="verse">From eaves of reeds. Your charm so strongly works &#8217;em</l>
         <l gn="1708" n="18" form="verse">That if you now beheld them, your affections</l>
         <l gn="1709" n="19" form="verse">Would become tender.</l>
       </sp>
@@ -4619,7 +4628,7 @@
         <l gn="1733" n="40" form="verse">To hear the solemn curfew: by whose aid</l>
         <l gn="1734" n="41" form="verse">(Weak masters though ye be) I have bedimm&#8217;d</l>
         <l gn="1735" n="42" form="verse">The noontide sun, call&#8217;d forth the mutinous winds,</l>
-        <l gn="1736" n="43" form="verse">And &#8217;twixt the green sea and the azur&#8217;dvault</l>
+        <l gn="1736" n="43" form="verse">And &#8217;twixt the green sea and the azur&#8217;d vault</l>
         <l gn="1737" n="44" form="verse">Set roaring war; to the dread rattling thunder</l>
         <l gn="1738" n="45" form="verse">Have I given fire, and rifted Jove&#8217;s stout oak</l>
         <l gn="1739" n="46" form="verse">With his own bolt; the strong-bas&#8217;d promontory</l>
@@ -4636,7 +4645,8 @@
         <l gn="1750" n="57" form="verse">I&#8217;ll drown my book.</l>
         <stage sgn="1750.01" sn="57.01">
           <dir>Solemn music.</dir>
-          <action type="song"/>
+          <action type="song">
+	</action>
         </stage>
         <stage sgn="1750.02" sn="57.02">
           <dir>Here enters Ariel before; then Alonso, with a frantic gesture, attended by Gonzalo; Sebastian and Antonio in like manner, attended by Adrian and Francisco.</dir>
@@ -4668,7 +4678,7 @@
         <l gn="1754" n="61" form="verse">For you are spell-stopp&#8217;d.</l>
         <l gn="1755" n="62" form="verse">Holy Gonzalo, honorable man,</l>
         <l gn="1756" n="63" form="verse">Mine eyes, ev&#8217;n sociable to the show of thine,</l>
-        <l gn="1757" n="64" form="verse">Fall fellowly drops. The charmdissolvesapace,</l>
+        <l gn="1757" n="64" form="verse">Fall fellowly drops. The charm dissolves apace,</l>
         <l gn="1758" n="65" form="verse">And as the morning steals upon the night,</l>
         <l gn="1759" n="66" form="verse">Melting the darkness, so their rising senses</l>
         <l gn="1760" n="67" form="verse">Begin to chase the ignorant fumes that mantle</l>
@@ -4844,7 +4854,7 @@
       <sp>
         <speaker long="Prospero">PROS.</speaker>
         <l gn="1844" n="141" form="verse" rend="indent(5)">I rather think</l>
-        <l gn="1845" n="142" form="verse">You have not sought her help, of whose softgrace</l>
+        <l gn="1845" n="142" form="verse">You have not sought her help, of whose soft grace</l>
         <l gn="1846" n="143" form="verse">For the like loss I have her sovereign aid,</l>
         <l gn="1847" n="144" form="verse">And rest myself content.</l>
       </sp>
@@ -5040,15 +5050,15 @@
       <sp>
         <speaker long="Boatswain">BOATS.</speaker>
         <l gn="1939" n="221" form="verse">The best news is, that we have safely found</l>
-        <l gn="1940" n="222" form="verse">Our king and company; the next, our ship⁠&#8212;</l>
-        <l gn="1941" n="223" form="verse">Which, but three glassessince, we gave outsplit⁠&#8212;</l>
+        <l gn="1940" n="222" form="verse">Our king and company; the next, our ship&#8288;&#8212;</l>
+        <l gn="1941" n="223" form="verse">Which, but three glasses since, we gave out split&#8288;&#8212;</l>
         <l gn="1942" n="224" form="verse">Is tight and yare, and bravely rigg&#8217;d as when</l>
         <l gn="1943" n="225" form="verse">We first put out to sea.</l>
       </sp>
       <sp>
         <speaker long="Ariel">ARI.</speaker>
         <stage sgn="1943.01" sn="225.01">
-          <dir>Aside to Prospero</dir>
+          <dir>Aside to Prospero.</dir>
           <action type="aside">
             <actor>ARI.</actor>
             <recipient>PROS.</recipient>
@@ -5060,7 +5070,7 @@
       <sp>
         <speaker long="Prospero">PROS.</speaker>
         <stage sgn="1945.01" sn="226.01">
-          <dir>Aside to Ariel</dir>
+          <dir>Aside to Ariel.</dir>
           <action type="aside">
             <actor>PROS.</actor>
             <recipient>ARI.</recipient>
@@ -5091,7 +5101,7 @@
       <sp>
         <speaker long="Ariel">ARI.</speaker>
         <stage sgn="1960.01" sn="240.01">
-          <dir>Aside to Prospero</dir>
+          <dir>Aside to Prospero.</dir>
           <action type="aside">
             <actor>ARI.</actor>
             <recipient>PROS.</recipient>
@@ -5102,7 +5112,7 @@
       <sp>
         <speaker long="Prospero">PROS.</speaker>
         <stage sgn="1961.01" sn="240.02">
-          <dir>Aside to Ariel</dir>
+          <dir>Aside to Ariel.</dir>
           <action type="aside">
             <actor>PROS.</actor>
             <recipient>ARI.</recipient>
@@ -5183,7 +5193,7 @@
       <sp>
         <speaker long="Prospero">PROS.</speaker>
         <l gn="1990" n="264" form="verse">Mark but the badges of these men, my lords,</l>
-        <l gn="1991" n="265" form="verse">Then say if they be true. This misshapen knave⁠&#8212;</l>
+        <l gn="1991" n="265" form="verse">Then say if they be true. This misshapen knave&#8288;&#8212;</l>
         <l gn="1992" n="266" form="verse">His mother was a witch, and one so strong</l>
         <l gn="1993" n="267" form="verse">That could control the moon, make flows and ebbs,</l>
         <l gn="1994" n="268" form="verse">And deal in her command without her power.</l>
@@ -5355,7 +5365,7 @@
       <l gn="2052" n="8" form="rhyme">In this bare island by your spell,</l>
       <l gn="2053" n="9" form="rhyme">But release me from my bands</l>
       <l gn="2054" n="10" form="rhyme">With the help of your good hands.</l>
-      <l gn="2055" n="11" form="rhyme">Gentlebreath of yours my sails</l>
+      <l gn="2055" n="11" form="rhyme">Gentle breath of yours my sails</l>
       <l gn="2056" n="12" form="rhyme">Must fill, or else my project fails,</l>
       <l gn="2057" n="13" form="rhyme">Which was to please. Now I want</l>
       <l gn="2058" n="14" form="rhyme">Spirits to enforce, art to enchant,</l>

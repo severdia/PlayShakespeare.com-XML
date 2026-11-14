@@ -3,22 +3,22 @@
   <titleStmt>
     <title type="common">Antony and Cleopatra</title>
     <title type="main">The Tragedy of Antony and Cleopatra</title>
-    <title type="short">Antony &amp; Cleopatra</title>
+    <title type="short">Antony &#38;#38; Cleopatra</title>
     <title type="abbr">AC</title>
     <title type="translated" xml:lang="ar">أنطونيو وكليوباترا</title>
     <title type="translated" xml:lang="zh">安东尼与克莉奥佩特拉</title>
     <title type="translated" xml:lang="cs">Antonius a Kleopatra</title>
     <title type="translated" xml:lang="da">Antonius og Cleopatra</title>
     <title type="translated" xml:lang="nl">Antonius en Cleopatra</title>
-    <title type="translated" xml:lang="fr">Antoine et Cl&#233;op&#226;tre</title>
+    <title type="translated" xml:lang="fr">Antoine et Cléopâtre</title>
     <title type="translated" xml:lang="de">Antonius und Kleopatra</title>
     <title type="translated" xml:lang="el">Αντώνιος και Κλεοπάτρα</title>
     <title type="translated" xml:lang="hi">एंटनी और क्लियोपेट्रा</title>
-    <title type="translated" xml:lang="hu">Antonius &#233;s Kleopátra</title>
+    <title type="translated" xml:lang="hu">Antonius és Kleopátra</title>
     <title type="translated" xml:lang="it">Antonio e Cleopatra</title>
     <title type="translated" xml:lang="ja">アントニーとクレオパトラ</title>
     <title type="translated" xml:lang="lv">Antonijs un Kleopatra</title>
-    <title type="translated" xml:lang="pt">Ant&#244;nio e Cle&#243;patra</title>
+    <title type="translated" xml:lang="pt">Antônio e Cleópatra</title>
     <title type="translated" xml:lang="sr">Antonije i Kleopatra</title>
     <title type="translated" xml:lang="sk">Antonius a Kleopatra</title>
     <title type="translated" xml:lang="sw">Antony na Cleopatra</title>
@@ -33,13 +33,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2025">2005-2025</date>
-      <availability status="restricted">
+      <date from="2005" to="2026">2005-2026</date>
+      <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="5.4"/>
+      <edition n="6.0" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="Antony and Cleopatra">
@@ -63,7 +63,7 @@
     </castItem>
     <castItem gender="male" id="fc427f95-a3a5-46d7-8d1e-4c2b8eebe3da">
       <role short="POM.">Sextus Pompeius</role>
-      <roleDesc>Sextus Pompey is the son of Pompey the Great, whom Julius Caesar had defeated just before the opening of <name type="title">Julius Caesar</name>.</roleDesc>
+      <roleDesc>Sextus Pompey is the son of Pompey the Great, whom Julius Caesar had defeated just before the opening of <name type="title" rend="italic">Julius Caesar</name>.</roleDesc>
     </castItem>
     <castItem gender="male" id="5568006d-92e1-46ab-aebd-8d1636d1d203">
       <role short="SCAR.">Scarus</role>
@@ -367,7 +367,7 @@
       <role short="RANN.">Rannius</role>
       <roleDesc>Rannius, a Roman, attends a banquet with Enobarbus and others at the palace where they are amused by the soothsayer&#8217;s predictions.</roleDesc>
     </castItem>
-    <castItem gender="female" id="0cd64ebd-fc5c-4a40-93d8-bc2a407393fb">
+    <castItem gender="male" id="0cd64ebd-fc5c-4a40-93d8-bc2a407393fb">
       <role short="LUCILL.">Lucillius</role>
       <roleDesc>Lucillius, a Roman, attends a banquet with Enobarbus and others at the palace where they are amused by the soothsayer&#8217;s predictions.</roleDesc>
     </castItem>
@@ -392,6 +392,10 @@
     </castItem>
     <castItem gender="male" id="b7338476-2d2a-4916-a736-974cea3a7609">
       <role short="SOLDIERS.">Soldiers</role>
+    </castItem>
+    <castItem gender="male" id="ad9159c2-8f68-4123-a771-fc64e2d3b01f">
+      <role short="CORPSE OF PAC.">Corpse of Pacorus</role>
+      <roleDesc>The son of Parthian king Orodes, his corpse is brought in after he wins a great victory with Ventidius and is killed in battle.</roleDesc>
     </castItem>
   </castList>
   <act num="1">
@@ -422,7 +426,7 @@
         <l gn="3" n="3" form="verse">That o&#8217;er the files and musters of the war</l>
         <l gn="4" n="4" form="verse">Have glow&#8217;d like plated Mars, now bend, now turn</l>
         <l gn="5" n="5" form="verse">The office and devotion of their view</l>
-        <l gn="6" n="6" form="verse">Upon a tawnyfront; his captain&#8217;s heart,</l>
+        <l gn="6" n="6" form="verse">Upon a tawny front; his captain&#8217;s heart,</l>
         <l gn="7" n="7" form="verse">Which in the scuffles of great fights hath burst</l>
         <l gn="8" n="8" form="verse">The buckles on his breast, reneges all temper,</l>
         <l gn="9" n="9" form="verse">And is become the bellows and the fan</l>
@@ -432,14 +436,14 @@
           <action type="enter">
             <actor>ANT.</actor>
             <actor>CLEO.</actor>
-            <actor>Ladies</actor>
-            <actor>Eunuchs</actor>
+            <actor>Cleopatra&#8217;s Ladies</actor>
+            <actor>Cleopatra&#8217;s Eunuchs</actor>
           </action>
         </stage>
         <l gn="11" n="10" form="verse" rend="indent(5)">Look where they come!</l>
         <l gn="12" n="11" form="verse">Take but good note, and you shall see in him</l>
         <l gn="13" n="12" form="verse">The triple pillar of the world transform&#8217;d</l>
-        <l gn="14" n="13" form="verse">Into a strumpet&#8217;sfool. Behold and see.</l>
+        <l gn="14" n="13" form="verse">Into a strumpet&#8217;s fool. Behold and see.</l>
       </sp>
       <sp>
         <speaker long="Cleopatra, Queen of Egypt">CLEO.</speaker>
@@ -557,8 +561,8 @@
         <action type="exit">
           <actor>ANT.</actor>
           <actor>CLEO.</actor>
-          <actor>Ladies</actor>
-          <actor>Eunuchs</actor>
+          <actor>Cleopatra&#8217;s Ladies</actor>
+          <actor>Cleopatra&#8217;s Eunuchs</actor>
           <actor>1. ROM. MESS.</actor>
         </action>
       </stage>
@@ -604,7 +608,7 @@
         <scenepersona short="1. MESS.">First Messenger</scenepersona>
         <scenepersona short="2. MESS.">Second Messenger</scenepersona>
         <scenepersona short="ANT. 1. ATT.">Antony&#8217;s First Attendant</scenepersona>
-        <scenepersona short="ANT. 2 ATT.">Antony&#8217;s Second Attendant</scenepersona>
+        <scenepersona short="ANT. 2. ATT.">Antony&#8217;s Second Attendant</scenepersona>
       </scenepersonae>
       <stage sgn="71.02" sn="0.01">
         <dir>Enter Enobarbus, Lamprius the Soothsayer, Rannius, Lucillius, Charmian, Iras, Mardian the Eunuch, and Alexas.</dir>
@@ -763,7 +767,7 @@
       </sp>
       <sp>
         <speaker long="Charmian">CHAR.</speaker>
-        <l gn="109" n="37" form="prose">Nay, if an oily palm be not a fruitfulprognostication, I cannot scratch mine ear. Prithee tell her but a worky-day fortune.</l>
+        <l gn="109" n="37" form="prose">Nay, if an oily palm be not a fruitful prognostication, I cannot scratch mine ear. Prithee tell her but a worky-day fortune.</l>
       </sp>
       <sp>
         <speaker long="Lamprius, the Soothsayer">SOOTH.</speaker>
@@ -795,7 +799,7 @@
       </sp>
       <sp>
         <speaker long="Iras">IRAS.</speaker>
-        <l gn="117" n="45" form="prose">Amen. Dear goddess, hear that prayer of the people! For, as it is a heart-breaking to see a handsome man loose-wiv&#8217;d, so it is a deadly sorrow to behold a foulknaveuncuckolded; therefore, dear Isis, keep decorum, and fortune him accordingly!</l>
+        <l gn="117" n="45" form="prose">Amen. Dear goddess, hear that prayer of the people! For, as it is a heart-breaking to see a handsome man loose-wiv&#8217;d, so it is a deadly sorrow to behold a foul knave uncuckolded; therefore, dear Isis, keep decorum, and fortune him accordingly!</l>
       </sp>
       <sp>
         <speaker long="Charmian">CHAR.</speaker>
@@ -917,11 +921,11 @@
         <l gn="147" n="70" form="verse">Extended Asia; from Euphrates</l>
         <l gn="148" n="71" form="verse">His conquering banner shook, from Syria</l>
         <l gn="149" n="72" form="verse">To Lydia and to Ionia,</l>
-        <l gn="150" n="73" form="verse">Whilst⁠&#8212;</l>
+        <l gn="150" n="73" form="verse">Whilst&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Mark Antony">ANT.</speaker>
-        <l gn="151" n="73" form="verse" rend="indent(2)">Antony, thou wouldst say⁠&#8212;</l>
+        <l gn="151" n="73" form="verse" rend="indent(2)">Antony, thou wouldst say&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="First Messenger">1. MESS.</speaker>
@@ -929,7 +933,7 @@
       </sp>
       <sp>
         <speaker long="Mark Antony">ANT.</speaker>
-        <l gn="153" n="74" form="verse">Speak to me home, mince not the generaltongue;</l>
+        <l gn="153" n="74" form="verse">Speak to me home, mince not the general tongue;</l>
         <l gn="154" n="75" form="verse">Name Cleopatra as she is call&#8217;d in Rome.</l>
         <l gn="155" n="76" form="verse">Rail thou in Fulvia&#8217;s phrase, and taunt my faults</l>
         <l gn="156" n="77" form="verse">With such full license as both truth and malice</l>
@@ -1133,6 +1137,7 @@
         <scenepersona short="CHAR.">Charmian</scenepersona>
         <scenepersona short="ALEX.">Alexas</scenepersona>
         <scenepersona short="IRAS.">Iras</scenepersona>
+        <scenepersona short="ANT.">Mark Antony</scenepersona>
       </scenepersonae>
       <stage sgn="222.02" sn="0.01">
         <dir>Enter Cleopatra, Charmian, Alexas, and Iras.</dir>
@@ -1200,7 +1205,7 @@
       </sp>
       <sp>
         <speaker long="Mark Antony">ANT.</speaker>
-        <l gn="239" n="14" form="verse">I am sorry to give breathing to my purpose⁠&#8212;</l>
+        <l gn="239" n="14" form="verse">I am sorry to give breathing to my purpose&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Cleopatra, Queen of Egypt">CLEO.</speaker>
@@ -1210,7 +1215,7 @@
       </sp>
       <sp>
         <speaker long="Mark Antony">ANT.</speaker>
-        <l gn="243" n="17" form="verse" rend="indent(4)">Now, my dearest queen⁠&#8212;</l>
+        <l gn="243" n="17" form="verse" rend="indent(4)">Now, my dearest queen&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Cleopatra, Queen of Egypt">CLEO.</speaker>
@@ -1230,7 +1235,7 @@
       </sp>
       <sp>
         <speaker long="Mark Antony">ANT.</speaker>
-        <l gn="251" n="24" form="verse">The gods best know⁠&#8212;</l>
+        <l gn="251" n="24" form="verse">The gods best know&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Cleopatra, Queen of Egypt">CLEO.</speaker>
@@ -1240,7 +1245,7 @@
       </sp>
       <sp>
         <speaker long="Mark Antony">ANT.</speaker>
-        <l gn="255" n="26" form="verse" rend="indent(5)">Cleopatra⁠&#8212;</l>
+        <l gn="255" n="26" form="verse" rend="indent(5)">Cleopatra&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Cleopatra, Queen of Egypt">CLEO.</speaker>
@@ -1252,7 +1257,7 @@
       </sp>
       <sp>
         <speaker long="Mark Antony">ANT.</speaker>
-        <l gn="261" n="31" form="verse" rend="indent(8)">Most sweet queen⁠&#8212;</l>
+        <l gn="261" n="31" form="verse" rend="indent(8)">Most sweet queen&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Cleopatra, Queen of Egypt">CLEO.</speaker>
@@ -1283,7 +1288,7 @@
         <l gn="277" n="45" form="verse">Shines o&#8217;er with civil swords; Sextus Pompeius</l>
         <l gn="278" n="46" form="verse">Makes his approaches to the port of Rome;</l>
         <l gn="279" n="47" form="verse">Equality of two domestic powers</l>
-        <l gn="280" n="48" form="verse">Breed scrupulousfaction; the hated, grown to strength,</l>
+        <l gn="280" n="48" form="verse">Breed scrupulous faction; the hated, grown to strength,</l>
         <l gn="281" n="49" form="verse">Are newly grown to love; the condemn&#8217;d Pompey,</l>
         <l gn="282" n="50" form="verse">Rich in his father&#8217;s honor, creeps apace</l>
         <l gn="283" n="51" form="verse">Into the hearts of such as have not thrived</l>
@@ -1317,7 +1322,7 @@
         <l gn="299" n="66" form="verse">Quarrel no more, but be prepar&#8217;d to know</l>
         <l gn="300" n="67" form="verse">The purposes I bear; which are, or cease,</l>
         <l gn="301" n="68" form="verse">As you shall give th&#8217; advice. By the fire</l>
-        <l gn="302" n="69" form="verse">That quickensNilus&#8217; slime, I go from hence</l>
+        <l gn="302" n="69" form="verse">That quickens Nilus&#8217; slime, I go from hence</l>
         <l gn="303" n="70" form="verse">Thy soldier, servant, making peace or war</l>
         <l gn="304" n="71" form="verse">As thou affects.</l>
       </sp>
@@ -1352,7 +1357,7 @@
       </sp>
       <sp>
         <speaker long="Mark Antony">ANT.</speaker>
-        <l gn="319" n="82" form="verse">Now, by my sword⁠&#8212;</l>
+        <l gn="319" n="82" form="verse">Now, by my sword&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Cleopatra, Queen of Egypt">CLEO.</speaker>
@@ -1370,7 +1375,7 @@
         <l gn="325" n="86" form="verse" rend="indent(4)">Courteous lord, one word:</l>
         <l gn="326" n="87" form="verse">Sir, you and I must part, but that&#8217;s not it;</l>
         <l gn="327" n="88" form="verse">Sir, you and I have lov&#8217;d, but there&#8217;s not it;</l>
-        <l gn="328" n="89" form="verse">That you know well. Something it is I would⁠&#8212;</l>
+        <l gn="328" n="89" form="verse">That you know well. Something it is I would&#8288;&#8212;</l>
         <l gn="329" n="90" form="verse">O, my oblivion is a very Antony,</l>
         <l gn="330" n="91" form="verse">And I am all forgotten.</l>
       </sp>
@@ -1461,10 +1466,10 @@
         <l gn="372" n="24" form="verse">No way excuse his foils, when we do bear</l>
         <l gn="373" n="25" form="verse">So great weight in his lightness. If he fill&#8217;d</l>
         <l gn="374" n="26" form="verse">His vacancy with his voluptuousness,</l>
-        <l gn="375" n="27" form="verse">Fullsurfeits and the dryness of his bones</l>
+        <l gn="375" n="27" form="verse">Full surfeits and the dryness of his bones</l>
         <l gn="376" n="28" form="verse">Call on him for&#8217;t. But to confound such time</l>
         <l gn="377" n="29" form="verse">That drums him from his sport and speaks as loud</l>
-        <l gn="378" n="30" form="verse">As his own state and ours, &#8217;tis to be chid⁠&#8212;</l>
+        <l gn="378" n="30" form="verse">As his own state and ours, &#8217;tis to be chid&#8288;&#8212;</l>
         <l gn="379" n="31" form="verse">As we rate boys who, being mature in knowledge,</l>
         <l gn="380" n="32" form="verse">Pawn their experience to their present pleasure,</l>
         <l gn="381" n="33" form="verse">And so rebel to judgment.</l>
@@ -1486,17 +1491,17 @@
         <l gn="385" n="36" form="verse">How &#8217;tis abroad. Pompey is strong at sea,</l>
         <l gn="386" n="37" form="verse">And it appears he is belov&#8217;d of those</l>
         <l gn="387" n="38" form="verse">That only have fear&#8217;d Caesar; to the ports</l>
-        <l gn="388" n="39" form="verse">The discontentsrepair, and men&#8217;s reports</l>
+        <l gn="388" n="39" form="verse">The discontents repair, and men&#8217;s reports</l>
         <l gn="389" n="40" form="verse">Give him much wrong&#8217;d.</l>
       </sp>
       <sp>
         <speaker long="Octavius Caesar">CAES.</speaker>
         <l gn="390" n="40" form="verse" rend="indent(4)">I should have known no less:</l>
-        <l gn="391" n="41" form="verse">It hath been taught us from the primalstate</l>
+        <l gn="391" n="41" form="verse">It hath been taught us from the primal state</l>
         <l gn="392" n="42" form="verse">That he which is was wish&#8217;d, until he were;</l>
         <l gn="393" n="43" form="verse">And the ebb&#8217;d man, ne&#8217;er lov&#8217;d till ne&#8217;er worth love,</l>
-        <l gn="394" n="44" form="verse">Comesdear&#8217;d by being lack&#8217;d. This common body,</l>
-        <l gn="395" n="45" form="verse">Like to a vagabondflag upon the stream,</l>
+        <l gn="394" n="44" form="verse">Comes dear&#8217;d by being lack&#8217;d. This common body,</l>
+        <l gn="395" n="45" form="verse">Like to a vagabond flag upon the stream,</l>
         <l gn="396" n="46" form="verse">Goes to and back, lackeying the varying tide,</l>
         <l gn="397" n="47" form="verse">To rot itself with motion.</l>
       </sp>
@@ -1706,7 +1711,7 @@
       <sp>
         <speaker long="Alexas">ALEX.</speaker>
         <l gn="485" n="39" form="verse">Last thing he did, dear Queen,</l>
-        <l gn="486" n="40" form="verse">He kiss&#8217;d&#8212;the last of many doubled kisses⁠&#8212;</l>
+        <l gn="486" n="40" form="verse">He kiss&#8217;d&#8212;the last of many doubled kisses&#8288;&#8212;</l>
         <l gn="487" n="41" form="verse">This orient pearl. His speech sticks in my heart.</l>
       </sp>
       <sp>
@@ -1723,7 +1728,7 @@
         <l gn="494" n="47" form="verse">Say thou, shall call her mistress.&#8221; So he nodded,</l>
         <l gn="495" n="48" form="verse">And soberly did mount an arm-gaunt steed,</l>
         <l gn="496" n="49" form="verse">Who neigh&#8217;d so high that what I would have spoke</l>
-        <l gn="497" n="50" form="verse">Was beastlydumb&#8217;d by him.</l>
+        <l gn="497" n="50" form="verse">Was beastly dumb&#8217;d by him.</l>
       </sp>
       <sp>
         <speaker long="Cleopatra, Queen of Egypt">CLEO.</speaker>
@@ -1736,7 +1741,7 @@
       </sp>
       <sp>
         <speaker long="Cleopatra, Queen of Egypt">CLEO.</speaker>
-        <l gn="501" n="53" form="verse">O well-divideddisposition! Note him,</l>
+        <l gn="501" n="53" form="verse">O well-divided disposition! Note him,</l>
         <l gn="502" n="54" form="verse">Note him, good Charmian, &#8217;tis the man; but note him:</l>
         <l gn="503" n="55" form="verse">He was not sad, for he would shine on those</l>
         <l gn="504" n="56" form="verse">That make their looks by his; he was not merry,</l>
@@ -1880,7 +1885,7 @@
         <l gn="560" n="24" form="verse">Keep his brain fuming; epicurean cooks</l>
         <l gn="561" n="25" form="verse">Sharpen with cloyless sauce his appetite,</l>
         <l gn="562" n="26" form="verse">That sleep and feeding may prorogue his honor,</l>
-        <l gn="563" n="27" form="verse">Even till a Lethe&#8217;d dullness⁠&#8212;</l>
+        <l gn="563" n="27" form="verse">Even till a Lethe&#8217;d dullness&#8288;&#8212;</l>
         <stage sgn="563.01" sn="27.01">
           <dir>Enter Varrius.</dir>
           <action type="enter">
@@ -1949,6 +1954,7 @@
         <scenepersona short="MAEC.">Maecenas</scenepersona>
         <scenepersona short="AGR.">Agrippa</scenepersona>
         <scenepersona short="ANT.">Antony</scenepersona>
+        <scenepersona short="VEN.">Ventidius</scenepersona>
       </scenepersonae>
       <stage sgn="592.02" sn="0.01">
         <dir>Enter Enobarbus and Lepidus.</dir>
@@ -2029,7 +2035,7 @@
         <speaker long="M. Aemilius Lepidus">LEP.</speaker>
         <l gn="616" n="17" form="verse" rend="indent(5)">Noble friends,</l>
         <l gn="617" n="18" form="verse">That which combin&#8217;d us was most great, and let not</l>
-        <l gn="618" n="19" form="verse">A leaneraction rend us. What&#8217;s amiss,</l>
+        <l gn="618" n="19" form="verse">A leaner action rend us. What&#8217;s amiss,</l>
         <l gn="619" n="20" form="verse">May it be gently heard. When we debate</l>
         <l gn="620" n="21" form="verse">Our trivial difference loud, we do commit</l>
         <l gn="621" n="22" form="verse">Murder in healing wounds. Then, noble partners,</l>
@@ -2071,7 +2077,7 @@
       </sp>
       <sp>
         <speaker long="Mark Antony">ANT.</speaker>
-        <l gn="633" n="29" form="verse">I learn you take things ill which are not so⁠&#8212;</l>
+        <l gn="633" n="29" form="verse">I learn you take things ill which are not so&#8288;&#8212;</l>
         <l gn="634" n="30" form="verse">Or being, concern you not.</l>
       </sp>
       <sp>
@@ -2110,7 +2116,7 @@
         <speaker long="Mark Antony">ANT.</speaker>
         <l gn="652" n="45" form="verse">You do mistake your business, my brother never</l>
         <l gn="653" n="46" form="verse">Did urge me in his act. I did inquire it,</l>
-        <l gn="654" n="47" form="verse">And have my learning from some truereports</l>
+        <l gn="654" n="47" form="verse">And have my learning from some true reports</l>
         <l gn="655" n="48" form="verse">That drew their swords with you. Did he not rather</l>
         <l gn="656" n="49" form="verse">Discredit my authority with yours,</l>
         <l gn="657" n="50" form="verse">And make the wars alike against my stomach,</l>
@@ -2248,7 +2254,7 @@
       </sp>
       <sp>
         <speaker long="Agrippa">AGR.</speaker>
-        <l gn="729" n="112" form="verse" rend="indent(6)">Give me leave, Caesar⁠&#8212;</l>
+        <l gn="729" n="112" form="verse" rend="indent(6)">Give me leave, Caesar&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Octavius Caesar">CAES.</speaker>
@@ -2444,9 +2450,9 @@
         <l gn="814" n="183" form="verse">The water which they beat to follow faster,</l>
         <l gn="815" n="184" form="verse">As amorous of their strokes. For her own person,</l>
         <l gn="816" n="185" form="verse">It beggar&#8217;d all description: she did lie</l>
-        <l gn="817" n="186" form="verse">In her pavilion&#8212;cloth of gold, of tissue⁠&#8212;</l>
+        <l gn="817" n="186" form="verse">In her pavilion&#8212;cloth of gold, of tissue&#8288;&#8212;</l>
         <l gn="818" n="187" form="verse">O&#8217;er-picturing that Venus where we see</l>
-        <l gn="819" n="188" form="verse">The fancyoutworknature. On each side her</l>
+        <l gn="819" n="188" form="verse">The fancy outwork nature. On each side her</l>
         <l gn="820" n="189" form="verse">Stood pretty dimpled boys, like smiling Cupids,</l>
         <l gn="821" n="190" form="verse">With diverse-color&#8217;d fans, whose wind did seem</l>
         <l gn="822" n="191" form="verse">To glow the delicate cheeks which they did cool,</l>
@@ -2460,10 +2466,10 @@
         <speaker long="Domitius Enobarbus">ENO.</speaker>
         <l gn="825" n="193" form="verse">Her gentlewomen, like the Nereides,</l>
         <l gn="826" n="194" form="verse">So many mermaids, tended her i&#8217; th&#8217; eyes,</l>
-        <l gn="827" n="195" form="verse">And made their bendsadornings. At the helm</l>
+        <l gn="827" n="195" form="verse">And made their bends adornings. At the helm</l>
         <l gn="828" n="196" form="verse">A seeming mermaid steers; the silken tackle</l>
         <l gn="829" n="197" form="verse">Swell with the touches of those flower-soft hands,</l>
-        <l gn="830" n="198" form="verse">That yarelyframe the office. From the barge</l>
+        <l gn="830" n="198" form="verse">That yarely frame the office. From the barge</l>
         <l gn="831" n="199" form="verse">A strange invisible perfume hits the sense</l>
         <l gn="832" n="200" form="verse">Of the adjacent wharfs. The city cast</l>
         <l gn="833" n="201" form="verse">Her people out upon her; and Antony</l>
@@ -2639,7 +2645,7 @@
         <l gn="897" n="24" form="verse">To none but thee; no more but when to thee.</l>
         <l gn="898" n="25" form="verse">If thou dost play with him at any game,</l>
         <l gn="899" n="26" form="verse">Thou art sure to lose; and of that natural luck,</l>
-        <l gn="900" n="27" form="verse">He beats thee &#8217;gainst the odds. Thy lusterthickens</l>
+        <l gn="900" n="27" form="verse">He beats thee &#8217;gainst the odds. Thy luster thickens</l>
         <l gn="901" n="28" form="verse">When he shines by. I say again, thy spirit</l>
         <l gn="902" n="29" form="verse">Is all afraid to govern thee near him;</l>
         <l gn="903" n="30" form="verse">But he away, &#8217;tis noble.</l>
@@ -2831,7 +2837,7 @@
       </sp>
       <sp>
         <speaker long="Egyptian Messenger">EGYPT. MESS.</speaker>
-        <l gn="961" n="25" form="verse" rend="indent(7)">Madam, madam⁠&#8212;</l>
+        <l gn="961" n="25" form="verse" rend="indent(7)">Madam, madam&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Cleopatra, Queen of Egypt">CLEO.</speaker>
@@ -2904,7 +2910,7 @@
       </sp>
       <sp>
         <speaker long="Egyptian Messenger">EGYPT. MESS.</speaker>
-        <l gn="992" n="49" form="verse" rend="indent(6)">But yet, madam⁠&#8212;</l>
+        <l gn="992" n="49" form="verse" rend="indent(6)">But yet, madam&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Cleopatra, Queen of Egypt">CLEO.</speaker>
@@ -3131,7 +3137,7 @@
             <actor>ALEX.</actor>
           </action>
         </stage>
-        <l gn="1072" n="115" form="verse">Let him forever go&#8212;let him not, Charmian⁠&#8212;</l>
+        <l gn="1072" n="115" form="verse">Let him forever go&#8212;let him not, Charmian&#8288;&#8212;</l>
         <l gn="1073" n="116" form="verse">Though he be painted one way like a Gorgon,</l>
         <l gn="1074" n="117" form="verse">The other way&#8217;s a Mars.</l>
         <stage sgn="1074.01" sn="117.01">
@@ -3259,8 +3265,8 @@
         <l gn="1120" n="35" form="verse">Of Sicily, Sardinia; and I must</l>
         <l gn="1121" n="36" form="verse">Rid all the sea of pirates; then, to send</l>
         <l gn="1122" n="37" form="verse">Measures of wheat to Rome. This &#8217;greed upon,</l>
-        <l gn="1123" n="38" form="verse">To part with unhack&#8217;dedges and bear back</l>
-        <l gn="1124" n="39" form="verse">Our targesundinted.</l>
+        <l gn="1123" n="38" form="verse">To part with unhack&#8217;d edges and bear back</l>
+        <l gn="1124" n="39" form="verse">Our targes undinted.</l>
       </sp>
       <sp>
         <speaker long="Caesar, Antony and Lepidus">CAES., ANT., LEP.</speaker>
@@ -3351,7 +3357,7 @@
       <sp>
         <speaker long="Sextus Pompeius">POM.</speaker>
         <l gn="1163" n="67" form="verse">Then so much have I heard;</l>
-        <l gn="1164" n="68" form="verse">And I have heard, Apollodorus carried⁠&#8212;</l>
+        <l gn="1164" n="68" form="verse">And I have heard, Apollodorus carried&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Domitius Enobarbus">ENO.</speaker>
@@ -3391,7 +3397,7 @@
       <sp>
         <speaker long="Sextus Pompeius">POM.</speaker>
         <l gn="1179" n="78" form="verse" rend="indent(5)">Enjoy thy plainness,</l>
-        <l gn="1180" n="79" form="verse">It nothing illbecomes thee.</l>
+        <l gn="1180" n="79" form="verse">It nothing ill becomes thee.</l>
         <l gn="1181" n="80" form="verse">Aboard my galley I invite you all.</l>
         <l gn="1182" n="81" form="verse">Will you lead, lords?</l>
       </sp>
@@ -3518,11 +3524,11 @@
       </sp>
       <sp>
         <speaker long="Menas">MENAS.</speaker>
-        <l gn="1209" n="106" form="prose">I think the policy of that purposemade more in the marriage than the love of the parties.</l>
+        <l gn="1209" n="106" form="prose">I think the policy of that purpose made more in the marriage than the love of the parties.</l>
       </sp>
       <sp>
         <speaker long="Domitius Enobarbus">ENO.</speaker>
-        <l gn="1210" n="107" form="prose">I think so too. But you shall find the band that seems to tie their friendship together will be the very strangler of their amity. Octavia is of a holy, cold, and stillconversation.</l>
+        <l gn="1210" n="107" form="prose">I think so too. But you shall find the band that seems to tie their friendship together will be the very strangler of their amity. Octavia is of a holy, cold, and still conversation.</l>
       </sp>
       <sp>
         <speaker long="Menas">MENAS.</speaker>
@@ -3571,7 +3577,8 @@
       </scenepersonae>
       <stage sgn="1215.02" sn="0.01">
         <dir>Music plays.</dir>
-        <action type="song"/>
+        <action type="song">
+	</action>
       </stage>
       <stage sgn="1215.03" sn="0.02">
         <dir>Enter two or three Servants with a banquet.</dir>
@@ -3610,7 +3617,8 @@
       </sp>
       <stage sgn="1222.01" sn="7.01">
         <dir>A sennet sounded. Enter Caesar, Antony, Pompey, Lepidus, Agrippa, Maecenas, Enobarbus, Menas, with other Captains.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
         <action type="enter">
           <actor>CAES.</actor>
           <actor>ANT.</actor>
@@ -3716,7 +3724,7 @@
             <recipient>MENAS.</recipient>
           </action>
         </stage>
-        <l gn="1242" n="25" form="verse" rend="indent(5)">Forbear me till anon.⁠&#8212;</l>
+        <l gn="1242" n="25" form="verse" rend="indent(5)">Forbear me till anon.&#8288;&#8212;</l>
         <l gn="1243" n="26" form="verse">This wine for Lepidus!</l>
       </sp>
       <sp>
@@ -3805,7 +3813,7 @@
       </sp>
       <sp>
         <speaker long="Sextus Pompeius">POM.</speaker>
-        <l gn="1258" n="40" form="verse">Thou hast serv&#8217;d me with much faith; what&#8217;s else to say?⁠&#8212;</l>
+        <l gn="1258" n="40" form="verse">Thou hast serv&#8217;d me with much faith; what&#8217;s else to say?&#8288;&#8212;</l>
         <l gn="1259" n="41" form="verse">Be jolly, lords.</l>
       </sp>
       <sp>
@@ -3994,7 +4002,8 @@
         <l gn="1324" n="93" form="verse">As his strong sides can volley.</l>
         <stage sgn="1324.01" sn="93.01">
           <dir>Music plays.</dir>
-          <action type="song"/>
+          <action type="song">
+	</action>
         </stage>
         <stage sgn="1324.02" sn="93.02">
           <dir>Enobarbus places them hand in hand.</dir>
@@ -4003,13 +4012,13 @@
           </action>
         </stage>
         <stage sgn="1324.03" sn="93.03">
-          <dir>The Song</dir>
+          <dir>The Song.</dir>
           <action type="song">
             <actor>ENO.</actor>
           </action>
         </stage>
         <l gn="1325" n="94" form="lyric" rend="indent(1)">Come, thou monarch of the vine,</l>
-        <l gn="1326" n="95" form="lyric" rend="indent(1)">PlumpyBacchus with pinkeyne!</l>
+        <l gn="1326" n="95" form="lyric" rend="indent(1)">Plumpy Bacchus with pink eyne!</l>
         <l gn="1327" n="96" form="lyric" rend="indent(1)">In thy fats our cares be drown&#8217;d;</l>
         <l gn="1328" n="97" form="lyric" rend="indent(1)">With thy grapes our hairs be crown&#8217;d!</l>
         <l gn="1329" n="98" form="lyric" rend="indent(2)">Cup us till the world go round!</l>
@@ -4099,7 +4108,7 @@
         <scenepersona short="ROMANS.">Romans</scenepersona>
         <scenepersona short="OFFICERS.">Officers</scenepersona>
         <scenepersona short="SOLDIERS.">Soldiers</scenepersona>
-        <scenepersona type="dead">The dead body of Pacorus</scenepersona>
+        <scenepersona short="CORPSE OF PAC." type="dead">Corpse of Pacorus</scenepersona>
       </scenepersonae>
       <stage sgn="1351.02" sn="0.01">
         <dir>Enter Ventidius as it were in triumph with Silius and other Romans, Officers, and Soldiers, the dead body of Pacorus borne before him.</dir>
@@ -4109,7 +4118,7 @@
           <actor>Romans</actor>
           <actor>Officers</actor>
           <actor>Soldiers</actor>
-          <actor>The dead body of Pacorus</actor>
+          <recipient>CORPSE OF PAC.</recipient>
         </action>
       </stage>
       <sp>
@@ -4126,7 +4135,7 @@
         <l gn="1358" n="6" form="verse">Whilst yet with Parthian blood thy sword is warm,</l>
         <l gn="1359" n="7" form="verse">The fugitive Parthians follow. Spur through Media,</l>
         <l gn="1360" n="8" form="verse">Mesopotamia, and the shelters whither</l>
-        <l gn="1361" n="9" form="verse">The routed fly; so thy grandcaptain, Antony,</l>
+        <l gn="1361" n="9" form="verse">The routed fly; so thy grand captain, Antony,</l>
         <l gn="1362" n="10" form="verse">Shall set thee on triumphant chariots, and</l>
         <l gn="1363" n="11" form="verse">Put garlands on thy head.</l>
       </sp>
@@ -4182,7 +4191,7 @@
           <actor>Romans</actor>
           <actor>Officers</actor>
           <actor>Soldiers</actor>
-          <actor>The dead body of Pacorus</actor>
+          <recipient>CORPSE OF PAC.</recipient>
         </action>
       </stage>
     </scene>
@@ -4206,7 +4215,7 @@
       </stage>
       <sp>
         <speaker long="Agrippa">AGR.</speaker>
-        <l gn="1393" n="1" form="verse">What, are the brothersparted?</l>
+        <l gn="1393" n="1" form="verse">What, are the brothers parted?</l>
       </sp>
       <sp>
         <speaker long="Domitius Enobarbus">ENO.</speaker>
@@ -4269,7 +4278,8 @@
         <l gn="1414" n="20" form="verse">They are his shards, and he their beetle, so.</l>
         <stage sgn="1414.01" sn="20.01">
           <dir>Trumpet within.</dir>
-          <action type="sound"/>
+          <action type="sound">
+	</action>
         </stage>
         <l gn="1415" n="21" form="verse">This is to horse. <foreign xml:lang="fr">Adieu</foreign>, noble Agrippa.</l>
       </sp>
@@ -4337,7 +4347,7 @@
       </sp>
       <sp>
         <speaker long="Octavia">OCT.</speaker>
-        <l gn="1442" n="45" form="verse">Sir, look well to my husband&#8217;s house; and⁠&#8212;</l>
+        <l gn="1442" n="45" form="verse">Sir, look well to my husband&#8217;s house; and&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Octavius Caesar">CAES.</speaker>
@@ -4431,7 +4441,8 @@
       </sp>
       <sp>
         <speaker long="Octavius Caesar">CAES.</speaker>
-        <l gn="1468" n="64" form="verse" rend="indent(5)"><foreign xml:lang="fr">Adieu</foreign>, be happy.</l>
+        <l gn="1468" n="64" form="verse" rend="indent(5)">
+          <foreign xml:lang="fr">Adieu</foreign>, be happy.</l>
       </sp>
       <sp>
         <speaker long="M. Aemilius Lepidus">LEP.</speaker>
@@ -4455,7 +4466,8 @@
       </sp>
       <stage sgn="1472.01" sn="66.02">
         <dir>Trumpets sound. Exeunt.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
         <action type="exit">
           <actor>AGR.</actor>
           <actor>ENO.</actor>
@@ -4604,7 +4616,7 @@
       <sp>
         <speaker long="Egyptian Messenger">EGYPT. MESS.</speaker>
         <l gn="1511" n="26" form="verse" rend="indent(6)">Madam,</l>
-        <l gn="1512" n="27" form="verse">She was a widow⁠&#8212;</l>
+        <l gn="1512" n="27" form="verse">She was a widow&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Cleopatra, Queen of Egypt">CLEO.</speaker>
@@ -4671,7 +4683,7 @@
       </sp>
       <sp>
         <speaker long="Cleopatra, Queen of Egypt">CLEO.</speaker>
-        <l gn="1534" n="45" form="verse">I have one thing more to ask him yet, good Charmian⁠&#8212;</l>
+        <l gn="1534" n="45" form="verse">I have one thing more to ask him yet, good Charmian&#8288;&#8212;</l>
         <l gn="1535" n="46" form="verse">But &#8217;tis no matter, thou shalt bring him to me</l>
         <l gn="1536" n="47" form="verse">Where I will write. All may be well enough.</l>
       </sp>
@@ -4705,14 +4717,14 @@
       </stage>
       <sp>
         <speaker long="Mark Antony">ANT.</speaker>
-        <l gn="1538" n="1" form="verse">Nay, nay, Octavia, not only that⁠&#8212;</l>
+        <l gn="1538" n="1" form="verse">Nay, nay, Octavia, not only that&#8288;&#8212;</l>
         <l gn="1539" n="2" form="verse">That were excusable, that, and thousands more</l>
         <l gn="1540" n="3" form="verse">Of semblable import&#8212;but he hath wag&#8217;d</l>
         <l gn="1541" n="4" form="verse">New wars &#8217;gainst Pompey; made his will, and read it</l>
         <l gn="1542" n="5" form="verse">To public ear;</l>
         <l gn="1543" n="6" form="verse">Spoke scantly of me; when perforce he could not</l>
         <l gn="1544" n="7" form="verse">But pay me terms of honor, cold and sickly</l>
-        <l gn="1545" n="8" form="verse">He vented them, most narrowmeasure lent me;</l>
+        <l gn="1545" n="8" form="verse">He vented them, most narrow measure lent me;</l>
         <l gn="1546" n="9" form="verse">When the best hint was given him, he not took&#8217;t,</l>
         <l gn="1547" n="10" form="verse">Or did it from his teeth.</l>
       </sp>
@@ -5052,7 +5064,7 @@
         <l gn="1703" n="92" form="verse">Each heart in Rome does love and pity you;</l>
         <l gn="1704" n="93" form="verse">Only th&#8217; adulterous Antony, most large</l>
         <l gn="1705" n="94" form="verse">In his abominations, turns you off,</l>
-        <l gn="1706" n="95" form="verse">And gives his potentregiment to a trull</l>
+        <l gn="1706" n="95" form="verse">And gives his potent regiment to a trull</l>
         <l gn="1707" n="96" form="verse">That noises it against us.</l>
       </sp>
       <sp>
@@ -5445,11 +5457,13 @@
           <actor>CAN.</actor>
           <actor>TAUR.</actor>
         </action>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
       <stage sgn="1820.03" sn="0.02">
         <dir>Alarum. Enter Enobarbus.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
         <action type="enter">
           <actor>ENO.</actor>
         </action>
@@ -5488,12 +5502,12 @@
       </sp>
       <sp>
         <speaker long="Scarus">SCAR.</speaker>
-        <l gn="1832" n="9" form="verse">On our side like the token&#8217;dpestilence,</l>
+        <l gn="1832" n="9" form="verse">On our side like the token&#8217;d pestilence,</l>
         <l gn="1833" n="10" form="verse">Where death is sure. Yon ribaudred nag of Egypt</l>
         <l gn="1834" n="11" form="verse">(Whom leprosy o&#8217;ertake!) i&#8217; th&#8217; midst o&#8217; th&#8217; fight,</l>
         <l gn="1835" n="12" form="verse">When vantage like a pair of twins appear&#8217;d,</l>
-        <l gn="1836" n="13" form="verse">Both as the same, or rather ours the elder⁠&#8212;</l>
-        <l gn="1837" n="14" form="verse">The breeze upon her, like a cow in June⁠&#8212;</l>
+        <l gn="1836" n="13" form="verse">Both as the same, or rather ours the elder&#8288;&#8212;</l>
+        <l gn="1837" n="14" form="verse">The breeze upon her, like a cow in June&#8288;&#8212;</l>
         <l gn="1838" n="15" form="verse">Hoists sails and flies.</l>
       </sp>
       <sp>
@@ -5553,7 +5567,7 @@
       <sp>
         <speaker long="Domitius Enobarbus">ENO.</speaker>
         <l gn="1863" n="34" form="verse" rend="indent(7)">I&#8217;ll yet follow</l>
-        <l gn="1864" n="35" form="verse">The woundedchance of Antony, though my reason</l>
+        <l gn="1864" n="35" form="verse">The wounded chance of Antony, though my reason</l>
         <l gn="1865" n="36" form="verse">Sits in the wind against me.</l>
       </sp>
       <stage sgn="1865.01" sn="36.01">
@@ -5681,7 +5695,7 @@
         <l gn="1903" n="37" form="verse">The lean and wrinkled Cassius, and &#8217;twas I</l>
         <l gn="1904" n="38" form="verse">That the mad Brutus ended. He alone</l>
         <l gn="1905" n="39" form="verse">Dealt on lieutenantry, and no practice had</l>
-        <l gn="1906" n="40" form="verse">In the bravesquares of war; yet now&#8212;No matter.</l>
+        <l gn="1906" n="40" form="verse">In the brave squares of war; yet now&#8212;No matter.</l>
       </sp>
       <sp>
         <speaker long="Cleopatra, Queen of Egypt">CLEO.</speaker>
@@ -5709,7 +5723,7 @@
       <sp>
         <speaker long="Mark Antony">ANT.</speaker>
         <l gn="1915" n="49" form="verse">I have offended reputation,</l>
-        <l gn="1916" n="50" form="verse">A most unnobleswerving.</l>
+        <l gn="1916" n="50" form="verse">A most unnoble swerving.</l>
       </sp>
       <sp>
         <speaker long="Eros">EROS.</speaker>
@@ -5944,12 +5958,12 @@
         <speaker long="Domitius Enobarbus">ENO.</speaker>
         <l gn="1993" n="3" form="verse">Antony only, that would make his will</l>
         <l gn="1994" n="4" form="verse">Lord of his reason. What though you fled</l>
-        <l gn="1995" n="5" form="verse">From that great face of war, whose severalranges</l>
+        <l gn="1995" n="5" form="verse">From that great face of war, whose several ranges</l>
         <l gn="1996" n="6" form="verse">Frighted each other? Why should he follow?</l>
         <l gn="1997" n="7" form="verse">The itch of his affection should not then</l>
         <l gn="1998" n="8" form="verse">Have nick&#8217;d his captainship, at such a point,</l>
         <l gn="1999" n="9" form="verse">When half to half the world oppos&#8217;d, he being</l>
-        <l gn="2000" n="10" form="verse">The meredquestion. &#8217;Twas a shame no less</l>
+        <l gn="2000" n="10" form="verse">The mered question. &#8217;Twas a shame no less</l>
         <l gn="2001" n="11" form="verse">Than was his loss, to course your flying flags,</l>
         <l gn="2002" n="12" form="verse">And leave his navy gazing.</l>
       </sp>
@@ -6000,7 +6014,7 @@
         <l gn="2017" n="23" form="verse">May be a coward&#8217;s, whose ministers would prevail</l>
         <l gn="2018" n="24" form="verse">Under the service of a child as soon</l>
         <l gn="2019" n="25" form="verse">As i&#8217; th&#8217; command of Caesar. I dare him therefore</l>
-        <l gn="2020" n="26" form="verse">To lay his gaycomparisons apart,</l>
+        <l gn="2020" n="26" form="verse">To lay his gay comparisons apart,</l>
         <l gn="2021" n="27" form="verse">And answer me declin&#8217;d, sword against sword,</l>
         <l gn="2022" n="28" form="verse">Ourselves alone. I&#8217;ll write it. Follow me.</l>
       </sp>
@@ -6061,7 +6075,7 @@
         </stage>
         <l gn="2036" n="41" form="verse">Mine honesty and I begin to square.</l>
         <l gn="2037" n="42" form="verse">The loyalty well held to fools does make</l>
-        <l gn="2038" n="43" form="verse">Our faithmere folly; yet he that can endure</l>
+        <l gn="2038" n="43" form="verse">Our faith mere folly; yet he that can endure</l>
         <l gn="2039" n="44" form="verse">To follow with allegiance a fall&#8217;n lord</l>
         <l gn="2040" n="45" form="verse">Does conquer him that did his master conquer,</l>
         <l gn="2041" n="46" form="verse">And earns a place i&#8217; th&#8217; story.</l>
@@ -6262,7 +6276,7 @@
       </sp>
       <sp>
         <speaker long="Thidias">THID.</speaker>
-        <l gn="2114" n="102" form="verse">Mark Antony⁠&#8212;</l>
+        <l gn="2114" n="102" form="verse">Mark Antony&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Mark Antony">ANT.</speaker>
@@ -6285,7 +6299,7 @@
       </sp>
       <sp>
         <speaker long="Cleopatra, Queen of Egypt">CLEO.</speaker>
-        <l gn="2123" n="109" form="verse" rend="indent(6)">Good my lord⁠&#8212;</l>
+        <l gn="2123" n="109" form="verse" rend="indent(6)">Good my lord&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Mark Antony">ANT.</speaker>
@@ -6305,7 +6319,7 @@
         <l gn="2131" n="116" form="verse">I found you as a morsel, cold upon</l>
         <l gn="2132" n="117" form="verse">Dead Caesar&#8217;s trencher; nay, you were a fragment</l>
         <l gn="2133" n="118" form="verse">Of Cneius Pompey&#8217;s&#8212;besides what hotter hours,</l>
-        <l gn="2134" n="119" form="verse">Unregist&#8217;red in vulgarfame, you have</l>
+        <l gn="2134" n="119" form="verse">Unregist&#8217;red in vulgar fame, you have</l>
         <l gn="2135" n="120" form="verse">Luxuriously pick&#8217;d out; for I am sure,</l>
         <l gn="2136" n="121" form="verse">Though you can guess what temperance should be,</l>
         <l gn="2137" n="122" form="verse">You know not what it is.</l>
@@ -6363,7 +6377,7 @@
         <l gn="2164" n="146" form="verse">Have empty left their orbs, and shot their fires</l>
         <l gn="2165" n="147" form="verse">Into th&#8217; abysm of hell. If he mislike</l>
         <l gn="2166" n="148" form="verse">My speech and what is done, tell him he has</l>
-        <l gn="2167" n="149" form="verse">Hipparchus, my enfranchedbondman, whom</l>
+        <l gn="2167" n="149" form="verse">Hipparchus, my enfranched bondman, whom</l>
         <l gn="2168" n="150" form="verse">He may at pleasure whip, or hang, or torture,</l>
         <l gn="2169" n="151" form="verse">As he shall like, to quit me. Urge it thou:</l>
         <l gn="2170" n="152" form="verse">Hence with thy stripes, be gone!</l>
@@ -6611,7 +6625,7 @@
           </action>
         </stage>
         <l gn="2257" n="10" form="verse" rend="indent(5)">Give me thy hand,</l>
-        <l gn="2258" n="11" form="verse">Thou hast been rightly honest&#8212;so hast thou⁠&#8212;</l>
+        <l gn="2258" n="11" form="verse">Thou hast been rightly honest&#8212;so hast thou&#8288;&#8212;</l>
         <l gn="2259" n="12" form="verse">Thou&#8212;and thou&#8212;and thou. You have serv&#8217;d me well,</l>
         <l gn="2260" n="13" form="verse">And kings have been your fellows.</l>
       </sp>
@@ -6802,7 +6816,8 @@
       </sp>
       <stage sgn="2312.01" sn="12.01">
         <dir>Music of the hoboys is under the stage.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
       <sp>
         <speaker long="Antony&#8217;s Second Soldier">ANT. 2. SOLD.</speaker>
@@ -6901,7 +6916,12 @@
         <scenepersona short="CHAR.">Charmian</scenepersona>
         <scenepersona short="SCAR.">Scarus</scenepersona>
         <scenepersona short="SOLDIERS.">Soldiers</scenepersona>
+        <scenepersona short="ANT. 1. SOLD.">Antony&#8217;s First Soldier</scenepersona>
+        <scenepersona short="ANT. 2. SOLD.">Antony&#8217;s Second Soldier</scenepersona>
+        <scenepersona short="ANT. 3. SOLD.">Antony&#8217;s Third Soldier</scenepersona>
+        <scenepersona short="ANT. 4. SOLD.">Antony&#8217;s Fourth Soldier</scenepersona>
         <scenepersona short="CAPT. ANT. ARMY.">Captain of Antony&#8217;s Army</scenepersona>
+        <scenepersona short="EROS.">Eros</scenepersona>
       </scenepersonae>
       <stage sgn="2333.02" sn="0.01">
         <dir>Enter Antony and Cleopatra, Charmian, with others.</dir>
@@ -6989,7 +7009,8 @@
       </sp>
       <stage sgn="2364.01" sn="23.01">
         <dir>Shout. Trumpets flourish.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
       <stage sgn="2364.02" sn="23.02">
         <dir>Enter Captain of Antony&#8217;s Army, Captains and Soldiers.</dir>
@@ -7015,7 +7036,7 @@
         <l gn="2371" n="29" form="verse">Fare thee well, dame, what e&#8217;er becomes of me.</l>
         <l gn="2372" n="30" form="verse">This is a soldier&#8217;s kiss; rebukable</l>
         <l gn="2373" n="31" form="verse">And worthy shameful check it were, to stand</l>
-        <l gn="2374" n="32" form="verse">On more mechaniccompliment. I&#8217;ll leave thee</l>
+        <l gn="2374" n="32" form="verse">On more mechanic compliment. I&#8217;ll leave thee</l>
         <l gn="2375" n="33" form="verse">Now like a man of steel. You that will fight,</l>
         <l gn="2376" n="34" form="verse">Follow me close, I&#8217;ll bring you to&#8217;t. <foreign xml:lang="fr">Adieu</foreign>.</l>
       </sp>
@@ -7117,7 +7138,7 @@
         <speaker long="Mark Antony">ANT.</speaker>
         <l gn="2401" n="12" form="verse">Go, Eros, send his treasure after; do it,</l>
         <l gn="2402" n="13" form="verse">Detain no jot, I charge thee. Write to him</l>
-        <l gn="2403" n="14" form="verse">(I will subscribe) gentle<foreign xml:lang="fr">adieus</foreign> and greetings;</l>
+        <l gn="2403" n="14" form="verse">(I will subscribe) gentle <foreign xml:lang="fr">adieus</foreign> and greetings;</l>
         <l gn="2404" n="15" form="verse">Say that I wish he never find more cause</l>
         <l gn="2405" n="16" form="verse">To change a master. O, my fortunes have</l>
         <l gn="2406" n="17" form="verse">Corrupted honest men! Dispatch. Enobarbus!</l>
@@ -7221,7 +7242,7 @@
         <speaker long="Caesar&#8217;s First Soldier">CAES. 1. SOLD.</speaker>
         <l gn="2429" n="19" form="verse" rend="indent(5)">Enobarbus, Antony</l>
         <l gn="2430" n="20" form="verse">Hath after thee sent all thy treasure, with</l>
-        <l gn="2431" n="21" form="verse">His bountyoverplus. The messenger</l>
+        <l gn="2431" n="21" form="verse">His bounty overplus. The messenger</l>
         <l gn="2432" n="22" form="verse">Came on my guard, and at thy tent is now</l>
         <l gn="2433" n="23" form="verse">Unloading of his mules.</l>
       </sp>
@@ -7274,7 +7295,8 @@
       </scenepersonae>
       <stage sgn="2449.02" sn="0.01">
         <dir>Alarum. Drums and Trumpets. Enter Agrippa and others.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
         <action type="enter">
           <actor>AGR.</actor>
         </action>
@@ -7315,7 +7337,8 @@
       </sp>
       <stage sgn="2458.01" sn="8.01">
         <dir>Sound retreat far off.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
       <sp>
         <speaker long="Mark Antony">ANT.</speaker>
@@ -7372,7 +7395,8 @@
       </scenepersonae>
       <stage sgn="2470.02" sn="0.01">
         <dir>Alarum. Enter Antony again, in a march, Scarus, with others.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
         <action type="enter">
           <actor>ANT.</actor>
           <actor>SCAR.</actor>
@@ -7498,7 +7522,7 @@
       </sp>
       <sp>
         <speaker long="Domitius Enobarbus">ENO.</speaker>
-        <l gn="2521" n="5" form="verse" rend="indent(4)">O, bear me witness, night⁠&#8212;</l>
+        <l gn="2521" n="5" form="verse" rend="indent(4)">O, bear me witness, night&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Caesar&#8217;s Second Watchman">CAES. 2. WATCH.</speaker>
@@ -7580,7 +7604,8 @@
         <l gn="2552" n="29" form="verse">The hand of death hath raught him.</l>
         <stage sgn="2552.01" sn="29.01">
           <dir>Drums afar off.</dir>
-          <action type="sound"/>
+          <action type="sound">
+	</action>
         </stage>
         <l gn="2553" n="29" form="verse" rend="indent(7)">Hark, the drums</l>
         <l gn="2554" n="30" form="verse">Demurely wake the sleepers. Let us bear him</l>
@@ -7630,7 +7655,7 @@
         <l gn="2562" n="4" form="verse">We&#8217;ld fight there too. But this it is: our foot</l>
         <l gn="2563" n="5" form="verse">Upon the hills adjoining to the city</l>
         <l gn="2564" n="6" form="verse">Shall stay with us&#8212;order for sea is given,</l>
-        <l gn="2565" n="7" form="verse">They have put forth the haven⁠&#8212;</l>
+        <l gn="2565" n="7" form="verse">They have put forth the haven&#8288;&#8212;</l>
         <l gn="2566" n="8" form="rhyme">Where their appointment we may best discover,</l>
         <l gn="2567" n="9" form="rhyme">And look on their endeavor.</l>
       </sp>
@@ -7697,7 +7722,8 @@
       </stage>
       <stage sgn="2574.02" sn="3.02">
         <dir>Alarum afar off, as at a sea-fight.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
       <sp>
         <speaker long="Scarus">SCAR.</speaker>
@@ -7739,7 +7765,7 @@
         <l gn="2595" n="22" form="verse">Their wishes, do discandy, melt their sweets</l>
         <l gn="2596" n="23" form="verse">On blossoming Caesar; and this pine is bark&#8217;d,</l>
         <l gn="2597" n="24" form="verse">That overtopp&#8217;d them all. Betray&#8217;d I am.</l>
-        <l gn="2598" n="25" form="verse">O this false soul of Egypt! This gravecharm,</l>
+        <l gn="2598" n="25" form="verse">O this false soul of Egypt! This grave charm,</l>
         <l gn="2599" n="26" form="verse">Whose eye beck&#8217;d forth my wars and call&#8217;d them home,</l>
         <l gn="2600" n="27" form="verse">Whose bosom was my crownet, my chief end,</l>
         <l gn="2601" n="28" form="verse">Like a right gypsy, hath at fast and loose</l>
@@ -7877,7 +7903,7 @@
         <l gn="2642" n="5" form="verse">A forked mountain, or blue promontory</l>
         <l gn="2643" n="6" form="verse">With trees upon&#8217;t that nod unto the world,</l>
         <l gn="2644" n="7" form="verse">And mock our eyes with air. Thou hast seen these signs,</l>
-        <l gn="2645" n="8" form="verse">They are black vesper&#8217;spageants.</l>
+        <l gn="2645" n="8" form="verse">They are black vesper&#8217;s pageants.</l>
       </sp>
       <sp>
         <speaker long="Eros">EROS.</speaker>
@@ -7886,7 +7912,7 @@
       <sp>
         <speaker long="Mark Antony">ANT.</speaker>
         <l gn="2647" n="9" form="verse">That which is now a horse, even with a thought</l>
-        <l gn="2648" n="10" form="verse">The rackdislimns, and makes it indistinct</l>
+        <l gn="2648" n="10" form="verse">The rack dislimns, and makes it indistinct</l>
         <l gn="2649" n="11" form="verse">As water is in water.</l>
       </sp>
       <sp>
@@ -7899,7 +7925,7 @@
         <l gn="2652" n="13" form="verse">Even such a body. Here I am Antony,</l>
         <l gn="2653" n="14" form="verse">Yet cannot hold this visible shape, my knave.</l>
         <l gn="2654" n="15" form="verse">I made these wars for Egypt, and the Queen,</l>
-        <l gn="2655" n="16" form="verse">Whose heart I thought I had, for she had mine⁠&#8212;</l>
+        <l gn="2655" n="16" form="verse">Whose heart I thought I had, for she had mine&#8288;&#8212;</l>
         <l gn="2656" n="17" form="verse">Which whilst it was mine had annex&#8217;d unto&#8217;t</l>
         <l gn="2657" n="18" form="verse">A million more (now lost)&#8212;she, Eros, has</l>
         <l gn="2658" n="19" form="verse">Pack&#8217;d cards with Caesar&#8217;s, and false-play&#8217;d my glory</l>
@@ -7985,8 +8011,8 @@
         <l gn="2695" n="49" form="verse">Itself with strength. Seal then, and all is done.</l>
         <l gn="2696" n="50" form="verse">Eros!&#8212;I come, my queen!&#8212;Eros!&#8212;Stay for me!</l>
         <l gn="2697" n="51" form="verse">Where souls do couch on flowers, we&#8217;ll hand in hand,</l>
-        <l gn="2698" n="52" form="verse">And with our sprightlyport make the ghosts gaze.</l>
-        <l gn="2699" n="53" form="verse">Dido and her Aeneas shall wanttroops,</l>
+        <l gn="2698" n="52" form="verse">And with our sprightly port make the ghosts gaze.</l>
+        <l gn="2699" n="53" form="verse">Dido and her Aeneas shall want troops,</l>
         <l gn="2700" n="54" form="verse">And all the haunt be ours. Come, Eros, Eros!</l>
       </sp>
       <stage sgn="2700.01" sn="54.01">
@@ -8052,7 +8078,7 @@
         <l gn="2732" n="81" form="verse">When I did make thee free, swor&#8217;st thou not then</l>
         <l gn="2733" n="82" form="verse">To do this when I bade thee? Do it at once,</l>
         <l gn="2734" n="83" form="verse">Or thy precedent services are all</l>
-        <l gn="2735" n="84" form="verse">But accidentsunpurpos&#8217;d. Draw, and come.</l>
+        <l gn="2735" n="84" form="verse">But accidents unpurpos&#8217;d. Draw, and come.</l>
       </sp>
       <sp>
         <speaker long="Eros">EROS.</speaker>
@@ -8304,6 +8330,7 @@
         <scenepersona short="ANT. 1. GUARD.">Antony&#8217;s First Guardsman</scenepersona>
         <scenepersona short="ANT. 2. GUARD.">Antony&#8217;s Second Guardsman</scenepersona>
         <scenepersona short="ANT. 3. GUARD.">Antony&#8217;s Third Guardsman</scenepersona>
+        <scenepersona short="ANT.">Mark Antony</scenepersona>
       </scenepersonae>
       <stage sgn="2806.02" sn="0.01">
         <dir>Enter Cleopatra and her maids aloft, with Charmian and Iras.</dir>
@@ -8380,15 +8407,15 @@
       </sp>
       <sp>
         <speaker long="Cleopatra, Queen of Egypt">CLEO.</speaker>
-        <l gn="2832" n="21" form="verse" rend="indent(4)">I dare not, dear⁠&#8212;</l>
+        <l gn="2832" n="21" form="verse" rend="indent(4)">I dare not, dear&#8288;&#8212;</l>
         <l gn="2833" n="22" form="verse">Dear my lord, pardon&#8212;I dare not,</l>
         <l gn="2834" n="23" form="verse">Lest I be taken. Not th&#8217; imperious show</l>
         <l gn="2835" n="24" form="verse">Of the full-fortun&#8217;d Caesar ever shall</l>
         <l gn="2836" n="25" form="verse">Be brooch&#8217;d with me, if knife, drugs, serpents have</l>
         <l gn="2837" n="26" form="verse">Edge, sting, or operation. I am safe:</l>
         <l gn="2838" n="27" form="verse">Your wife Octavia, with her modest eyes</l>
-        <l gn="2839" n="28" form="verse">And stillconclusion, shall acquire no honor</l>
-        <l gn="2840" n="29" form="verse">Demuring upon me. But come, come, Antony⁠&#8212;</l>
+        <l gn="2839" n="28" form="verse">And still conclusion, shall acquire no honor</l>
+        <l gn="2840" n="29" form="verse">Demuring upon me. But come, come, Antony&#8288;&#8212;</l>
         <l gn="2841" n="30" form="verse">Help me, my women&#8212;we must draw thee up.</l>
         <l gn="2842" n="31" form="verse">Assist, good friends.</l>
       </sp>
@@ -8402,7 +8429,7 @@
         <l gn="2845" n="33" form="verse">Our strength is all gone into heaviness,</l>
         <l gn="2846" n="34" form="verse">That makes the weight. Had I great Juno&#8217;s power,</l>
         <l gn="2847" n="35" form="verse">The strong-wing&#8217;d Mercury should fetch thee up,</l>
-        <l gn="2848" n="36" form="verse">And set thee by Jove&#8217;s side. Yet come a little⁠&#8212;</l>
+        <l gn="2848" n="36" form="verse">And set thee by Jove&#8217;s side. Yet come a little&#8288;&#8212;</l>
         <l gn="2849" n="37" form="verse">Wishers were ever fools&#8212;O, come, come, come,</l>
         <stage sgn="2849.01" sn="37.01">
           <dir>They heave Antony aloft to Cleopatra.</dir>
@@ -8430,7 +8457,7 @@
       <sp>
         <speaker long="Cleopatra, Queen of Egypt">CLEO.</speaker>
         <l gn="2856" n="43" form="verse">No, let me speak, and let me rail so high,</l>
-        <l gn="2857" n="44" form="verse">That the falsehuswife Fortune break her wheel,</l>
+        <l gn="2857" n="44" form="verse">That the false huswife Fortune break her wheel,</l>
         <l gn="2858" n="45" form="verse">Provok&#8217;d by my offense.</l>
       </sp>
       <sp>
@@ -8522,7 +8549,7 @@
         <speaker long="Cleopatra, Queen of Egypt">CLEO.</speaker>
         <l gn="2893" n="73" form="verse">No more but e&#8217;en a woman, and commanded</l>
         <l gn="2894" n="74" form="verse">By such poor passion as the maid that milks</l>
-        <l gn="2895" n="75" form="verse">And does the meanestchores. It were for me</l>
+        <l gn="2895" n="75" form="verse">And does the meanest chores. It were for me</l>
         <l gn="2896" n="76" form="verse">To throw my scepter at the injurious gods,</l>
         <l gn="2897" n="77" form="verse">To tell them that this world did equal theirs</l>
         <l gn="2898" n="78" form="verse">Till they had stol&#8217;n our jewel. All&#8217;s but naught:</l>
@@ -8691,14 +8718,14 @@
         <l gn="2965" n="45" form="verse">The arm of mine own body, and the heart</l>
         <l gn="2966" n="46" form="verse">Where mine his thoughts did kindle&#8212;that our stars,</l>
         <l gn="2967" n="47" form="verse">Unreconciliable, should divide</l>
-        <l gn="2968" n="48" form="verse">Our equalness to this. Hear me, good friends⁠&#8212;</l>
+        <l gn="2968" n="48" form="verse">Our equalness to this. Hear me, good friends&#8288;&#8212;</l>
         <stage sgn="2968.01" sn="48.01">
           <dir>Enter Second Egyptian Servant.</dir>
           <action type="enter">
             <actor>2. EGYPT. SERV.</actor>
           </action>
         </stage>
-        <l gn="2969" n="49" form="verse">But I will tell you at some meeterseason,</l>
+        <l gn="2969" n="49" form="verse">But I will tell you at some meeter season,</l>
         <l gn="2970" n="50" form="verse">The business of this man looks out of him;</l>
         <l gn="2971" n="51" form="verse">We&#8217;ll hear him what he says.&#8212;Whence are you?</l>
       </sp>
@@ -9038,7 +9065,7 @@
       </sp>
       <sp>
         <speaker long="Dolabella">DOL.</speaker>
-        <l gn="3097" n="78" form="verse" rend="indent(5)">If it might please ye⁠&#8212;</l>
+        <l gn="3097" n="78" form="verse" rend="indent(5)">If it might please ye&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Cleopatra, Queen of Egypt">CLEO.</speaker>
@@ -9048,13 +9075,13 @@
       </sp>
       <sp>
         <speaker long="Dolabella">DOL.</speaker>
-        <l gn="3101" n="81" form="verse" rend="indent(4)">Most sovereign creature⁠&#8212;</l>
+        <l gn="3101" n="81" form="verse" rend="indent(4)">Most sovereign creature&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Cleopatra, Queen of Egypt">CLEO.</speaker>
         <l gn="3102" n="82" form="verse">His legs bestrid the ocean, his rear&#8217;d arm</l>
         <l gn="3103" n="83" form="verse">Crested the world, his voice was propertied</l>
-        <l gn="3104" n="84" form="verse">As all the tunedspheres, and that to friends;</l>
+        <l gn="3104" n="84" form="verse">As all the tuned spheres, and that to friends;</l>
         <l gn="3105" n="85" form="verse">But when he meant to quail and shake the orb,</l>
         <l gn="3106" n="86" form="verse">He was as rattling thunder. For his bounty,</l>
         <l gn="3107" n="87" form="verse">There was no winter in&#8217;t; an autumn it was</l>
@@ -9081,10 +9108,10 @@
         <speaker long="Cleopatra, Queen of Egypt">CLEO.</speaker>
         <l gn="3117" n="95" form="verse">You lie up to the hearing of the gods!</l>
         <l gn="3118" n="96" form="verse">But if there be, nor ever were one such,</l>
-        <l gn="3119" n="97" form="verse">It&#8217;s past the size of dreaming. Nature wantsstuff</l>
-        <l gn="3120" n="98" form="verse">To viestrange forms with fancy; yet t&#8217; imagine</l>
+        <l gn="3119" n="97" form="verse">It&#8217;s past the size of dreaming. Nature wants stuff</l>
+        <l gn="3120" n="98" form="verse">To vie strange forms with fancy; yet t&#8217; imagine</l>
         <l gn="3121" n="99" form="verse">An Antony were nature&#8217;s piece &#8217;gainst fancy,</l>
-        <l gn="3122" n="100" form="verse">Condemningshadows quite.</l>
+        <l gn="3122" n="100" form="verse">Condemning shadows quite.</l>
       </sp>
       <sp>
         <speaker long="Dolabella">DOL.</speaker>
@@ -9110,7 +9137,7 @@
       </sp>
       <sp>
         <speaker long="Dolabella">DOL.</speaker>
-        <l gn="3133" n="108" form="verse" rend="indent(4)">Though he be honorable⁠&#8212;</l>
+        <l gn="3133" n="108" form="verse" rend="indent(4)">Though he be honorable&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Cleopatra, Queen of Egypt">CLEO.</speaker>
@@ -9122,7 +9149,8 @@
       </sp>
       <stage sgn="3135.01" sn="110.01">
         <dir>Flourish.</dir>
-        <action type="action"/>
+        <action type="action">
+	</action>
       </stage>
       <stage sgn="3135.02" sn="110.02">
         <dir>Enter Proculeius, Caesar, Gallus, Maecenas, and others of his Train, Seleucus following.</dir>
@@ -9248,13 +9276,13 @@
         <speaker long="Cleopatra, Queen of Egypt">CLEO.</speaker>
         <l gn="3181" n="151" form="verse" rend="indent(5)">See, Caesar! O, behold,</l>
         <l gn="3182" n="152" form="verse">How pomp is followed! Mine will now be yours,</l>
-        <l gn="3183" n="153" form="verse">And should we shiftestates, yours would be mine.</l>
+        <l gn="3183" n="153" form="verse">And should we shift estates, yours would be mine.</l>
         <l gn="3184" n="154" form="verse">The ingratitude of this Seleucus does</l>
         <l gn="3185" n="155" form="verse">Even make me wild. O slave, of no more trust</l>
         <l gn="3186" n="156" form="verse">Than love that&#8217;s hir&#8217;d! What, goest thou back? Thou shalt</l>
         <l gn="3187" n="157" form="verse">Go back, I warrant thee; but I&#8217;ll catch thine eyes</l>
         <l gn="3188" n="158" form="verse">Though they had wings. Slave, soulless villain, dog!</l>
-        <l gn="3189" n="159" form="verse">O rarelybase!</l>
+        <l gn="3189" n="159" form="verse">O rarely base!</l>
       </sp>
       <sp>
         <speaker long="Octavius Caesar">CAES.</speaker>
@@ -9269,7 +9297,7 @@
         <l gn="3195" n="164" form="verse">Parcel the sum of my disgraces by</l>
         <l gn="3196" n="165" form="verse">Addition of his envy! Say, good Caesar,</l>
         <l gn="3197" n="166" form="verse">That I some lady trifles have reserv&#8217;d,</l>
-        <l gn="3198" n="167" form="verse">Immomenttoys, things of such dignity</l>
+        <l gn="3198" n="167" form="verse">Immoment toys, things of such dignity</l>
         <l gn="3199" n="168" form="verse">As we greet modern friends withal, and say</l>
         <l gn="3200" n="169" form="verse">Some nobler token I have kept apart</l>
         <l gn="3201" n="170" form="verse">For Livia and Octavia, to induce</l>
@@ -9403,7 +9431,8 @@
       <sp>
         <speaker long="Dolabella">DOL.</speaker>
         <l gn="3247" n="206" form="verse" rend="indent(5)">I your servant.</l>
-        <l gn="3248" n="207" form="verse"><foreign xml:lang="fr">Adieu</foreign>, good Queen, I must attend on Caesar.</l>
+        <l gn="3248" n="207" form="verse">
+          <foreign xml:lang="fr">Adieu</foreign>, good Queen, I must attend on Caesar.</l>
       </sp>
       <sp>
         <speaker long="Cleopatra, Queen of Egypt">CLEO.</speaker>
@@ -9416,10 +9445,10 @@
         </stage>
         <l gn="3250" n="208" form="verse" rend="indent(4)">Now, Iras, what think&#8217;st thou?</l>
         <l gn="3251" n="209" form="verse">Thou, an Egyptian puppet, shall be shown</l>
-        <l gn="3252" n="210" form="verse">In Rome as well as I. Mechanicslaves</l>
+        <l gn="3252" n="210" form="verse">In Rome as well as I. Mechanic slaves</l>
         <l gn="3253" n="211" form="verse">With greasy aprons, rules, and hammers shall</l>
         <l gn="3254" n="212" form="verse">Uplift us to the view. In their thick breaths,</l>
-        <l gn="3255" n="213" form="verse">Rank of grossdiet, shall we be enclouded,</l>
+        <l gn="3255" n="213" form="verse">Rank of gross diet, shall we be enclouded,</l>
         <l gn="3256" n="214" form="verse">And forc&#8217;d to drink their vapor.</l>
       </sp>
       <sp>
@@ -9429,7 +9458,7 @@
       <sp>
         <speaker long="Cleopatra, Queen of Egypt">CLEO.</speaker>
         <l gn="3258" n="215" form="verse">Nay, &#8217;tis most certain, Iras. Saucy lictors</l>
-        <l gn="3259" n="216" form="verse">Will catch at us like strumpets, and scaldrhymers</l>
+        <l gn="3259" n="216" form="verse">Will catch at us like strumpets, and scald rhymers</l>
         <l gn="3260" n="217" form="verse">Ballad &#8217;s out a&#8217; tune. The quick comedians</l>
         <l gn="3261" n="218" form="verse">Extemporally will stage us, and present</l>
         <l gn="3262" n="219" form="verse">Our Alexandrian revels: Antony</l>
@@ -9688,7 +9717,7 @@
       </sp>
       <sp>
         <speaker long="Cleopatra, Queen of Egypt">CLEO.</speaker>
-        <l gn="3346" n="292" form="verse">As sweet as balm, as soft as air, as gentle⁠&#8212;</l>
+        <l gn="3346" n="292" form="verse">As sweet as balm, as soft as air, as gentle&#8288;&#8212;</l>
         <l gn="3347" n="293" form="verse">O Antony!&#8212;Nay, I will take thee too:</l>
         <stage sgn="3347.01" sn="293.01">
           <dir>Applying another asp to her arm.</dir>
@@ -9696,7 +9725,7 @@
             <actor>CLEO.</actor>
           </action>
         </stage>
-        <l gn="3348" n="294" form="verse">What should I stay⁠&#8212;</l>
+        <l gn="3348" n="294" form="verse">What should I stay&#8288;&#8212;</l>
       </sp>
       <stage sgn="3348.01" sn="294.01">
         <dir>Dies.</dir>
@@ -9708,10 +9737,10 @@
         <speaker long="Charmian">CHAR.</speaker>
         <l gn="3349" n="295" form="verse">In this vild world? So fare thee well!</l>
         <l gn="3350" n="296" form="verse">Now boast thee, death, in thy possession lies</l>
-        <l gn="3351" n="297" form="verse">A lass unparallel&#8217;d. Downywindows, close,</l>
+        <l gn="3351" n="297" form="verse">A lass unparallel&#8217;d. Downy windows, close,</l>
         <l gn="3352" n="298" form="verse">And golden Phoebus never be beheld</l>
         <l gn="3353" n="299" form="verse">Of eyes again so royal! Your crown&#8217;s awry,</l>
-        <l gn="3354" n="300" form="verse">I&#8217;ll mend it, and then play⁠&#8212;</l>
+        <l gn="3354" n="300" form="verse">I&#8217;ll mend it, and then play&#8288;&#8212;</l>
       </sp>
       <stage sgn="3354.01" sn="300.01">
         <dir>Enter the Roman Guards rustling in.</dir>
@@ -9730,7 +9759,7 @@
       </sp>
       <sp>
         <speaker long="First Roman Guard">1. ROM. GUARD.</speaker>
-        <l gn="3357" n="302" form="verse">Caesar hath sent⁠&#8212;</l>
+        <l gn="3357" n="302" form="verse">Caesar hath sent&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Charmian">CHAR.</speaker>
@@ -9843,12 +9872,12 @@
       <sp>
         <speaker long="Dolabella">DOL.</speaker>
         <l gn="3393" n="329" form="verse" rend="indent(5)">Here, on her breast,</l>
-        <l gn="3394" n="330" form="verse">There is a vent of blood, and somethingblown;</l>
+        <l gn="3394" n="330" form="verse">There is a vent of blood, and something blown;</l>
         <l gn="3395" n="331" form="verse">The like is on her arm.</l>
       </sp>
       <sp>
         <speaker long="First Roman Guard">1. ROM. GUARD.</speaker>
-        <l gn="3396" n="332" form="verse">This is an aspic&#8217;strail, and these fig leaves</l>
+        <l gn="3396" n="332" form="verse">This is an aspic&#8217;s trail, and these fig leaves</l>
         <l gn="3397" n="333" form="verse">Have slime upon them, such as th&#8217; aspic leaves</l>
         <l gn="3398" n="334" form="verse">Upon the caves of Nile.</l>
       </sp>
@@ -9865,9 +9894,9 @@
         <l gn="3407" n="342" form="verse">Strike those that make them; and their story is</l>
         <l gn="3408" n="343" form="verse">No less in pity than his glory which</l>
         <l gn="3409" n="344" form="verse">Brought them to be lamented. Our army shall</l>
-        <l gn="3410" n="345" form="verse">In solemn showattend this funeral,</l>
+        <l gn="3410" n="345" form="verse">In solemn show attend this funeral,</l>
         <l gn="3411" n="346" form="rhyme">And then to Rome. Come, Dolabella, see</l>
-        <l gn="3412" n="347" form="rhyme">Highorder in this great solemnity.</l>
+        <l gn="3412" n="347" form="rhyme">High order in this great solemnity.</l>
       </sp>
       <stage sgn="3412.01" sn="347.01">
         <dir>Exeunt omnes.</dir>

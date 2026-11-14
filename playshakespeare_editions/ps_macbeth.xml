@@ -34,13 +34,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2025">2005-2025</date>
-      <availability status="restricted">
+      <date from="2005" to="2026">2005-2026</date>
+      <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="5.4"/>
+      <edition n="6.0" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="Macbeth">
@@ -87,7 +87,7 @@
     </castItem>
     <castItem gender="male" id="9fb0140c-ff18-4508-b9b4-59d5e45822db">
       <role short="SIW.">Siward, Earl of Northumberland</role>
-      <roleDesc>Siward, the Earl of Northumberland, is a veteran soldier&#8217;s of the English king&#8217;s and Malcolm&#8217;s uncle.</roleDesc>
+      <roleDesc>Siward, the Earl of Northumberland, is a veteran soldier of the English king&#8217;s and Malcolm&#8217;s uncle.</roleDesc>
     </castItem>
     <castItem gender="male" id="caa0a9d9-d52b-4726-92a9-a7fd606cb3ae">
       <role short="Y. SIW.">Young Siward</role>
@@ -99,7 +99,7 @@
     </castItem>
     <castItem gender="male" id="e075140d-942a-4663-8668-d02949f854d6">
       <role short="ANG.">Angus</role>
-      <roleDesc>Angus is a Thane who accompanies Ross in bringing Duncan news of the victory over Norway, and later bringing Macbeth the announcement of his accession to the rank of Thane of Cawdor.</roleDesc>
+      <roleDesc>Angus is a Thane who accompanies Rosse in bringing Duncan news of the victory over Norway, and later bringing Macbeth the announcement of his accession to the rank of Thane of Cawdor.</roleDesc>
     </castItem>
     <castItem gender="male" id="21635243-256d-4dae-a2a9-d5d9e7ef68f7">
       <role short="DON.">Donalbain</role>
@@ -276,11 +276,11 @@
     </castItem>
     <castItem gender="male" id="d61de18b-4cf2-478b-8782-438ac725514b">
       <role short="1. GROOM.">First Groomsman</role>
-      <roleDesc>The First Groomsman is one of King Duncan&#8216;s personal attendants.</roleDesc>
+      <roleDesc>The First Groomsman is one of King Duncan&#8217;s personal attendants.</roleDesc>
     </castItem>
     <castItem gender="male" id="bea8393b-e7da-470a-9540-f580751b491b">
       <role short="2. GROOM.">Second Groomsman</role>
-      <roleDesc>The Second Groomsman is one of King Duncan&#8216;s personal attendants.</roleDesc>
+      <roleDesc>The Second Groomsman is one of King Duncan&#8217;s personal attendants.</roleDesc>
     </castItem>
     <castItem gender="male" id="e8c119d4-236c-4a56-a912-bfd6729963a0">
       <role short="ATTENDANTS.">Attendants</role>
@@ -310,7 +310,8 @@
       </scenepersonae>
       <stage sgn="0.01" sn="0.01">
         <dir>Thunder and lightning. Enter three Witches.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
         <action type="enter">
           <actor>1. WITCH.</actor>
           <actor>2. WITCH.</actor>
@@ -442,8 +443,8 @@
         <l gn="42" n="27" form="verse">So from that spring whence comfort seem&#8217;d to come</l>
         <l gn="43" n="28" form="verse">Discomfort swells. Mark, King of Scotland, mark!</l>
         <l gn="44" n="29" form="verse">No sooner justice had, with valor arm&#8217;d,</l>
-        <l gn="45" n="30" form="verse">Compell&#8217;d these skippingkerns to trust their heels,</l>
-        <l gn="46" n="31" form="verse">But the Norweyan lord, surveyingvantage,</l>
+        <l gn="45" n="30" form="verse">Compell&#8217;d these skipping kerns to trust their heels,</l>
+        <l gn="46" n="31" form="verse">But the Norweyan lord, surveying vantage,</l>
         <l gn="47" n="32" form="verse">With furbish&#8217;d arms and new supplies of men,</l>
         <l gn="48" n="33" form="verse">Began a fresh assault.</l>
       </sp>
@@ -461,7 +462,7 @@
         <l gn="55" n="38" form="verse">Doubly redoubled strokes upon the foe.</l>
         <l gn="56" n="39" form="verse">Except they meant to bathe in reeking wounds,</l>
         <l gn="57" n="40" form="verse">Or memorize another Golgotha,</l>
-        <l gn="58" n="41" form="verse">I cannot tell⁠&#8212;</l>
+        <l gn="58" n="41" form="verse">I cannot tell&#8288;&#8212;</l>
         <l gn="59" n="42" form="verse">But I am faint, my gashes cry for help.</l>
       </sp>
       <sp>
@@ -522,7 +523,7 @@
       <sp>
         <speaker long="Rosse">ROSSE.</speaker>
         <l gn="80" n="58" form="verse" rend="indent(8)">That now</l>
-        <l gn="81" n="59" form="verse">Sweno, the Norways&#8217; king, cravescomposition;</l>
+        <l gn="81" n="59" form="verse">Sweno, the Norways&#8217; king, craves composition;</l>
         <l gn="82" n="60" form="verse">Nor would we deign him burial of his men</l>
         <l gn="83" n="61" form="verse">Till he disbursed at Saint Colme&#8217;s inch</l>
         <l gn="84" n="62" form="verse">Ten thousand dollars to our general use.</l>
@@ -636,7 +637,8 @@
       </sp>
       <stage sgn="118.01" sn="29.01">
         <dir>Drum within.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
       <sp>
         <speaker long="Third Witch">3. WITCH.</speaker>
@@ -875,7 +877,7 @@
       <sp>
         <speaker long="Banquo">BAN.</speaker>
         <stage sgn="216.01" sn="120.01">
-          <dir>Aside to Macbeth</dir>
+          <dir>Aside to Macbeth.</dir>
           <action type="aside">
             <actor>BAN.</actor>
             <recipient>MACB.</recipient>
@@ -887,7 +889,7 @@
         <l gn="220" n="123" form="verse">And oftentimes, to win us to our harm,</l>
         <l gn="221" n="124" form="verse">The instruments of darkness tell us truths,</l>
         <l gn="222" n="125" form="verse">Win us with honest trifles, to betray &#8217;s</l>
-        <l gn="223" n="126" form="verse">In deepest consequence.⁠&#8212;</l>
+        <l gn="223" n="126" form="verse">In deepest consequence.&#8288;&#8212;</l>
         <l gn="224" n="127" form="verse">Cousins, a word, I pray you.</l>
       </sp>
       <sp>
@@ -899,7 +901,7 @@
           </action>
         </stage>
         <l gn="225" n="127" form="verse" rend="indent(6)">Two truths are told,</l>
-        <l gn="226" n="128" form="verse">As happy prologues to the swellingact</l>
+        <l gn="226" n="128" form="verse">As happy prologues to the swelling act</l>
         <l gn="227" n="129" form="verse">Of the imperial theme.&#8212;I thank you, gentlemen.</l>
         <stage sgn="227.01" sn="129.01">
           <dir>Aside.</dir>
@@ -1234,17 +1236,17 @@
         <l gn="352" n="25" form="verse" rend="indent(4)">The raven himself is hoarse</l>
         <l gn="353" n="26" form="verse">That croaks the fatal entrance of Duncan</l>
         <l gn="354" n="27" form="verse">Under my battlements. Come, you spirits</l>
-        <l gn="355" n="28" form="verse">That tend onmortalthoughts, unsex me here,</l>
+        <l gn="355" n="28" form="verse">That tend on mortal thoughts, unsex me here,</l>
         <l gn="356" n="29" form="verse">And fill me from the crown to the toe topful</l>
         <l gn="357" n="30" form="verse">Of direst cruelty! Make thick my blood,</l>
         <l gn="358" n="31" form="verse">Stop up th&#8217; access and passage to remorse,</l>
         <l gn="359" n="32" form="verse">That no compunctious visitings of nature</l>
-        <l gn="360" n="33" form="verse">Shake my fellpurpose, nor keep peace between</l>
+        <l gn="360" n="33" form="verse">Shake my fell purpose, nor keep peace between</l>
         <l gn="361" n="34" form="verse">Th&#8217; effect and it! Come to my woman&#8217;s breasts,</l>
         <l gn="362" n="35" form="verse">And take my milk for gall, you murd&#8217;ring ministers,</l>
         <l gn="363" n="36" form="verse">Wherever in your sightless substances</l>
         <l gn="364" n="37" form="verse">You wait on nature&#8217;s mischief! Come, thick night,</l>
-        <l gn="365" n="38" form="verse">And pall thee in the dunnestsmoke of hell,</l>
+        <l gn="365" n="38" form="verse">And pall thee in the dunnest smoke of hell,</l>
         <l gn="366" n="39" form="verse">That my keen knife see not the wound it makes,</l>
         <l gn="367" n="40" form="verse">Nor heaven peep through the blanket of the dark</l>
         <l gn="368" n="41" form="verse">To cry, &#8220;Hold, hold!&#8221;</l>
@@ -1342,7 +1344,7 @@
         <speaker long="Duncan, King of Scotland">DUN.</speaker>
         <l gn="393" n="1" form="verse">This castle hath a pleasant seat, the air</l>
         <l gn="394" n="2" form="verse">Nimbly and sweetly recommends itself</l>
-        <l gn="395" n="3" form="verse">Unto our gentlesenses.</l>
+        <l gn="395" n="3" form="verse">Unto our gentle senses.</l>
       </sp>
       <sp>
         <speaker long="Banquo">BAN.</speaker>
@@ -1461,12 +1463,12 @@
         <l gn="449" n="20" form="verse">The deep damnation of his taking-off;</l>
         <l gn="450" n="21" form="verse">And pity, like a naked new-born babe,</l>
         <l gn="451" n="22" form="verse">Striding the blast, or heaven&#8217;s cherubin, hors&#8217;d</l>
-        <l gn="452" n="23" form="verse">Upon the sightlesscouriers of the air,</l>
+        <l gn="452" n="23" form="verse">Upon the sightless couriers of the air,</l>
         <l gn="453" n="24" form="verse">Shall blow the horrid deed in every eye,</l>
         <l gn="454" n="25" form="verse">That tears shall drown the wind. I have no spur</l>
         <l gn="455" n="26" form="verse">To prick the sides of my intent, but only</l>
         <l gn="456" n="27" form="verse">Vaulting ambition, which o&#8217;erleaps itself,</l>
-        <l gn="457" n="28" form="verse">And falls on th&#8217; other⁠&#8212;</l>
+        <l gn="457" n="28" form="verse">And falls on th&#8217; other&#8288;&#8212;</l>
         <stage sgn="457.01" sn="28.01">
           <dir>Enter Lady Macbeth.</dir>
           <action type="enter">
@@ -1571,7 +1573,7 @@
         <speaker long="Macbeth">MACB.</speaker>
         <l gn="518" n="79" form="verse" rend="indent(4)">I am settled, and bend up</l>
         <l gn="519" n="80" form="verse">Each corporal agent to this terrible feat.</l>
-        <l gn="520" n="81" form="rhyme">Away, and mock the time with fairestshow:</l>
+        <l gn="520" n="81" form="rhyme">Away, and mock the time with fairest show:</l>
         <l gn="521" n="82" form="rhyme">False face must hide what the false heart doth know.</l>
       </sp>
       <stage sgn="521.01" sn="82.01">
@@ -1689,7 +1691,7 @@
         <speaker long="Banquo">BAN.</speaker>
         <l gn="554" n="26" form="verse" rend="indent(6)">So I lose none</l>
         <l gn="555" n="27" form="verse">In seeking to augment it, but still keep</l>
-        <l gn="556" n="28" form="verse">My bosomfranchis&#8217;d and allegiance clear,</l>
+        <l gn="556" n="28" form="verse">My bosom franchis&#8217;d and allegiance clear,</l>
         <l gn="557" n="29" form="verse">I shall be counsell&#8217;d.</l>
       </sp>
       <sp>
@@ -1730,13 +1732,13 @@
         <l gn="572" n="43" form="verse">And such an instrument I was to use.</l>
         <l gn="573" n="44" form="verse">Mine eyes are made the fools o&#8217; th&#8217; other senses,</l>
         <l gn="574" n="45" form="verse">Or else worth all the rest. I see thee still;</l>
-        <l gn="575" n="46" form="verse">And on thy blade and dudgeongouts of blood,</l>
+        <l gn="575" n="46" form="verse">And on thy blade and dudgeon gouts of blood,</l>
         <l gn="576" n="47" form="verse">Which was not so before. There&#8217;s no such thing:</l>
         <l gn="577" n="48" form="verse">It is the bloody business which informs</l>
         <l gn="578" n="49" form="verse">Thus to mine eyes. Now o&#8217;er the one half world</l>
         <l gn="579" n="50" form="verse">Nature seems dead, and wicked dreams abuse</l>
         <l gn="580" n="51" form="verse">The curtain&#8217;d sleep; witchcraft celebrates</l>
-        <l gn="581" n="52" form="verse">Pale Hecat&#8217;soff&#8217;rings; and wither&#8217;d Murder,</l>
+        <l gn="581" n="52" form="verse">Pale Hecat&#8217;s off&#8217;rings; and wither&#8217;d Murder,</l>
         <l gn="582" n="53" form="verse">Alarum&#8217;d by his sentinel, the wolf,</l>
         <l gn="583" n="54" form="verse">Whose howl&#8217;s his watch, thus with his stealthy pace,</l>
         <l gn="584" n="55" form="verse">With Tarquin&#8217;s ravishing strides, towards his design</l>
@@ -1748,7 +1750,8 @@
         <l gn="590" n="61" form="rhyme">Words to the heat of deeds too cold breath gives.</l>
         <stage sgn="590.01" sn="61.01">
           <dir>A bell rings.</dir>
-          <action type="sound"/>
+          <action type="sound">
+	</action>
         </stage>
         <l gn="591" n="62" form="verse">I go, and it is done; the bell invites me.</l>
         <l gn="592" n="63" form="rhyme">Hear it not, Duncan, for it is a knell,</l>
@@ -1778,9 +1781,9 @@
         <speaker long="Lady Macbeth">L. MACB.</speaker>
         <l gn="594" n="1" form="verse">That which hath made them drunk hath made me bold;</l>
         <l gn="595" n="2" form="verse">What hath quench&#8217;d them hath given me fire. Hark! Peace!</l>
-        <l gn="596" n="3" form="verse">It was the owl that shriek&#8217;d, the fatalbellman,</l>
+        <l gn="596" n="3" form="verse">It was the owl that shriek&#8217;d, the fatal bellman,</l>
         <l gn="597" n="4" form="verse">Which gives the stern&#8217;st good-night. He is about it:</l>
-        <l gn="598" n="5" form="verse">The doors are open; and the surfeitedgrooms</l>
+        <l gn="598" n="5" form="verse">The doors are open; and the surfeited grooms</l>
         <l gn="599" n="6" form="verse">Do mock their charge with snores. I have drugg&#8217;d their possets,</l>
         <l gn="600" n="7" form="verse">That death and nature do contend about them,</l>
         <l gn="601" n="8" form="verse">Whether they live or die.</l>
@@ -1901,7 +1904,7 @@
         <speaker long="Macbeth">MACB.</speaker>
         <l gn="635" n="33" form="verse">Methought I heard a voice cry, &#8220;Sleep no more!</l>
         <l gn="636" n="34" form="verse">Macbeth does murder sleep&#8221;&#8212;the innocent sleep,</l>
-        <l gn="637" n="35" form="verse">Sleep that knits up the ravell&#8217;dsleave of care,</l>
+        <l gn="637" n="35" form="verse">Sleep that knits up the ravell&#8217;d sleave of care,</l>
         <l gn="638" n="36" form="verse">The death of each day&#8217;s life, sore labor&#8217;s bath,</l>
         <l gn="639" n="37" form="verse">Balm of hurt minds, great nature&#8217;s second course,</l>
         <l gn="640" n="38" form="verse">Chief nourisher in life&#8217;s feast.</l>
@@ -1949,7 +1952,8 @@
       </stage>
       <stage sgn="660.02" sn="55.02">
         <dir>Knock within.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
       <sp>
         <speaker long="Macbeth">MACB.</speaker>
@@ -1973,7 +1977,8 @@
         <l gn="669" n="63" form="verse">To wear a heart so white.</l>
         <stage sgn="669.01" sn="63.01">
           <dir>Knock.</dir>
-          <action type="sound"/>
+          <action type="sound">
+	</action>
         </stage>
         <l gn="670" n="63" form="verse" rend="indent(5)">I hear a knocking</l>
         <l gn="671" n="64" form="verse">At the south entry. Retire we to our chamber.</l>
@@ -1982,7 +1987,8 @@
         <l gn="674" n="67" form="verse">Hath left you unattended.</l>
         <stage sgn="674.01" sn="67.01">
           <dir>Knock.</dir>
-          <action type="sound"/>
+          <action type="sound">
+	</action>
         </stage>
         <l gn="675" n="67" form="verse" rend="indent(5)">Hark, more knocking.</l>
         <l gn="676" n="68" form="verse">Get on your night-gown, lest occasion call us</l>
@@ -1994,7 +2000,8 @@
         <l gn="679" n="71" form="verse">To know my deed, &#8217;twere best not know myself.</l>
         <stage sgn="679.01" sn="71.01">
           <dir>Knock.</dir>
-          <action type="sound"/>
+          <action type="sound">
+	</action>
         </stage>
         <l gn="680" n="72" form="verse">Wake Duncan with thy knocking! I would thou couldst!</l>
       </sp>
@@ -2031,27 +2038,32 @@
         <l gn="681" n="1" form="prose">Here&#8217;s a knocking indeed! If a man were porter of Hell Gate, he should have old turning the key.</l>
         <stage sgn="681.01" sn="1.01">
           <dir>Knock.</dir>
-          <action type="sound"/>
+          <action type="sound">
+	</action>
         </stage>
-        <l gn="682" n="2" form="prose">Knock, knock, knock! Who&#8217;s there, i&#8217; th&#8217; name of Beelzebub? Here&#8217;s a farmer, that hang&#8217;d himself on th&#8217; expectation of plenty. Come in time! Have napkinsenow about you, here you&#8217;ll sweat for&#8217;t.</l>
+        <l gn="682" n="2" form="prose">Knock, knock, knock! Who&#8217;s there, i&#8217; th&#8217; name of Beelzebub? Here&#8217;s a farmer, that hang&#8217;d himself on th&#8217; expectation of plenty. Come in time! Have napkins enow about you, here you&#8217;ll sweat for&#8217;t.</l>
         <stage sgn="682.01" sn="2.01">
           <dir>Knock.</dir>
-          <action type="action"/>
+          <action type="action">
+	</action>
         </stage>
         <l gn="683" n="3" form="prose">Knock, knock! Who&#8217;s there, in th&#8217; other devil&#8217;s name? Faith, here&#8217;s an equivocator, that could swear in both the scales against either scale, who committed treason enough for God&#8217;s sake, yet could not equivocate to heaven. O, come in, equivocator.</l>
         <stage sgn="683.01" sn="3.01">
           <dir>Knock.</dir>
-          <action type="sound"/>
+          <action type="sound">
+	</action>
         </stage>
         <l gn="684" n="4" form="prose">Knock, knock, knock! Who&#8217;s there? Faith, here&#8217;s an English tailor come hither for stealing out of a French hose. Come in, tailor, here you may roast your goose.</l>
         <stage sgn="684.01" sn="4.01">
           <dir>Knock.</dir>
-          <action type="sound"/>
+          <action type="sound">
+	</action>
         </stage>
         <l gn="685" n="5" form="prose">Knock, knock! Never at quiet! What are you? But this place is too cold for hell. I&#8217;ll devil&#8212;porter it no further. I had thought to have let in some of all professions that go the primrose way to th&#8217; everlasting bonfire.</l>
         <stage sgn="685.01" sn="5.01">
           <dir>Knock.</dir>
-          <action type="sound"/>
+          <action type="sound">
+	</action>
         </stage>
         <l gn="686" n="6" form="prose">Anon, anon!</l>
         <stage sgn="686.01" sn="6.01">
@@ -2137,7 +2149,7 @@
       </sp>
       <sp>
         <speaker long="Macbeth">MACB.</speaker>
-        <l gn="706" n="23" form="verse">The labor we delight in physicspain.</l>
+        <l gn="706" n="23" form="verse">The labor we delight in physics pain.</l>
         <l gn="707" n="24" form="verse">This is the door.</l>
       </sp>
       <sp>
@@ -2226,13 +2238,14 @@
         <l gn="737" n="48" form="verse">Banquo and Donalbain! Malcolm, awake!</l>
         <l gn="738" n="49" form="verse">Shake off this downy sleep, death&#8217;s counterfeit,</l>
         <l gn="739" n="50" form="verse">And look on death itself! Up, up, and see</l>
-        <l gn="740" n="51" form="verse">The great doom&#8217;simage! Malcolm! Banquo!</l>
+        <l gn="740" n="51" form="verse">The great doom&#8217;s image! Malcolm! Banquo!</l>
         <l gn="741" n="52" form="verse">As from your graves rise up, and walk like sprites,</l>
         <l gn="742" n="53" form="verse">To countenance this horror! Ring the bell.</l>
       </sp>
       <stage sgn="742.01" sn="53.01">
         <dir>Bell rings.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
       <stage sgn="742.02" sn="53.02">
         <dir>Enter Lady Macbeth.</dir>
@@ -2286,7 +2299,7 @@
         <l gn="758" n="65" form="verse">I had liv&#8217;d a blessed time; for from this instant</l>
         <l gn="759" n="66" form="verse">There&#8217;s nothing serious in mortality:</l>
         <l gn="760" n="67" form="verse">All is but toys: renown and grace is dead,</l>
-        <l gn="761" n="68" form="verse">The wine of life is drawn, and the merelees</l>
+        <l gn="761" n="68" form="verse">The wine of life is drawn, and the mere lees</l>
         <l gn="762" n="69" form="verse">Is left this vault to brag of.</l>
       </sp>
       <stage sgn="762.01" sn="69.01">
@@ -2341,7 +2354,7 @@
         <l gn="782" n="86" form="verse">And his gash&#8217;d stabs look&#8217;d like a breach in nature</l>
         <l gn="783" n="87" form="verse">For ruin&#8217;s wasteful entrance; there, the murderers,</l>
         <l gn="784" n="88" form="verse">Steep&#8217;d in the colors of their trade, their daggers</l>
-        <l gn="785" n="89" form="verse">Unmannerlybreech&#8217;d with gore. Who could refrain,</l>
+        <l gn="785" n="89" form="verse">Unmannerly breech&#8217;d with gore. Who could refrain,</l>
         <l gn="786" n="90" form="verse">That had a heart to love, and in that heart</l>
         <l gn="787" n="91" form="verse">Courage to make &#8217;s love known?</l>
       </sp>
@@ -2356,7 +2369,7 @@
       <sp>
         <speaker long="Malcolm">MAL.</speaker>
         <stage sgn="789.01" sn="92.01">
-          <dir>Aside to Donalbain</dir>
+          <dir>Aside to Donalbain.</dir>
           <action type="aside">
             <actor>MAL.</actor>
             <recipient>DON.</recipient>
@@ -2368,7 +2381,7 @@
       <sp>
         <speaker long="Donalbain">DON.</speaker>
         <stage sgn="791.01" sn="93.01">
-          <dir>Aside to Malcolm</dir>
+          <dir>Aside to Malcolm.</dir>
           <action type="aside">
             <actor>DON.</actor>
             <recipient>MAL.</recipient>
@@ -2382,7 +2395,7 @@
       <sp>
         <speaker long="Malcolm">MAL.</speaker>
         <stage sgn="795.01" sn="97.01">
-          <dir>Aside to Donalbain</dir>
+          <dir>Aside to Donalbain.</dir>
           <action type="aside">
             <actor>MAL.</actor>
             <recipient>DON.</recipient>
@@ -2641,15 +2654,16 @@
         <l gn="878" n="3" form="verse">Thou play&#8217;dst most foully for&#8217;t; yet it was said</l>
         <l gn="879" n="4" form="verse">It should not stand in thy posterity,</l>
         <l gn="880" n="5" form="verse">But that myself should be the root and father</l>
-        <l gn="881" n="6" form="verse">Of many kings. If there come truth from them⁠&#8212;</l>
-        <l gn="882" n="7" form="verse">As upon thee, Macbeth, their speeches shine⁠&#8212;</l>
+        <l gn="881" n="6" form="verse">Of many kings. If there come truth from them&#8288;&#8212;</l>
+        <l gn="882" n="7" form="verse">As upon thee, Macbeth, their speeches shine&#8288;&#8212;</l>
         <l gn="883" n="8" form="verse">Why, by the verities on thee made good,</l>
         <l gn="884" n="9" form="verse">May they not be my oracles as well,</l>
         <l gn="885" n="10" form="verse">And set me up in hope? But hush, no more.</l>
       </sp>
       <stage sgn="885.01" sn="10.01">
         <dir>Sennet sounded. Enter Macbeth as King, Lady Macbeth as Queen, Lennox, Rosse, Lords, and Attendants.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
         <action type="enter">
           <actor alias="K. MACB.">MACB.</actor>
           <actor alias="QUEEN. MACB.">L. MACB.</actor>
@@ -2848,7 +2862,7 @@
         <l gn="974" n="91" form="verse">Ay, in the catalog ye go for men,</l>
         <l gn="975" n="92" form="verse">As hounds and greyhounds, mongrels, spaniels, curs,</l>
         <l gn="976" n="93" form="verse">Shoughs, water-rugs, and demi-wolves are clipt</l>
-        <l gn="977" n="94" form="verse">All by the name of dogs; the valuedfile</l>
+        <l gn="977" n="94" form="verse">All by the name of dogs; the valued file</l>
         <l gn="978" n="95" form="verse">Distinguishes the swift, the slow, the subtle,</l>
         <l gn="979" n="96" form="verse">The house-keeper, the hunter, every one,</l>
         <l gn="980" n="97" form="verse">According to the gift which bounteous nature</l>
@@ -2907,7 +2921,7 @@
       </sp>
       <sp>
         <speaker long="First Murderer">1. MUR.</speaker>
-        <l gn="1015" n="126" form="verse" rend="indent(7)">Though our lives⁠&#8212;</l>
+        <l gn="1015" n="126" form="verse" rend="indent(7)">Though our lives&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="King Macbeth" alias="MACB.">K. MACB.</speaker>
@@ -2916,8 +2930,8 @@
         <l gn="1018" n="129" form="verse">Acquaint you with the perfect spy o&#8217; th&#8217; time,</l>
         <l gn="1019" n="130" form="verse">The moment on&#8217;t, for&#8217;t must be done tonight,</l>
         <l gn="1020" n="131" form="verse">And something from the palace; always thought</l>
-        <l gn="1021" n="132" form="verse">That I require a clearness: and with him⁠&#8212;</l>
-        <l gn="1022" n="133" form="verse">To leave no rubs nor botches in the work⁠&#8212;</l>
+        <l gn="1021" n="132" form="verse">That I require a clearness: and with him&#8288;&#8212;</l>
+        <l gn="1022" n="133" form="verse">To leave no rubs nor botches in the work&#8288;&#8212;</l>
         <l gn="1023" n="134" form="verse">Fleance his son, that keeps him company,</l>
         <l gn="1024" n="135" form="verse">Whose absence is no less material to me</l>
         <l gn="1025" n="136" form="verse">Than is his father&#8217;s, must embrace the fate</l>
@@ -2998,7 +3012,7 @@
           </action>
         </stage>
         <l gn="1041" n="8" form="verse">How now, my lord, why do you keep alone,</l>
-        <l gn="1042" n="9" form="verse">Of sorriestfancies your companions making,</l>
+        <l gn="1042" n="9" form="verse">Of sorriest fancies your companions making,</l>
         <l gn="1043" n="10" form="verse">Using those thoughts which should indeed have died</l>
         <l gn="1044" n="11" form="verse">With them they think on? Things without all remedy</l>
         <l gn="1045" n="12" form="verse">Should be without regard: what&#8217;s done, is done.</l>
@@ -3029,7 +3043,7 @@
       <sp>
         <speaker long="King Macbeth" alias="MACB.">K. MACB.</speaker>
         <l gn="1063" n="29" form="verse">So shall I, love, and so, I pray, be you.</l>
-        <l gn="1064" n="30" form="verse">Let your remembranceapply to Banquo,</l>
+        <l gn="1064" n="30" form="verse">Let your remembrance apply to Banquo,</l>
         <l gn="1065" n="31" form="verse">Present him eminence both with eye and tongue:</l>
         <l gn="1066" n="32" form="verse">Unsafe the while, that we</l>
         <l gn="1067" n="33" form="verse">Must lave our honors in these flattering streams,</l>
@@ -3254,7 +3268,8 @@
       </scenepersonae>
       <stage sgn="1124.02" sn="0.01">
         <dir>Banquet prepar&#8217;d.</dir>
-        <action type="action"/>
+        <action type="action">
+	</action>
       </stage>
       <stage sgn="1124.03" sn="0.02">
         <dir>Enter Macbeth, Lady Macbeth, Rosse, Lennox, Lords, and Attendants.</dir>
@@ -3263,6 +3278,7 @@
           <actor alias="QUEEN. MACB.">L. MACB.</actor>
           <actor>ROSSE.</actor>
           <actor>LEN.</actor>
+          <actor>LORD.</actor>
           <actor>Lords</actor>
           <actor>Attendants</actor>
         </action>
@@ -3299,7 +3315,7 @@
         <l gn="1134" n="9" form="verse">See, they encounter thee with their hearts&#8217; thanks.</l>
         <l gn="1135" n="10" form="verse">Both sides are even; here I&#8217;ll sit i&#8217; th&#8217; midst.</l>
         <l gn="1136" n="11" form="verse">Be large in mirth; anon we&#8217;ll drink a measure</l>
-        <l gn="1137" n="12" form="verse">The table round.⁠&#8212;</l>
+        <l gn="1137" n="12" form="verse">The table round.&#8288;&#8212;</l>
         <stage sgn="1137.01" sn="12.01">
           <dir>Goes to the door.</dir>
           <action type="action">
@@ -3447,7 +3463,7 @@
       </sp>
       <sp>
         <speaker long="Queen Macbeth" alias="L. MACB.">QUEEN. MACB.</speaker>
-        <l gn="1195" n="59" form="verse" rend="indent(6)">O properstuff!</l>
+        <l gn="1195" n="59" form="verse" rend="indent(6)">O proper stuff!</l>
         <l gn="1196" n="60" form="verse">This is the very painting of your fear;</l>
         <l gn="1197" n="61" form="verse">This is the air-drawn dagger which you said</l>
         <l gn="1198" n="62" form="verse">Led you to Duncan. O, these flaws and starts</l>
@@ -3487,12 +3503,12 @@
       <sp>
         <speaker long="King Macbeth" alias="MACB.">K. MACB.</speaker>
         <l gn="1213" n="74" form="verse">Blood hath been shed ere now, i&#8217; th&#8217; olden time,</l>
-        <l gn="1214" n="75" form="verse">Ere humane statute purg&#8217;d the gentleweal;</l>
+        <l gn="1214" n="75" form="verse">Ere humane statute purg&#8217;d the gentle weal;</l>
         <l gn="1215" n="76" form="verse">Ay, and since too, murders have been perform&#8217;d</l>
         <l gn="1216" n="77" form="verse">Too terrible for the ear. The time has been,</l>
         <l gn="1217" n="78" form="verse">That when the brains were out, the man would die,</l>
         <l gn="1218" n="79" form="verse">And there an end; but now they rise again</l>
-        <l gn="1219" n="80" form="verse">With twenty mortalmurders on their crowns,</l>
+        <l gn="1219" n="80" form="verse">With twenty mortal murders on their crowns,</l>
         <l gn="1220" n="81" form="verse">And push us from our stools. This is more strange</l>
         <l gn="1221" n="82" form="verse">Than such a murder is.</l>
       </sp>
@@ -3540,7 +3556,7 @@
         <speaker long="King Macbeth" alias="MACB.">K. MACB.</speaker>
         <l gn="1241" n="98" form="verse">What man dare, I dare.</l>
         <l gn="1242" n="99" form="verse">Approach thou like the rugged Russian bear,</l>
-        <l gn="1243" n="100" form="verse">The arm&#8217;d rhinoceros, or th&#8217; Hyrcantiger,</l>
+        <l gn="1243" n="100" form="verse">The arm&#8217;d rhinoceros, or th&#8217; Hyrcan tiger,</l>
         <l gn="1244" n="101" form="verse">Take any shape but that, and my firm nerves</l>
         <l gn="1245" n="102" form="verse">Shall never tremble. Or be alive again,</l>
         <l gn="1246" n="103" form="verse">And dare me to the desert with thy sword;</l>
@@ -3650,6 +3666,7 @@
           <actor alias="QUEEN. MACB.">L. MACB.</actor>
           <actor>ROSSE.</actor>
           <actor>LEN.</actor>
+          <actor>LORD.</actor>
         </action>
       </stage>
     </scene>
@@ -3682,7 +3699,7 @@
         <l gn="1296" n="4" form="rhyme">To trade and traffic with Macbeth</l>
         <l gn="1297" n="5" form="rhyme">In riddles and affairs of death;</l>
         <l gn="1298" n="6" form="rhyme">And I, the mistress of your charms,</l>
-        <l gn="1299" n="7" form="rhyme">The closecontriver of all harms,</l>
+        <l gn="1299" n="7" form="rhyme">The close contriver of all harms,</l>
         <l gn="1300" n="8" form="rhyme">Was never call&#8217;d to bear my part,</l>
         <l gn="1301" n="9" form="rhyme">Or show the glory of our art?</l>
         <l gn="1302" n="10" form="rhyme">And which is worse, all you have done</l>
@@ -3774,7 +3791,7 @@
         <l gn="1347" n="18" form="verse">That had he Duncan&#8217;s sons under his key</l>
         <l gn="1348" n="19" form="verse">(As, and&#8217;t please heaven, he shall not), they should find</l>
         <l gn="1349" n="20" form="verse">What &#8217;twere to kill a father; so should Fleance.</l>
-        <l gn="1350" n="21" form="verse">But peace! For from broadwords, and &#8217;cause he fail&#8217;d</l>
+        <l gn="1350" n="21" form="verse">But peace! For from broad words, and &#8217;cause he fail&#8217;d</l>
         <l gn="1351" n="22" form="verse">His presence at the tyrant&#8217;s feast, I hear</l>
         <l gn="1352" n="23" form="verse">Macduff lives in disgrace. Sir, can you tell</l>
         <l gn="1353" n="24" form="verse">Where he bestows himself?</l>
@@ -3855,7 +3872,8 @@
       </scenepersonae>
       <stage sgn="1382.02" sn="0.01">
         <dir>Thunder. Enter the three Witches.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
         <action type="enter">
           <actor>1. WITCH.</actor>
           <actor>2. WITCH.</actor>
@@ -3949,7 +3967,8 @@
       </sp>
       <stage sgn="1425.01" sn="43.01">
         <dir>Music and a song: &#8220;Black spirits, etc.&#8221;</dir>
-        <action type="song"/>
+        <action type="song">
+	</action>
       </stage>
       <stage sgn="1425.02" sn="43.02">
         <dir>Exit Hecat.</dir>
@@ -4035,14 +4054,15 @@
       </sp>
       <stage sgn="1456.01" sn="68.01">
         <dir>Thunder. First Apparition, an armed Head.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
         <action type="enter">
           <actor>1. APP.</actor>
         </action>
       </stage>
       <sp>
         <speaker long="King Macbeth" alias="MACB.">K. MACB.</speaker>
-        <l gn="1457" n="69" form="verse">Tell me, thou unknown power⁠&#8212;</l>
+        <l gn="1457" n="69" form="verse">Tell me, thou unknown power&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="First Witch">1. WITCH.</speaker>
@@ -4063,7 +4083,7 @@
       <sp>
         <speaker long="King Macbeth" alias="MACB.">K. MACB.</speaker>
         <l gn="1462" n="73" form="verse">What e&#8217;er thou art, for thy good caution, thanks;</l>
-        <l gn="1463" n="74" form="verse">Thou hast harp&#8217;d my fear aright. But one word more⁠&#8212;</l>
+        <l gn="1463" n="74" form="verse">Thou hast harp&#8217;d my fear aright. But one word more&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="First Witch">1. WITCH.</speaker>
@@ -4099,13 +4119,14 @@
       <sp>
         <speaker long="King Macbeth" alias="MACB.">K. MACB.</speaker>
         <l gn="1471" n="82" form="verse">Then live, Macduff; what need I fear of thee?</l>
-        <l gn="1472" n="83" form="verse">But yet I&#8217;ll make assurancedouble sure,</l>
+        <l gn="1472" n="83" form="verse">But yet I&#8217;ll make assurance double sure,</l>
         <l gn="1473" n="84" form="verse">And take a bond of fate: thou shalt not live,</l>
         <l gn="1474" n="85" form="verse">That I may tell pale-hearted fear it lies,</l>
         <l gn="1475" n="86" form="verse">And sleep in spite of thunder.</l>
         <stage sgn="1475.01" sn="86.01">
           <dir>Thunder. Third Apparition, a Child crowned, with a tree in his hand.</dir>
-          <action type="sound"/>
+          <action type="sound">
+	</action>
           <action type="enter">
             <actor>3. APP.</actor>
           </action>
@@ -4158,7 +4179,8 @@
       </sp>
       <stage sgn="1499.01" sn="106.01">
         <dir>Hoboys.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
       <sp>
         <speaker long="First Witch">1. WITCH.</speaker>
@@ -4218,13 +4240,14 @@
         <l gn="1521" n="127" form="rhyme">Come, sisters, cheer we up his sprites,</l>
         <l gn="1522" n="128" form="rhyme">And show the best of our delights.</l>
         <l gn="1523" n="129" form="rhyme">I&#8217;ll charm the air to give a sound,</l>
-        <l gn="1524" n="130" form="rhyme">While you perform your anticround;</l>
+        <l gn="1524" n="130" form="rhyme">While you perform your antic round;</l>
         <l gn="1525" n="131" form="rhyme">That this great king may kindly say</l>
         <l gn="1526" n="132" form="rhyme">Our duties did his welcome pay.</l>
       </sp>
       <stage sgn="1526.01" sn="132.01">
         <dir>Music.</dir>
-        <action type="song"/>
+        <action type="song">
+	</action>
       </stage>
       <stage sgn="1526.02" sn="132.02">
         <dir>The Witches dance and vanish.</dir>
@@ -4295,7 +4318,7 @@
           </action>
         </stage>
         <l gn="1542" n="144" form="verse">Time, thou anticipat&#8217;st my dread exploits:</l>
-        <l gn="1543" n="145" form="verse">The flightypurpose never is o&#8217;ertook</l>
+        <l gn="1543" n="145" form="verse">The flighty purpose never is o&#8217;ertook</l>
         <l gn="1544" n="146" form="verse">Unless the deed go with it. From this moment</l>
         <l gn="1545" n="147" form="verse">The very firstlings of my heart shall be</l>
         <l gn="1546" n="148" form="verse">The firstlings of my hand. And even now,</l>
@@ -4358,7 +4381,7 @@
         <l gn="1562" n="6" form="verse">Wisdom? To leave his wife, to leave his babes,</l>
         <l gn="1563" n="7" form="verse">His mansion and his titles, in a place</l>
         <l gn="1564" n="8" form="verse">From whence himself does fly? He loves us not,</l>
-        <l gn="1565" n="9" form="verse">He wants the naturaltouch; for the poor wren,</l>
+        <l gn="1565" n="9" form="verse">He wants the natural touch; for the poor wren,</l>
         <l gn="1566" n="10" form="verse">The most diminutive of birds, will fight,</l>
         <l gn="1567" n="11" form="verse">Her young ones in her nest, against the owl.</l>
         <l gn="1568" n="12" form="verse">All is the fear, and nothing is the love;</l>
@@ -4618,7 +4641,7 @@
         <speaker long="Macduff">MACD.</speaker>
         <l gn="1645" n="2" form="verse" rend="indent(6)">Let us rather</l>
         <l gn="1646" n="3" form="verse">Hold fast the mortal sword, and like good men</l>
-        <l gn="1647" n="4" form="verse">Bestride our downfallbirthdom. Each new morn</l>
+        <l gn="1647" n="4" form="verse">Bestride our downfall birthdom. Each new morn</l>
         <l gn="1648" n="5" form="verse">New widows howl, new orphans cry, new sorrows</l>
         <l gn="1649" n="6" form="verse">Strike heaven on the face, that it resounds</l>
         <l gn="1650" n="7" form="verse">As if it felt with Scotland, and yell&#8217;d out</l>
@@ -4702,7 +4725,7 @@
         <l gn="1701" n="52" form="verse">That, when they shall be open&#8217;d, black Macbeth</l>
         <l gn="1702" n="53" form="verse">Will seem as pure as snow, and the poor state</l>
         <l gn="1703" n="54" form="verse">Esteem him as a lamb, being compar&#8217;d</l>
-        <l gn="1704" n="55" form="verse">With my confinelessharms.</l>
+        <l gn="1704" n="55" form="verse">With my confineless harms.</l>
       </sp>
       <sp>
         <speaker long="Macduff">MACD.</speaker>
@@ -4740,7 +4763,7 @@
       <sp>
         <speaker long="Malcolm">MAL.</speaker>
         <l gn="1729" n="76" form="verse" rend="indent(4)">With this, there grows</l>
-        <l gn="1730" n="77" form="verse">In my most ill-compos&#8217;daffection such</l>
+        <l gn="1730" n="77" form="verse">In my most ill-compos&#8217;d affection such</l>
         <l gn="1731" n="78" form="verse">A stanchless avarice that, were I king,</l>
         <l gn="1732" n="79" form="verse">I should cut off the nobles for their lands,</l>
         <l gn="1733" n="80" form="verse">Desire his jewels, and this other&#8217;s house,</l>
@@ -4822,7 +4845,7 @@
         <l gn="1791" n="134" form="verse">Old Siward, with ten thousand warlike men</l>
         <l gn="1792" n="135" form="verse">Already at a point, was setting forth.</l>
         <l gn="1793" n="136" form="verse">Now we&#8217;ll together, and the chance of goodness</l>
-        <l gn="1794" n="137" form="verse">Be like our warrantedquarrel! Why are you silent?</l>
+        <l gn="1794" n="137" form="verse">Be like our warranted quarrel! Why are you silent?</l>
       </sp>
       <sp>
         <speaker long="Macduff">MACD.</speaker>
@@ -4845,7 +4868,7 @@
         <l gn="1799" n="142" form="verse">That stay his cure. Their malady convinces</l>
         <l gn="1800" n="143" form="verse">The great assay of art; but at his touch,</l>
         <l gn="1801" n="144" form="verse">Such sanctity hath heaven given his hand,</l>
-        <l gn="1802" n="145" form="verse">They presentlyamend.</l>
+        <l gn="1802" n="145" form="verse">They presently amend.</l>
       </sp>
       <sp>
         <speaker long="Malcolm">MAL.</speaker>
@@ -4917,7 +4940,7 @@
         <l gn="1829" n="167" form="verse">But who knows nothing, is once seen to smile;</l>
         <l gn="1830" n="168" form="verse">Where sighs, and groans, and shrieks that rent the air</l>
         <l gn="1831" n="169" form="verse">Are made, not mark&#8217;d; where violent sorrow seems</l>
-        <l gn="1832" n="170" form="verse">A modernecstasy. The dead man&#8217;s knell</l>
+        <l gn="1832" n="170" form="verse">A modern ecstasy. The dead man&#8217;s knell</l>
         <l gn="1833" n="171" form="verse">Is there scarce ask&#8217;d for who, and good men&#8217;s lives</l>
         <l gn="1834" n="172" form="verse">Expire before the flowers in their caps,</l>
         <l gn="1835" n="173" form="verse">Dying or ere they sicken.</l>
@@ -5137,7 +5160,7 @@
       </sp>
       <sp>
         <speaker long="Doctor of Physic">DOCT. PHYS.</speaker>
-        <l gn="1923" n="3" form="prose">A great perturbation in nature, to receive at once the benefit of sleep and do the effects of watching! In this slumb&#8217;ryagitation, besides her walking and other actual performances, what, at any time, have you heard her say?</l>
+        <l gn="1923" n="3" form="prose">A great perturbation in nature, to receive at once the benefit of sleep and do the effects of watching! In this slumb&#8217;ry agitation, besides her walking and other actual performances, what, at any time, have you heard her say?</l>
       </sp>
       <sp>
         <speaker long="Gentlewoman">GENTLEW.</speaker>
@@ -5216,7 +5239,7 @@
       </sp>
       <sp>
         <speaker long="Doctor of Physic">DOCT. PHYS.</speaker>
-        <l gn="1942" n="22" form="prose">What a sigh is there! The heart is sorelycharg&#8217;d.</l>
+        <l gn="1942" n="22" form="prose">What a sigh is there! The heart is sorely charg&#8217;d.</l>
       </sp>
       <sp>
         <speaker long="Gentlewoman">GENTLEW.</speaker>
@@ -5296,7 +5319,8 @@
       </scenepersonae>
       <stage sgn="1961.02" sn="0.01">
         <dir>Drum and Colors. Enter Menteith, Caithness, Angus, Lennox, Soldiers.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
         <action type="enter">
           <actor>MENT.</actor>
           <actor>CATH.</actor>
@@ -5388,7 +5412,7 @@
       <scenelocation>Dunsinane. A room in the castle.</scenelocation>
       <scenepersonae>
         <scenepersona short="K. MACB." alias="MACB.">King Macbeth</scenepersona>
-        <scenepersona short="DOCT.">English Doctor</scenepersona>
+        <scenepersona short="DOCT. PHYS.">Doctor of Physic</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
         <scenepersona short="SERV.">Servant</scenepersona>
         <scenepersona short="SEY.">Seyton</scenepersona>
@@ -5397,7 +5421,7 @@
         <dir>Enter Macbeth, English Doctor, and Attendants.</dir>
         <action type="enter">
           <actor alias="K. MACB.">MACB.</actor>
-          <actor>DOCT.</actor>
+          <actor>DOCT. PHYS.</actor>
           <actor>Attendants</actor>
         </action>
       </stage>
@@ -5424,7 +5448,7 @@
       </sp>
       <sp>
         <speaker long="Servant">SERV.</speaker>
-        <l gn="2011" n="13" form="verse">There is ten thousand⁠&#8212;</l>
+        <l gn="2011" n="13" form="verse">There is ten thousand&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="King Macbeth" alias="MACB.">K. MACB.</speaker>
@@ -5501,9 +5525,9 @@
         <l gn="2040" n="37" form="verse">How does your patient, doctor?</l>
       </sp>
       <sp>
-        <speaker long="English Doctor">DOCT.</speaker>
+        <speaker long="Doctor of Physic">DOCT. PHYS.</speaker>
         <l gn="2041" n="37" form="verse" rend="indent(6)">Not so sick, my lord,</l>
-        <l gn="2042" n="38" form="verse">As she is troubled with thick-comingfancies,</l>
+        <l gn="2042" n="38" form="verse">As she is troubled with thick-coming fancies,</l>
         <l gn="2043" n="39" form="verse">That keep her from her rest.</l>
       </sp>
       <sp>
@@ -5513,11 +5537,11 @@
         <l gn="2046" n="41" form="verse">Pluck from the memory a rooted sorrow,</l>
         <l gn="2047" n="42" form="verse">Raze out the written troubles of the brain,</l>
         <l gn="2048" n="43" form="verse">And with some sweet oblivious antidote</l>
-        <l gn="2049" n="44" form="verse">Cleanse the stuff&#8217;dbosom of that perilous stuff</l>
+        <l gn="2049" n="44" form="verse">Cleanse the stuff&#8217;d bosom of that perilous stuff</l>
         <l gn="2050" n="45" form="verse">Which weighs upon the heart?</l>
       </sp>
       <sp>
-        <speaker long="English Doctor">DOCT.</speaker>
+        <speaker long="Doctor of Physic">DOCT. PHYS.</speaker>
         <l gn="2051" n="45" form="verse" rend="indent(6)">Therein the patient</l>
         <l gn="2052" n="46" form="verse">Must minister to himself.</l>
       </sp>
@@ -5525,28 +5549,28 @@
         <speaker long="King Macbeth" alias="MACB.">K. MACB.</speaker>
         <l gn="2053" n="47" form="verse">Throw physic to the dogs, I&#8217;ll none of it.</l>
         <l gn="2054" n="48" form="verse">Come, put mine armor on; give me my staff.</l>
-        <l gn="2055" n="49" form="verse">Seyton, send out. Doctor, the thanes fly from me.⁠&#8212;</l>
+        <l gn="2055" n="49" form="verse">Seyton, send out. Doctor, the thanes fly from me.&#8288;&#8212;</l>
         <l gn="2056" n="50" form="verse">Come, sir, dispatch.&#8212; If thou couldst, doctor, cast</l>
         <l gn="2057" n="51" form="verse">The water of my land, find her disease,</l>
         <l gn="2058" n="52" form="verse">And purge it to a sound and pristine health,</l>
         <l gn="2059" n="53" form="verse">I would applaud thee to the very echo,</l>
-        <l gn="2060" n="54" form="verse">That should applaud again.&#8212;Pull&#8217;t off, I say.⁠&#8212;</l>
+        <l gn="2060" n="54" form="verse">That should applaud again.&#8212;Pull&#8217;t off, I say.&#8288;&#8212;</l>
         <l gn="2061" n="55" form="verse">What rhubarb, cyme, or what purgative drug,</l>
         <l gn="2062" n="56" form="verse">Would scour these English hence? Hear&#8217;st thou of them?</l>
       </sp>
       <sp>
-        <speaker long="English Doctor">DOCT.</speaker>
+        <speaker long="Doctor of Physic">DOCT. PHYS.</speaker>
         <l gn="2063" n="57" form="verse">Ay, my good lord; your royal preparation</l>
         <l gn="2064" n="58" form="verse">Makes us hear something.</l>
       </sp>
       <sp>
         <speaker long="King Macbeth" alias="MACB.">K. MACB.</speaker>
-        <l gn="2065" n="58" form="verse" rend="indent(5)">Bring it after me.⁠&#8212;</l>
+        <l gn="2065" n="58" form="verse" rend="indent(5)">Bring it after me.&#8288;&#8212;</l>
         <l gn="2066" n="59" form="rhyme">I will not be afraid of death and bane,</l>
         <l gn="2067" n="60" form="rhyme">Till Birnan forest come to Dunsinane.</l>
       </sp>
       <stage sgn="2067.01" sn="60.01">
-        <dir>Exeunt all but the English Doctor.</dir>
+        <dir>Exeunt all but the Doctor.</dir>
         <action type="exit">
           <actor alias="K. MACB.">MACB.</actor>
           <actor>SEY.</actor>
@@ -5554,14 +5578,14 @@
         </action>
       </stage>
       <sp>
-        <speaker long="English Doctor">DOCT.</speaker>
+        <speaker long="Doctor of Physic">DOCT. PHYS.</speaker>
         <l gn="2068" n="61" form="rhyme">Were I from Dunsinane away and clear,</l>
         <l gn="2069" n="62" form="rhyme">Profit again should hardly draw me here.</l>
       </sp>
       <stage sgn="2069.01" sn="62.01">
         <dir>Exit.</dir>
         <action type="exit">
-          <actor>DOCT.</actor>
+          <actor>DOCT. PHYS.</actor>
         </action>
       </stage>
     </scene>
@@ -5639,7 +5663,7 @@
       </sp>
       <sp>
         <speaker long="Macduff">MACD.</speaker>
-        <l gn="2088" n="14" form="verse" rend="indent(5)">Let our justcensures</l>
+        <l gn="2088" n="14" form="verse" rend="indent(5)">Let our just censures</l>
         <l gn="2089" n="15" form="verse">Attend the true event, and put we on</l>
         <l gn="2090" n="16" form="verse">Industrious soldiership.</l>
       </sp>
@@ -5649,7 +5673,7 @@
         <l gn="2092" n="17" form="rhyme">That will with due decision make us know</l>
         <l gn="2093" n="18" form="rhyme">What we shall say we have, and what we owe.</l>
         <l gn="2094" n="19" form="rhyme">Thoughts speculative their unsure hopes relate,</l>
-        <l gn="2095" n="20" form="rhyme">But certain issuestrokes must arbitrate,</l>
+        <l gn="2095" n="20" form="rhyme">But certain issue strokes must arbitrate,</l>
         <l gn="2096" n="21" form="verse">Towards which advance the war.</l>
       </sp>
       <stage sgn="2096.01" sn="21.01">
@@ -5670,7 +5694,7 @@
     </scene>
     <scene actnum="5" num="5">
       <scenetitle>Scene 5</scenetitle>
-      <scenelocation>Dunsinane. Within the castle.</scenelocation>
+      <scenelocation>Dunsinane. A room in the castle.</scenelocation>
       <scenepersonae>
         <scenepersona short="K. MACB." alias="MACB.">King Macbeth</scenepersona>
         <scenepersona short="SEY.">Seyton</scenepersona>
@@ -5696,7 +5720,8 @@
         <l gn="2103" n="7" form="verse">And beat them backward home.</l>
         <stage sgn="2103.01" sn="7.01">
           <dir>A cry within of women.</dir>
-          <action type="action"/>
+          <action type="action">
+	</action>
         </stage>
         <l gn="2104" n="7" form="verse" rend="indent(7)">What is that noise?</l>
       </sp>
@@ -5715,10 +5740,10 @@
         <l gn="2106" n="9" form="verse">I have almost forgot the taste of fears.</l>
         <l gn="2107" n="10" form="verse">The time has been, my senses would have cool&#8217;d</l>
         <l gn="2108" n="11" form="verse">To hear a night-shriek, and my fell of hair</l>
-        <l gn="2109" n="12" form="verse">Would at a dismaltreatise rouse and stir</l>
+        <l gn="2109" n="12" form="verse">Would at a dismal treatise rouse and stir</l>
         <l gn="2110" n="13" form="verse">As life were in&#8217;t. I have supp&#8217;d full with horrors;</l>
         <l gn="2111" n="14" form="verse">Direness, familiar to my slaughterous thoughts,</l>
-        <l gn="2112" n="15" form="verse">Cannot oncestart me.</l>
+        <l gn="2112" n="15" form="verse">Cannot once start me.</l>
         <stage sgn="2112.01" sn="15.01">
           <dir>Enter Seyton.</dir>
           <action type="enter">
@@ -5767,7 +5792,7 @@
       <sp>
         <speaker long="Macbeth&#8217;s Messenger">MACB. MESS.</speaker>
         <l gn="2133" n="32" form="verse">As I did stand my watch upon the hill,</l>
-        <l gn="2134" n="33" form="verse">I look&#8217;d toward Birnan, and anonmethought</l>
+        <l gn="2134" n="33" form="verse">I look&#8217;d toward Birnan, and anon methought</l>
         <l gn="2135" n="34" form="verse">The wood began to move.</l>
       </sp>
       <sp>
@@ -5851,7 +5876,8 @@
           <actor>SIW.</actor>
           <actor>MACD.</actor>
         </action>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
     </scene>
     <scene actnum="5" num="7">
@@ -5938,7 +5964,8 @@
       </stage>
       <stage sgn="2182.02" sn="13.02">
         <dir>Alarums. Enter Macduff.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
         <action type="enter">
           <actor>MACD.</actor>
         </action>
@@ -5961,7 +5988,8 @@
         <action type="exit">
           <actor>MACD.</actor>
         </action>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
       <stage sgn="2192.02" sn="23.02">
         <dir>Enter Malcolm and Siward.</dir>
@@ -5972,7 +6000,7 @@
       </stage>
       <sp>
         <speaker long="Siward, Earl of Northumberland">SIW.</speaker>
-        <l gn="2193" n="24" form="verse">This way, my lord, the castle&#8217;s gentlyrend&#8217;red:</l>
+        <l gn="2193" n="24" form="verse">This way, my lord, the castle&#8217;s gently rend&#8217;red:</l>
         <l gn="2194" n="25" form="verse">The tyrant&#8217;s people on both sides do fight,</l>
         <l gn="2195" n="26" form="verse">The noble thanes do bravely in the war,</l>
         <l gn="2196" n="27" form="verse">The day almost itself professes yours,</l>
@@ -5993,7 +6021,8 @@
           <actor>MAL.</actor>
           <actor>SIW.</actor>
         </action>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
     </scene>
     <scene actnum="5" num="8">
@@ -6043,7 +6072,8 @@
           <actor alias="K. MACB.">MACB.</actor>
           <actor>MACD.</actor>
         </action>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
       <sp>
         <speaker long="King Macbeth" alias="MACB.">K. MACB.</speaker>
@@ -6074,7 +6104,7 @@
         <speaker long="Macduff">MACD.</speaker>
         <l gn="2227" n="23" form="verse">Then yield thee, coward,</l>
         <l gn="2228" n="24" form="verse">And live to be the show and gaze o&#8217; th&#8217; time!</l>
-        <l gn="2229" n="25" form="verse">We&#8217;ll have thee, as our rarermonsters are,</l>
+        <l gn="2229" n="25" form="verse">We&#8217;ll have thee, as our rarer monsters are,</l>
         <l gn="2230" n="26" form="verse">Painted upon a pole, and underwrit,</l>
         <l gn="2231" n="27" form="verse">&#8220;Here may you see the tyrant.&#8221;</l>
       </sp>
@@ -6095,7 +6125,8 @@
           <actor alias="K. MACB.">MACB.</actor>
           <actor>MACD.</actor>
         </action>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
       <stage sgn="2239.02" sn="34.02">
         <dir>Enter fighting, and Macbeth slain. Macduff carries off Macbeth&#8217;s body.</dir>
@@ -6215,7 +6246,8 @@
       </sp>
       <stage sgn="2270.01" sn="26.01">
         <dir>Flourish.</dir>
-        <action type="action"/>
+        <action type="action">
+	</action>
       </stage>
       <sp>
         <speaker long="King Malcolm" alias="MAL.">K. MAL.</speaker>

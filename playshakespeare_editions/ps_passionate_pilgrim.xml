@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE poem PUBLIC "" "">
 <poem variant="ps-poems" unique="passionate-pilgrim">
   <titleStmt>
     <title type="common">The Passionate Pilgrim</title>
@@ -8,20 +7,20 @@
     <title type="abbr">PP</title>
     <title type="translated" xml:lang="ar">الحاج المغرم</title>
     <title type="translated" xml:lang="zh">热情的朝圣者</title>
-    <title type="translated" xml:lang="cs">Vášniv&#253; poutník</title>
+    <title type="translated" xml:lang="cs">Vášnivý poutník</title>
     <title type="translated" xml:lang="da">Den lidenskabelige pilgrim</title>
     <title type="translated" xml:lang="nl">De gepassioneerde pelgrim</title>
-    <title type="translated" xml:lang="fr">Le P&#232;lerin amoureux</title>
+    <title type="translated" xml:lang="fr">Le Pèlerin amoureux</title>
     <title type="translated" xml:lang="de">Der leidenschaftliche Pilger</title>
     <title type="translated" xml:lang="el">Ο Περιπαθής Προσκυνητής</title>
     <title type="translated" xml:lang="hi">भावुक तीर्थयात्री</title>
     <title type="translated" xml:lang="hu">A szerelmes vándor</title>
     <title type="translated" xml:lang="it">Il pellegrino appassionato</title>
     <title type="translated" xml:lang="ja">情熱の巡礼者</title>
-    <title type="translated" xml:lang="lv">Kaislīgais sv&#275;tceļnieks</title>
+    <title type="translated" xml:lang="lv">Kaislīgais svētceļnieks</title>
     <title type="translated" xml:lang="pt">O Peregrino Apaixonado</title>
     <title type="translated" xml:lang="sr">Strastveni hodočasnik</title>
-    <title type="translated" xml:lang="sk">Vášniv&#253; poutník</title>
+    <title type="translated" xml:lang="sk">Vášnivý poutník</title>
     <title type="translated" xml:lang="sw">Msafiri Mwenye Shauku</title>
     <title type="translated" xml:lang="es">El peregrino apasionado</title>
     <title type="translated" xml:lang="uk">Пристрасний пілігрим</title>
@@ -34,13 +33,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2025">2005-2025</date>
-      <availability status="restricted">
+      <date from="2005" to="2026">2005-2026</date>
+      <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="5.4"/>
+      <edition n="6.0" />
     </editionStmt>
   </fileDesc>
   <poembody>
@@ -50,7 +49,7 @@
         <l gn="1" n="1" rhyme="a" form="verse">When my love swears that she is made of truth,</l>
         <l gn="2" n="2" rhyme="b" form="verse">I do believe her (though I know she lies)</l>
         <l gn="3" n="3" rhyme="a" form="verse">That she might think me some untutor&#8217;d youth,</l>
-        <l gn="4" n="4" rhyme="b" form="verse">Unskillful in the world&#8217;s falseforgeries.</l>
+        <l gn="4" n="4" rhyme="b" form="verse">Unskillful in the world&#8217;s false forgeries.</l>
       </lg>
       <lg type="quatrain" num="2">
         <l gn="5" n="5" rhyme="a" form="verse">Thus vainly thinking that she thinks me young,</l>
@@ -85,7 +84,7 @@
       </lg>
       <lg type="quatrain" num="3">
         <l gn="23" n="23" rhyme="a" form="verse">And whether that my angel be turn&#8217;d fiend,</l>
-        <l gn="24" n="24" rhyme="b" form="verse">Suspect I may (yet not directlytell):</l>
+        <l gn="24" n="24" rhyme="b" form="verse">Suspect I may (yet not directly tell):</l>
         <l gn="25" n="25" rhyme="a" form="verse">For being both to me, both to each friend,</l>
         <l gn="26" n="26" rhyme="b" form="verse">I guess one angel in another&#8217;s hell:</l>
       </lg>
@@ -134,8 +133,8 @@
         <l gn="50" n="50" rhyme="b" form="verse">Touches so soft still conquer chastity.</l>
       </lg>
       <lg type="quatrain" num="3">
-        <l gn="51" n="51" rhyme="a" form="verse">But whether unripe years did wantconceit,</l>
-        <l gn="52" n="52" rhyme="b" form="verse">Or he refus&#8217;d to take her figuredproffer,</l>
+        <l gn="51" n="51" rhyme="a" form="verse">But whether unripe years did want conceit,</l>
+        <l gn="52" n="52" rhyme="b" form="verse">Or he refus&#8217;d to take her figured proffer,</l>
         <l gn="53" n="53" rhyme="a" form="verse">The tender nibbler would not touch the bait,</l>
         <l gn="54" n="54" rhyme="b" form="verse">But smile and jest at every gentle offer.</l>
       </lg>
@@ -196,35 +195,41 @@
     </lg>
     <lg type="stanza" num="7">
       <title>VII</title>
-      <lg type="quatrain">
-        <l gn="85" n="85" rhyme="a" form="verse">Fair is my love, but not so fair as fickle,</l>
-        <l gn="86" n="86" rhyme="b" form="verse">Mild as a dove, but neither true nor trusty,</l>
-        <l gn="87" n="87" rhyme="a" form="verse">Brighter than glass, and yet as glass is brittle,</l>
-        <l gn="88" n="88" rhyme="b" form="verse">Softer than wax, and yet as iron rusty:</l>
+      <lg type="stanzasmall">
+        <lg type="quatrain">
+          <l gn="85" n="85" rhyme="a" form="verse">Fair is my love, but not so fair as fickle,</l>
+          <l gn="86" n="86" rhyme="b" form="verse">Mild as a dove, but neither true nor trusty,</l>
+          <l gn="87" n="87" rhyme="a" form="verse">Brighter than glass, and yet as glass is brittle,</l>
+          <l gn="88" n="88" rhyme="b" form="verse">Softer than wax, and yet as iron rusty:</l>
+        </lg>
+        <lg type="couplet">
+          <l gn="89" n="89" rhyme="c" rend="indent(2)" form="verse">A lily pale, with damask dye to grace her,</l>
+          <l gn="90" n="90" rhyme="c" rend="indent(2)" form="verse">None fairer, nor none falser to deface her.</l>
+        </lg>
       </lg>
-      <lg type="couplet">
-        <l gn="89" n="89" rhyme="c" rend="indent(2)" form="verse">A lily pale, with damask dye to grace her,</l>
-        <l gn="90" n="90" rhyme="c" rend="indent(2)" form="verse">None fairer, nor none falser to deface her.</l>
+      <lg type="stanzasmall">
+        <lg type="quatrain">
+          <l gn="91" n="91" rhyme="a" form="verse">Her lips to mine how often hath she joined,</l>
+          <l gn="92" n="92" rhyme="b" form="verse">Between each kiss her oaths of true love swearing!</l>
+          <l gn="93" n="93" rhyme="a" form="verse">How many tales to please me hath she coined,</l>
+          <l gn="94" n="94" rhyme="b" form="verse">Dreading my love, the loss whereof still fearing!</l>
+        </lg>
+        <lg type="couplet">
+          <l gn="95" n="95" rhyme="c" rend="indent(2)" form="verse">Yet in the midst of all her pure protestings,</l>
+          <l gn="96" n="96" rhyme="c" rend="indent(2)" form="verse">Her faith, her oaths, her tears, and all were jestings.</l>
+        </lg>
       </lg>
-      <lg type="quatrain">
-        <l gn="91" n="91" rhyme="a" form="verse">Her lips to mine how often hath she joined,</l>
-        <l gn="92" n="92" rhyme="b" form="verse">Between each kiss her oaths of true love swearing!</l>
-        <l gn="93" n="93" rhyme="a" form="verse">How many tales to please me hath she coined,</l>
-        <l gn="94" n="94" rhyme="b" form="verse">Dreading my love, the loss whereof still fearing!</l>
-      </lg>
-      <lg type="couplet">
-        <l gn="95" n="95" rhyme="c" rend="indent(2)" form="verse">Yet in the midst of all her pure protestings,</l>
-        <l gn="96" n="96" rhyme="c" rend="indent(2)" form="verse">Her faith, her oaths, her tears, and all were jestings.</l>
-      </lg>
-      <lg type="quatrain">
-        <l gn="97" n="97" rhyme="a" form="verse">She burnt with love, as straw with fire flameth,</l>
-        <l gn="98" n="98" rhyme="b" form="verse">She burnt out love, as soon as straw out-burneth;</l>
-        <l gn="99" n="99" rhyme="a" form="verse">She fram&#8217;d the love, and yet she foil&#8217;d the framing,</l>
-        <l gn="100" n="100" rhyme="b" form="verse">She bade love last, and yet she fell a-turning.</l>
-      </lg>
-      <lg type="couplet">
-        <l gn="101" n="101" rhyme="c" rend="indent(2)" form="verse">Was this a lover, or a lecher whether?</l>
-        <l gn="102" n="102" rhyme="c" rend="indent(2)" form="verse">Bad in the best, though excellent in neither.</l>
+      <lg type="stanzasmall">
+        <lg type="quatrain">
+          <l gn="97" n="97" rhyme="a" form="verse">She burnt with love, as straw with fire flameth,</l>
+          <l gn="98" n="98" rhyme="b" form="verse">She burnt out love, as soon as straw out-burneth;</l>
+          <l gn="99" n="99" rhyme="a" form="verse">She fram&#8217;d the love, and yet she foil&#8217;d the framing,</l>
+          <l gn="100" n="100" rhyme="b" form="verse">She bade love last, and yet she fell a-turning.</l>
+        </lg>
+        <lg type="couplet">
+          <l gn="101" n="101" rhyme="c" rend="indent(2)" form="verse">Was this a lover, or a lecher whether?</l>
+          <l gn="102" n="102" rhyme="c" rend="indent(2)" form="verse">Bad in the best, though excellent in neither.</l>
+        </lg>
       </lg>
     </lg>
     <lg type="stanza" num="8">
@@ -279,25 +284,29 @@
     </lg>
     <lg type="stanza" num="10">
       <title>X</title>
-      <lg type="quatrain">
-        <l gn="131" n="131" rhyme="a" form="verse">Sweet rose, fair flower, untimely pluck&#8217;d, soon vaded,</l>
-        <l gn="132" n="132" rhyme="b" form="verse">Pluck&#8217;d in the bud, and vaded in the spring!</l>
-        <l gn="133" n="133" rhyme="a" form="verse">Bright orient pearl, alack, too timely shaded!</l>
-        <l gn="134" n="134" rhyme="b" form="verse">Fair creature, kill&#8217;d too soon by death&#8217;s sharp sting!</l>
+      <lg type="stanzasmall">
+        <lg type="quatrain">
+          <l gn="131" n="131" rhyme="a" form="verse">Sweet rose, fair flower, untimely pluck&#8217;d, soon vaded,</l>
+          <l gn="132" n="132" rhyme="b" form="verse">Pluck&#8217;d in the bud, and vaded in the spring!</l>
+          <l gn="133" n="133" rhyme="a" form="verse">Bright orient pearl, alack, too timely shaded!</l>
+          <l gn="134" n="134" rhyme="b" form="verse">Fair creature, kill&#8217;d too soon by death&#8217;s sharp sting!</l>
+        </lg>
+        <lg type="couplet">
+          <l gn="135" n="135" rhyme="c" rend="indent(2)" form="verse">Like a green plum that hangs upon a tree,</l>
+          <l gn="136" n="136" rhyme="c" rend="indent(2)" form="verse">And falls (through wind) before the fall should be.</l>
+        </lg>
       </lg>
-      <lg type="couplet">
-        <l gn="135" n="135" rhyme="c" rend="indent(2)" form="verse">Like a green plum that hangs upon a tree,</l>
-        <l gn="136" n="136" rhyme="c" rend="indent(2)" form="verse">And falls (through wind) before the fall should be.</l>
-      </lg>
-      <lg type="quatrain">
-        <l gn="137" n="137" rhyme="a" form="verse">I weep for thee, and yet no cause I have,</l>
-        <l gn="138" n="138" rhyme="b" form="verse">For why: thou lefts me nothing in thy will;</l>
-        <l gn="139" n="139" rhyme="a" form="verse">And yet thou lefts me more than I did crave,</l>
-        <l gn="140" n="140" rhyme="b" form="verse">For why: I craved nothing of thee still.</l>
-      </lg>
-      <lg type="couplet">
-        <l gn="141" n="141" rhyme="c" rend="indent(2)" form="verse">O yes, dear friend, I pardon crave of thee,</l>
-        <l gn="142" n="142" rhyme="c" rend="indent(2)" form="verse">Thy discontent thou didst bequeath to me.</l>
+      <lg type="stanzasmall">
+        <lg type="quatrain">
+          <l gn="137" n="137" rhyme="a" form="verse">I weep for thee, and yet no cause I have,</l>
+          <l gn="138" n="138" rhyme="b" form="verse">For why: thou lefts me nothing in thy will;</l>
+          <l gn="139" n="139" rhyme="a" form="verse">And yet thou lefts me more than I did crave,</l>
+          <l gn="140" n="140" rhyme="b" form="verse">For why: I craved nothing of thee still.</l>
+        </lg>
+        <lg type="couplet">
+          <l gn="141" n="141" rhyme="c" rend="indent(2)" form="verse">O yes, dear friend, I pardon crave of thee,</l>
+          <l gn="142" n="142" rhyme="c" rend="indent(2)" form="verse">Thy discontent thou didst bequeath to me.</l>
+        </lg>
       </lg>
     </lg>
     <lg type="stanza" num="11">
@@ -335,312 +344,376 @@
       </lg>
       <lg type="quatrain" num="2">
         <l gn="161" n="161" rhyme="a" form="verse">Youth is full of sport, age&#8217;s breath is short,</l>
-        <l gn="162" n="162" rhyme="b" rend="indent(2)">Youth is nimble, age is lame,</l>
+        <l gn="162" n="162" rhyme="b" rend="indent(2)" form="verse">Youth is nimble, age is lame,</l>
         <l gn="163" n="163" rhyme="a" form="verse">Youth is hot and bold, age is weak and cold,</l>
-        <l gn="164" n="164" rhyme="b" rend="indent(2)">Youth is wild, and age is tame.</l>
+        <l gn="164" n="164" rhyme="b" rend="indent(2)" form="verse">Youth is wild, and age is tame.</l>
       </lg>
       <lg type="quatrain" num="3">
         <lg type="couplet">
           <l gn="165" n="165" rhyme="a" form="verse">Age, I do abhor thee, youth, I do adore thee:</l>
-          <l gn="166" n="166" rhyme="b" rend="indent(2)">O, my love, my love is young!</l>
+          <l gn="166" n="166" rhyme="b" rend="indent(2)" form="verse">O, my love, my love is young!</l>
         </lg>
         <lg type="couplet">
           <l gn="167" n="167" rhyme="a" form="verse">Age, I do defy thee. O sweet shepherd, hie thee,</l>
-          <l gn="168" n="168" rhyme="b" rend="indent(2)">For methinks thou stays too long.</l>
+          <l gn="168" n="168" rhyme="b" rend="indent(2)" form="verse">For methinks thou stays too long.</l>
         </lg>
       </lg>
     </lg>
     <lg type="stanza" num="13">
       <title>XIII</title>
-      <lg type="quatrain">
-        <l gn="169" n="169" rhyme="a" form="verse">Beauty is but a vain and doubtful good,</l>
-        <l gn="170" n="170" rhyme="b" form="verse">A shining gloss that vadeth suddenly,</l>
-        <l gn="171" n="171" rhyme="a" form="verse">A flower that dies when first it gins to bud,</l>
-        <l gn="172" n="172" rhyme="b" form="verse">A brittle glass that&#8217;s broken presently:</l>
+      <lg type="stanzasmall">
+        <lg type="quatrain">
+          <l gn="169" n="169" rhyme="a" form="verse">Beauty is but a vain and doubtful good,</l>
+          <l gn="170" n="170" rhyme="b" form="verse">A shining gloss that vadeth suddenly,</l>
+          <l gn="171" n="171" rhyme="a" form="verse">A flower that dies when first it gins to bud,</l>
+          <l gn="172" n="172" rhyme="b" form="verse">A brittle glass that&#8217;s broken presently:</l>
+        </lg>
+        <lg type="couplet">
+          <l gn="173" n="173" rhyme="c" rend="indent(2)" form="verse">A doubtful good, a gloss, a glass, a flower,</l>
+          <l gn="174" n="174" rhyme="c" rend="indent(2)" form="verse">Lost, vaded, broken, dead within an hour.</l>
+        </lg>
       </lg>
-      <lg type="couplet">
-        <l gn="173" n="173" rhyme="c" rend="indent(2)" form="verse">A doubtful good, a gloss, a glass, a flower,</l>
-        <l gn="174" n="174" rhyme="c" rend="indent(2)" form="verse">Lost, vaded, broken, dead within an hour.</l>
-      </lg>
-      <lg type="quatrain">
-        <l gn="175" n="175" rhyme="a" form="verse">And as goods lost are seld or never found,</l>
-        <l gn="176" n="176" rhyme="b" form="verse">As vaded gloss no rubbing will refresh,</l>
-        <l gn="177" n="177" rhyme="a" form="verse">As flowers dead lie withered on the ground,</l>
-        <l gn="178" n="178" rhyme="b" form="verse">As broken glass no cement can redress:</l>
-      </lg>
-      <lg type="couplet">
-        <l gn="179" n="179" rhyme="c" rend="indent(2)" form="verse">So beauty blemish&#8217;d once, forever lost,</l>
-        <l gn="180" n="180" rhyme="c" rend="indent(2)" form="verse">In spite of physic, painting, pain, and cost.</l>
+      <lg type="stanzasmall">
+        <lg type="quatrain">
+          <l gn="175" n="175" rhyme="a" form="verse">And as goods lost are seld or never found,</l>
+          <l gn="176" n="176" rhyme="b" form="verse">As vaded gloss no rubbing will refresh,</l>
+          <l gn="177" n="177" rhyme="a" form="verse">As flowers dead lie withered on the ground,</l>
+          <l gn="178" n="178" rhyme="b" form="verse">As broken glass no cement can redress:</l>
+        </lg>
+        <lg type="couplet">
+          <l gn="179" n="179" rhyme="c" rend="indent(2)" form="verse">So beauty blemish&#8217;d once, forever lost,</l>
+          <l gn="180" n="180" rhyme="c" rend="indent(2)" form="verse">In spite of physic, painting, pain, and cost.</l>
+        </lg>
       </lg>
     </lg>
     <lg type="stanza" num="14">
       <title>XIV</title>
-      <lg type="quatrain">
-        <l gn="181" n="181" rhyme="a" form="verse">Good night, good rest, ah, neither be my share!</l>
-        <l gn="182" n="182" rhyme="b" form="verse">She bade good night that kept my rest away,</l>
-        <l gn="183" n="183" rhyme="a" form="verse">And daff&#8217;d me to a cabinhang&#8217;d with care,</l>
-        <l gn="184" n="184" rhyme="b" form="verse">To descant on the doubts of my decay.</l>
+      <lg type="stanzasmall">
+        <lg type="quatrain">
+          <l gn="181" n="181" rhyme="a" form="verse">Good night, good rest, ah, neither be my share!</l>
+          <l gn="182" n="182" rhyme="b" form="verse">She bade good night that kept my rest away,</l>
+          <l gn="183" n="183" rhyme="a" form="verse">And daff&#8217;d me to a cabin hang&#8217;d with care,</l>
+          <l gn="184" n="184" rhyme="b" form="verse">To descant on the doubts of my decay.</l>
+        </lg>
+        <lg type="couplet">
+          <l gn="185" n="185" rhyme="c" rend="indent(2)" form="verse">&#8220;Farewell,&#8221; quoth she, &#8220;and come again tomorrow.&#8221;</l>
+          <l gn="186" n="186" rhyme="c" rend="indent(2)" form="verse">Fare well I could not, for I supp&#8217;d with sorrow.</l>
+        </lg>
       </lg>
-      <lg type="couplet">
-        <l gn="185" n="185" rhyme="c" rend="indent(2)" form="verse">&#8220;Farewell,&#8221; quoth she, &#8220;and come again tomorrow.&#8221;</l>
-        <l gn="186" n="186" rhyme="c" rend="indent(2)" form="verse">Fare well I could not, for I supp&#8217;d with sorrow.</l>
+      <lg type="stanzasmall">
+        <lg type="quatrain">
+          <l gn="187" n="187" rhyme="a" form="verse">Yet at my parting sweetly did she smile,</l>
+          <l gn="188" n="188" rhyme="b" form="verse">In scorn or friendship, nill I conster whether.</l>
+          <l gn="189" n="189" rhyme="a" form="verse">&#8217;T may be she joy&#8217;d to jest at my exile,</l>
+          <l gn="190" n="190" rhyme="b" form="verse">&#8217;T may be again, to make me wander thither:</l>
+        </lg>
+        <lg type="couplet">
+          <l gn="191" n="191" rhyme="c" rend="indent(2)" form="verse">&#8220;Wander,&#8221; a word for shadows like myself,</l>
+          <l gn="192" n="192" rhyme="c" rend="indent(2)" form="verse">As take the pain but cannot pluck the pelf.</l>
+        </lg>
       </lg>
-      <lg type="quatrain">
-        <l gn="187" n="187" rhyme="a" form="verse">Yet at my parting sweetly did she smile,</l>
-        <l gn="188" n="188" rhyme="b" form="verse">In scorn or friendship, nill I conster whether.</l>
-        <l gn="189" n="189" rhyme="a" form="verse">&#8217;T may be she joy&#8217;d to jest at my exile,</l>
-        <l gn="190" n="190" rhyme="b" form="verse">&#8217;T may be again, to make me wander thither:</l>
+      <lg type="stanzasmall">
+        <lg type="quatrain">
+          <l gn="193" n="193" rhyme="a" form="verse">Lord, how mine eyes throw gazes to the east!</l>
+          <l gn="194" n="194" rhyme="b" form="verse">My heart doth charge the watch; the morning rise</l>
+          <l gn="195" n="195" rhyme="a" form="verse">Doth cite each moving sense from idle rest,</l>
+          <l gn="196" n="196" rhyme="b" form="verse">Not daring trust the office of mine eyes.</l>
+        </lg>
+        <lg type="couplet">
+          <l gn="197" n="197" rhyme="c" rend="indent(2)" form="verse">While Philomela sits and sings, I sit and mark,</l>
+          <l gn="198" n="198" rhyme="c" rend="indent(2)" form="verse">And wish her lays were tuned like the lark.</l>
+        </lg>
       </lg>
-      <lg type="couplet">
-        <l gn="191" n="191" rhyme="c" rend="indent(2)" form="verse">&#8220;Wander,&#8221; a word for shadows like myself,</l>
-        <l gn="192" n="192" rhyme="c" rend="indent(2)" form="verse">As take the pain but cannot pluck the pelf.</l>
+      <lg type="stanzasmall">
+        <lg type="quatrain">
+          <l gn="199" n="199" rhyme="a" form="verse">For she doth welcome daylight with her ditty,</l>
+          <l gn="200" n="200" rhyme="b" form="verse">And drives away dark dreaming night.</l>
+          <l gn="201" n="201" rhyme="a" form="verse">The night so pack&#8217;d, I post unto my pretty;</l>
+          <l gn="202" n="202" rhyme="b" form="verse">Heart hath his hope, and eyes their wished sight:</l>
+        </lg>
+        <lg type="couplet">
+          <l gn="203" n="203" rhyme="c" rend="indent(2)" form="verse">Sorrow chang&#8217;d to solace, and solace mix&#8217;d with sorrow;</l>
+          <l gn="204" n="204" rhyme="c" rend="indent(2)" form="verse">For why, she sight, and bade me come tomorrow.</l>
+        </lg>
       </lg>
-      <lg type="quatrain">
-        <l gn="193" n="193" rhyme="a" form="verse">Lord, how mine eyes throw gazes to the east!</l>
-        <l gn="194" n="194" rhyme="b" form="verse">My heart doth charge the watch; the morning rise</l>
-        <l gn="195" n="195" rhyme="a" form="verse">Doth cite each moving sense from idle rest,</l>
-        <l gn="196" n="196" rhyme="b" form="verse">Not daring trust the office of mine eyes.</l>
-      </lg>
-      <lg type="couplet">
-        <l gn="197" n="197" rhyme="c" rend="indent(2)" form="verse">While Philomela sits and sings, I sit and mark,</l>
-        <l gn="198" n="198" rhyme="c" rend="indent(2)" form="verse">And wish her lays were tuned like the lark.</l>
-      </lg>
-      <lg type="quatrain">
-        <l gn="199" n="199" rhyme="a" form="verse">For she doth welcome daylight with her ditty,</l>
-        <l gn="200" n="200" rhyme="b" form="verse">And drives away dark dreaming night.</l>
-        <l gn="201" n="201" rhyme="a" form="verse">The night so pack&#8217;d, I post unto my pretty;</l>
-        <l gn="202" n="202" rhyme="b" form="verse">Heart hath his hope, and eyes their wished sight:</l>
-      </lg>
-      <lg type="couplet">
-        <l gn="203" n="203" rhyme="c" rend="indent(2)" form="verse">Sorrow chang&#8217;d to solace, and solace mix&#8217;d with sorrow;</l>
-        <l gn="204" n="204" rhyme="c" rend="indent(2)" form="verse">For why, she sight, and bade me come tomorrow.</l>
-      </lg>
-      <lg type="quatrain">
-        <l gn="205" n="205" rhyme="a" form="verse">Were I with her, the night would post too soon,</l>
-        <l gn="206" n="206" rhyme="b" form="verse">But now are minutes added to the hours;</l>
-        <l gn="207" n="207" rhyme="a" form="verse">To spite me now, each minute seems a moon,</l>
-        <l gn="208" n="208" rhyme="b" form="verse">Yet not for me, shine sun to succor flowers!</l>
-      </lg>
-      <lg type="couplet">
-        <l gn="209" n="209" rhyme="c" rend="indent(2)" form="verse">Pack night, peep day; good day, of night now borrow:</l>
-        <l gn="210" n="210" rhyme="c" rend="indent(2)" form="verse">Short night tonight, and length thyself tomorrow.</l>
+      <lg type="stanzasmall">
+        <lg type="quatrain">
+          <l gn="205" n="205" rhyme="a" form="verse">Were I with her, the night would post too soon,</l>
+          <l gn="206" n="206" rhyme="b" form="verse">But now are minutes added to the hours;</l>
+          <l gn="207" n="207" rhyme="a" form="verse">To spite me now, each minute seems a moon,</l>
+          <l gn="208" n="208" rhyme="b" form="verse">Yet not for me, shine sun to succor flowers!</l>
+        </lg>
+        <lg type="couplet">
+          <l gn="209" n="209" rhyme="c" rend="indent(2)" form="verse">Pack night, peep day; good day, of night now borrow:</l>
+          <l gn="210" n="210" rhyme="c" rend="indent(2)" form="verse">Short night tonight, and length thyself tomorrow.</l>
+        </lg>
       </lg>
     </lg>
     <subtitle>Sonnets to Sundry Notes of Music</subtitle>
     <lg type="stanza" num="15">
       <title>XV</title>
-      <l gn="211" n="211" rhyme="a" form="verse">It was a lording&#8217;s daughter, the fairest one of three,</l>
-      <l gn="212" n="212" rhyme="a" form="verse">That liked of her master, as well as well might be,</l>
-      <l gn="213" n="213">Till looking on an Englishman, the fairest that eye could see,</l>
-      <l gn="214" n="214" rend="indent(2)">Her fancy fell a-turning.</l>
+      <lg type="couplet">
+        <l gn="211" n="211" rhyme="a" form="verse">It was a lording&#8217;s daughter, the fairest one of three,</l>
+        <l gn="212" n="212" rhyme="a" form="verse">That liked of her master, as well as well might be,</l>
+      </lg>
+      <l gn="213" n="213" form="verse">Till looking on an Englishman, the fairest that eye could see,</l>
+      <l gn="214" n="214" rend="indent(2)" form="verse">Her fancy fell a-turning.</l>
       <tercet>
         <l gn="215" n="215" rhyme="a" form="verse">Long was the combat doubtful, that love with love did fight,</l>
         <l gn="216" n="216" rhyme="a" form="verse">To leave the master loveless, or kill the gallant knight:</l>
         <l gn="217" n="217" rhyme="a" form="verse">To put in practice either, alas, it was a spite</l>
       </tercet>
-      <l gn="218" n="218" rend="indent(2)">Unto the silly damsel!</l>
+      <l gn="218" n="218" rend="indent(2)" form="verse">Unto the silly damsel!</l>
       <tercet>
         <l gn="219" n="219" rhyme="b" form="verse">But one must be refused; more mickle was the pain,</l>
         <l gn="220" n="220" rhyme="b" form="verse">That nothing could be used, to turn them both to gain,</l>
         <l gn="221" n="221" rhyme="b" form="verse">For of the two the trusty knight was wounded with disdain:</l>
       </tercet>
-      <l gn="222" n="222" rend="indent(2)">Alas, she could not help it!</l>
+      <l gn="222" n="222" rend="indent(2)" form="verse">Alas, she could not help it!</l>
       <tercet>
         <l gn="223" n="223" rhyme="c" form="verse">Thus art with arms contending was victor of the day,</l>
         <l gn="224" n="224" rhyme="c" form="verse">Which by a gift of learning did bear the maid away:</l>
         <l gn="225" n="225" rhyme="c" form="verse">Then lullaby, the learned man hath got the lady gay,</l>
       </tercet>
-      <l gn="226" n="226" rend="indent(2)">For now my song is ended.</l>
+      <l gn="226" n="226" rend="indent(2)" form="verse">For now my song is ended.</l>
     </lg>
     <lg type="stanza" num="16">
       <title>XVI</title>
-      <l gn="227" n="227" rhyme="a" form="verse">On a day (alack the day!)</l>
-      <l gn="228" n="228" rhyme="a" form="verse">Love, whose month was ever May,</l>
-      <l gn="229" n="229" rhyme="b" form="verse">Spied a blossom passing fair,</l>
-      <l gn="230" n="230" rhyme="b" form="verse">Playing in the wanton air.</l>
-      <l gn="231" n="231" rhyme="a" form="verse">Through the velvet leaves the wind</l>
-      <l gn="232" n="232" rhyme="a" form="verse">All unseen gan passage find,</l>
-      <l gn="233" n="233" rhyme="b" form="verse">That the lover, sick to death,</l>
-      <l gn="234" n="234" rhyme="b" form="verse">Wish&#8217;d himself the heavens&#8217; breath.</l>
-      <l gn="235" n="235" rhyme="a" form="verse">&#8220;Air,&#8221; quoth he, &#8220;thy cheeks may blow,</l>
-      <l gn="236" n="236" rhyme="a" form="verse">Air, would I might triumph so!</l>
-      <l gn="237" n="237" rhyme="b" form="verse">But (alas) my hand hath sworn</l>
-      <l gn="238" n="238" rhyme="b" form="verse">Ne&#8217;er to pluck thee from thy thorn,</l>
-      <l gn="239" n="239" rhyme="a" form="verse">Vow (alack) for youth unmeet,</l>
-      <l gn="240" n="240" rhyme="a" form="verse">Youth, so apt to pluck a sweet.</l>
-      <l gn="241" n="241" rhyme="b" form="verse">Thou for whom Jove would swear</l>
-      <l gn="242" n="242" rhyme="b" form="verse">Juno but an Ethiope were,</l>
-      <l gn="243" n="243" rhyme="a" form="verse">And deny himself for Jove,</l>
-      <l gn="244" n="244" rhyme="a" form="verse">Turning mortal for thy love.&#8221;</l>
+      <l gn="227" n="227" rhyme="a" form="verse" rend="indent(2)">On a day (alack the day!)</l>
+      <l gn="228" n="228" rhyme="a" form="verse" rend="indent(2)">Love, whose month was ever May,</l>
+      <l gn="229" n="229" rhyme="b" form="verse" rend="indent(2)">Spied a blossom passing fair,</l>
+      <l gn="230" n="230" rhyme="b" form="verse" rend="indent(2)">Playing in the wanton air.</l>
+      <l gn="231" n="231" rhyme="a" form="verse" rend="indent(2)">Through the velvet leaves the wind</l>
+      <l gn="232" n="232" rhyme="a" form="verse" rend="indent(2)">All unseen gan passage find,</l>
+      <l gn="233" n="233" rhyme="b" form="verse" rend="indent(2)">That the lover, sick to death,</l>
+      <l gn="234" n="234" rhyme="b" form="verse" rend="indent(2)">Wish&#8217;d himself the heavens&#8217; breath.</l>
+      <l gn="235" n="235" rhyme="a" form="verse" rend="indent(2)">&#8220;Air,&#8221; quoth he, &#8220;thy cheeks may blow,</l>
+      <l gn="236" n="236" rhyme="a" form="verse" rend="indent(2)">Air, would I might triumph so!</l>
+      <l gn="237" n="237" rhyme="b" form="verse" rend="indent(2)">But (alas) my hand hath sworn</l>
+      <l gn="238" n="238" rhyme="b" form="verse" rend="indent(2)">Ne&#8217;er to pluck thee from thy thorn,</l>
+      <l gn="239" n="239" rhyme="a" form="verse" rend="indent(2)">Vow (alack) for youth unmeet,</l>
+      <l gn="240" n="240" rhyme="a" form="verse" rend="indent(2)">Youth, so apt to pluck a sweet.</l>
+      <l gn="241" n="241" rhyme="b" form="verse" rend="indent(2)">Thou for whom Jove would swear</l>
+      <l gn="242" n="242" rhyme="b" form="verse" rend="indent(2)">Juno but an Ethiope were,</l>
+      <l gn="243" n="243" rhyme="a" form="verse" rend="indent(2)">And deny himself for Jove,</l>
+      <l gn="244" n="244" rhyme="a" form="verse" rend="indent(2)">Turning mortal for thy love.&#8221;</l>
+    </lg>
+    <lg type="stanza">
       <title>XVII</title>
-      <l gn="245" n="245" rhyme="a" form="verse">My flocks feed not, my ewes breed not,</l>
-      <l gn="246" n="246" rhyme="b" form="verse">My rams speed not, all is amiss;</l>
-      <l gn="247" n="247" rhyme="a" form="verse">Love is dying, faith&#8217;s defying,</l>
-      <l gn="248" n="248" rhyme="b" form="verse">Heart&#8217;s denying, causer of this.</l>
-      <l gn="249" n="249" rhyme="a" form="verse">All my merry jigs are quite forgot,</l>
-      <l gn="250" n="250" rhyme="a" form="verse">All my lady&#8217;s love is lost, God wot.</l>
-      <l gn="251" n="251" rhyme="b" form="verse">Where her faith was firmly fix&#8217;d in love,</l>
-      <l gn="252" n="252" rhyme="b" form="verse">There a nay is plac&#8217;d without remove.</l>
-      <lg type="quatrain">
-        <l gn="253" n="253" rhyme="a" rend="indent(2)">One silly cross wrought all my loss,</l>
-        <l gn="254" n="254" rhyme="b" rend="indent(2)">O frowning Fortune, cursed, fickle dame!</l>
-        <l gn="255" n="255" rhyme="a" rend="indent(2)">For now I see inconstancy</l>
-        <l gn="256" n="256" rhyme="b" rend="indent(2)">More in women than in men remain.</l>
+      <lg type="stanzasmall">
+        <lg type="quatrain">
+          <l gn="245" n="245" rhyme="a" form="verse">My flocks feed not, my ewes breed not,</l>
+          <l gn="246" n="246" rhyme="b" form="verse">My rams speed not, all is amiss;</l>
+          <l gn="247" n="247" rhyme="a" form="verse">Love is dying, faith&#8217;s defying,</l>
+          <l gn="248" n="248" rhyme="b" form="verse">Heart&#8217;s denying, causer of this.</l>
+        </lg>
+        <lg type="quatrain">
+          <l gn="249" n="249" rhyme="a" form="verse">All my merry jigs are quite forgot,</l>
+          <l gn="250" n="250" rhyme="a" form="verse">All my lady&#8217;s love is lost, God wot.</l>
+          <l gn="251" n="251" rhyme="b" form="verse">Where her faith was firmly fix&#8217;d in love,</l>
+          <l gn="252" n="252" rhyme="b" form="verse">There a nay is plac&#8217;d without remove.</l>
+        </lg>
+        <lg type="quatrain">
+          <l gn="253" n="253" rhyme="a" rend="indent(2)" form="verse">One silly cross wrought all my loss,</l>
+          <l gn="254" n="254" rhyme="b" rend="indent(2)" form="verse">O frowning Fortune, cursed, fickle dame!</l>
+          <l gn="255" n="255" rhyme="a" rend="indent(2)" form="verse">For now I see inconstancy</l>
+          <l gn="256" n="256" rhyme="b" rend="indent(2)" form="verse">More in women than in men remain.</l>
+        </lg>
       </lg>
-      <l gn="257" n="257" rhyme="a" form="verse">In black mourn I, all fears scorn I,</l>
-      <l gn="258" n="258" rhyme="b" form="verse">Love hath forlorn me, living in thrall;</l>
-      <l gn="259" n="259" rhyme="a" form="verse">Heart is bleeding, all help needing,</l>
-      <l gn="260" n="260" rhyme="b" form="verse">O cruel speeding, fraughted with gall.</l>
-      <l gn="261" n="261" rhyme="a" form="verse">My shepherd&#8217;s pipe can sound no deal,</l>
-      <l gn="262" n="262" rhyme="a" form="verse">My wether&#8217;s bell rings doleful knell,</l>
-      <l gn="263" n="263" rhyme="b" form="verse">My curtal dog, that wont to have play&#8217;d,</l>
-      <l gn="264" n="264" rhyme="b" form="verse">Plays not at all, but seems afraid;</l>
-      <lg type="quatrain">
-        <l gn="265" n="265" rhyme="a" rend="indent(2)">With sighs so deep procures to weep,</l>
-        <l gn="266" n="266" rhyme="b" rend="indent(2)">In howling wise, to see my doleful plight.</l>
-        <l gn="267" n="267" rhyme="a" rend="indent(2)">How sighs resound through heartless ground,</l>
-        <l gn="268" n="268" rhyme="b" rend="indent(2)">Like a thousand vanquish&#8217;d men in bloody fight!</l>
+      <lg type="stanzasmall">
+        <lg type="quatrain">
+          <l gn="257" n="257" rhyme="a" form="verse">In black mourn I, all fears scorn I,</l>
+          <l gn="258" n="258" rhyme="b" form="verse">Love hath forlorn me, living in thrall;</l>
+          <l gn="259" n="259" rhyme="a" form="verse">Heart is bleeding, all help needing,</l>
+          <l gn="260" n="260" rhyme="b" form="verse">O cruel speeding, fraughted with gall.</l>
+        </lg>
+        <lg type="quatrain">
+          <l gn="261" n="261" rhyme="a" form="verse">My shepherd&#8217;s pipe can sound no deal,</l>
+          <l gn="262" n="262" rhyme="a" form="verse">My wether&#8217;s bell rings doleful knell,</l>
+          <l gn="263" n="263" rhyme="b" form="verse">My curtal dog, that wont to have play&#8217;d,</l>
+          <l gn="264" n="264" rhyme="b" form="verse">Plays not at all, but seems afraid;</l>
+        </lg>
+        <lg type="quatrain">
+          <l gn="265" n="265" rhyme="a" rend="indent(2)" form="verse">With sighs so deep procures to weep,</l>
+          <l gn="266" n="266" rhyme="b" rend="indent(2)" form="verse">In howling wise, to see my doleful plight.</l>
+          <l gn="267" n="267" rhyme="a" rend="indent(2)" form="verse">How sighs resound through heartless ground,</l>
+          <l gn="268" n="268" rhyme="b" rend="indent(2)" form="verse">Like a thousand vanquish&#8217;d men in bloody fight!</l>
+        </lg>
       </lg>
-      <l gn="269" n="269" rhyme="a" form="verse">Clear wells spring not, sweet birds sing not,</l>
-      <l gn="270" n="270" rhyme="b" form="verse">Green plants bring not forth their dye;</l>
-      <l gn="271" n="271" rhyme="a" form="verse">Herds stands weeping, flocks all sleeping,</l>
-      <l gn="272" n="272" rhyme="b" form="verse">Nymphs back peeping fearfully.</l>
-      <l gn="273" n="273" rhyme="a" form="verse">All our pleasure known to us poor swains,</l>
-      <l gn="274" n="274" rhyme="a" form="verse">All our merry meetings on the plains,</l>
-      <l gn="275" n="275" rhyme="b" form="verse">All our evening sport from us is fled,</l>
-      <l gn="276" n="276" rhyme="b" form="verse">All our love is lost, for Love is dead.</l>
-      <lg type="quatrain">
-        <l gn="277" n="277" rhyme="a" rend="indent(2)">Farewell, sweet lass, thy like ne&#8217;er was</l>
-        <l gn="278" n="278" rhyme="b" rend="indent(2)">For a sweet content, the cause of all my moan.</l>
-        <l gn="279" n="279" rhyme="a" rend="indent(2)">Poor Corydon must live alone,</l>
-        <l gn="280" n="280" rhyme="b" rend="indent(2)">Other help for him I see that there is none.</l>
+      <lg type="stanzasmall">
+        <lg type="quatrain">
+          <l gn="269" n="269" rhyme="a" form="verse">Clear wells spring not, sweet birds sing not,</l>
+          <l gn="270" n="270" rhyme="b" form="verse">Green plants bring not forth their dye;</l>
+          <l gn="271" n="271" rhyme="a" form="verse">Herds stands weeping, flocks all sleeping,</l>
+          <l gn="272" n="272" rhyme="b" form="verse">Nymphs back peeping fearfully.</l>
+        </lg>
+        <lg type="quatrain">
+          <l gn="273" n="273" rhyme="a" form="verse">All our pleasure known to us poor swains,</l>
+          <l gn="274" n="274" rhyme="a" form="verse">All our merry meetings on the plains,</l>
+          <l gn="275" n="275" rhyme="b" form="verse">All our evening sport from us is fled,</l>
+          <l gn="276" n="276" rhyme="b" form="verse">All our love is lost, for Love is dead.</l>
+        </lg>
+        <lg type="quatrain">
+          <l gn="277" n="277" rhyme="a" rend="indent(2)" form="verse">Farewell, sweet lass, thy like ne&#8217;er was</l>
+          <l gn="278" n="278" rhyme="b" rend="indent(2)" form="verse">For a sweet content, the cause of all my moan.</l>
+          <l gn="279" n="279" rhyme="a" rend="indent(2)" form="verse">Poor Corydon must live alone,</l>
+          <l gn="280" n="280" rhyme="b" rend="indent(2)" form="verse">Other help for him I see that there is none.</l>
+        </lg>
       </lg>
     </lg>
     <lg type="stanza" num="18">
       <title>XVIII</title>
-      <lg type="quatrain">
-        <l gn="281" n="281" rhyme="a" form="verse">When as thine eye hath chose the dame,</l>
-        <l gn="282" n="282" rhyme="b" form="verse">And stall&#8217;d the deer that thou shouldst strike,</l>
-        <l gn="283" n="283" rhyme="a" form="verse">Let reason rule things worthy blame,</l>
-        <l gn="284" n="284" rhyme="b" form="verse">As well as fancy, partial might.</l>
+      <lg type="stanzasmall">
+        <lg type="quatrain">
+          <l gn="281" n="281" rhyme="a" form="verse">When as thine eye hath chose the dame,</l>
+          <l gn="282" n="282" rhyme="b" form="verse">And stall&#8217;d the deer that thou shouldst strike,</l>
+          <l gn="283" n="283" rhyme="a" form="verse">Let reason rule things worthy blame,</l>
+          <l gn="284" n="284" rhyme="b" form="verse">As well as fancy, partial might.</l>
+        </lg>
+        <lg type="couplet">
+          <l gn="285" n="285" rhyme="c" rend="indent(2)" form="verse">Take counsel of some wiser head,</l>
+          <l gn="286" n="286" rhyme="c" rend="indent(2)" form="verse">Neither too young nor yet unwed.</l>
+        </lg>
       </lg>
-      <lg type="couplet">
-        <l gn="285" n="285" rhyme="c" rend="indent(2)" form="verse">Take counsel of some wiser head,</l>
-        <l gn="286" n="286" rhyme="c" rend="indent(2)" form="verse">Neither too young nor yet unwed.</l>
+      <lg type="stanzasmall">
+        <lg type="quatrain">
+          <l gn="287" n="287" rhyme="a" form="verse">And when thou com&#8217;st thy tale to tell,</l>
+          <l gn="288" n="288" rhyme="b" form="verse">Smooth not thy tongue with filed talk,</l>
+          <l gn="289" n="289" rhyme="a" form="verse">Lest she some subtile practice smell&#8212;</l>
+          <l gn="290" n="290" rhyme="b" form="verse">A cripple soon can find a halt&#8212;</l>
+        </lg>
+        <lg type="couplet">
+          <l gn="291" n="291" rhyme="c" rend="indent(2)" form="verse">But plainly say thou lov&#8217;st her well,</l>
+          <l gn="292" n="292" rhyme="c" rend="indent(2)" form="verse">And set her person forth to sale.</l>
+        </lg>
       </lg>
-      <lg type="quatrain">
-        <l gn="287" n="287" rhyme="a" form="verse">And when thou com&#8217;st thy tale to tell,</l>
-        <l gn="288" n="288" rhyme="b" form="verse">Smooth not thy tongue with filed talk,</l>
-        <l gn="289" n="289" rhyme="a" form="verse">Lest she some subtile practice smell&#8212;</l>
-        <l gn="290" n="290" rhyme="b" form="verse">A cripple soon can find a halt&#8212;</l>
+      <lg type="stanzasmall">
+        <lg type="quatrain">
+          <l gn="293" n="293" rhyme="a" form="verse">And to her will frame all thy ways,</l>
+          <l gn="294" n="294" rhyme="b" form="verse">Spare not to spend, and chiefly there</l>
+          <l gn="295" n="295" rhyme="a" form="verse">Where thy desert may merit praise,</l>
+          <l gn="296" n="296" rhyme="b" form="verse">By ringing in thy lady&#8217;s ear.</l>
+        </lg>
+        <lg type="couplet">
+          <l gn="297" n="297" rhyme="c" rend="indent(2)" form="verse">The strongest castle, tower, and town,</l>
+          <l gn="298" n="298" rhyme="c" rend="indent(2)" form="verse">The golden bullet beats it down.</l>
+        </lg>
       </lg>
-      <lg type="couplet">
-        <l gn="291" n="291" rhyme="c" rend="indent(2)" form="verse">But plainly say thou lov&#8217;st her well,</l>
-        <l gn="292" n="292" rhyme="c" rend="indent(2)" form="verse">And set her person forth to sale.</l>
+      <lg type="stanzasmall">
+        <lg type="quatrain">
+          <l gn="299" n="299" rhyme="a" form="verse">Serve always with assured trust,</l>
+          <l gn="300" n="300" rhyme="b" form="verse">And in thy suit be humble true;</l>
+          <l gn="301" n="301" rhyme="a" form="verse">Unless thy lady prove unjust,</l>
+          <l gn="302" n="302" rhyme="b" form="verse">Press never thou to choose anew.</l>
+        </lg>
+        <lg type="couplet">
+          <l gn="303" n="303" rhyme="c" rend="indent(2)" form="verse">When time shall serve, be thou not slack</l>
+          <l gn="304" n="304" rhyme="c" rend="indent(2)" form="verse">To proffer, though she put thee back.</l>
+        </lg>
       </lg>
-      <lg type="quatrain">
-        <l gn="293" n="293" rhyme="a" form="verse">And to her will frame all thy ways,</l>
-        <l gn="294" n="294" rhyme="b" form="verse">Spare not to spend, and chiefly there</l>
-        <l gn="295" n="295" rhyme="a" form="verse">Where thy desert may merit praise,</l>
-        <l gn="296" n="296" rhyme="b" form="verse">By ringing in thy lady&#8217;s ear.</l>
+      <lg type="stanzasmall">
+        <lg type="quatrain">
+          <l gn="305" n="305" rhyme="a" form="verse">What though her frowning brows be bent,</l>
+          <l gn="306" n="306" rhyme="b" form="verse">Her cloudy looks will calm yer night,</l>
+          <l gn="307" n="307" rhyme="a" form="verse">And then too late she will repent,</l>
+          <l gn="308" n="308" rhyme="b" form="verse">That thus dissembled her delight;</l>
+        </lg>
+        <lg type="couplet">
+          <l gn="309" n="309" rhyme="c" rend="indent(2)" form="verse">And twice desire, yer it be day,</l>
+          <l gn="310" n="310" rhyme="c" rend="indent(2)" form="verse">That which with scorn she put away.</l>
+        </lg>
       </lg>
-      <lg type="couplet">
-        <l gn="297" n="297" rhyme="c" rend="indent(2)" form="verse">The strongest castle, tower, and town,</l>
-        <l gn="298" n="298" rhyme="c" rend="indent(2)" form="verse">The golden bullet beats it down.</l>
+      <lg type="stanzasmall">
+        <lg type="quatrain">
+          <l gn="311" n="311" rhyme="a" form="verse">What though she strive to try her strength,</l>
+          <l gn="312" n="312" rhyme="b" form="verse">And ban and brawl, and say thee nay,</l>
+          <l gn="313" n="313" rhyme="a" form="verse">Her feeble force will yield at length,</l>
+          <l gn="314" n="314" rhyme="b" form="verse">When craft hath taught her thus to say:</l>
+        </lg>
+        <lg type="couplet">
+          <l gn="315" n="315" rhyme="c" rend="indent(2)" form="verse">&#8220;Had women been so strong as men,</l>
+          <l gn="316" n="316" rhyme="c" rend="indent(2)" form="verse">In faith, you had not had it then.&#8221;</l>
+        </lg>
       </lg>
-      <lg type="quatrain">
-        <l gn="299" n="299" rhyme="a" form="verse">Serve always with assured trust,</l>
-        <l gn="300" n="300" rhyme="b" form="verse">And in thy suit be humble true;</l>
-        <l gn="301" n="301" rhyme="a" form="verse">Unless thy lady prove unjust,</l>
-        <l gn="302" n="302" rhyme="b" form="verse">Press never thou to choose anew.</l>
+      <lg type="stanzasmall">
+        <lg type="quatrain">
+          <l gn="317" n="317" rhyme="a" form="verse">The wiles and guiles that women work,</l>
+          <l gn="318" n="318" rhyme="b" form="verse">Dissembled with an outward show,</l>
+          <l gn="319" n="319" rhyme="a" form="verse">The tricks and toys that in them lurk,</l>
+          <l gn="320" n="320" rhyme="b" form="verse">The cock that treads them shall not know.</l>
+        </lg>
+        <lg type="couplet">
+          <l gn="321" n="321" rhyme="c" rend="indent(2)" form="verse">Have you not heard it said full oft,</l>
+          <l gn="322" n="322" rhyme="c" rend="indent(2)" form="verse">A woman&#8217;s nay doth stand for nought?</l>
+        </lg>
       </lg>
-      <lg type="couplet">
-        <l gn="303" n="303" rhyme="c" rend="indent(2)" form="verse">When time shall serve, be thou not slack</l>
-        <l gn="304" n="304" rhyme="c" rend="indent(2)" form="verse">To proffer, though she put thee back.</l>
+      <lg type="stanzasmall">
+        <lg type="quatrain">
+          <l gn="323" n="323" rhyme="a" form="verse">Think women still to strive with men,</l>
+          <l gn="324" n="324" rhyme="b" form="verse">To sin and never for to saint:</l>
+          <l gn="325" n="325" rhyme="a" form="verse">There is no heaven, be holy then,</l>
+          <l gn="326" n="326" rhyme="b" form="verse">When time with age shall them attaint.</l>
+        </lg>
+        <lg type="couplet">
+          <l gn="327" n="327" rhyme="c" rend="indent(2)" form="verse">Were kisses all the joys in bed,</l>
+          <l gn="328" n="328" rhyme="c" rend="indent(2)" form="verse">One woman would another wed.</l>
+        </lg>
       </lg>
-      <lg type="quatrain">
-        <l gn="305" n="305" rhyme="a" form="verse">What though her frowning brows be bent,</l>
-        <l gn="306" n="306" rhyme="b" form="verse">Her cloudy looks will calm yer night,</l>
-        <l gn="307" n="307" rhyme="a" form="verse">And then too late she will repent,</l>
-        <l gn="308" n="308" rhyme="b" form="verse">That thus dissembled her delight;</l>
-      </lg>
-      <lg type="couplet">
-        <l gn="309" n="309" rhyme="c" rend="indent(2)" form="verse">And twice desire, yer it be day,</l>
-        <l gn="310" n="310" rhyme="c" rend="indent(2)" form="verse">That which with scorn she put away.</l>
-      </lg>
-      <lg type="quatrain">
-        <l gn="311" n="311" rhyme="a" form="verse">What though she strive to try her strength,</l>
-        <l gn="312" n="312" rhyme="b" form="verse">And ban and brawl, and say thee nay,</l>
-        <l gn="313" n="313" rhyme="a" form="verse">Her feeble force will yield at length,</l>
-        <l gn="314" n="314" rhyme="b" form="verse">When craft hath taught her thus to say:</l>
-      </lg>
-      <lg type="couplet">
-        <l gn="315" n="315" rhyme="c" rend="indent(2)" form="verse">&#8220;Had women been so strong as men,</l>
-        <l gn="316" n="316" rhyme="c" rend="indent(2)" form="verse">In faith, you had not had it then.&#8221;</l>
-      </lg>
-      <lg type="quatrain">
-        <l gn="317" n="317" rhyme="a" form="verse">The wiles and guiles that women work,</l>
-        <l gn="318" n="318" rhyme="b" form="verse">Dissembled with an outward show,</l>
-        <l gn="319" n="319" rhyme="a" form="verse">The tricks and toys that in them lurk,</l>
-        <l gn="320" n="320" rhyme="b" form="verse">The cock that treads them shall not know.</l>
-      </lg>
-      <lg type="couplet">
-        <l gn="321" n="321" rhyme="c" rend="indent(2)" form="verse">Have you not heard it said full oft,</l>
-        <l gn="322" n="322" rhyme="c" rend="indent(2)" form="verse">A woman&#8217;s nay doth stand for nought?</l>
-      </lg>
-      <lg type="quatrain">
-        <l gn="323" n="323" rhyme="a" form="verse">Think women still to strive with men,</l>
-        <l gn="324" n="324" rhyme="b" form="verse">To sin and never for to saint:</l>
-        <l gn="325" n="325" rhyme="a" form="verse">There is no heaven, be holy then,</l>
-        <l gn="326" n="326" rhyme="b" form="verse">When time with age shall them attaint.</l>
-      </lg>
-      <lg type="couplet">
-        <l gn="327" n="327" rhyme="c" rend="indent(2)" form="verse">Were kisses all the joys in bed,</l>
-        <l gn="328" n="328" rhyme="c" rend="indent(2)" form="verse">One woman would another wed.</l>
-      </lg>
-      <lg type="quatrain">
-        <l gn="329" n="329" rhyme="a" form="verse">But soft, enough&#8212;too much, I fear&#8212;</l>
-        <l gn="330" n="330" rhyme="b" form="verse">Lest that my mistress hear my song;</l>
-        <l gn="331" n="331" rhyme="a" form="verse">She will not stick to round me on th&#8217; ear,</l>
-        <l gn="332" n="332" rhyme="b" form="verse">To teach my tongue to be so long.</l>
-      </lg>
-      <lg type="couplet">
-        <l gn="333" n="333" rhyme="c" rend="indent(2)" form="verse">Yet will she blush, here be it said,</l>
-        <l gn="334" n="334" rhyme="c" rend="indent(2)" form="verse">To hear her secrets so bewray&#8217;d.</l>
+      <lg type="stanzasmall">
+        <lg type="quatrain">
+          <l gn="329" n="329" rhyme="a" form="verse">But soft, enough&#8212;too much, I fear&#8212;</l>
+          <l gn="330" n="330" rhyme="b" form="verse">Lest that my mistress hear my song;</l>
+          <l gn="331" n="331" rhyme="a" form="verse">She will not stick to round me on th&#8217; ear,</l>
+          <l gn="332" n="332" rhyme="b" form="verse">To teach my tongue to be so long.</l>
+        </lg>
+        <lg type="couplet">
+          <l gn="333" n="333" rhyme="c" rend="indent(2)" form="verse">Yet will she blush, here be it said,</l>
+          <l gn="334" n="334" rhyme="c" rend="indent(2)" form="verse">To hear her secrets so bewray&#8217;d.</l>
+        </lg>
       </lg>
     </lg>
     <lg type="stanza" num="19">
       <title>XIX</title>
-      <lg type="quatrain">
-        <l gn="335" n="335" rhyme="a" form="verse">Live with me and be my love,</l>
-        <l gn="336" n="336" rhyme="b" form="verse">And we will all the pleasures prove</l>
-        <l gn="337" n="337" rhyme="a" form="verse">That hills and valleys, dales and fields,</l>
-        <l gn="338" n="338" rhyme="b" form="verse">And all the craggy mountains yield.</l>
+      <lg type="stanzasmall">
+        <lg type="quatrain">
+          <l gn="335" n="335" rhyme="a" form="verse">Live with me and be my love,</l>
+          <l gn="336" n="336" rhyme="b" form="verse">And we will all the pleasures prove</l>
+          <l gn="337" n="337" rhyme="a" form="verse">That hills and valleys, dales and fields,</l>
+          <l gn="338" n="338" rhyme="b" form="verse">And all the craggy mountains yield.</l>
+        </lg>
       </lg>
-      <lg type="quatrain">
-        <l gn="339" n="339" rhyme="a" form="verse">There will we sit upon the rocks,</l>
-        <l gn="340" n="340" rhyme="b" form="verse">And see the shepherds feed their flocks,</l>
-        <l gn="341" n="341" rhyme="a" form="verse">By shallow rivers, by whose falls</l>
-        <l gn="342" n="342" rhyme="b" form="verse">Melodious birds sing madrigals.</l>
+      <lg type="stanzasmall">
+        <lg type="quatrain">
+          <l gn="339" n="339" rhyme="a" form="verse">There will we sit upon the rocks,</l>
+          <l gn="340" n="340" rhyme="b" form="verse">And see the shepherds feed their flocks,</l>
+          <l gn="341" n="341" rhyme="a" form="verse">By shallow rivers, by whose falls</l>
+          <l gn="342" n="342" rhyme="b" form="verse">Melodious birds sing madrigals.</l>
+        </lg>
       </lg>
-      <lg type="quatrain">
-        <l gn="343" n="343" rhyme="a" form="verse">There will I make thee a bed of roses,</l>
-        <l gn="344" n="344" rhyme="b" form="verse">With a thousand fragrant posies,</l>
-        <l gn="345" n="345" rhyme="a" form="verse">A cap of flowers, and a kirtle</l>
-        <l gn="346" n="346" rhyme="b" form="verse">Embroidered all with leaves of myrtle;</l>
+      <lg type="stanzasmall">
+        <lg type="quatrain">
+          <l gn="343" n="343" rhyme="a" form="verse">There will I make thee a bed of roses,</l>
+          <l gn="344" n="344" rhyme="b" form="verse">With a thousand fragrant posies,</l>
+          <l gn="345" n="345" rhyme="a" form="verse">A cap of flowers, and a kirtle</l>
+          <l gn="346" n="346" rhyme="b" form="verse">Embroidered all with leaves of myrtle;</l>
+        </lg>
       </lg>
-      <lg type="quatrain">
-        <l gn="347" n="347" rhyme="a" form="verse">A belt of straw and ivy buds,</l>
-        <l gn="348" n="348" rhyme="b" form="verse">With coral clasps and amber studs:</l>
-        <l gn="349" n="349" rhyme="a" form="verse">And if these pleasures may thee move,</l>
-        <l gn="350" n="350" rhyme="b" form="verse">Then live with me, and be my love.</l>
+      <lg type="stanzasmall">
+        <lg type="quatrain">
+          <l gn="347" n="347" rhyme="a" form="verse">A belt of straw and ivy buds,</l>
+          <l gn="348" n="348" rhyme="b" form="verse">With coral clasps and amber studs:</l>
+          <l gn="349" n="349" rhyme="a" form="verse">And if these pleasures may thee move,</l>
+          <l gn="350" n="350" rhyme="b" form="verse">Then live with me, and be my love.</l>
+        </lg>
       </lg>
       <subtitle>Love&#8217;s Answer</subtitle>
-      <lg type="quatrain">
-        <l gn="351" n="351" rhyme="a" form="verse">If that the world and love were young,</l>
-        <l gn="352" n="352" rhyme="b" form="verse">And truth in every shepherd&#8217;s tongue,</l>
-        <l gn="353" n="353" rhyme="a" form="verse">These pretty pleasures might me move,</l>
-        <l gn="354" n="354" rhyme="b" form="verse">To live with thee and be thy love.</l>
+      <lg type="stanzasmall">
+        <lg type="quatrain">
+          <l gn="351" n="351" rhyme="a" form="verse">If that the world and love were young,</l>
+          <l gn="352" n="352" rhyme="b" form="verse">And truth in every shepherd&#8217;s tongue,</l>
+          <l gn="353" n="353" rhyme="a" form="verse">These pretty pleasures might me move,</l>
+          <l gn="354" n="354" rhyme="b" form="verse">To live with thee and be thy love.</l>
+        </lg>
       </lg>
     </lg>
     <lg type="stanza" num="20">

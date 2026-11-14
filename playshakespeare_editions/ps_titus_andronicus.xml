@@ -18,11 +18,11 @@
     <title type="translated" xml:lang="it">Tito Andronico</title>
     <title type="translated" xml:lang="ja">タイタス・アンドロニカス</title>
     <title type="translated" xml:lang="lv">Tits Androniks</title>
-    <title type="translated" xml:lang="pt">Tito Andr&#244;nico</title>
+    <title type="translated" xml:lang="pt">Tito Andrônico</title>
     <title type="translated" xml:lang="sr">Tit Andronik</title>
     <title type="translated" xml:lang="sk">Titus Andronikus</title>
     <title type="translated" xml:lang="sw">Titus Andronicus</title>
-    <title type="translated" xml:lang="es">Tito Andr&#243;nico</title>
+    <title type="translated" xml:lang="es">Tito Andrónico</title>
     <title type="translated" xml:lang="uk">Тит Андронік</title>
   </titleStmt>
   <authors>
@@ -34,13 +34,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2025">2005-2025</date>
-      <availability status="restricted">
+      <date from="2005" to="2026">2005-2026</date>
+      <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="5.4"/>
+      <edition n="6.0" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="Titus Andronicus">
@@ -371,7 +371,8 @@
       </sp>
       <stage sgn="69.01" sn="69.01">
         <dir>Sound drums and trumpets, and then enter two of Titus&#8217; sons Martius and Mutius; and then two Men bearing a coffin covered with black; then two other sons, Lucius and Quintus. Then Titus Andronicus; and then Tamora, the Queen of Goths, and her three sons Alarbus, Chiron, and Demetrius; with Aaron the Moor, and others as many as can be.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
         <action type="enter">
           <actor>MART.</actor>
           <actor>MUT.</actor>
@@ -398,7 +399,7 @@
         <l gn="71" n="71" form="verse">Lo, as the bark that hath discharg&#8217;d his fraught</l>
         <l gn="72" n="72" form="verse">Returns with precious lading to the bay</l>
         <l gn="73" n="73" form="verse">From whence at first she weigh&#8217;d her anchorage,</l>
-        <l gn="74" n="74" form="verse">Cometh Andronicus, bound with laurelboughs,</l>
+        <l gn="74" n="74" form="verse">Cometh Andronicus, bound with laurel boughs,</l>
         <l gn="75" n="75" form="verse">To re-salute his country with his tears,</l>
         <l gn="76" n="76" form="verse">Tears of true joy for his return to Rome.</l>
         <l gn="77" n="77" form="verse">Thou great defender of this Capitol,</l>
@@ -431,7 +432,8 @@
         <speaker long="Lucius">LUC.</speaker>
         <l gn="96" n="96" form="verse">Give us the proudest prisoner of the Goths,</l>
         <l gn="97" n="97" form="verse">That we may hew his limbs and on a pile</l>
-        <l gn="98" n="98" form="verse"><foreign xml:lang="la">Ad manes fratrum</foreign> sacrifice his flesh</l>
+        <l gn="98" n="98" form="verse">
+          <foreign xml:lang="la">Ad manes fratrum</foreign> sacrifice his flesh</l>
         <l gn="99" n="99" form="verse">Before this earthy prison of their bones,</l>
         <l gn="100" n="100" form="verse">That so the shadows be not unappeas&#8217;d,</l>
         <l gn="101" n="101" form="verse">Nor we disturb&#8217;d with prodigies on earth.</l>
@@ -534,7 +536,8 @@
         <l gn="149" n="149" form="verse">Make this his latest farewell to their souls.</l>
         <stage sgn="149.01" sn="149.01">
           <dir>Sound trumpets, and lay the coffin in the tomb.</dir>
-          <action type="action"/>
+          <action type="action">
+	</action>
         </stage>
         <l gn="150" n="150" form="verse">In peace and honor rest you here, my sons,</l>
         <l gn="151" n="151" form="verse">Rome&#8217;s readiest champions, repose you here in rest,</l>
@@ -728,7 +731,7 @@
         <l gn="254" n="253" form="verse">Thanks, noble Titus, father of my life!</l>
         <l gn="255" n="254" form="verse">How proud I am of thee and of thy gifts</l>
         <l gn="256" n="255" form="verse">Rome shall record, and when I do forget</l>
-        <l gn="257" n="256" form="verse">The least of these unspeakabledeserts,</l>
+        <l gn="257" n="256" form="verse">The least of these unspeakable deserts,</l>
         <l gn="258" n="257" form="verse">Romans, forget your fealty to me.</l>
       </sp>
       <sp>
@@ -753,7 +756,7 @@
           </action>
         </stage>
         <l gn="262" n="261" form="verse">A goodly lady, trust me, of the hue</l>
-        <l gn="263" n="262" form="verse">That I would choose were I to choose anew.⁠&#8212;</l>
+        <l gn="263" n="262" form="verse">That I would choose were I to choose anew.&#8288;&#8212;</l>
         <l gn="264" n="263" form="verse">Clear up, fair queen, that cloudy countenance;</l>
         <l gn="265" n="264" form="verse">Though chance of war hath wrought this change of cheer,</l>
         <l gn="266" n="265" form="verse">Thou com&#8217;st not to be made a scorn in Rome;</l>
@@ -803,7 +806,8 @@
       </sp>
       <sp>
         <speaker long="Marcus Andronicus">MARC.</speaker>
-        <l gn="281" n="280" form="verse"><foreign xml:lang="la">Suum cuique</foreign> is our Roman justice:</l>
+        <l gn="281" n="280" form="verse">
+          <foreign xml:lang="la">Suum cuique</foreign> is our Roman justice:</l>
         <l gn="282" n="281" form="verse">This prince in justice seizeth but his own.</l>
       </sp>
       <sp>
@@ -938,7 +942,7 @@
       </sp>
       <sp>
         <speaker long="Saturninus">SAT.</speaker>
-        <l gn="313" n="309" form="verse">But go thy ways, go give that changingpiece</l>
+        <l gn="313" n="309" form="verse">But go thy ways, go give that changing piece</l>
         <l gn="314" n="310" form="verse">To him that flourish&#8217;d for her with his sword.</l>
         <l gn="315" n="311" form="verse">A valiant son-in-law thou shalt enjoy,</l>
         <l gn="316" n="312" form="verse">One fit to bandy with thy lawless sons,</l>
@@ -1088,11 +1092,11 @@
       </stage>
       <sp>
         <speaker long="Marcus Andronicus">MARC.</speaker>
-        <l gn="374" n="370" form="verse">Brother, for in that name doth nature plead⁠&#8212;</l>
+        <l gn="374" n="370" form="verse">Brother, for in that name doth nature plead&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Martius">MART.</speaker>
-        <l gn="375" n="371" form="verse">Father, and in that name doth nature speak⁠&#8212;</l>
+        <l gn="375" n="371" form="verse">Father, and in that name doth nature speak&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Titus Andronicus">TIT.</speaker>
@@ -1100,11 +1104,11 @@
       </sp>
       <sp>
         <speaker long="Marcus Andronicus">MARC.</speaker>
-        <l gn="377" n="373" form="verse">Renowmed Titus, more than half my soul⁠&#8212;</l>
+        <l gn="377" n="373" form="verse">Renowmed Titus, more than half my soul&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Lucius">LUC.</speaker>
-        <l gn="378" n="374" form="verse">Dear father, soul and substance of us all⁠&#8212;</l>
+        <l gn="378" n="374" form="verse">Dear father, soul and substance of us all&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Marcus Andronicus">MARC.</speaker>
@@ -1254,7 +1258,7 @@
         <l gn="442" n="437" form="verse">For good Lord Titus&#8217; innocence in all,</l>
         <l gn="443" n="438" form="verse">Whose fury not dissembled speaks his griefs.</l>
         <l gn="444" n="439" form="verse">Then at my suit look graciously on him;</l>
-        <l gn="445" n="440" form="verse">Lose not so noble a friend on vainsuppose,</l>
+        <l gn="445" n="440" form="verse">Lose not so noble a friend on vain suppose,</l>
         <l gn="446" n="441" form="verse">Nor with sour looks afflict his gentle heart.</l>
         <stage sgn="446.01" sn="441.01">
           <dir>Aside to Saturnine.</dir>
@@ -1276,8 +1280,8 @@
         <l gn="457" n="452" form="verse">The cruel father and his traitorous sons,</l>
         <l gn="458" n="453" form="verse">To whom I sued for my dear son&#8217;s life;</l>
         <l gn="459" n="454" form="verse">And make them know what &#8217;tis to let a queen</l>
-        <l gn="460" n="455" form="verse">Kneel in the streets and beg for grace in vain.⁠&#8212;</l>
-        <l gn="461" n="456" form="verse">Come, come, sweet emperor&#8212;come, Andronicus⁠&#8212;</l>
+        <l gn="460" n="455" form="verse">Kneel in the streets and beg for grace in vain.&#8288;&#8212;</l>
+        <l gn="461" n="456" form="verse">Come, come, sweet emperor&#8212;come, Andronicus&#8288;&#8212;</l>
         <l gn="462" n="457" form="verse">Take up this good old man, and cheer the heart</l>
         <l gn="463" n="458" form="verse">That dies in tempest of thy angry frown.</l>
       </sp>
@@ -1383,7 +1387,8 @@
           <actor>BAS.</actor>
           <actor>LAV.</actor>
         </action>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
     </scene>
   </act>
@@ -1440,7 +1445,7 @@
       </stage>
       <sp>
         <speaker long="Demetrius">DEM.</speaker>
-        <l gn="526" n="26" form="verse">Chiron, thy years wantswit, thy wits wants edge,</l>
+        <l gn="526" n="26" form="verse">Chiron, thy years wants wit, thy wits wants edge,</l>
         <l gn="527" n="27" form="verse">And manners, to intrude where I am grac&#8217;d,</l>
         <l gn="528" n="28" form="verse">And may, for aught thou knowest, affected be.</l>
       </sp>
@@ -1638,7 +1643,7 @@
         <l gn="624" n="118" form="verse">Single you thither then this dainty doe,</l>
         <l gn="625" n="119" form="verse">And strike her home by force, if not by words;</l>
         <l gn="626" n="120" form="verse">This way, or not at all, stand you in hope.</l>
-        <l gn="627" n="121" form="verse">Come, come, our empress, with her sacredwit</l>
+        <l gn="627" n="121" form="verse">Come, come, our empress, with her sacred wit</l>
         <l gn="628" n="122" form="verse">To villainy and vengeance consecrate,</l>
         <l gn="629" n="123" form="verse">Will we acquaint withal what we intend,</l>
         <l gn="630" n="124" form="verse">And she shall file our engines with advice,</l>
@@ -1657,9 +1662,12 @@
       </sp>
       <sp>
         <speaker long="Demetrius">DEM.</speaker>
-        <l gn="640" n="134" form="verse"><foreign xml:lang="la">Sit fas aut nefas</foreign>, till I find the stream</l>
+        <l gn="640" n="134" form="verse">
+          <foreign xml:lang="la">Sit fas aut nefas</foreign>, till I find the stream</l>
         <l gn="641" n="135" form="verse">To cool this heat, a charm to calm these fits,</l>
-        <l gn="642" n="136" form="verse"><foreign xml:lang="la">Per Stygia, per manes vehor</foreign>.</l>
+        <l gn="642" n="136" form="verse">
+          <foreign xml:lang="la">Per Stygia, per manes vehor.</foreign>
+        </l>
       </sp>
       <stage sgn="642.01" sn="136.01">
         <dir>Exeunt.</dir>
@@ -1711,7 +1719,8 @@
         <l gn="652" n="10" form="verse">But dawning day new comfort hath inspir&#8217;d.</l>
         <stage sgn="652.01" sn="10.01">
           <dir>Here a cry of hounds, and wind horns in a peal.</dir>
-          <action type="sound"/>
+          <action type="sound">
+	</action>
         </stage>
         <stage sgn="652.02" sn="10.02">
           <dir>Then enter Saturninus, Tamora, Bassianus, Lavinia, Chiron, Demetrius, and their Attendants.</dir>
@@ -1722,7 +1731,7 @@
             <actor>LAV.</actor>
             <actor>CHI.</actor>
             <actor>DEM.</actor>
-            <actor>Attendants</actor>
+            <actor>ATTENDANTS.</actor>
           </action>
         </stage>
         <l gn="653" n="11" form="verse">Many good morrows to your Majesty;</l>
@@ -1731,7 +1740,7 @@
       </sp>
       <sp>
         <speaker long="Saturninus">SAT.</speaker>
-        <l gn="656" n="14" form="verse">And you have rung it lustily, my lords⁠&#8212;</l>
+        <l gn="656" n="14" form="verse">And you have rung it lustily, my lords&#8288;&#8212;</l>
         <l gn="657" n="15" form="verse">Somewhat too early for new-married ladies.</l>
       </sp>
       <sp>
@@ -1805,6 +1814,8 @@
         <scenepersona short="MART.">Martius</scenepersona>
         <scenepersona short="SAT.">Emperor Saturnine</scenepersona>
         <scenepersona short="LUC.">Lucius</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
+        <scenepersona short="TIT.">Titus Andronicus</scenepersona>
       </scenepersonae>
       <stage sgn="671.02" sn="0.01">
         <dir>Enter Aaron alone with a bag of gold.</dir>
@@ -1909,14 +1920,14 @@
       <sp>
         <speaker long="Bassianus">BAS.</speaker>
         <l gn="726" n="55" form="verse">Who have we here? Rome&#8217;s royal Emperess,</l>
-        <l gn="727" n="56" form="verse">Unfurnish&#8217;d of her well-beseemingtroop?</l>
+        <l gn="727" n="56" form="verse">Unfurnish&#8217;d of her well-beseeming troop?</l>
         <l gn="728" n="57" form="verse">Or is it Dian habited like her,</l>
         <l gn="729" n="58" form="verse">Who hath abandoned her holy groves</l>
         <l gn="730" n="59" form="verse">To see the general hunting in this forest?</l>
       </sp>
       <sp>
         <speaker long="Tamora">TAM.</speaker>
-        <l gn="731" n="60" form="verse">Saucycontroller of my private steps!</l>
+        <l gn="731" n="60" form="verse">Saucy controller of my private steps!</l>
         <l gn="732" n="61" form="verse">Had I the pow&#8217;r that some say Dian had,</l>
         <l gn="733" n="62" form="verse">Thy temples should be planted presently</l>
         <l gn="734" n="63" form="verse">With horns, as was Actaeon&#8217;s, and the hounds</l>
@@ -1934,7 +1945,7 @@
       </sp>
       <sp>
         <speaker long="Bassianus">BAS.</speaker>
-        <l gn="743" n="72" form="verse">Believe me, Queen, your swartCimmeriant</l>
+        <l gn="743" n="72" form="verse">Believe me, Queen, your swart Cimmeriant</l>
         <l gn="744" n="73" form="verse">Doth make your honor of his body&#8217;s hue,</l>
         <l gn="745" n="74" form="verse">Spotted, detested, and abominable.</l>
         <l gn="746" n="75" form="verse">Why are you sequest&#8217;red from all your train,</l>
@@ -2043,7 +2054,7 @@
         <speaker long="Demetrius">DEM.</speaker>
         <l gn="793" n="122" form="verse">Stay, madam, here is more belongs to her:</l>
         <l gn="794" n="123" form="verse">First thrash the corn, then after burn the straw.</l>
-        <l gn="795" n="124" form="verse">This minionstood upon her chastity,</l>
+        <l gn="795" n="124" form="verse">This minion stood upon her chastity,</l>
         <l gn="796" n="125" form="verse">Upon her nuptial vow, her loyalty,</l>
         <l gn="797" n="126" form="verse">And with that painted hope braves your mightiness;</l>
         <l gn="798" n="127" form="verse">And shall she carry this unto her grave?</l>
@@ -2067,7 +2078,7 @@
       </sp>
       <sp>
         <speaker long="Lavinia">LAV.</speaker>
-        <l gn="807" n="136" form="verse">O Tamora, thou bearest a woman&#8217;s face⁠&#8212;</l>
+        <l gn="807" n="136" form="verse">O Tamora, thou bearest a woman&#8217;s face&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Tamora">TAM.</speaker>
@@ -2089,7 +2100,7 @@
         <l gn="814" n="143" form="verse">O, do not learn her wrath&#8212;she taught it thee;</l>
         <l gn="815" n="144" form="verse">The milk thou suck&#8217;st from her did turn to marble,</l>
         <l gn="816" n="145" form="verse">Even at thy teat thou hadst thy tyranny;</l>
-        <l gn="817" n="146" form="verse">Yet every mother breeds not sons alike⁠&#8212;</l>
+        <l gn="817" n="146" form="verse">Yet every mother breeds not sons alike&#8288;&#8212;</l>
         <stage sgn="817.01" sn="146.01">
           <dir>To Chiron.</dir>
           <action type="speak">
@@ -2106,7 +2117,7 @@
       <sp>
         <speaker long="Lavinia">LAV.</speaker>
         <l gn="820" n="149" form="verse">&#8217;Tis true, the raven doth not hatch a lark,</l>
-        <l gn="821" n="150" form="verse">Yet have I heard&#8212;O, could I find it now!⁠&#8212;</l>
+        <l gn="821" n="150" form="verse">Yet have I heard&#8212;O, could I find it now!&#8288;&#8212;</l>
         <l gn="822" n="151" form="verse">The lion, mov&#8217;d with pity, did endure</l>
         <l gn="823" n="152" form="verse">To have his princely paws par&#8217;d all away.</l>
         <l gn="824" n="153" form="verse">Some say that ravens foster forlorn children</l>
@@ -2148,7 +2159,7 @@
       <sp>
         <speaker long="Lavinia">LAV.</speaker>
         <l gn="844" n="173" form="verse">&#8217;Tis present death I beg, and one thing more</l>
-        <l gn="845" n="174" form="verse">That womanhooddenies my tongue to tell.</l>
+        <l gn="845" n="174" form="verse">That womanhood denies my tongue to tell.</l>
         <l gn="846" n="175" form="verse">O, keep me from their worse than killing lust,</l>
         <l gn="847" n="176" form="verse">And tumble me into some loathsome pit,</l>
         <l gn="848" n="177" form="verse">Where never man&#8217;s eye may behold my body:</l>
@@ -2166,8 +2177,8 @@
       <sp>
         <speaker long="Lavinia">LAV.</speaker>
         <l gn="853" n="182" form="verse">No grace? No womanhood? Ah, beastly creature,</l>
-        <l gn="854" n="183" form="verse">The blot and enemy to our generalname!</l>
-        <l gn="855" n="184" form="verse">Confusion fall⁠&#8212;</l>
+        <l gn="854" n="183" form="verse">The blot and enemy to our general name!</l>
+        <l gn="855" n="184" form="verse">Confusion fall&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Chiron">CHI.</speaker>
@@ -2305,11 +2316,11 @@
         <l gn="898" n="227" form="verse">A precious ring that lightens all this hole,</l>
         <l gn="899" n="228" form="verse">Which, like a taper in some monument,</l>
         <l gn="900" n="229" form="verse">Doth shine upon the dead man&#8217;s earthy cheeks,</l>
-        <l gn="901" n="230" form="verse">And shows the raggedentrails of this pit:</l>
+        <l gn="901" n="230" form="verse">And shows the ragged entrails of this pit:</l>
         <l gn="902" n="231" form="verse">So pale did shine the moon on Pyramus</l>
         <l gn="903" n="232" form="verse">When he by night lay bath&#8217;d in maiden blood.</l>
-        <l gn="904" n="233" form="verse">O brother, help me with thy fainting hand⁠&#8212;</l>
-        <l gn="905" n="234" form="verse">If fear hath made thee faint, as me it hath⁠&#8212;</l>
+        <l gn="904" n="233" form="verse">O brother, help me with thy fainting hand&#8288;&#8212;</l>
+        <l gn="905" n="234" form="verse">If fear hath made thee faint, as me it hath&#8288;&#8212;</l>
         <l gn="906" n="235" form="verse">Out of this fell devouring receptacle,</l>
         <l gn="907" n="236" form="verse">As hateful as Cocytus&#8217; misty mouth.</l>
       </sp>
@@ -2373,7 +2384,7 @@
         <dir>Enter Tamora with Attendants, Titus Andronicus, and Lucius.</dir>
         <action type="enter">
           <actor>TAM.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
           <actor>TIT.</actor>
           <actor>LUC.</actor>
         </action>
@@ -2460,10 +2471,10 @@
           </action>
         </stage>
         <l gn="952" n="281" form="verse">Two of thy whelps, fell curs of bloody kind,</l>
-        <l gn="953" n="282" form="verse">Have here bereft my brother of his life.⁠&#8212;</l>
+        <l gn="953" n="282" form="verse">Have here bereft my brother of his life.&#8288;&#8212;</l>
         <l gn="954" n="283" form="verse">Sirs, drag them from the pit unto the prison,</l>
         <l gn="955" n="284" form="verse">There let them bide until we have devis&#8217;d</l>
-        <l gn="956" n="285" form="verse">Some never-heard-of tortering pain for them.</l>
+        <l gn="956" n="285" form="verse">Some never-heard-of torturing pain for them.</l>
       </sp>
       <sp>
         <speaker long="Tamora">TAM.</speaker>
@@ -2474,8 +2485,8 @@
         <speaker long="Titus Andronicus">TIT.</speaker>
         <l gn="959" n="288" form="verse">High Emperor, upon my feeble knee</l>
         <l gn="960" n="289" form="verse">I beg this boon, with tears not lightly shed,</l>
-        <l gn="961" n="290" form="verse">That this fell fault of my accursed sons⁠&#8212;</l>
-        <l gn="962" n="291" form="verse">Accursed, if the fault be prov&#8217;d in them⁠&#8212;</l>
+        <l gn="961" n="290" form="verse">That this fell fault of my accursed sons&#8288;&#8212;</l>
+        <l gn="962" n="291" form="verse">Accursed, if the fault be prov&#8217;d in them&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Saturninus">SAT.</speaker>
@@ -2580,7 +2591,8 @@
       </stage>
       <stage sgn="987.02" sn="10.02">
         <dir>Wind horns. Enter Marcus from hunting.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
         <action type="enter">
           <actor>MARC.</actor>
         </action>
@@ -2615,7 +2627,7 @@
         <l gn="1013" n="36" form="verse">Sorrow concealed, like an oven stopp&#8217;d,</l>
         <l gn="1014" n="37" form="verse">Doth burn the heart to cinders where it is.</l>
         <l gn="1015" n="38" form="verse">Fair Philomela, why, she but lost her tongue,</l>
-        <l gn="1016" n="39" form="verse">And in a tedioussampler sew&#8217;d her mind;</l>
+        <l gn="1016" n="39" form="verse">And in a tedious sampler sew&#8217;d her mind;</l>
         <l gn="1017" n="40" form="verse">But, lovely niece, that mean is cut from thee.</l>
         <l gn="1018" n="41" form="verse">A craftier Tereus, cousin, hast thou met,</l>
         <l gn="1019" n="42" form="verse">And he hath cut those pretty fingers off</l>
@@ -2739,7 +2751,7 @@
       <sp>
         <speaker long="Titus Andronicus">TIT.</speaker>
         <l gn="1064" n="30" form="verse">Ah, Lucius, for thy brothers let me plead.</l>
-        <l gn="1065" n="31" form="verse">Grave tribunes, once more I entreat of you⁠&#8212;</l>
+        <l gn="1065" n="31" form="verse">Grave tribunes, once more I entreat of you&#8288;&#8212;</l>
       </sp>
       <sp>
         <speaker long="Lucius">LUC.</speaker>
@@ -3074,7 +3086,7 @@
       <sp>
         <speaker long="Aaron">AAR.</speaker>
         <l gn="1236" n="200" form="verse">I go, Andronicus, and for thy hand</l>
-        <l gn="1237" n="201" form="verse">Lookby and by to have thy sons with thee.</l>
+        <l gn="1237" n="201" form="verse">Look by and by to have thy sons with thee.</l>
         <stage sgn="1237.01" sn="201.01">
           <dir>Aside.</dir>
           <action type="aside">
@@ -3114,7 +3126,7 @@
       <sp>
         <speaker long="Marcus Andronicus">MARC.</speaker>
         <l gn="1251" n="214" form="verse">O brother, speak with possibility,</l>
-        <l gn="1252" n="215" form="verse">And do not break into these deepextremes.</l>
+        <l gn="1252" n="215" form="verse">And do not break into these deep extremes.</l>
       </sp>
       <sp>
         <speaker long="Titus Andronicus">TIT.</speaker>
@@ -3154,7 +3166,7 @@
         <l gn="1271" n="234" form="verse">Worthy Andronicus, ill art thou repaid</l>
         <l gn="1272" n="235" form="verse">For that good hand thou sent&#8217;st the Emperor.</l>
         <l gn="1273" n="236" form="verse">Here are the heads of thy two noble sons,</l>
-        <l gn="1274" n="237" form="verse">And here&#8217;s thy hand, in scorn to thee sent back⁠&#8212;</l>
+        <l gn="1274" n="237" form="verse">And here&#8217;s thy hand, in scorn to thee sent back&#8288;&#8212;</l>
         <l gn="1275" n="238" form="verse">Thy grief their sports! Thy resolution mock&#8217;d!</l>
         <l gn="1276" n="239" form="verse">That woe is me to think upon thy woes,</l>
         <l gn="1277" n="240" form="verse">More than remembrance of my father&#8217;s death.</l>
@@ -3285,7 +3297,8 @@
       </scenepersonae>
       <stage sgn="1337.02" sn="0.01">
         <dir>A banquet set out.</dir>
-        <action type="action"/>
+        <action type="action">
+	</action>
       </stage>
       <stage sgn="1337.03" sn="0.02">
         <dir>Enter Titus Andronicus, Marcus, Lavinia, and the boy, young Lucius.</dir>
@@ -3301,7 +3314,7 @@
         <l gn="1338" n="1" form="verse">So, so, now sit, and look you eat no more</l>
         <l gn="1339" n="2" form="verse">Than will preserve just so much strength in us</l>
         <l gn="1340" n="3" form="verse">As will revenge these bitter woes of ours.</l>
-        <l gn="1341" n="4" form="verse">Marcus, unknit that sorrow-wreathenknot;</l>
+        <l gn="1341" n="4" form="verse">Marcus, unknit that sorrow-wreathen knot;</l>
         <l gn="1342" n="5" form="verse">Thy niece and I, poor creatures, want our hands</l>
         <l gn="1343" n="6" form="verse">And cannot passionate our tenfold grief</l>
         <l gn="1344" n="7" form="verse">With folded arms. This poor right hand of mine</l>
@@ -3340,7 +3353,7 @@
         <l gn="1364" n="27" form="verse">To bid Aeneas tell the tale twice o&#8217;er</l>
         <l gn="1365" n="28" form="verse">How Troy was burnt and he made miserable?</l>
         <l gn="1366" n="29" form="verse">O, handle not the theme, to talk of hands,</l>
-        <l gn="1367" n="30" form="verse">Lest we rememberstill that we have none.</l>
+        <l gn="1367" n="30" form="verse">Lest we remember still that we have none.</l>
         <l gn="1368" n="31" form="verse">Fie, fie, how franticly I square my talk,</l>
         <l gn="1369" n="32" form="verse">As if we should forget we had no hands,</l>
         <l gn="1370" n="33" form="verse">If Marcus did not name the word of hands!</l>
@@ -3365,7 +3378,7 @@
       <sp>
         <speaker long="Marcus Andronicus">MARC.</speaker>
         <l gn="1385" n="48" form="verse">Alas, the tender boy, in passion mov&#8217;d,</l>
-        <l gn="1386" n="49" form="verse">Doth weep to see his grandsire&#8217;sheaviness.</l>
+        <l gn="1386" n="49" form="verse">Doth weep to see his grandsire&#8217;s heaviness.</l>
       </sp>
       <sp>
         <speaker long="Titus Andronicus">TIT.</speaker>
@@ -3416,7 +3429,7 @@
         <l gn="1407" n="70" form="verse">For thou hast done a charitable deed.</l>
         <l gn="1408" n="71" form="verse">Give me thy knife, I will insult on him,</l>
         <l gn="1409" n="72" form="verse">Flattering myself as if it were the Moor</l>
-        <l gn="1410" n="73" form="verse">Come hither purposely to poison me.⁠&#8212;</l>
+        <l gn="1410" n="73" form="verse">Come hither purposely to poison me.&#8288;&#8212;</l>
         <l gn="1411" n="74" form="verse">There&#8217;s for thyself, and that&#8217;s for Tamora.</l>
         <l gn="1412" n="75" form="verse">Ah, sirrah!</l>
         <l gn="1413" n="76" form="verse">Yet I think we are not brought so low,</l>
@@ -3507,14 +3520,14 @@
         <speaker long="Young Lucius">Y. LUC.</speaker>
         <l gn="1438" n="16" form="verse">My lord, I know not, I, nor can I guess,</l>
         <l gn="1439" n="17" form="verse">Unless some fit or frenzy do possess her;</l>
-        <l gn="1440" n="18" form="verse">For I have heard my grandsire say fulloft,</l>
+        <l gn="1440" n="18" form="verse">For I have heard my grandsire say full oft,</l>
         <l gn="1441" n="19" form="verse">Extremity of griefs would make men mad;</l>
         <l gn="1442" n="20" form="verse">And I have read that Hecuba of Troy</l>
         <l gn="1443" n="21" form="verse">Ran mad for sorrow. That made me to fear,</l>
         <l gn="1444" n="22" form="verse">Although, my lord, I know my noble aunt</l>
         <l gn="1445" n="23" form="verse">Loves me as dear as e&#8217;er my mother did,</l>
         <l gn="1446" n="24" form="verse">And would not, but in fury, fright my youth,</l>
-        <l gn="1447" n="25" form="verse">Which made me down to throw my books, and fly⁠&#8212;</l>
+        <l gn="1447" n="25" form="verse">Which made me down to throw my books, and fly&#8288;&#8212;</l>
         <l gn="1448" n="26" form="verse">Causeless, perhaps. But pardon me, sweet aunt,</l>
         <l gn="1449" n="27" form="verse">And, madam, if my uncle Marcus go,</l>
         <l gn="1450" n="28" form="verse">I will most willingly attend your ladyship.</l>
@@ -3533,7 +3546,7 @@
         <speaker long="Titus Andronicus">TIT.</speaker>
         <l gn="1452" n="30" form="verse">How now, Lavinia? Marcus, what means this?</l>
         <l gn="1453" n="31" form="verse">Some book there is that she desires to see.</l>
-        <l gn="1454" n="32" form="verse">Which is it, girl, of these?&#8212;Open them, boy.⁠&#8212;</l>
+        <l gn="1454" n="32" form="verse">Which is it, girl, of these?&#8212;Open them, boy.&#8288;&#8212;</l>
         <l gn="1455" n="33" form="verse">But thou art deeper read, and better skill&#8217;d;</l>
         <l gn="1456" n="34" form="verse">Come and take choice of all my library,</l>
         <l gn="1457" n="35" form="verse">And so beguile thy sorrow, till the heavens</l>
@@ -3565,7 +3578,7 @@
         <l gn="1468" n="45" form="verse">Soft, so busily she turns the leaves! Help her.</l>
         <l gn="1469" n="46" form="verse">What would she find? Lavinia, shall I read?</l>
         <l gn="1470" n="47" form="verse">This is the tragic tale of Philomel,</l>
-        <l gn="1471" n="48" form="verse">And treats of Tereus&#8217; treason and his rape⁠&#8212;</l>
+        <l gn="1471" n="48" form="verse">And treats of Tereus&#8217; treason and his rape&#8288;&#8212;</l>
         <l gn="1472" n="49" form="verse">And rape, I fear, was root of thy annoy.</l>
       </sp>
       <sp>
@@ -3634,7 +3647,8 @@
       </sp>
       <sp>
         <speaker long="Titus Andronicus">TIT.</speaker>
-        <l gn="1504" n="81" form="verse"><foreign xml:lang="la">Magni Dominator poli</foreign>,</l>
+        <l gn="1504" n="81" form="verse">
+          <foreign xml:lang="la">Magni Dominator poli</foreign>,</l>
         <l gn="1505" n="82" form="verse">
           <foreign xml:lang="la">Tam lentus audis scelera? Tam lentus vides?</foreign>
         </l>
@@ -3665,7 +3679,7 @@
         <l gn="1524" n="101" form="verse">You are a young huntsman, Marcus, let alone;</l>
         <l gn="1525" n="102" form="verse">And come, I will go get a leaf of brass,</l>
         <l gn="1526" n="103" form="verse">And with a gad of steel will write these words,</l>
-        <l gn="1527" n="104" form="verse">And lay it by. The angry northen wind</l>
+        <l gn="1527" n="104" form="verse">And lay it by. The angry northern wind</l>
         <l gn="1528" n="105" form="verse">Will blow these sands like Sibyl&#8217;s leaves abroad,</l>
         <l gn="1529" n="106" form="verse">And where&#8217;s our lesson then? Boy, what say you?</l>
       </sp>
@@ -3673,7 +3687,7 @@
         <speaker long="Young Lucius">Y. LUC.</speaker>
         <l gn="1530" n="107" form="verse">I say, my lord, that if I were a man,</l>
         <l gn="1531" n="108" form="verse">Their mother&#8217;s bedchamber should not be safe</l>
-        <l gn="1532" n="109" form="verse">For these basebondmen to the yoke of Rome.</l>
+        <l gn="1532" n="109" form="verse">For these base bondmen to the yoke of Rome.</l>
       </sp>
       <sp>
         <speaker long="Marcus Andronicus">MARC.</speaker>
@@ -3762,7 +3776,7 @@
       <sp>
         <speaker long="Young Lucius">Y. LUC.</speaker>
         <l gn="1556" n="4" form="verse">My lords, with all the humbleness I may,</l>
-        <l gn="1557" n="5" form="verse">I greet your honors from Andronicus⁠&#8212;</l>
+        <l gn="1557" n="5" form="verse">I greet your honors from Andronicus&#8288;&#8212;</l>
         <stage sgn="1557.01" sn="5.01">
           <dir>Aside.</dir>
           <action type="aside">
@@ -3792,7 +3806,7 @@
         <l gn="1566" n="14" form="verse">And so I do, and with his gifts present</l>
         <l gn="1567" n="15" form="verse">Your lordships, that, when ever you have need,</l>
         <l gn="1568" n="16" form="verse">You may be armed and appointed well:</l>
-        <l gn="1569" n="17" form="verse">And so I leave you both⁠&#8212;</l>
+        <l gn="1569" n="17" form="verse">And so I leave you both&#8288;&#8212;</l>
         <stage sgn="1569.01" sn="17.01">
           <dir>Aside.</dir>
           <action type="aside">
@@ -3819,10 +3833,12 @@
           </action>
         </stage>
         <l gn="1573" n="20" form="verse">
-          <recite>&#8220;<foreign xml:lang="la">Integer vitae, scelerisque purus,</foreign></recite>
+          <recite>&#8220;<foreign xml:lang="la">Integer vitae, scelerisque purus,</foreign>
+          </recite>
         </l>
         <l gn="1574" n="21" form="verse">
-          <recite><foreign xml:lang="la">Non eget Mauri jaculis, nec arcu.</foreign>&#8221;</recite>
+          <recite>
+            <foreign xml:lang="la">Non eget Mauri jaculis, nec arcu.</foreign>&#8221;</recite>
         </l>
       </sp>
       <sp>
@@ -3845,7 +3861,7 @@
         <l gn="1581" n="28" form="verse">That wound beyond their feeling to the quick.</l>
         <l gn="1582" n="29" form="verse">But were our witty Empress well afoot,</l>
         <l gn="1583" n="30" form="verse">She would applaud Andronicus&#8217; conceit,</l>
-        <l gn="1584" n="31" form="verse">But let her rest in her unrest a while.⁠&#8212;</l>
+        <l gn="1584" n="31" form="verse">But let her rest in her unrest a while.&#8288;&#8212;</l>
         <l gn="1585" n="32" form="verse">And now, young lords, was&#8217;t not a happy star</l>
         <l gn="1586" n="33" form="verse">Led us to Rome, strangers, and more than so,</l>
         <l gn="1587" n="34" form="verse">Captives, to be advanced to this height?</l>
@@ -3855,7 +3871,7 @@
       <sp>
         <speaker long="Demetrius">DEM.</speaker>
         <l gn="1590" n="37" form="verse">But me more good to see so great a lord</l>
-        <l gn="1591" n="38" form="verse">Baselyinsinuate and send us gifts.</l>
+        <l gn="1591" n="38" form="verse">Basely insinuate and send us gifts.</l>
       </sp>
       <sp>
         <speaker long="Aaron">AAR.</speaker>
@@ -3896,7 +3912,8 @@
       </sp>
       <stage sgn="1601.01" sn="48.01">
         <dir>Trumpets sound within.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
       </stage>
       <sp>
         <speaker long="Demetrius">DEM.</speaker>
@@ -4082,7 +4099,7 @@
         <speaker long="Aaron">AAR.</speaker>
         <l gn="1671" n="116" form="verse">Why, there&#8217;s the privilege your beauty bears.</l>
         <l gn="1672" n="117" form="verse">Fie, treacherous hue, that will betray with blushing</l>
-        <l gn="1673" n="118" form="verse">The closeenacts and counsels of thy heart!</l>
+        <l gn="1673" n="118" form="verse">The close enacts and counsels of thy heart!</l>
         <l gn="1674" n="119" form="verse">Here&#8217;s a young lad fram&#8217;d of another leer:</l>
         <l gn="1675" n="120" form="verse">Look how the black slave smiles upon the father,</l>
         <l gn="1676" n="121" form="verse">As who should say, &#8220;Old lad, I am thine own.&#8221;</l>
@@ -4181,7 +4198,7 @@
           </action>
         </stage>
         <l gn="1718" n="163" form="verse">And you must needs bestow her funeral;</l>
-        <l gn="1719" n="164" form="verse">The fields are near, and you are gallantgrooms.</l>
+        <l gn="1719" n="164" form="verse">The fields are near, and you are gallant grooms.</l>
         <l gn="1720" n="165" form="verse">This done, see that you take no longer days,</l>
         <l gn="1721" n="166" form="verse">But send the midwife presently to me.</l>
         <l gn="1722" n="167" form="verse">The midwife and the nurse well made away,</l>
@@ -4252,8 +4269,9 @@
         <speaker long="Titus Andronicus">TIT.</speaker>
         <l gn="1737" n="1" form="verse">Come, Marcus, come; kinsmen, this is the way.</l>
         <l gn="1738" n="2" form="verse">Sir boy, let me see your archery.</l>
-        <l gn="1739" n="3" form="verse">Look ye drawhome enough, and &#8217;tis there straight.</l>
-        <l gn="1740" n="4" form="verse"><foreign xml:lang="la">Terras Astraea reliquit</foreign>;</l>
+        <l gn="1739" n="3" form="verse">Look ye draw home enough, and &#8217;tis there straight.</l>
+        <l gn="1740" n="4" form="verse">
+          <foreign xml:lang="la">Terras Astraea reliquit</foreign>;</l>
         <l gn="1741" n="5" form="verse">Be you rememb&#8217;red, Marcus, she&#8217;s gone, she&#8217;s fled.</l>
         <l gn="1742" n="6" form="verse">Sirs, take you to your tools. You, cousins, shall</l>
         <l gn="1743" n="7" form="verse">Go sound the ocean, and cast your nets;</l>
@@ -4533,7 +4551,7 @@
         <l gn="1860" n="18" form="verse">And blazoning our unjustice every where?</l>
         <l gn="1861" n="19" form="verse">A goodly humor, is it not, my lords?</l>
         <l gn="1862" n="20" form="verse">As who would say, in Rome no justice were.</l>
-        <l gn="1863" n="21" form="verse">But if I live, his feignedecstasies</l>
+        <l gn="1863" n="21" form="verse">But if I live, his feigned ecstasies</l>
         <l gn="1864" n="22" form="verse">Shall be no shelter to these outrages,</l>
         <l gn="1865" n="23" form="verse">But he and his shall know that justice lives</l>
         <l gn="1866" n="24" form="verse">In Saturninus&#8217; health, whom, if he sleep,</l>
@@ -4621,7 +4639,7 @@
         <l gn="1894" n="51" form="verse">That died by law for murder of our brother,</l>
         <l gn="1895" n="52" form="verse">Have by my means been butchered wrongfully?</l>
         <l gn="1896" n="53" form="verse">Go drag the villain hither by the hair,</l>
-        <l gn="1897" n="54" form="verse">Nor age nor honor shall shapeprivilege;</l>
+        <l gn="1897" n="54" form="verse">Nor age nor honor shall shape privilege;</l>
         <l gn="1898" n="55" form="verse">For this proud mock I&#8217;ll be thy slaughter-man,</l>
         <l gn="1899" n="56" form="verse">Sly frantic wretch, that help&#8217;st to make me great,</l>
         <l gn="1900" n="57" form="verse">In hope thyself should govern Rome and me.</l>
@@ -4778,7 +4796,7 @@
       </sp>
       <sp>
         <speaker long="First Goth">1. GOTH.</speaker>
-        <l gn="1962" n="9" form="verse">Braveslip, sprung from the great Andronicus,</l>
+        <l gn="1962" n="9" form="verse">Brave slip, sprung from the great Andronicus,</l>
         <l gn="1963" n="10" form="verse">Whose name was once our terror, now our comfort,</l>
         <l gn="1964" n="11" form="verse">Whose high exploits and honorable deeds</l>
         <l gn="1965" n="12" form="verse">Ingrateful Rome requites with foul contempt,</l>
@@ -4819,7 +4837,7 @@
         <l gn="1983" n="30" form="verse">Villain, thou mightst have been an emperor.</l>
         <l gn="1984" n="31" form="verse">But where the bull and cow are both milk-white,</l>
         <l gn="1985" n="32" form="verse">They never do beget a coal-black calf.</l>
-        <l gn="1986" n="33" form="verse">Peace, villain, peace!&#8221;&#8212;even thus he rates the babe⁠&#8212;</l>
+        <l gn="1986" n="33" form="verse">Peace, villain, peace!&#8221;&#8212;even thus he rates the babe&#8288;&#8212;</l>
         <l gn="1987" n="34" form="verse">&#8220;For I must bear thee to a trusty Goth,</l>
         <l gn="1988" n="35" form="verse">Who, when he knows thou art the Empress&#8217; babe,</l>
         <l gn="1989" n="36" form="verse">Will hold thee dearly for thy mother&#8217;s sake.&#8221;</l>
@@ -4846,7 +4864,7 @@
       <sp>
         <speaker long="Lucius">LUC.</speaker>
         <l gn="2003" n="50" form="verse">Too like the sire forever being good.</l>
-        <l gn="2004" n="51" form="rhyme">First hang the child, that he may see it sprawl⁠&#8212;</l>
+        <l gn="2004" n="51" form="rhyme">First hang the child, that he may see it sprawl&#8288;&#8212;</l>
         <l gn="2005" n="52" form="rhyme">A sight to vex the father&#8217;s soul withal.</l>
         <l gn="2006" n="53" form="verse">Get me a ladder.</l>
       </sp>
@@ -4937,7 +4955,7 @@
       <sp>
         <speaker long="Aaron">AAR.</speaker>
         <l gn="2049" n="95" form="verse">Why, she was wash&#8217;d, and cut, and trimm&#8217;d, and &#8217;twas</l>
-        <l gn="2050" n="96" form="verse">Trimsport for them which had the doing of it.</l>
+        <l gn="2050" n="96" form="verse">Trim sport for them which had the doing of it.</l>
       </sp>
       <sp>
         <speaker long="Lucius">LUC.</speaker>
@@ -4985,7 +5003,7 @@
         <speaker long="Aaron">AAR.</speaker>
         <l gn="2078" n="124" form="verse">Ay, that I had not done a thousand more.</l>
         <l gn="2079" n="125" form="verse">Even now I curse the day&#8212;and yet I think</l>
-        <l gn="2080" n="126" form="verse">Few come within the compass of my curse⁠&#8212;</l>
+        <l gn="2080" n="126" form="verse">Few come within the compass of my curse&#8288;&#8212;</l>
         <l gn="2081" n="127" form="verse">Wherein I did not some notorious ill:</l>
         <l gn="2082" n="128" form="verse">As kill a man, or else devise his death,</l>
         <l gn="2083" n="129" form="verse">Ravish a maid, or plot the way to do it,</l>
@@ -5092,8 +5110,8 @@
         </action>
       </stage>
       <sp>
-        <speaker long="Tamora" alias="REV.">TAM.</speaker>
-        <l gn="2120" n="1" form="verse">Thus, in this strange and sadhabiliment,</l>
+        <speaker long="Tamora (as Revenge)" alias="REV.">TAM.</speaker>
+        <l gn="2120" n="1" form="verse">Thus, in this strange and sad habiliment,</l>
         <l gn="2121" n="2" form="verse">I will encounter with Andronicus,</l>
         <l gn="2122" n="3" form="verse">And say I am Revenge, sent from below</l>
         <l gn="2123" n="4" form="verse">To join with him and right his heinous wrongs.</l>
@@ -5117,14 +5135,14 @@
         <speaker long="Titus Andronicus">TIT.</speaker>
         <l gn="2128" n="9" form="verse">Who doth molest my contemplation?</l>
         <l gn="2129" n="10" form="verse">Is it your trick to make me ope the door</l>
-        <l gn="2130" n="11" form="verse">That so my saddecrees may fly away,</l>
+        <l gn="2130" n="11" form="verse">That so my sad decrees may fly away,</l>
         <l gn="2131" n="12" form="verse">And all my study be to no effect?</l>
         <l gn="2132" n="13" form="verse">You are deceiv&#8217;d, for what I mean to do</l>
         <l gn="2133" n="14" form="verse">See here in bloody lines I have set down:</l>
         <l gn="2134" n="15" form="verse">And what is written shall be executed.</l>
       </sp>
       <sp>
-        <speaker long="Tamora" alias="REV.">TAM.</speaker>
+        <speaker long="Tamora (as Revenge)" alias="REV.">TAM.</speaker>
         <l gn="2135" n="16" form="verse">Titus, I am come to talk with thee.</l>
       </sp>
       <sp>
@@ -5134,7 +5152,7 @@
         <l gn="2138" n="19" form="verse">Thou hast the odds of me, therefore no more.</l>
       </sp>
       <sp>
-        <speaker long="Tamora" alias="REV.">TAM.</speaker>
+        <speaker long="Tamora (as Revenge)" alias="REV.">TAM.</speaker>
         <l gn="2139" n="20" form="verse">If thou didst know me, thou wouldst talk with me.</l>
       </sp>
       <sp>
@@ -5148,7 +5166,7 @@
         <l gn="2146" n="27" form="verse">Is not thy coming for my other hand?</l>
       </sp>
       <sp>
-        <speaker long="Tamora" alias="REV.">TAM.</speaker>
+        <speaker long="Tamora (as Revenge)" alias="REV.">TAM.</speaker>
         <l gn="2147" n="28" form="verse">Know, thou sad man, I am not Tamora;</l>
         <l gn="2148" n="29" form="verse">She is thy enemy, and I thy friend.</l>
         <l gn="2149" n="30" form="verse">I am Revenge, sent from th&#8217; infernal kingdom</l>
@@ -5169,18 +5187,18 @@
         <l gn="2161" n="42" form="verse">To be a torment to mine enemies?</l>
       </sp>
       <sp>
-        <speaker long="Tamora" alias="REV.">TAM.</speaker>
+        <speaker long="Tamora (as Revenge)" alias="REV.">TAM.</speaker>
         <l gn="2162" n="43" form="verse">I am, therefore come down and welcome me.</l>
       </sp>
       <sp>
         <speaker long="Titus Andronicus">TIT.</speaker>
         <l gn="2163" n="44" form="verse">Do me some service ere I come to thee.</l>
         <l gn="2164" n="45" form="verse">Lo by thy side where Rape and Murder stands;</l>
-        <l gn="2165" n="46" form="verse">Now give some surance that thou art Revenge⁠&#8212;</l>
+        <l gn="2165" n="46" form="verse">Now give some surance that thou art Revenge&#8288;&#8212;</l>
         <l gn="2166" n="47" form="verse">Stab them, or tear them on thy chariot-wheels,</l>
         <l gn="2167" n="48" form="verse">And then I&#8217;ll come and be thy wagoner,</l>
         <l gn="2168" n="49" form="verse">And whirl along with thee about the globes.</l>
-        <l gn="2169" n="50" form="verse">Provide thee two properpalfreys, black as jet,</l>
+        <l gn="2169" n="50" form="verse">Provide thee two proper palfreys, black as jet,</l>
         <l gn="2170" n="51" form="verse">To hale thy vengeful wagon swift away,</l>
         <l gn="2171" n="52" form="verse">And find out murderers in their guilty caves;</l>
         <l gn="2172" n="53" form="verse">And when thy car is loaden with their heads,</l>
@@ -5192,7 +5210,7 @@
         <l gn="2178" n="59" form="verse">So thou destroy Rapine and Murder there.</l>
       </sp>
       <sp>
-        <speaker long="Tamora" alias="REV.">TAM.</speaker>
+        <speaker long="Tamora (as Revenge)" alias="REV.">TAM.</speaker>
         <l gn="2179" n="60" form="verse">These are my ministers, and come with me.</l>
       </sp>
       <sp>
@@ -5200,7 +5218,7 @@
         <l gn="2180" n="61" form="verse">Are they thy ministers? What are they call&#8217;d?</l>
       </sp>
       <sp>
-        <speaker long="Tamora" alias="REV.">TAM.</speaker>
+        <speaker long="Tamora (as Revenge)" alias="REV.">TAM.</speaker>
         <l gn="2181" n="62" form="verse">Rape and Murder, therefore called so</l>
         <l gn="2182" n="63" form="verse">&#8217;Cause they take vengeance of such kind of men.</l>
       </sp>
@@ -5220,7 +5238,7 @@
         </action>
       </stage>
       <sp>
-        <speaker long="Tamora" alias="REV.">TAM.</speaker>
+        <speaker long="Tamora (as Revenge)" alias="REV.">TAM.</speaker>
         <l gn="2189" n="70" form="verse">This closing with him fits his lunacy.</l>
         <l gn="2190" n="71" form="verse">What e&#8217;er I forge to feed his brain-sick humors,</l>
         <l gn="2191" n="72" form="verse">Do you uphold and maintain in your speeches,</l>
@@ -5228,7 +5246,7 @@
         <l gn="2193" n="74" form="verse">And being credulous in this mad thought,</l>
         <l gn="2194" n="75" form="verse">I&#8217;ll make him send for Lucius his son;</l>
         <l gn="2195" n="76" form="verse">And whilst I at a banquet hold him sure,</l>
-        <l gn="2196" n="77" form="verse">I&#8217;ll find some cunning practiceout of hand,</l>
+        <l gn="2196" n="77" form="verse">I&#8217;ll find some cunning practice out of hand,</l>
         <l gn="2197" n="78" form="verse">To scatter and disperse the giddy Goths,</l>
         <l gn="2198" n="79" form="verse">Or at the least make them his enemies.</l>
         <l gn="2199" n="80" form="verse">See here he comes, and I must ply my theme.</l>
@@ -5254,20 +5272,20 @@
         <l gn="2210" n="91" form="verse">But welcome as you are: what shall we do?</l>
       </sp>
       <sp>
-        <speaker long="Tamora" alias="REV.">TAM.</speaker>
+        <speaker long="Tamora (as Revenge)" alias="REV.">TAM.</speaker>
         <l gn="2211" n="92" form="verse">What wouldst thou have us do, Andronicus?</l>
       </sp>
       <sp>
-        <speaker long="Demetrius" alias="MURD.">DEM.</speaker>
+        <speaker long="Demetrius (as Murder)" alias="MURD.">DEM.</speaker>
         <l gn="2212" n="93" form="verse">Show me a murderer, I&#8217;ll deal with him.</l>
       </sp>
       <sp>
-        <speaker long="Chiron" alias="RAPE.">CHI.</speaker>
+        <speaker long="Chiron (as Rape)" alias="RAPE.">CHI.</speaker>
         <l gn="2213" n="94" form="verse">Show me a villain that hath done a rape,</l>
         <l gn="2214" n="95" form="verse">And I am sent to be reveng&#8217;d on him.</l>
       </sp>
       <sp>
-        <speaker long="Tamora" alias="REV.">TAM.</speaker>
+        <speaker long="Tamora (as Revenge)" alias="REV.">TAM.</speaker>
         <l gn="2215" n="96" form="verse">Show me a thousand that hath done thee wrong,</l>
         <l gn="2216" n="97" form="verse">And I will be revenged on them all.</l>
       </sp>
@@ -5287,7 +5305,7 @@
         <l gn="2228" n="109" form="verse">They have been violent to me and mine.</l>
       </sp>
       <sp>
-        <speaker long="Tamora" alias="REV.">TAM.</speaker>
+        <speaker long="Tamora (as Revenge)" alias="REV.">TAM.</speaker>
         <l gn="2229" n="110" form="verse">Well hast thou lesson&#8217;d us, this shall we do.</l>
         <l gn="2230" n="111" form="verse">But would it please thee, good Andronicus,</l>
         <l gn="2231" n="112" form="verse">To send for Lucius, thy thrice-valiant son,</l>
@@ -5330,7 +5348,7 @@
         </action>
       </stage>
       <sp>
-        <speaker long="Tamora" alias="REV.">TAM.</speaker>
+        <speaker long="Tamora (as Revenge)" alias="REV.">TAM.</speaker>
         <l gn="2251" n="132" form="verse">Now will I hence about thy business,</l>
         <l gn="2252" n="133" form="verse">And take my ministers along with me.</l>
       </sp>
@@ -5341,9 +5359,9 @@
         <l gn="2255" n="136" form="verse">And cleave to no revenge but Lucius.</l>
       </sp>
       <sp>
-        <speaker long="Tamora" alias="REV.">TAM.</speaker>
+        <speaker long="Tamora (as Revenge)" alias="REV.">TAM.</speaker>
         <stage sgn="2255.01" sn="136.01">
-          <dir>Aside to her sons</dir>
+          <dir>Aside to her sons.</dir>
           <action type="aside">
             <actor alias="REV.">TAM.</actor>
             <recipient alias="MURD.">DEM.</recipient>
@@ -5369,11 +5387,11 @@
         <l gn="2263" n="144" form="verse">A pair of cursed hell-hounds and their dame.</l>
       </sp>
       <sp>
-        <speaker long="Demetrius" alias="MURD.">DEM.</speaker>
+        <speaker long="Demetrius (as Murder)" alias="MURD.">DEM.</speaker>
         <l gn="2264" n="145" form="verse">Madam, depart at pleasure, leave us here.</l>
       </sp>
       <sp>
-        <speaker long="Tamora" alias="REV.">TAM.</speaker>
+        <speaker long="Tamora (as Revenge)" alias="REV.">TAM.</speaker>
         <l gn="2265" n="146" form="verse">Farewell, Andronicus, Revenge now goes</l>
         <l gn="2266" n="147" form="verse">To lay a complot to betray thy foes.</l>
       </sp>
@@ -5388,7 +5406,7 @@
         </action>
       </stage>
       <sp>
-        <speaker long="Chiron" alias="RAPE.">CHI.</speaker>
+        <speaker long="Chiron (as Rape)" alias="RAPE.">CHI.</speaker>
         <l gn="2268" n="149" form="verse">Tell us, old man, how shall we be employ&#8217;d?</l>
       </sp>
       <sp>
@@ -5443,7 +5461,7 @@
         </action>
       </stage>
       <sp>
-        <speaker long="Chiron" alias="RAPE.">CHI.</speaker>
+        <speaker long="Chiron (as Rape)" alias="RAPE.">CHI.</speaker>
         <l gn="2281" n="162" form="verse">Villains, forbear, we are the Empress&#8217; sons.</l>
       </sp>
       <sp>
@@ -5485,7 +5503,7 @@
         <l gn="2306" n="187" form="verse">And with your blood and it I&#8217;ll make a paste,</l>
         <l gn="2307" n="188" form="verse">And of the paste a coffin I will rear,</l>
         <l gn="2308" n="189" form="verse">And make two pasties of your shameful heads,</l>
-        <l gn="2309" n="190" form="verse">And bid that strumpet, your unhalloweddam,</l>
+        <l gn="2309" n="190" form="verse">And bid that strumpet, your unhallowed dam,</l>
         <l gn="2310" n="191" form="verse">Like to the earth swallow her own increase.</l>
         <l gn="2311" n="192" form="verse">This is the feast that I have bid her to,</l>
         <l gn="2312" n="193" form="verse">And this the banquet she shall surfeit on,</l>
@@ -5494,7 +5512,7 @@
         <l gn="2315" n="196" form="verse">And now prepare your throats. Lavinia, come,</l>
         <l gn="2316" n="197" form="verse">Receive the blood, and when that they are dead,</l>
         <l gn="2317" n="198" form="verse">Let me go grind their bones to powder small,</l>
-        <l gn="2318" n="199" form="verse">And with this hateful liquortemper it,</l>
+        <l gn="2318" n="199" form="verse">And with this hateful liquor temper it,</l>
         <l gn="2319" n="200" form="verse">And in that paste let their vile heads be bak&#8217;d.</l>
         <l gn="2320" n="201" form="verse">Come, come, be every one officious</l>
         <l gn="2321" n="202" form="verse">To make this banquet, which I wish may prove</l>
@@ -5600,7 +5618,8 @@
             <actor>3. GOTH.</actor>
             <actor>AAR.</actor>
           </action>
-          <action type="sound"/>
+          <action type="sound">
+	</action>
         </stage>
         <l gn="2340" n="16" form="verse">The trumpets show the Emperor is at hand.</l>
       </sp>
@@ -5647,7 +5666,8 @@
       </stage>
       <stage sgn="2349.02" sn="25.02">
         <dir>Trumpets sounding, enter Titus like a cook, placing the dishes, and Lavinia with a veil over her face, young Lucius, and others.</dir>
-        <action type="sound"/>
+        <action type="sound">
+	</action>
         <action type="enter">
           <actor alias="COOK.">TIT.</actor>
           <actor>LAV.</actor>
@@ -5655,7 +5675,7 @@
         </action>
       </stage>
       <sp>
-        <speaker long="Titus Andronicus" alias="COOK.">TIT.</speaker>
+        <speaker long="Titus Andronicus (as Cook)" alias="COOK.">TIT.</speaker>
         <l gn="2350" n="26" form="verse">Welcome, my lord; welcome, dread queen;</l>
         <l gn="2351" n="27" form="verse">Welcome, ye warlike Goths; welcome, Lucius;</l>
         <l gn="2352" n="28" form="verse">And welcome, all. Although the cheer be poor,</l>
@@ -5666,7 +5686,7 @@
         <l gn="2354" n="30" form="verse">Why art thou thus attir&#8217;d, Andronicus?</l>
       </sp>
       <sp>
-        <speaker long="Titus Andronicus" alias="COOK.">TIT.</speaker>
+        <speaker long="Titus Andronicus (as Cook)" alias="COOK.">TIT.</speaker>
         <l gn="2355" n="31" form="verse">Because I would be sure to have all well,</l>
         <l gn="2356" n="32" form="verse">To entertain your Highness and your empress.</l>
       </sp>
@@ -5675,7 +5695,7 @@
         <l gn="2357" n="33" form="verse">We are beholding to you, good Andronicus.</l>
       </sp>
       <sp>
-        <speaker long="Titus Andronicus" alias="COOK.">TIT.</speaker>
+        <speaker long="Titus Andronicus (as Cook)" alias="COOK.">TIT.</speaker>
         <l gn="2358" n="34" form="verse">And if your Highness knew my heart, you were.</l>
         <l gn="2359" n="35" form="verse">My Lord the Emperor, resolve me this:</l>
         <l gn="2360" n="36" form="verse">Was it well done of rash Virginius</l>
@@ -5687,7 +5707,7 @@
         <l gn="2363" n="39" form="verse">It was, Andronicus.</l>
       </sp>
       <sp>
-        <speaker long="Titus Andronicus" alias="COOK.">TIT.</speaker>
+        <speaker long="Titus Andronicus (as Cook)" alias="COOK.">TIT.</speaker>
         <l gn="2364" n="40" form="verse">Your reason, mighty lord?</l>
       </sp>
       <sp>
@@ -5696,9 +5716,9 @@
         <l gn="2366" n="42" form="verse">And by her presence still renew his sorrows.</l>
       </sp>
       <sp>
-        <speaker long="Titus Andronicus" alias="COOK.">TIT.</speaker>
+        <speaker long="Titus Andronicus (as Cook)" alias="COOK.">TIT.</speaker>
         <l gn="2367" n="43" form="verse">A reason mighty, strong, and effectual,</l>
-        <l gn="2368" n="44" form="verse">A pattern, president, and lively warrant</l>
+        <l gn="2368" n="44" form="verse">A pattern, precedent, and lively warrant</l>
         <l gn="2369" n="45" form="verse">For me, most wretched, to perform the like.</l>
         <l gn="2370" n="46" form="verse">Die, die, Lavinia, and thy shame with thee,</l>
         <l gn="2371" n="47" form="verse">And with thy shame thy father&#8217;s sorrow die!</l>
@@ -5788,7 +5808,12 @@
       </stage>
       <stage sgn="2390.02" sn="66.02">
         <dir>Exeunt Lucius, Marcus, Aemilius, and others and enter above.</dir>
-        <action type="action">
+        <action type="exit">
+          <actor>LUC.</actor>
+          <actor>AEMIL.</actor>
+          <actor>MARC.</actor>
+        </action>
+        <action type="enter">
           <actor>LUC.</actor>
           <actor>AEMIL.</actor>
           <actor>MARC.</actor>
@@ -5886,7 +5911,7 @@
         <l gn="2455" n="131" form="verse">The poor remainder of Andronici</l>
         <l gn="2456" n="132" form="verse">Will hand in hand all headlong hurl ourselves,</l>
         <l gn="2457" n="133" form="verse">And on the ragged stones beat forth our souls,</l>
-        <l gn="2458" n="134" form="verse">And make a mutualclosure of our house.</l>
+        <l gn="2458" n="134" form="verse">And make a mutual closure of our house.</l>
         <l gn="2459" n="135" form="verse">Speak, Romans, speak, and if you say we shall,</l>
         <l gn="2460" n="136" form="verse">Lo hand in hand Lucius and I will fall.</l>
       </sp>
@@ -5916,7 +5941,7 @@
         <l gn="2469" n="145" form="verse">As punishment for his most wicked life.</l>
       </sp>
       <stage sgn="2469.01" sn="145.01">
-        <dir>Exeunt Attendants</dir>
+        <dir>Exeunt Attendants.</dir>
         <action type="exit">
           <actor>Attendant</actor>
         </action>
