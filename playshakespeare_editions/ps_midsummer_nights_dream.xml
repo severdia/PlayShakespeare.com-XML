@@ -33,13 +33,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="A Midsummer Night&#8217;s Dream">
@@ -125,28 +125,28 @@
       <role short="HER.">Hermia</role>
       <roleDesc>Hermia is Egeus&#8217;s daughter.</roleDesc>
     </castItem>
-    <castItem gender="female" id="186faff6-79fe-4b12-99ba-0e98ee6e09ae">
+    <castItem gender="male" id="186faff6-79fe-4b12-99ba-0e98ee6e09ae">
       <role short="MUS.">Mustardseed</role>
       <persaliases>
         <role short="ALL FAIRIES.">All Fairies</role>
       </persaliases>
       <roleDesc>Mustardseed is a fairy of Titania&#8217;s court.</roleDesc>
     </castItem>
-    <castItem gender="female" id="2d1b4743-addf-4dda-83f8-3cc61f356324">
+    <castItem gender="male" id="2d1b4743-addf-4dda-83f8-3cc61f356324">
       <role short="PEAS.">Peaseblossom</role>
       <persaliases>
         <role short="ALL FAIRIES.">All Fairies</role>
       </persaliases>
       <roleDesc>Peaseblossom is a fairy of Titania&#8217;s court.</roleDesc>
     </castItem>
-    <castItem gender="female" id="32b561d4-7bed-4043-942c-ed62b930c874">
+    <castItem gender="male" id="32b561d4-7bed-4043-942c-ed62b930c874">
       <role short="COB.">Cobweb</role>
       <persaliases>
         <role short="ALL FAIRIES.">All Fairies</role>
       </persaliases>
       <roleDesc>Cobweb is a fairy of Titania&#8217;s court.</roleDesc>
     </castItem>
-    <castItem gender="female" id="6082bf6d-4e7f-4c41-8796-9ed36fa80f8a">
+    <castItem gender="male" id="6082bf6d-4e7f-4c41-8796-9ed36fa80f8a">
       <role short="MOTH.">Moth</role>
       <persaliases>
         <role short="ALL FAIRIES.">All Fairies</role>
@@ -192,13 +192,13 @@
       <scenelocation>Athens. A room in the palace of Theseus.</scenelocation>
       <scenepersonae>
         <scenepersona short="THE.">Theseus</scenepersona>
-        <scenepersona short="HIP.">Hippolyta</scenepersona>
-        <scenepersona short="PHIL.">Philostrate</scenepersona>
-        <scenepersona short="EGE.">Egeus</scenepersona>
         <scenepersona short="HER.">Hermia</scenepersona>
         <scenepersona short="LYS.">Lysander</scenepersona>
         <scenepersona short="DEM.">Demetrius</scenepersona>
         <scenepersona short="HEL.">Helena</scenepersona>
+        <scenepersona short="HIP.">Hippolyta</scenepersona>
+        <scenepersona short="PHIL.">Philostrate</scenepersona>
+        <scenepersona short="EGE.">Egeus</scenepersona>
       </scenepersonae>
       <stage sgn="0.01" sn="0.01">
         <dir>Enter Theseus, Hippolyta, Philostrate, with others.</dir>
@@ -663,9 +663,9 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>Athens. A room in Quince&#8217;s house.</scenelocation>
       <scenepersonae>
+        <scenepersona short="BOT.">Bottom</scenepersona>
         <scenepersona short="QUIN.">Quince</scenepersona>
         <scenepersona short="SNUG.">Snug</scenepersona>
-        <scenepersona short="BOT.">Bottom</scenepersona>
         <scenepersona short="FLU.">Flute</scenepersona>
         <scenepersona short="SNOUT.">Snout</scenepersona>
         <scenepersona short="STAR.">Starveling</scenepersona>
@@ -889,12 +889,12 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>In the woods near Athens.</scenelocation>
       <scenepersonae>
-        <scenepersona short="FAIRY.">Fairy</scenepersona>
         <scenepersona short="PUCK.">Puck</scenepersona>
         <scenepersona short="OBE.">King Oberon</scenepersona>
         <scenepersona short="TITA.">Queen Titania</scenepersona>
         <scenepersona short="DEM.">Demetrius</scenepersona>
         <scenepersona short="HEL.">Helena</scenepersona>
+        <scenepersona short="FAIRY.">Fairy</scenepersona>
       </scenepersonae>
       <stage sgn="305.02" sn="0.01">
         <dir>Enter a Fairy at one door and Robin Goodfellow (Puck) at another.</dir>
@@ -1115,6 +1115,7 @@
         <dir>Exeunt Titania and her Train.</dir>
         <action type="exit">
           <actor>TITA.</actor>
+          <actor>FAIRY.</actor>
         </action>
       </stage>
       <sp>
@@ -1340,7 +1341,6 @@
       <stage sgn="578.01" sn="268.01">
         <dir>Exeunt.</dir>
         <action type="exit">
-          <actor>FAIRY.</actor>
           <actor>OBE.</actor>
           <actor>PUCK.</actor>
         </action>
@@ -1351,20 +1351,28 @@
       <scenelocation>Another part of the woods near Athens.</scenelocation>
       <scenepersonae>
         <scenepersona short="TITA.">Titania</scenepersona>
-        <scenepersona short="ALL FAIRIES.">Fairies</scenepersona>
         <scenepersona short="OBE.">Oberon</scenepersona>
         <scenepersona short="LYS.">Lysander</scenepersona>
         <scenepersona short="HER.">Hermia</scenepersona>
         <scenepersona short="PUCK.">Puck</scenepersona>
         <scenepersona short="DEM.">Demetrius</scenepersona>
         <scenepersona short="HEL.">Helena</scenepersona>
-        <scenepersona short="CHORUS.">Fairy Chorus</scenepersona>
+        <scenepersona short="MUS.">Mustardseed</scenepersona>
+        <scenepersona short="PEAS.">Peaseblossom</scenepersona>
+        <scenepersona short="COB.">Cobweb</scenepersona>
+        <scenepersona short="MOTH.">Moth</scenepersona>
+        <scenepersona short="FAIRY.">A Fairy</scenepersona>
+        <scenepersona short="1. FAIRY.">First Fairy</scenepersona>
+        <scenepersona short="2. FAIRY.">Second Fairy</scenepersona>
       </scenepersonae>
       <stage sgn="578.02" sn="0.01">
         <dir>Enter Titania, Queen of Fairies, with her Train.</dir>
         <action type="enter">
           <actor>TITA.</actor>
           <actor>ALL FAIRIES.</actor>
+          <actor>FAIRY.</actor>
+          <actor>1. FAIRY.</actor>
+          <actor>2. FAIRY.</actor>
         </action>
       </stage>
       <sp>
@@ -1421,6 +1429,9 @@
         <dir>Exeunt Fairies. Titania sleeps.</dir>
         <action type="exit">
           <actor>ALL FAIRIES.</actor>
+          <actor>FAIRY.</actor>
+          <actor>1. FAIRY.</actor>
+          <actor>2. FAIRY.</actor>
         </action>
         <action type="action">
           <actor>TITA.</actor>
@@ -1714,18 +1725,18 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>In the woods.</scenelocation>
       <scenepersonae>
+        <scenepersona short="BOT.">Bottom</scenepersona>
+        <scenepersona short="PUCK.">Puck</scenepersona>
+        <scenepersona short="TITA.">Titania</scenepersona>
         <scenepersona short="QUIN.">Quince</scenepersona>
         <scenepersona short="SNUG.">Snug</scenepersona>
-        <scenepersona short="BOT.">Bottom</scenepersona>
         <scenepersona short="FLU.">Flute</scenepersona>
         <scenepersona short="SNOUT.">Snout</scenepersona>
         <scenepersona short="STAR.">Starveling</scenepersona>
-        <scenepersona short="PUCK.">Puck</scenepersona>
         <scenepersona short="PEAS.">Peaseblossom</scenepersona>
         <scenepersona short="COB.">Cobweb</scenepersona>
         <scenepersona short="MOTH.">Moth</scenepersona>
         <scenepersona short="MUS.">Mustardseed</scenepersona>
-        <scenepersona short="TITA.">Titania</scenepersona>
       </scenepersonae>
       <stage sgn="734.02" sn="0.01">
         <dir>Enter the Clowns: Quince, Snug, Bottom, Flute, Snout, and Starveling. Titania still sleeps.</dir>
@@ -3191,19 +3202,19 @@
       <scenepersonae>
         <scenepersona short="TITA.">Titania</scenepersona>
         <scenepersona short="BOT.">Bottom</scenepersona>
-        <scenepersona short="PEAS.">Peaseblossom</scenepersona>
-        <scenepersona short="COB.">Cobweb</scenepersona>
-        <scenepersona short="MOTH.">Moth</scenepersona>
-        <scenepersona short="MUS.">Mustardseed</scenepersona>
         <scenepersona short="OBE.">Oberon</scenepersona>
         <scenepersona short="PUCK.">Puck</scenepersona>
         <scenepersona short="THE.">Theseus</scenepersona>
-        <scenepersona short="HIP.">Hippolyta</scenepersona>
-        <scenepersona short="EGE.">Egeus</scenepersona>
         <scenepersona short="HER.">Hermia</scenepersona>
         <scenepersona short="LYS.">Lysander</scenepersona>
         <scenepersona short="DEM.">Demetrius</scenepersona>
         <scenepersona short="HEL.">Helena</scenepersona>
+        <scenepersona short="HIP.">Hippolyta</scenepersona>
+        <scenepersona short="EGE.">Egeus</scenepersona>
+        <scenepersona short="PEAS.">Peaseblossom</scenepersona>
+        <scenepersona short="COB.">Cobweb</scenepersona>
+        <scenepersona short="MOTH.">Moth</scenepersona>
+        <scenepersona short="MUS.">Mustardseed</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="1336.02" sn="0.01">
@@ -3276,7 +3287,7 @@
       </sp>
       <stage sgn="1351.01" sn="15.01">
         <dir>Music. Tongs. Rural music.</dir>
-        <action type="song">
+        <action type="sound">
 	</action>
       </stage>
       <sp>
@@ -3399,7 +3410,7 @@
       </sp>
       <stage sgn="1401.01" sn="64.01">
         <dir>Music, still.</dir>
-        <action type="song">
+        <action type="sound">
 	</action>
       </stage>
       <sp>
@@ -3411,7 +3422,7 @@
         <l gn="1403" n="66" form="verse">Sound, music!</l>
         <stage sgn="1403.01" sn="66.01">
           <dir>Louder music.</dir>
-          <action type="song">
+          <action type="sound">
 	</action>
         </stage>
         <l gn="1404" n="66" form="rhyme" rend="indent(3)">Come, my queen, take hands with me,</l>
@@ -3458,7 +3469,7 @@
           <actor>THE.</actor>
           <actor>HIP.</actor>
           <actor>EGE.</actor>
-          <actor>Attendant</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -3472,7 +3483,7 @@
         <stage sgn="1427.01" sn="89.01">
           <dir>Exit an Attendant.</dir>
           <action type="exit">
-            <actor>Attendant</actor>
+            <actor>ATTENDANTS.</actor>
           </action>
         </stage>
         <l gn="1428" n="90" form="verse">We will, fair queen, up to the mountain&#8217;s top,</l>
@@ -3526,7 +3537,7 @@
         <stage sgn="1457.01" sn="119.01">
           <dir>Exit an Attendant. Shout within. Wind horns. They all start up.</dir>
           <action type="exit">
-            <actor>Attendant</actor>
+            <actor>ATTENDANTS.</actor>
           </action>
           <action type="sound">
 	</action>
@@ -3620,7 +3631,7 @@
           <actor>THE.</actor>
           <actor>HIP.</actor>
           <actor>EGE.</actor>
-          <actor>Attendant</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -3693,12 +3704,12 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>Athens. A room in Quince&#8217;s house.</scenelocation>
       <scenepersonae>
+        <scenepersona short="BOT.">Bottom</scenepersona>
         <scenepersona short="QUIN.">Quince</scenepersona>
         <scenepersona short="FLU.">Flute</scenepersona>
         <scenepersona short="SNOUT.">Snout</scenepersona>
         <scenepersona short="STAR.">Starveling</scenepersona>
         <scenepersona short="SNUG.">Snug</scenepersona>
-        <scenepersona short="BOT.">Bottom</scenepersona>
       </scenepersonae>
       <stage sgn="1523.02" sn="0.01">
         <dir>Enter Quince, Thisbe Flute, and the rabble Snout, Starveling.</dir>
@@ -3797,23 +3808,23 @@
       <scenelocation>Athens. A room in the palace of Theseus.</scenelocation>
       <scenepersonae>
         <scenepersona short="THE.">Theseus</scenepersona>
-        <scenepersona short="HIP.">Hippolyta</scenepersona>
-        <scenepersona short="PHIL.">Philostrate</scenepersona>
-        <scenepersona short="LORDS.">Lords</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
         <scenepersona short="LYS.">Lysander</scenepersona>
         <scenepersona short="DEM.">Demetrius</scenepersona>
         <scenepersona short="HER.">Hermia</scenepersona>
         <scenepersona short="HEL.">Helena</scenepersona>
-        <scenepersona short="QUIN." alias="PRO.">Quince</scenepersona>
         <scenepersona short="BOT." alias="PYR.">Bottom</scenepersona>
+        <scenepersona short="PUCK.">Puck</scenepersona>
+        <scenepersona short="OBE.">Oberon</scenepersona>
+        <scenepersona short="TITA.">Titania</scenepersona>
+        <scenepersona short="HIP.">Hippolyta</scenepersona>
+        <scenepersona short="PHIL.">Philostrate</scenepersona>
+        <scenepersona short="QUIN." alias="PRO.">Quince</scenepersona>
         <scenepersona short="FLU." alias="THIS.">Flute</scenepersona>
         <scenepersona short="SNOUT." alias="WALL.">Snout</scenepersona>
         <scenepersona short="SNUG." alias="LION.">Snug</scenepersona>
         <scenepersona short="STAR." alias="MOON.">Starveling</scenepersona>
-        <scenepersona short="PUCK.">Puck</scenepersona>
-        <scenepersona short="OBE.">Oberon</scenepersona>
-        <scenepersona short="TITA.">Titania</scenepersona>
+        <scenepersona short="LORDS.">Lords</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="1537.02" sn="0.01">
         <dir>Enter Theseus, Hippolyta, and Philostrate, Lords, and Attendants.</dir>
@@ -3821,8 +3832,8 @@
           <actor>THE.</actor>
           <actor>HIP.</actor>
           <actor>PHIL.</actor>
-          <actor>Lords</actor>
-          <actor>Attendants</actor>
+          <actor>LORDS.</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -4725,8 +4736,10 @@
         <l gn="1846" n="304" form="prose">No epilogue, I pray you; for your play needs no excuse. Never excuse; for when the players are all dead, there need none to be blam&#8217;d. Marry, if he that writ it had play&#8217;d Pyramus, and hang&#8217;d himself in Thisbe&#8217;s garter, it would have been a fine tragedy; and so it is, truly, and very notably discharg&#8217;d. But come, your Bergomask; let your epilogue alone.</l>
         <stage sgn="1846.01" sn="304.01">
           <dir>A dance.</dir>
-          <action type="song">
-	</action>
+          <action type="dance">
+            <actor>BOT.</actor>
+            <actor>FLU.</actor>
+          </action>
         </stage>
         <l gn="1847" n="305" form="verse">The iron tongue of midnight hath told twelve.</l>
         <l gn="1848" n="306" form="verse">Lovers, to bed, &#8217;tis almost fairy time.</l>
@@ -4745,8 +4758,8 @@
           <actor>THE.</actor>
           <actor>HIP.</actor>
           <actor>PHIL.</actor>
-          <actor>Lords</actor>
-          <actor>Attendants</actor>
+          <actor>LORDS.</actor>
+          <actor>ATTENDANTS.</actor>
           <actor>LYS.</actor>
           <actor>DEM.</actor>
           <actor>HER.</actor>
@@ -4808,7 +4821,13 @@
       <stage sgn="1884.01" sn="342.01">
         <dir>Song and dance.</dir>
         <action type="song">
-	</action>
+          <actor>OBE.</actor>
+          <actor>TITA.</actor>
+        </action>
+        <action type="dance">
+          <actor>OBE.</actor>
+          <actor>TITA.</actor>
+        </action>
       </stage>
       <sp>
         <speaker long="Oberon">OBE.</speaker>

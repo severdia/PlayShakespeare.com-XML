@@ -19,11 +19,11 @@
     <title type="translated" xml:lang="ja">ペリクリーズ</title>
     <title type="translated" xml:lang="lv">Perikls</title>
     <title type="translated" xml:lang="pt">Péricles</title>
-    <title type="translated" xml:lang="sr">Perkile</title>
+    <title type="translated" xml:lang="sr">Perikle</title>
     <title type="translated" xml:lang="sk">Perikles</title>
     <title type="translated" xml:lang="sw">Pericles</title>
     <title type="translated" xml:lang="es">Pericles, príncipe de Tiro</title>
-    <title type="translated" xml:lang="uk">Перiкл</title>
+    <title type="translated" xml:lang="uk">Перікл</title>
   </titleStmt>
   <authors>
     <author>William Shakespeare</author>
@@ -34,13 +34,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="Pericles">
@@ -340,6 +340,7 @@
       <persaliases>
         <role short="ALL. IN TARSUS.">All in Tarsus</role>
       </persaliases>
+      <roleDesc>The Lord is one of the people of Tarsus with Cleon and Dionyza when Pericles brings grain to the starving city, and joins in their blessing.</roleDesc>
     </castItem>
     <castItem gender="male" id="b741572d-f88c-469b-8b2f-35dad7981cfc">
       <role short="ATTENDANTS.">Attendants</role>
@@ -349,9 +350,6 @@
     </castItem>
     <castItem gender="female" id="9d6ca0b0-7c0b-4b4d-9201-291dff4f35ee">
       <role short="LADIES.">Ladies</role>
-    </castItem>
-    <castItem gender="male" id="d2c30ab0-1f43-4f65-88c6-754036cf5fd3">
-      <role short="KNIGHTS.">Knights</role>
     </castItem>
     <castItem gender="male" id="0775675f-bb5b-4459-8768-ab8cfb67cf5d">
       <role short="GENTLEMEN.">Gentlemen</role>
@@ -434,19 +432,19 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Antioch (Syria). A room in the palace.</scenelocation>
       <scenepersonae>
-        <scenepersona short="ANT.">Antiochus</scenepersona>
         <scenepersona short="PER.">Prince Pericles</scenepersona>
-        <scenepersona short="FOLLOWERS.">Followers</scenepersona>
-        <scenepersona short="DAUGH.">Daughter of Antiochus</scenepersona>
+        <scenepersona short="ANT.">Antiochus</scenepersona>
         <scenepersona short="THAL.">Thaliard</scenepersona>
+        <scenepersona short="DAUGH.">Daughter of Antiochus</scenepersona>
         <scenepersona short="ANT. MESS.">Antiochan Messenger</scenepersona>
+        <scenepersona short="FOLLOWERS.">Followers</scenepersona>
       </scenepersonae>
       <stage sgn="42.02" sn="0.01">
         <dir>Enter Antiochus, Prince Pericles, and Followers.</dir>
         <action type="enter">
           <actor>ANT.</actor>
           <actor>PER.</actor>
-          <actor>Followers</actor>
+          <actor>FOLLOWERS.</actor>
         </action>
       </stage>
       <sp>
@@ -462,7 +460,7 @@
       </sp>
       <stage sgn="47.01" sn="5.01">
         <dir>Music.</dir>
-        <action type="song">
+        <action type="sound">
 	</action>
       </stage>
       <sp>
@@ -571,7 +569,8 @@
         <stage sgn="105.02" sn="63.02">
           <dir>The Riddle.</dir>
           <action type="read">
-	</action>
+            <actor>PER.</actor>
+          </action>
         </stage>
         <l gn="106" n="64" form="rhyme">
           <recite>I am no viper, yet I feed</recite>
@@ -679,7 +678,7 @@
         <dir>Exeunt. Manet Pericles solus.</dir>
         <action type="exit">
           <actor>ANT.</actor>
-          <actor>Followers</actor>
+          <actor>FOLLOWERS.</actor>
           <actor>DAUGH.</actor>
         </action>
       </stage>
@@ -815,9 +814,9 @@
       <scenelocation>Tyre. A room in the palace.</scenelocation>
       <scenepersonae>
         <scenepersona short="PER.">Pericles</scenepersona>
+        <scenepersona short="HEL.">Helicanus</scenepersona>
         <scenepersona short="1. LORD. TYRE.">First Lord of Tyre</scenepersona>
         <scenepersona short="2. LORD. TYRE.">Second Lord of Tyre</scenepersona>
-        <scenepersona short="HEL.">Helicanus</scenepersona>
       </scenepersonae>
       <stage sgn="216.02" sn="0.01">
         <dir>Enter Pericles with his Lords.</dir>
@@ -1073,7 +1072,7 @@
         <action type="enter">
           <actor>HEL.</actor>
           <actor>ESCA.</actor>
-          <actor>Lords of Tyre</actor>
+          <actor>LORDS. TYRE.</actor>
         </action>
       </stage>
       <sp>
@@ -1158,19 +1157,19 @@
           <actor>THAL.</actor>
           <actor>HEL.</actor>
           <actor>ESCA.</actor>
-          <actor>Lords of Tyre</actor>
+          <actor>LORDS. TYRE.</actor>
         </action>
       </stage>
     </scene>
     <scene actnum="1" num="4">
       <scenetitle>Scene 4</scenetitle>
-      <scenelocation>Tarsus. A room in the Governor&#8217;s house.</scenelocation>
+      <scenelocation>Tarsus. A room in Cleon&#8217;s house.</scenelocation>
       <scenepersonae>
+        <scenepersona short="PER.">Pericles</scenepersona>
         <scenepersona short="CLE.">Cleon</scenepersona>
         <scenepersona short="DION.">Dionyza</scenepersona>
         <scenepersona short="LORD.">Lord</scenepersona>
         <scenepersona short="LORD. TAR.">Lord of Tarsus</scenepersona>
-        <scenepersona short="PER.">Pericles</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="377.02" sn="0.01">
@@ -1392,8 +1391,8 @@
     <prologue actnum="2" num="0">
       <scenetitle>Prologue</scenetitle>
       <scenepersonae>
-        <scenepersona short="GOW.">Gower</scenepersona>
         <scenepersona short="PER.">Pericles</scenepersona>
+        <scenepersona short="GOW.">Gower</scenepersona>
         <scenepersona short="CLE.">Cleon</scenepersona>
         <scenepersona short="1. TYR. MESS.">First Tyrian Messenger</scenepersona>
       </scenepersonae>
@@ -1825,18 +1824,18 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>Pentapolis. A public way, or platform leading to the lists. A pavilion by the side of it for the reception of the King, Princess, Lords, etc.</scenelocation>
       <scenepersonae>
+        <scenepersona short="PER.">Prince Pericles</scenepersona>
         <scenepersona short="SIM.">Simonides</scenepersona>
+        <scenepersona short="THAI.">Princess Thaisa</scenepersona>
         <scenepersona short="1. LORD. PENT.">First Lord of Pentapolis</scenepersona>
         <scenepersona short="2. LORD. PENT.">Second Lord of Pentapolis</scenepersona>
         <scenepersona short="3. LORD. PENT.">Third Lord of Pentapolis</scenepersona>
-        <scenepersona short="THAI.">Princess Thaisa</scenepersona>
         <scenepersona short="1. KNIGHT.">First Knight</scenepersona>
-        <scenepersona short="FIVE PAGES">Pages</scenepersona>
         <scenepersona short="2. KNIGHT.">Second Knight</scenepersona>
         <scenepersona short="3. KNIGHT.">Third Knight</scenepersona>
         <scenepersona short="4. KNIGHT.">Fourth Knight</scenepersona>
         <scenepersona short="5. KNIGHT.">Fifth Knight</scenepersona>
-        <scenepersona short="PER.">Prince Pericles</scenepersona>
+        <scenepersona short="FIVE PAGES">Pages</scenepersona>
       </scenepersonae>
       <stage sgn="633.02" sn="0.01">
         <dir>Enter Simonides, with attendance, Lords, and Thaisa.</dir>
@@ -2082,20 +2081,26 @@
         <dir>Great shouts within, and all cry. &#8220;The mean knight!&#8221;</dir>
         <action type="sound">
 	</action>
+        <action type="speak" offstage="true">
+	</action>
       </stage>
     </scene>
     <scene actnum="2" num="3">
       <scenetitle>Scene 3</scenetitle>
       <scenelocation>Pentapolis. A hall of state and a banquet.</scenelocation>
       <scenepersonae>
+        <scenepersona short="PER.">Pericles</scenepersona>
         <scenepersona short="SIM.">King Simonides</scenepersona>
         <scenepersona short="THAI.">Thaisa</scenepersona>
         <scenepersona short="MARSHAL.">Marshal</scenepersona>
-        <scenepersona short="PER.">Pericles</scenepersona>
+        <scenepersona short="1. KNIGHT.">First Knight</scenepersona>
+        <scenepersona short="2. KNIGHT.">Second Knight</scenepersona>
+        <scenepersona short="3. KNIGHT.">Third Knight</scenepersona>
+        <scenepersona short="4. KNIGHT.">Fourth Knight</scenepersona>
+        <scenepersona short="5. KNIGHT.">Fifth Knight</scenepersona>
         <scenepersona short="LORDS.">Lords</scenepersona>
         <scenepersona short="LADIES.">Ladies</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
-        <scenepersona short="ALL KNIGHTS.">Knights</scenepersona>
       </scenepersonae>
       <stage sgn="693.03" sn="0.01">
         <dir>A banquet prepared.</dir>
@@ -2108,9 +2113,9 @@
           <actor>SIM.</actor>
           <actor>THAI.</actor>
           <actor>MARSHAL.</actor>
-          <actor>Lords</actor>
-          <actor>Ladies</actor>
-          <actor>Attendants</actor>
+          <actor>LORDS.</actor>
+          <actor>LADIES.</actor>
+          <actor>ATTENDANTS.</actor>
           <actor>1. KNIGHT.</actor>
           <actor>2. KNIGHT.</actor>
           <actor>3. KNIGHT.</actor>
@@ -2377,8 +2382,9 @@
         <l gn="797" n="98" form="rhyme">Since they love men in arms as well as beds.</l>
         <stage sgn="797.01" sn="98.01">
           <dir>They dance.</dir>
-          <action type="song">
-	</action>
+          <action type="dance">
+            <actor>ALL KNIGHTS.</actor>
+          </action>
         </stage>
         <l gn="798" n="99" form="verse">So, this was well ask&#8217;d, &#8217;twas so well perform&#8217;d.</l>
         <l gn="799" n="100" form="verse">Come, sir, here&#8217;s a lady that wants breathing too,</l>
@@ -2395,10 +2401,10 @@
         <l gn="804" n="105" form="verse">O, that&#8217;s as much as you would be denied</l>
         <l gn="805" n="106" form="verse">Of your fair courtesy.</l>
         <stage sgn="805.01" sn="106.01">
-          <dir>They Knights and Ladies dance.</dir>
-          <action type="song">
+          <dir>The Knights and Ladies dance.</dir>
+          <action type="dance">
             <actor>ALL KNIGHTS.</actor>
-            <actor>Ladies</actor>
+            <actor>LADIES.</actor>
           </action>
         </stage>
         <l gn="806" n="106" form="verse" rend="indent(4)">Unclasp, unclasp:</l>
@@ -2439,10 +2445,11 @@
           <actor>SIM.</actor>
           <actor>THAI.</actor>
           <actor>MARSHAL.</actor>
-          <actor>Lords</actor>
-          <actor>Ladies</actor>
-          <actor>Attendants</actor>
+          <actor>LORDS.</actor>
+          <actor>LADIES.</actor>
+          <actor>ATTENDANTS.</actor>
           <actor>ALL KNIGHTS.</actor>
+          <actor>PER.</actor>
         </action>
       </stage>
     </scene>
@@ -2596,9 +2603,8 @@
       <scenetitle>Scene 5</scenetitle>
       <scenelocation>Pentapolis. A room in the palace.</scenelocation>
       <scenepersonae>
-        <scenepersona short="SIM.">King Simonides</scenepersona>
-        <scenepersona short="KNIGHTS.">Knights</scenepersona>
         <scenepersona short="PER.">Pericles</scenepersona>
+        <scenepersona short="SIM.">King Simonides</scenepersona>
         <scenepersona short="THAI.">Thaisa</scenepersona>
         <scenepersona short="1. KNIGHT.">First Knight</scenepersona>
         <scenepersona short="2. KNIGHT.">Second Knight</scenepersona>
@@ -2878,14 +2884,14 @@
     <prologue actnum="3" num="0">
       <scenetitle>Prologue</scenetitle>
       <scenepersonae>
-        <scenepersona short="GOW.">Gower</scenepersona>
         <scenepersona short="PER.">Pericles</scenepersona>
+        <scenepersona short="GOW.">Gower</scenepersona>
         <scenepersona short="SIM.">Simonides</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
-        <scenepersona short="2. TYR. MESS.">Second Tyrian Messenger</scenepersona>
-        <scenepersona short="LORDS.">Lords</scenepersona>
         <scenepersona short="THAI.">Thaisa</scenepersona>
         <scenepersona short="LYC.">Lychorida</scenepersona>
+        <scenepersona short="2. TYR. MESS.">Second Tyrian Messenger</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
+        <scenepersona short="LORDS.">Lords</scenepersona>
       </scenepersonae>
       <stage sgn="973.02" sn="0.01">
         <dir>Enter Gower.</dir>
@@ -2919,8 +2925,8 @@
           <action type="enter">
             <actor>PER.</actor>
             <actor>SIM.</actor>
-            <actor>Lords</actor>
-            <actor>Attendants</actor>
+            <actor>LORDS.</actor>
+            <actor>ATTENDANTS.</actor>
           </action>
           <action type="enter">
             <actor>2. TYR. MESS.</actor>
@@ -2936,7 +2942,7 @@
           <action type="enter">
             <actor>THAI.</actor>
             <actor>LYC.</actor>
-            <actor>Attendants</actor>
+            <actor>ATTENDANTS.</actor>
           </action>
           <action type="action">
             <actor>SIM.</actor>
@@ -2946,13 +2952,13 @@
             <actor>THAI.</actor>
             <actor>PER.</actor>
             <actor>LYC.</actor>
-            <actor>Attendants</actor>
+            <actor>ATTENDANTS.</actor>
           </action>
           <action type="exit">
             <actor>SIM.</actor>
-            <actor>Lords</actor>
+            <actor>LORDS.</actor>
             <actor>2. TYR. MESS.</actor>
-            <actor>Attendants</actor>
+            <actor>ATTENDANTS.</actor>
           </action>
         </stage>
         <l gn="988" n="15" form="rhyme">By many a dern and painful perch,</l>
@@ -3014,8 +3020,8 @@
       <scenelocation>On a ship at sea.</scenelocation>
       <scenepersonae>
         <scenepersona short="PER.">Pericles</scenepersona>
-        <scenepersona short="LYC.">Lychorida</scenepersona>
         <scenepersona short="INFANT.">Infant</scenepersona>
+        <scenepersona short="LYC.">Lychorida</scenepersona>
         <scenepersona short="1. SAIL.">First Sailor</scenepersona>
         <scenepersona short="2. SAIL.">Second Sailor</scenepersona>
       </scenepersonae>
@@ -3207,14 +3213,14 @@
       <scenelocation>Ephesus. A room in Cerimon&#8217;s house.</scenelocation>
       <scenepersonae>
         <scenepersona short="CER.">Lord Cerimon</scenepersona>
+        <scenepersona short="THAI.">Thaisa</scenepersona>
         <scenepersona short="EPH. SERV.">Ephesian Servant</scenepersona>
-        <scenepersona short="MAN.">Man</scenepersona>
         <scenepersona short="PHIL.">Philemon</scenepersona>
         <scenepersona short="1. GENT. EPH.">First Gentleman of Ephesus</scenepersona>
         <scenepersona short="2. GENT. EPH.">Second Gentleman of Ephesus</scenepersona>
         <scenepersona short="1. CER. SERV.">Cerimon&#8217;s First Servant</scenepersona>
         <scenepersona short="2. CER. SERV.">Cerimon&#8217;s Second Servant</scenepersona>
-        <scenepersona short="THAI.">Thaisa</scenepersona>
+        <scenepersona short="MAN.">Man</scenepersona>
       </scenepersonae>
       <stage sgn="1111.02" sn="0.01">
         <dir>Enter Lord Cerimon with an Ephesian Servant and another Man, both storm-beaten.</dir>
@@ -3557,6 +3563,7 @@
       <scenelocation>Tarsus. A room in Cleon&#8217;s house.</scenelocation>
       <scenepersonae>
         <scenepersona short="PER.">Pericles</scenepersona>
+        <scenepersona short="INFANT.">Infant</scenepersona>
         <scenepersona short="CLE.">Cleon</scenepersona>
         <scenepersona short="DION.">Dionyza</scenepersona>
         <scenepersona short="LYC.">Lychorida</scenepersona>
@@ -3568,6 +3575,7 @@
           <actor>CLE.</actor>
           <actor>DION.</actor>
           <actor>LYC.</actor>
+          <recipient>INFANT.</recipient>
         </action>
       </stage>
       <sp>
@@ -3655,6 +3663,7 @@
           <actor>CLE.</actor>
           <actor>DION.</actor>
           <actor>LYC.</actor>
+          <recipient>INFANT.</recipient>
         </action>
       </stage>
     </scene>
@@ -3790,9 +3799,9 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Tarsus. An open place near the seashore.</scenelocation>
       <scenepersonae>
+        <scenepersona short="MAR.">Marina</scenepersona>
         <scenepersona short="DION.">Dionyza</scenepersona>
         <scenepersona short="LEON.">Leonine</scenepersona>
-        <scenepersona short="MAR.">Marina</scenepersona>
         <scenepersona short="1. PIRATE.">First Pirate</scenepersona>
         <scenepersona short="2. PIRATE.">Second Pirate</scenepersona>
         <scenepersona short="3. PIRATE.">Third Pirate</scenepersona>
@@ -4062,13 +4071,13 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>Mytilene. A room in a brothel.</scenelocation>
       <scenepersonae>
+        <scenepersona short="MAR.">Marina</scenepersona>
         <scenepersona short="PAND.">Pander</scenepersona>
         <scenepersona short="BAWD.">Bawd</scenepersona>
         <scenepersona short="BOULT.">Boult</scenepersona>
         <scenepersona short="1. PIRATE.">First Pirate</scenepersona>
         <scenepersona short="2. PIRATE.">Second Pirate</scenepersona>
         <scenepersona short="3. PIRATE.">Third Pirate</scenepersona>
-        <scenepersona short="MAR.">Marina</scenepersona>
       </scenepersonae>
       <stage sgn="1466.02" sn="0.01">
         <dir>Enter the three bawds: Pander, Bawd, and Boult.</dir>
@@ -4516,8 +4525,8 @@
       <scenetitle>Scene 4</scenetitle>
       <scenelocation>Tarsus. Before the tomb of Marina.</scenelocation>
       <scenepersonae>
-        <scenepersona short="GOW.">Gower</scenepersona>
         <scenepersona short="PER.">Pericles</scenepersona>
+        <scenepersona short="GOW.">Gower</scenepersona>
         <scenepersona short="CLE.">Cleon</scenepersona>
         <scenepersona short="DION.">Dionyza</scenepersona>
       </scenepersonae>
@@ -4684,11 +4693,11 @@
       <scenetitle>Scene 6</scenetitle>
       <scenelocation>Mytilene. A room in a brothel.</scenelocation>
       <scenepersonae>
+        <scenepersona short="MAR.">Marina</scenepersona>
         <scenepersona short="PAND.">Pander</scenepersona>
         <scenepersona short="BAWD.">Bawd</scenepersona>
         <scenepersona short="BOULT.">Boult</scenepersona>
         <scenepersona short="LYS.">Lysimachus</scenepersona>
-        <scenepersona short="MAR.">Marina</scenepersona>
       </scenepersonae>
       <stage sgn="1650.02" sn="0.01">
         <dir>Enter three bawds: Pander, Bawd, and Boult.</dir>
@@ -5183,17 +5192,17 @@
       <scenelocation>On board Pericles&#8217;s ship, off Mytilene.</scenelocation>
       <scenepersonae>
         <scenepersona short="PER.">Pericles</scenepersona>
-        <scenepersona short="HEL.">Helicanus</scenepersona>
-        <scenepersona short="TYR. SAIL.">Sailor of Tyre</scenepersona>
-        <scenepersona short="MYT. SAIL.">Sailor of Mytilene</scenepersona>
-        <scenepersona short="GENTLEMEN.">Gentlemen</scenepersona>
-        <scenepersona short="1. GENT. TYRE.">First Gentleman of Tyre</scenepersona>
-        <scenepersona short="LYS.">Lysimachus</scenepersona>
-        <scenepersona short="LORDS.">Lords</scenepersona>
         <scenepersona short="MAR.">Marina</scenepersona>
-        <scenepersona short="MAR. LADY">Marina&#8217;s Lady</scenepersona>
+        <scenepersona short="HEL.">Helicanus</scenepersona>
+        <scenepersona short="LYS.">Lysimachus</scenepersona>
+        <scenepersona short="TYR. SAIL.">Sailor of Tyre</scenepersona>
+        <scenepersona short="1. GENT. TYRE.">First Gentleman of Tyre</scenepersona>
         <scenepersona short="DIA.">Diana</scenepersona>
         <scenepersona short="LORD. MYT.">Lord of Mytilene</scenepersona>
+        <scenepersona short="MYT. SAIL.">Sailor of Mytilene</scenepersona>
+        <scenepersona short="MAR. LADY">Marina&#8217;s Lady</scenepersona>
+        <scenepersona short="GENTLEMEN.">Gentlemen</scenepersona>
+        <scenepersona short="LORDS.">Lords</scenepersona>
       </scenepersonae>
       <stage sgn="1801.02" sn="0.01">
         <dir>On board Pericles&#8217; ship, off Mytilene. A close pavilion on deck, with a curtain before it; Pericles within it, reclined on a couch.</dir>
@@ -5378,11 +5387,9 @@
         <action type="action">
           <actor>LYS.</actor>
           <recipient>LORD. MYT.</recipient>
-          <recipient>LORDS.</recipient>
         </action>
         <action type="exit">
           <actor>LORD. MYT.</actor>
-          <actor>LORDS.</actor>
         </action>
       </stage>
       <sp>
@@ -5411,7 +5418,7 @@
       <stage sgn="1869.01" sn="63.01">
         <dir>Enter Lord with Marina and a young Lady.</dir>
         <action type="enter">
-          <actor>LORDS.</actor>
+          <actor>LORD. MYT.</actor>
           <actor>MAR.</actor>
           <actor>MAR. LADY</actor>
         </action>
@@ -5839,8 +5846,10 @@
         <action type="exit">
           <actor>HEL.</actor>
           <actor>LYS.</actor>
+          <actor>LORD. MYT.</actor>
           <actor>LORDS.</actor>
           <actor>GENTLEMEN.</actor>
+          <actor>1. GENT. TYRE.</actor>
           <actor>TYR. SAIL.</actor>
           <actor>MAR.</actor>
           <actor>MAR. LADY</actor>
@@ -5940,9 +5949,9 @@
       <scenelocation>Ephesus. Before the temple of Diana.</scenelocation>
       <scenepersonae>
         <scenepersona short="THAI.">Thaisa</scenepersona>
-        <scenepersona short="VIRGINS">Virgins</scenepersona>
         <scenepersona short="CER.">Cerimon</scenepersona>
         <scenepersona short="GOW.">Gower</scenepersona>
+        <scenepersona short="VIRGINS">Virgins</scenepersona>
       </scenepersonae>
       <stage sgn="2098.02" sn="0.01">
         <dir>The Temple of Diana at Ephesus; Thaisa standing near the altar, as high priestess; a number of Virgins on each side; Cerimon and other inhabitants of Ephesus attending.</dir>
@@ -5997,15 +6006,14 @@
       <scenetitle>Scene 3</scenetitle>
       <scenelocation>The temple of Diana at Ephesus.</scenelocation>
       <scenepersonae>
-        <scenepersona short="THAI.">Thaisa</scenepersona>
         <scenepersona short="PER.">Pericles</scenepersona>
+        <scenepersona short="MAR.">Marina</scenepersona>
+        <scenepersona short="THAI.">Thaisa</scenepersona>
         <scenepersona short="LYS.">Lysimachus</scenepersona>
         <scenepersona short="HEL.">Helicanus</scenepersona>
-        <scenepersona short="MAR.">Marina</scenepersona>
+        <scenepersona short="CER.">Cerimon</scenepersona>
         <scenepersona short="MAR. LADY">Marina&#8217;s Lady</scenepersona>
         <scenepersona short="VIRGINS">Virgins</scenepersona>
-        <scenepersona short="CER.">Cerimon</scenepersona>
-        <scenepersona short="GOW.">Gower</scenepersona>
       </scenepersonae>
       <stage sgn="2118.02" sn="0.01">
         <action type="enter">
@@ -6015,12 +6023,6 @@
         </action>
       </stage>
       <stage sgn="2118.03" sn="0.02">
-        <dir>Enter Gower.</dir>
-        <action type="enter">
-          <actor>GOW.</actor>
-        </action>
-      </stage>
-      <stage sgn="2118.04" sn="0.03">
         <dir>Enter Pericles with his Train: Lysimachus, Helicanus, Marina, and a Lady.</dir>
         <action type="enter">
           <actor>PER.</actor>
@@ -6241,7 +6243,6 @@
       <stage sgn="2216.01" sn="84.01">
         <dir>Exeunt.</dir>
         <action type="exit">
-          <actor>GOW.</actor>
           <actor>PER.</actor>
           <actor>LYS.</actor>
           <actor>HEL.</actor>

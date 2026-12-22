@@ -7,7 +7,7 @@
     <title type="abbr">Oth</title>
     <title type="translated" xml:lang="ar">عطيل</title>
     <title type="translated" xml:lang="zh">奥赛罗</title>
-    <title type="translated" xml:lang="cs">Othello, maurenjn Benátsky</title>
+    <title type="translated" xml:lang="cs">Othello, mouřenín benátský</title>
     <title type="translated" xml:lang="da">Othello. Moren fra Venezia. En tragedie</title>
     <title type="translated" xml:lang="nl">Othello</title>
     <title type="translated" xml:lang="fr">Othello</title>
@@ -33,13 +33,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="Othello">
@@ -117,23 +117,14 @@
     </castItem>
     <castItem gender="male" id="a02be189-bc27-45fb-8cca-2219e4d52f78">
       <role short="1. GENT.">First Gentleman</role>
-      <persaliases>
-        <role short="GENTLEMEN.">All Gentlemen</role>
-      </persaliases>
       <roleDesc>The First Gentleman of Cyprus stands with Montano looking out at the storm-ridden sea in the hopes of making out what is happening with the Turkish and Venetian fleets, but can see nothing.</roleDesc>
     </castItem>
     <castItem gender="male" id="48ea7eae-b67e-46cd-9021-f34326f270f5">
       <role short="2. GENT.">Second Gentleman</role>
-      <persaliases>
-        <role short="GENTLEMEN.">All Gentlemen</role>
-      </persaliases>
-      <roleDesc>The Second Gentleman of Cyprus is reasonably certain that the Turkish fleet will be drowned by the storm.</roleDesc>
+      <roleDesc>The Second Gentleman of Cyprus describes the storm, which he says has scattered the Turkish fleet.</roleDesc>
     </castItem>
     <castItem gender="male" id="2d8970fa-5885-4fe2-a747-af20e88c8522">
       <role short="3. GENT.">Third Gentleman</role>
-      <persaliases>
-        <role short="GENTLEMEN.">All Gentlemen</role>
-      </persaliases>
       <roleDesc>The Third Gentleman of Cyprus brings Montano the news that the Turkish fleet is sunk by the storm and that Cyprus is therefore safe.</roleDesc>
     </castItem>
     <castItem gender="male" id="4751a36d-b3ce-47e6-811d-4c3165bf060b">
@@ -156,6 +147,7 @@
     </castItem>
     <castItem gender="male" id="d83db341-91cf-427d-8c24-1232e8482110">
       <role short="GENTLEMEN.">Gentlemen</role>
+      <roleDesc>The Gentlemen of Cyprus attend Othello.</roleDesc>
     </castItem>
     <castItem gender="male" id="fe20b7b6-55c5-4cbe-a782-1cf41265c6c1">
       <role short="MUSICIANS.">Musicians</role>
@@ -170,8 +162,8 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Venice. A street.</scenelocation>
       <scenepersonae>
-        <scenepersona short="ROD.">Roderigo</scenepersona>
         <scenepersona short="IAGO.">Iago</scenepersona>
+        <scenepersona short="ROD.">Roderigo</scenepersona>
         <scenepersona short="BRA.">Brabantio</scenepersona>
         <scenepersona short="SERVANTS.">Servants</scenepersona>
       </scenepersonae>
@@ -483,6 +475,7 @@
         <dir>Enter below Brabantio in his night-gown with Servants and torches.</dir>
         <action type="enter">
           <actor>BRA.</actor>
+          <actor>SERVANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -536,6 +529,7 @@
         <action type="exit">
           <actor>ROD.</actor>
           <actor>BRA.</actor>
+          <actor>SERVANTS.</actor>
         </action>
       </stage>
     </scene>
@@ -545,11 +539,11 @@
       <scenepersonae>
         <scenepersona short="OTH.">Othello</scenepersona>
         <scenepersona short="IAGO.">Iago</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
         <scenepersona short="CAS.">Cassio</scenepersona>
-        <scenepersona short="OFF.">Officers</scenepersona>
         <scenepersona short="BRA.">Brabantio</scenepersona>
         <scenepersona short="ROD.">Roderigo</scenepersona>
+        <scenepersona short="OFF.">Officer</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="189.02" sn="0.01">
         <dir>Enter Othello, Iago, Attendants with torches.</dir>
@@ -822,18 +816,18 @@
       <scenetitle>Scene 3</scenetitle>
       <scenelocation>Venice. A council chamber.</scenelocation>
       <scenepersonae>
+        <scenepersona short="OTH.">Othello</scenepersona>
+        <scenepersona short="IAGO.">Iago</scenepersona>
+        <scenepersona short="DES.">Desdemona</scenepersona>
         <scenepersona short="DUKE.">Duke</scenepersona>
+        <scenepersona short="BRA.">Brabantio</scenepersona>
+        <scenepersona short="CAS.">Cassio</scenepersona>
+        <scenepersona short="ROD.">Roderigo</scenepersona>
         <scenepersona short="1. SEN.">First Senator</scenepersona>
         <scenepersona short="2. SEN.">Second Senator</scenepersona>
-        <scenepersona short="OFF.">Officers</scenepersona>
+        <scenepersona short="OFF.">Officer</scenepersona>
         <scenepersona short="SAIL.">Sailor</scenepersona>
         <scenepersona short="1. MESS.">First Messenger</scenepersona>
-        <scenepersona short="BRA.">Brabantio</scenepersona>
-        <scenepersona short="OTH.">Othello</scenepersona>
-        <scenepersona short="CAS.">Cassio</scenepersona>
-        <scenepersona short="IAGO.">Iago</scenepersona>
-        <scenepersona short="ROD.">Roderigo</scenepersona>
-        <scenepersona short="DES.">Desdemona</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="305.02" sn="0.01">
@@ -988,13 +982,15 @@
         <l gn="357" n="47" form="verse">Here comes Brabantio and the valiant Moor.</l>
       </sp>
       <stage sgn="357.01" sn="47.01">
-        <dir>Enter Brabantio, Othello, Cassio, Iago, Roderigo, and Officers.</dir>
+        <dir>Enter Brabantio, Othello, Cassio, Iago, Roderigo, Attendants, and Officers.</dir>
         <action type="enter">
           <actor>BRA.</actor>
           <actor>OTH.</actor>
           <actor>CAS.</actor>
           <actor>IAGO.</actor>
           <actor>ROD.</actor>
+          <actor>ATTENDANTS.</actor>
+          <actor>OFF.</actor>
         </action>
       </stage>
       <sp>
@@ -1147,7 +1143,8 @@
       <stage sgn="439.01" sn="120.01">
         <dir>Exeunt two or three.</dir>
         <action type="exit">
-	</action>
+          <actor>ATTENDANTS.</actor>
+        </action>
       </stage>
       <sp>
         <speaker long="Othello">OTH.</speaker>
@@ -1599,18 +1596,18 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>A sea port in Cyprus.</scenelocation>
       <scenepersonae>
-        <scenepersona short="MON.">Montano</scenepersona>
-        <scenepersona short="1. GENT.">First Gentleman</scenepersona>
-        <scenepersona short="2. GENT.">SecondGentleman</scenepersona>
-        <scenepersona short="3. GENT.">Third Gentleman</scenepersona>
-        <scenepersona short="CAS.">Cassio</scenepersona>
-        <scenepersona short="2. MESS.">Second Messenger</scenepersona>
         <scenepersona short="DES.">Desdemona</scenepersona>
         <scenepersona short="IAGO.">Iago</scenepersona>
+        <scenepersona short="OTH.">Othello</scenepersona>
+        <scenepersona short="MON.">Montano</scenepersona>
+        <scenepersona short="CAS.">Cassio</scenepersona>
         <scenepersona short="ROD.">Roderigo</scenepersona>
         <scenepersona short="EMIL.">Emilia</scenepersona>
+        <scenepersona short="1. GENT.">First Gentleman</scenepersona>
+        <scenepersona short="2. GENT.">Second Gentleman</scenepersona>
+        <scenepersona short="3. GENT.">Third Gentleman</scenepersona>
+        <scenepersona short="2. MESS.">Second Messenger</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
-        <scenepersona short="OTH.">Othello</scenepersona>
       </scenepersonae>
       <stage sgn="669.02" sn="0.01">
         <dir>Enter Montano and two Gentlemen.</dir>
@@ -1732,8 +1729,8 @@
         <l gn="723" n="50" form="verse">Therefore my hopes (not surfeited to death)</l>
         <l gn="724" n="51" form="verse">Stand in bold cure.</l>
         <stage sgn="724.01" sn="51.01">
-          <dir>Within,</dir>
-          <action type="action">
+          <dir>Within.</dir>
+          <action type="action" offstage="true">
             <actor>2. MESS.</actor>
           </action>
         </stage>
@@ -1867,8 +1864,8 @@
         <l gn="771" n="92" form="verse">The great contention of the sea and skies</l>
         <l gn="772" n="93" form="verse">Parted our fellowship.</l>
         <stage sgn="772.01" sn="93.01">
-          <dir>Within,</dir>
-          <action type="action">
+          <dir>Within.</dir>
+          <action type="action" offstage="true">
             <actor>CAS.</actor>
           </action>
         </stage>
@@ -2068,7 +2065,7 @@
         <l gn="842" n="157" form="prose">He takes her by the palm; ay, well said, whisper. With as little a web as this will I ensnare as great a fly as Cassio. Ay, smile upon her, do; I will gyve thee in thine own courtship. You say true, &#8217;tis so indeed. If such tricks as these strip you out of your lieutenantry, it had been better you had not kiss&#8217;d your three fingers so oft, which now again you are most apt to play the sir in. Very good; well kiss&#8217;d! An excellent courtesy! &#8217;Tis so indeed. Yet again, your fingers to your lips? Would they were clyster-pipes for your sake!</l>
         <stage sgn="842.01" sn="157.01">
           <dir>Trumpets within.</dir>
-          <action type="sound">
+          <action type="sound" offstage="true">
 	</action>
         </stage>
         <l gn="843" n="158" form="prose">&#8212;The Moor! I know his trumpet.</l>
@@ -2305,13 +2302,13 @@
       <scenepersonae>
         <scenepersona short="OTH.">Othello</scenepersona>
         <scenepersona short="DES.">Desdemona</scenepersona>
-        <scenepersona short="CAS.">Cassio</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
         <scenepersona short="IAGO.">Iago</scenepersona>
+        <scenepersona short="CAS.">Cassio</scenepersona>
         <scenepersona short="MON.">Montano</scenepersona>
-        <scenepersona short="GENTLEMEN.">Gentlemen</scenepersona>
-        <scenepersona short="SERVANTS.">Servants</scenepersona>
         <scenepersona short="ROD.">Roderigo</scenepersona>
+        <scenepersona short="GENTLEMEN.">Gentlemen</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
+        <scenepersona short="SERVANTS.">Servants</scenepersona>
       </scenepersonae>
       <stage sgn="922.02" sn="0.01">
         <dir>Enter Othello, Desdemona, Cassio, and Attendants.</dir>
@@ -2461,7 +2458,7 @@
             <actor>CAS.</actor>
             <actor>MON.</actor>
             <actor>GENTLEMEN.</actor>
-            <actor>Servants</actor>
+            <actor>SERVANTS.</actor>
           </action>
         </stage>
         <l gn="967" n="43" form="verse">If consequence do but approve my dream,</l>
@@ -2930,7 +2927,7 @@
           <dir>Some lead Montano off.</dir>
           <action type="exit">
             <actor>MON.</actor>
-            <actor>Servants</actor>
+            <actor>SERVANTS.</actor>
           </action>
         </stage>
         <l gn="1147" n="212" form="verse">Iago, look with care about the town,</l>
@@ -2943,7 +2940,7 @@
         <action type="exit">
           <actor>OTH.</actor>
           <actor>DES.</actor>
-          <actor>Gentlemen</actor>
+          <actor>GENTLEMEN.</actor>
           <actor>ATTENDANTS.</actor>
         </action>
       </stage>
@@ -3125,10 +3122,10 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Cyprus. Before the castle.</scenelocation>
       <scenepersonae>
-        <scenepersona short="CAS.">Cassio</scenepersona>
-        <scenepersona short="CLO.">Clown</scenepersona>
         <scenepersona short="IAGO.">Iago</scenepersona>
+        <scenepersona short="CAS.">Cassio</scenepersona>
         <scenepersona short="EMIL.">Emilia</scenepersona>
+        <scenepersona short="CLO.">Clown</scenepersona>
         <scenepersona short="1. MUS.">First Musician</scenepersona>
         <scenepersona short="MUSICIANS.">Musicians</scenepersona>
       </scenepersonae>
@@ -3137,7 +3134,7 @@
         <action type="enter">
           <actor>CAS.</actor>
           <actor>1. MUS.</actor>
-          <actor>Musicians</actor>
+          <actor>MUSICIANS.</actor>
         </action>
       </stage>
       <sp>
@@ -3149,7 +3146,7 @@
         <dir>They play, and enter the Clown.</dir>
         <action type="action">
           <actor>1. MUS.</actor>
-          <actor>Musicians</actor>
+          <actor>MUSICIANS.</actor>
         </action>
         <action type="enter">
           <actor>CLO.</actor>
@@ -3203,7 +3200,7 @@
         <dir>Exeunt Musicians.</dir>
         <action type="exit">
           <actor>1. MUS.</actor>
-          <actor>Musicians</actor>
+          <actor>MUSICIANS.</actor>
         </action>
       </stage>
       <sp>
@@ -3362,10 +3359,10 @@
       <scenelocation>Cyprus. The garden of the castle.</scenelocation>
       <scenepersonae>
         <scenepersona short="DES.">Desdemona</scenepersona>
-        <scenepersona short="CAS.">Cassio</scenepersona>
-        <scenepersona short="EMIL.">Emilia</scenepersona>
         <scenepersona short="OTH.">Othello</scenepersona>
         <scenepersona short="IAGO.">Iago</scenepersona>
+        <scenepersona short="CAS.">Cassio</scenepersona>
+        <scenepersona short="EMIL.">Emilia</scenepersona>
       </scenepersonae>
       <stage sgn="1277.02" sn="0.01">
         <dir>Enter Desdemona, Cassio, and Emilia.</dir>
@@ -4516,12 +4513,12 @@
       <scenelocation>Cyprus. Before the castle.</scenelocation>
       <scenepersonae>
         <scenepersona short="DES.">Desdemona</scenepersona>
-        <scenepersona short="EMIL.">Emilia</scenepersona>
-        <scenepersona short="CLO.">Clown</scenepersona>
         <scenepersona short="OTH.">Othello</scenepersona>
         <scenepersona short="IAGO.">Iago</scenepersona>
+        <scenepersona short="EMIL.">Emilia</scenepersona>
         <scenepersona short="CAS.">Cassio</scenepersona>
         <scenepersona short="BIAN.">Bianca</scenepersona>
+        <scenepersona short="CLO.">Clown</scenepersona>
       </scenepersonae>
       <stage sgn="1808.02" sn="0.01">
         <dir>Enter Desdemona, Emilia, and Clown.</dir>
@@ -5099,10 +5096,10 @@
       <scenepersonae>
         <scenepersona short="OTH.">Othello</scenepersona>
         <scenepersona short="IAGO.">Iago</scenepersona>
+        <scenepersona short="DES.">Desdemona</scenepersona>
         <scenepersona short="CAS.">Cassio</scenepersona>
         <scenepersona short="BIAN.">Bianca</scenepersona>
         <scenepersona short="LOD.">Lodovico</scenepersona>
-        <scenepersona short="DES.">Desdemona</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="2023.02" sn="0.01">
@@ -5951,10 +5948,10 @@
       <scenelocation>Cyprus. A room in the castle.</scenelocation>
       <scenepersonae>
         <scenepersona short="OTH.">Othello</scenepersona>
-        <scenepersona short="EMIL.">Emilia</scenepersona>
         <scenepersona short="DES.">Desdemona</scenepersona>
-        <scenepersona short="ROD.">Roderigo</scenepersona>
         <scenepersona short="IAGO.">Iago</scenepersona>
+        <scenepersona short="EMIL.">Emilia</scenepersona>
+        <scenepersona short="ROD.">Roderigo</scenepersona>
       </scenepersonae>
       <stage sgn="2288.02" sn="0.01">
         <dir>Enter Othello and Emilia.</dir>
@@ -6581,8 +6578,8 @@
       <scenelocation>Cyprus. Another room in the castle.</scenelocation>
       <scenepersonae>
         <scenepersona short="OTH.">Othello</scenepersona>
-        <scenepersona short="LOD.">Lodovico</scenepersona>
         <scenepersona short="DES.">Desdemona</scenepersona>
+        <scenepersona short="LOD.">Lodovico</scenepersona>
         <scenepersona short="EMIL.">Emilia</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
@@ -6871,9 +6868,9 @@
       <scenelocation>Cyprus. A street.</scenelocation>
       <scenepersonae>
         <scenepersona short="IAGO.">Iago</scenepersona>
+        <scenepersona short="OTH.">Othello</scenepersona>
         <scenepersona short="ROD.">Roderigo</scenepersona>
         <scenepersona short="CAS.">Cassio</scenepersona>
-        <scenepersona short="OTH.">Othello</scenepersona>
         <scenepersona short="LOD.">Lodovico</scenepersona>
         <scenepersona short="GRA.">Gratiano</scenepersona>
         <scenepersona short="BIAN.">Bianca</scenepersona>
@@ -7417,10 +7414,10 @@
       <scenepersonae>
         <scenepersona short="OTH.">Othello</scenepersona>
         <scenepersona short="DES.">Desdemona</scenepersona>
+        <scenepersona short="IAGO.">Iago</scenepersona>
         <scenepersona short="EMIL.">Emilia</scenepersona>
         <scenepersona short="MON.">Montano</scenepersona>
         <scenepersona short="GRA.">Gratiano</scenepersona>
-        <scenepersona short="IAGO.">Iago</scenepersona>
         <scenepersona short="LOD.">Lodovico</scenepersona>
         <scenepersona short="CAS.">Cassio</scenepersona>
         <scenepersona short="OFFICERS.">Officers</scenepersona>
@@ -7997,8 +7994,6 @@
           <actor>MON.</actor>
           <actor>GRA.</actor>
           <actor>IAGO.</actor>
-          <actor>LOD.</actor>
-          <actor>CAS.</actor>
         </action>
       </stage>
       <sp>
@@ -8248,8 +8243,6 @@
         <action type="exit">
           <actor>MON.</actor>
           <actor>GRA.</actor>
-          <actor>LOD.</actor>
-          <actor>CAS.</actor>
         </action>
       </stage>
       <sp>
@@ -8347,7 +8340,7 @@
           <actor>CAS.</actor>
           <actor>MON.</actor>
           <actor>IAGO.</actor>
-          <actor>Officers</actor>
+          <actor>OFFICERS.</actor>
         </action>
       </stage>
       <sp>
@@ -8508,7 +8501,7 @@
         <l gn="3150" n="346" form="verse">Of one that lov&#8217;d not wisely but too well;</l>
         <l gn="3151" n="347" form="verse">Of one not easily jealous, but being wrought,</l>
         <l gn="3152" n="348" form="verse">Perplexed in the extreme; of one whose hand</l>
-        <l gn="3153" n="349" form="verse">(Like the base ) threw a pearl away</l>
+        <l gn="3153" n="349" form="verse">(Like the base Indian) threw a pearl away</l>
         <l gn="3154" n="350" form="verse">Richer than all his tribe; of one whose subdu&#8217;d eyes,</l>
         <l gn="3155" n="351" form="verse">Albeit unused to the melting mood,</l>
         <l gn="3156" n="352" form="verse">Drops tears as fast as the Arabian trees</l>
@@ -8578,7 +8571,7 @@
           <actor>CAS.</actor>
           <actor>MON.</actor>
           <actor>IAGO.</actor>
-          <actor>Officers</actor>
+          <actor>OFFICERS.</actor>
         </action>
       </stage>
     </scene>

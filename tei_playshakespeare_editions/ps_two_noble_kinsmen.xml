@@ -9,11 +9,11 @@
         <title type="abbr">TNK</title>
         <title type="translated" xml:lang="ar">القريبان النبيلان</title>
         <title type="translated" xml:lang="zh">两贵亲</title>
-        <title type="translated" xml:lang="cs">Dva vzneseni pribuzni</title>
+        <title type="translated" xml:lang="cs">Dva vznešení příbuzní</title>
         <title type="translated" xml:lang="da">De to ædle slægtninge</title>
         <title type="translated" xml:lang="nl">Twee edele verwanten</title>
         <title type="translated" xml:lang="fr">Les Deux Nobles Cousins</title>
-        <title type="translated" xml:lang="de">Zwei edle Könige</title>
+        <title type="translated" xml:lang="de">Die beiden edlen Vettern</title>
         <title type="translated" xml:lang="el">Οι Δύο Ευγενείς Συγγενείς</title>
         <title type="translated" xml:lang="hi">दो महान बंधु</title>
         <title type="translated" xml:lang="hu">A két nemes rokon</title>
@@ -22,7 +22,7 @@
         <title type="translated" xml:lang="lv">Divi dižciltīgie radinieki</title>
         <title type="translated" xml:lang="pt">Os Dois Nobres Parentes</title>
         <title type="translated" xml:lang="sr">Dva plemenita rođaka</title>
-        <title type="translated" xml:lang="sk">Dva vzneseni pribuzni</title>
+        <title type="translated" xml:lang="sk">Dvaja vznešení príbuzní</title>
         <title type="translated" xml:lang="sw">Walinzi Wawili wa Mfalme</title>
         <title type="translated" xml:lang="es">Los dos nobles caballeros</title>
         <title type="translated" xml:lang="uk">Два знатних родичі</title>
@@ -34,14 +34,14 @@
         </respStmt>
       </titleStmt>
       <editionStmt>
-        <edition n="6.0">PlayShakespeare.com edition</edition>
+        <edition n="6.2">PlayShakespeare.com edition</edition>
       </editionStmt>
       <publicationStmt>
         <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
         <address>
           <addrLine><email>william at playshakespeare.com</email></addrLine>
         </address>
-        <date from="2005" to="2026">2005-2026</date>
+        <date from="2005" to="2027">2005-2027</date>
         <availability status="free">
           <licence>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</licence>
         </availability>
@@ -89,6 +89,9 @@
           </category>
           <category xml:id="lyric">
             <catDesc>lyric</catDesc>
+          </category>
+          <category xml:id="offstage">
+            <catDesc>offstage</catDesc>
           </category>
           <category xml:id="rhyme">
             <catDesc>rhyme</catDesc>
@@ -301,7 +304,7 @@
             <persName type="full">Barbary</persName>
             <persName type="speechPrefix">BARB.</persName>
           </person>
-          <person gender="male" xml:id="p-03e12201-bd3f-43e9-ad1e-ed86bbc79e28">
+          <person gender="female" xml:id="p-03e12201-bd3f-43e9-ad1e-ed86bbc79e28">
             <persName type="full">Nymphs</persName>
             <persName type="speechPrefix">NYMPHS.</persName>
           </person>
@@ -325,10 +328,6 @@
             <persName type="full">Maid</persName>
             <persName type="speechPrefix">MAID.</persName>
           </person>
-          <person gender="male" xml:id="p-686ca7d8-41ad-44e3-bb36-502458b072f1">
-            <persName type="full">Servants</persName>
-            <persName type="speechPrefix">SERVANTS.</persName>
-          </person>
           <person gender="male" xml:id="p-8b4d7223-fd71-4951-b06a-92ef0e2408f9">
             <persName type="full">Guard</persName>
             <persName type="speechPrefix">GUARD.</persName>
@@ -348,16 +347,18 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-1.1" xml:id="meta-scene-1.1">
         <note type="sceneMetadata">
-          <persName ref="#p-8d608fa7-8f01-4c24-8e06-3c8992f123c8">Hymen</persName>
-          <persName ref="#p-ee45b6f3-58ab-4a90-8658-8037f353c1ce">Boy</persName>
-          <persName ref="#p-03e12201-bd3f-43e9-ad1e-ed86bbc79e28">Nymphs</persName>
           <persName ref="#p-696ef731-0910-4678-90f1-da700653ade9">Theseus</persName>
+          <persName ref="#p-491e6976-92bc-441c-b96e-4f3ada7b2d65">Emilia</persName>
           <persName ref="#p-8d59cd76-1292-41f6-a723-8a55df3e9d2f">Hippolyta</persName>
           <persName ref="#p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f">Pirithous</persName>
-          <persName ref="#p-491e6976-92bc-441c-b96e-4f3ada7b2d65">Emilia</persName>
+          <persName ref="#p-e90a44b9-f348-4c5a-a3a2-01c747f9dc13">First Queen</persName>
+          <persName ref="#p-95c7b462-d952-439f-99c0-0575c6b361a8">Second Queen</persName>
+          <persName ref="#p-214eb0b4-1c81-403b-815b-b8797f3bf9d5">Third Queen</persName>
+          <persName ref="#p-ee45b6f3-58ab-4a90-8658-8037f353c1ce">Boy</persName>
+          <persName ref="#p-8d608fa7-8f01-4c24-8e06-3c8992f123c8">Hymen</persName>
           <persName ref="#p-b78417a8-78fc-419b-b7fc-903d216848aa">Artesius</persName>
+          <persName ref="#p-03e12201-bd3f-43e9-ad1e-ed86bbc79e28">Nymphs</persName>
           <persName ref="#p-360cc7d1-a047-45bb-8304-11d231557a29">Attendants</persName>
-          <persName ref="#p-e90a44b9-f348-4c5a-a3a2-01c747f9dc13 #p-95c7b462-d952-439f-99c0-0575c6b361a8 #p-214eb0b4-1c81-403b-815b-b8797f3bf9d5">Three Queens</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -373,9 +374,9 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-1.3" xml:id="meta-scene-1.3">
         <note type="sceneMetadata">
+          <persName ref="#p-491e6976-92bc-441c-b96e-4f3ada7b2d65">Emilia</persName>
           <persName ref="#p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f">Pirithous</persName>
           <persName ref="#p-8d59cd76-1292-41f6-a723-8a55df3e9d2f">Hippolyta</persName>
-          <persName ref="#p-491e6976-92bc-441c-b96e-4f3ada7b2d65">Emilia</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -383,19 +384,23 @@
       <annotation target="#scene-1.4" xml:id="meta-scene-1.4">
         <note type="sceneMetadata">
           <persName ref="#p-696ef731-0910-4678-90f1-da700653ade9">Theseus</persName>
-          <persName ref="#p-6b0bfb79-9cc1-477c-b4e8-1fea38138a86">Lords</persName>
-          <persName ref="#p-e90a44b9-f348-4c5a-a3a2-01c747f9dc13 #p-95c7b462-d952-439f-99c0-0575c6b361a8 #p-214eb0b4-1c81-403b-815b-b8797f3bf9d5">Three Queens</persName>
-          <persName ref="#p-e908ed3c-3869-423f-9f10-c91bff2c037b">Herald</persName>
-          <persName ref="#p-360cc7d1-a047-45bb-8304-11d231557a29">Attendants</persName>
           <persName ref="#p-d2c4bcf1-b27b-4043-a08c-b5e63247c68c">Palamon</persName>
           <persName ref="#p-ada27952-76bd-4b83-963c-5b769cbc9f3f">Arcite</persName>
+          <persName ref="#p-e90a44b9-f348-4c5a-a3a2-01c747f9dc13">First Queen</persName>
+          <persName ref="#p-95c7b462-d952-439f-99c0-0575c6b361a8">Second Queen</persName>
+          <persName ref="#p-214eb0b4-1c81-403b-815b-b8797f3bf9d5">Third Queen</persName>
+          <persName ref="#p-e908ed3c-3869-423f-9f10-c91bff2c037b">Herald</persName>
+          <persName ref="#p-6b0bfb79-9cc1-477c-b4e8-1fea38138a86">Lords</persName>
+          <persName ref="#p-360cc7d1-a047-45bb-8304-11d231557a29">Attendants</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-1.5" xml:id="meta-scene-1.5">
         <note type="sceneMetadata">
-          <persName ref="#p-e90a44b9-f348-4c5a-a3a2-01c747f9dc13 #p-95c7b462-d952-439f-99c0-0575c6b361a8 #p-214eb0b4-1c81-403b-815b-b8797f3bf9d5">Three Queens</persName>
+          <persName ref="#p-e90a44b9-f348-4c5a-a3a2-01c747f9dc13">First Queen</persName>
+          <persName ref="#p-95c7b462-d952-439f-99c0-0575c6b361a8">Second Queen</persName>
+          <persName ref="#p-214eb0b4-1c81-403b-815b-b8797f3bf9d5">Third Queen</persName>
           <persName ref="#p-2929fb9a-db64-4c5d-ba33-11a74d35300f">Knights</persName>
         </note>
       </annotation>
@@ -403,11 +408,11 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-2.1" xml:id="meta-scene-2.1">
         <note type="sceneMetadata">
+          <persName ref="#p-d2c4bcf1-b27b-4043-a08c-b5e63247c68c">Palamon</persName>
+          <persName ref="#p-ada27952-76bd-4b83-963c-5b769cbc9f3f">Arcite</persName>
           <persName ref="#p-61e49353-da19-48f0-9d7d-5c01240cc992">Jailer</persName>
           <persName ref="#p-67b365d7-254a-47df-905e-5f97dd26dd7f">Wooer</persName>
           <persName ref="#p-64eaf616-404d-436c-9755-dbf0d7d87af1">Jailer’s Daughter</persName>
-          <persName ref="#p-d2c4bcf1-b27b-4043-a08c-b5e63247c68c">Palamon</persName>
-          <persName ref="#p-ada27952-76bd-4b83-963c-5b769cbc9f3f">Arcite</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -417,8 +422,8 @@
           <persName ref="#p-d2c4bcf1-b27b-4043-a08c-b5e63247c68c">Palamon</persName>
           <persName ref="#p-ada27952-76bd-4b83-963c-5b769cbc9f3f">Arcite</persName>
           <persName ref="#p-491e6976-92bc-441c-b96e-4f3ada7b2d65">Emilia</persName>
-          <persName ref="#p-d7a83e90-75b5-4628-839e-ddc24e9f6d2d">Woman</persName>
           <persName ref="#p-61e49353-da19-48f0-9d7d-5c01240cc992">Jailer</persName>
+          <persName ref="#p-d7a83e90-75b5-4628-839e-ddc24e9f6d2d">Woman</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -444,10 +449,10 @@
       <annotation target="#scene-2.5" xml:id="meta-scene-2.5">
         <note type="sceneMetadata">
           <persName ref="#p-696ef731-0910-4678-90f1-da700653ade9">Theseus</persName>
-          <persName ref="#p-8d59cd76-1292-41f6-a723-8a55df3e9d2f">Hippolyta</persName>
-          <persName ref="#p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f">Pirithous</persName>
           <persName ref="#p-491e6976-92bc-441c-b96e-4f3ada7b2d65">Emilia</persName>
           <persName ref="#p-ada27952-76bd-4b83-963c-5b769cbc9f3f">Arcite</persName>
+          <persName ref="#p-8d59cd76-1292-41f6-a723-8a55df3e9d2f">Hippolyta</persName>
+          <persName ref="#p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f">Pirithous</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -491,24 +496,24 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-3.5" xml:id="meta-scene-3.5">
         <note type="sceneMetadata">
+          <persName ref="#p-696ef731-0910-4678-90f1-da700653ade9">Theseus</persName>
+          <persName ref="#p-491e6976-92bc-441c-b96e-4f3ada7b2d65">Emilia</persName>
+          <persName ref="#p-ada27952-76bd-4b83-963c-5b769cbc9f3f">Arcite</persName>
           <persName ref="#p-1d412531-b4c7-4605-9e69-846f6f34af1e">Schoolmaster Gerald</persName>
+          <persName ref="#p-64eaf616-404d-436c-9755-dbf0d7d87af1">Jailer’s Daughter</persName>
+          <persName ref="#p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f">Pirithous</persName>
+          <persName ref="#p-8d59cd76-1292-41f6-a723-8a55df3e9d2f">Hippolyta</persName>
           <persName ref="#p-5b09bda2-58b1-4318-bd63-10d025d2a095">First Country Folk</persName>
           <persName ref="#p-d79cf4e9-3200-4072-bf00-8607f53aca41">Second Country Folk</persName>
           <persName ref="#p-e19df175-a106-48ed-bd92-6ca4da63100d">Third Country Folk</persName>
           <persName ref="#p-28349284-a106-4355-b97a-ae496a63d08b">Fourth Country Folk</persName>
           <persName ref="#p-1b170412-29d6-4077-8bdc-28104eb34b62">Bavian</persName>
           <persName ref="#p-ab3b790b-e7e1-4981-938f-f60f1bb3574b">Nell</persName>
+          <persName ref="#p-614973dd-8a90-4abb-9ee1-acb6ae337c26">Taborer</persName>
           <persName ref="#p-bfa897c6-9521-4175-8a11-c6483b7fc561">Friz</persName>
           <persName ref="#p-7fe0c655-2c7e-4fb5-a5ab-72a89070de09">Maudline</persName>
           <persName ref="#p-c0951b76-e260-413e-999d-a3f205c6222b">Luce</persName>
           <persName ref="#p-705b124b-91ef-4256-ba88-657d50f570b1">Barbary</persName>
-          <persName ref="#p-614973dd-8a90-4abb-9ee1-acb6ae337c26">Taborer</persName>
-          <persName ref="#p-64eaf616-404d-436c-9755-dbf0d7d87af1">Jailer’s Daughter</persName>
-          <persName ref="#p-696ef731-0910-4678-90f1-da700653ade9">Theseus</persName>
-          <persName ref="#p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f">Pirithous</persName>
-          <persName ref="#p-8d59cd76-1292-41f6-a723-8a55df3e9d2f">Hippolyta</persName>
-          <persName ref="#p-491e6976-92bc-441c-b96e-4f3ada7b2d65">Emilia</persName>
-          <persName ref="#p-ada27952-76bd-4b83-963c-5b769cbc9f3f">Arcite</persName>
           <persName ref="#p-7e50fbff-34bb-4736-858e-a620b44c4a10">Dancers</persName>
         </note>
       </annotation>
@@ -519,8 +524,8 @@
           <persName ref="#p-d2c4bcf1-b27b-4043-a08c-b5e63247c68c">Palamon</persName>
           <persName ref="#p-ada27952-76bd-4b83-963c-5b769cbc9f3f">Arcite</persName>
           <persName ref="#p-696ef731-0910-4678-90f1-da700653ade9">Theseus</persName>
-          <persName ref="#p-8d59cd76-1292-41f6-a723-8a55df3e9d2f">Hippolyta</persName>
           <persName ref="#p-491e6976-92bc-441c-b96e-4f3ada7b2d65">Emilia</persName>
+          <persName ref="#p-8d59cd76-1292-41f6-a723-8a55df3e9d2f">Hippolyta</persName>
           <persName ref="#p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f">Pirithous</persName>
         </note>
       </annotation>
@@ -529,11 +534,11 @@
       <annotation target="#scene-4.1" xml:id="meta-scene-4.1">
         <note type="sceneMetadata">
           <persName ref="#p-61e49353-da19-48f0-9d7d-5c01240cc992">Jailer</persName>
+          <persName ref="#p-67b365d7-254a-47df-905e-5f97dd26dd7f">Wooer</persName>
+          <persName ref="#p-64eaf616-404d-436c-9755-dbf0d7d87af1">Jailer’s Daughter</persName>
           <persName ref="#p-73927506-da99-4fdd-88da-66fd3a4fe4d8">Jailer’s First Friend</persName>
           <persName ref="#p-e1dfe7d9-cb9b-4f16-b33e-a60278ab3c1f">Jailer’s Second Friend</persName>
-          <persName ref="#p-67b365d7-254a-47df-905e-5f97dd26dd7f">Wooer</persName>
           <persName ref="#p-65a785e6-06e9-45d3-9a04-4d6f5c7a782e">Jailer’s Brother</persName>
-          <persName ref="#p-64eaf616-404d-436c-9755-dbf0d7d87af1">Jailer’s Daughter</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -541,12 +546,12 @@
       <annotation target="#scene-4.2" xml:id="meta-scene-4.2">
         <note type="sceneMetadata">
           <persName ref="#p-491e6976-92bc-441c-b96e-4f3ada7b2d65">Emilia</persName>
-          <persName ref="#p-b03908fe-d669-462b-b806-0ef046ad7e69">Gentleman</persName>
           <persName ref="#p-696ef731-0910-4678-90f1-da700653ade9">Theseus</persName>
           <persName ref="#p-8d59cd76-1292-41f6-a723-8a55df3e9d2f">Hippolyta</persName>
           <persName ref="#p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f">Pirithous</persName>
-          <persName ref="#p-360cc7d1-a047-45bb-8304-11d231557a29">Attendants</persName>
+          <persName ref="#p-b03908fe-d669-462b-b806-0ef046ad7e69">Gentleman</persName>
           <persName ref="#p-a4e7a393-4119-440d-bc2a-a6bed7d486e4">First Messenger</persName>
+          <persName ref="#p-360cc7d1-a047-45bb-8304-11d231557a29">Attendants</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -564,18 +569,18 @@
       <annotation target="#scene-5.1" xml:id="meta-scene-5.1">
         <note type="sceneMetadata">
           <persName ref="#p-696ef731-0910-4678-90f1-da700653ade9">Theseus</persName>
-          <persName ref="#p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f">Pirithous</persName>
-          <persName ref="#p-8d59cd76-1292-41f6-a723-8a55df3e9d2f">Hippolyta</persName>
-          <persName ref="#p-360cc7d1-a047-45bb-8304-11d231557a29">Attendants</persName>
           <persName ref="#p-d2c4bcf1-b27b-4043-a08c-b5e63247c68c">Palamon</persName>
           <persName ref="#p-ada27952-76bd-4b83-963c-5b769cbc9f3f">Arcite</persName>
-          <persName ref="#p-f52d50dd-c0b3-4177-860a-29096e94cd16">First Knight Attending Arcite</persName>
-          <persName ref="#p-e7b7542e-1f7a-4e68-8879-06b095c7260b">Second Knight Attending Arcite</persName>
-          <persName ref="#p-aa15f663-1ce4-4a65-82d0-883fa6fbed9a">Third Knight Attending Arcite</persName>
+          <persName ref="#p-491e6976-92bc-441c-b96e-4f3ada7b2d65">Emilia</persName>
+          <persName ref="#p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f">Pirithous</persName>
+          <persName ref="#p-8d59cd76-1292-41f6-a723-8a55df3e9d2f">Hippolyta</persName>
           <persName ref="#p-5d98cfd2-35d4-4ff5-8223-2f0cba3c8b8f">First Knight</persName>
           <persName ref="#p-c1320993-7a2c-4343-bf6b-a0225b2d225f">Second Knight</persName>
           <persName ref="#p-cf6c44dc-680d-419a-ac67-a360f4200131">Third Knight</persName>
-          <persName ref="#p-491e6976-92bc-441c-b96e-4f3ada7b2d65">Emilia</persName>
+          <persName ref="#p-f52d50dd-c0b3-4177-860a-29096e94cd16">First Knight Attending Arcite</persName>
+          <persName ref="#p-e7b7542e-1f7a-4e68-8879-06b095c7260b">Second Knight Attending Arcite</persName>
+          <persName ref="#p-aa15f663-1ce4-4a65-82d0-883fa6fbed9a">Third Knight Attending Arcite</persName>
+          <persName ref="#p-360cc7d1-a047-45bb-8304-11d231557a29">Attendants</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -586,8 +591,8 @@
           <persName ref="#p-61e49353-da19-48f0-9d7d-5c01240cc992">Jailer</persName>
           <persName ref="#p-67b365d7-254a-47df-905e-5f97dd26dd7f">Wooer</persName>
           <persName ref="#p-64eaf616-404d-436c-9755-dbf0d7d87af1">Jailer’s Daughter</persName>
-          <persName ref="#p-664b81a8-664a-4178-a3bc-f27cfee0a75e">Maid</persName>
           <persName ref="#p-a4e7a393-4119-440d-bc2a-a6bed7d486e4">First Messenger</persName>
+          <persName ref="#p-664b81a8-664a-4178-a3bc-f27cfee0a75e">Maid</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -595,13 +600,12 @@
       <annotation target="#scene-5.3" xml:id="meta-scene-5.3">
         <note type="sceneMetadata">
           <persName ref="#p-696ef731-0910-4678-90f1-da700653ade9">Theseus</persName>
-          <persName ref="#p-8d59cd76-1292-41f6-a723-8a55df3e9d2f">Hippolyta</persName>
           <persName ref="#p-491e6976-92bc-441c-b96e-4f3ada7b2d65">Emilia</persName>
-          <persName ref="#p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f">Pirithous</persName>
-          <persName ref="#p-360cc7d1-a047-45bb-8304-11d231557a29">Attendants</persName>
-          <persName ref="#p-686ca7d8-41ad-44e3-bb36-502458b072f1">Servants</persName>
           <persName ref="#p-ada27952-76bd-4b83-963c-5b769cbc9f3f">Arcite</persName>
+          <persName ref="#p-8d59cd76-1292-41f6-a723-8a55df3e9d2f">Hippolyta</persName>
+          <persName ref="#p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f">Pirithous</persName>
           <persName ref="#p-0cd4a6e3-cb68-4d50-b4c4-800243feddfb">Servant</persName>
+          <persName ref="#p-360cc7d1-a047-45bb-8304-11d231557a29">Attendants</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -609,21 +613,23 @@
       <annotation target="#scene-5.4" xml:id="meta-scene-5.4">
         <note type="sceneMetadata">
           <persName ref="#p-d2c4bcf1-b27b-4043-a08c-b5e63247c68c">Palamon</persName>
-          <persName ref="#p-5d98cfd2-35d4-4ff5-8223-2f0cba3c8b8f #p-c1320993-7a2c-4343-bf6b-a0225b2d225f #p-cf6c44dc-680d-419a-ac67-a360f4200131">Three Knights</persName>
-          <persName ref="#p-61e49353-da19-48f0-9d7d-5c01240cc992">Jailer</persName>
-          <persName ref="#p-4cfa3cdf-f1a1-47fc-8187-2c06c196911c">Executioner</persName>
-          <persName ref="#p-8b4d7223-fd71-4951-b06a-92ef0e2408f9">Guard</persName>
-          <persName ref="#p-bc140e20-89e1-4d4c-bc09-5b1ed842894b">Second Messenger</persName>
-          <persName ref="#p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f">Pirithous</persName>
           <persName ref="#p-696ef731-0910-4678-90f1-da700653ade9">Theseus</persName>
-          <persName ref="#p-8d59cd76-1292-41f6-a723-8a55df3e9d2f">Hippolyta</persName>
           <persName ref="#p-491e6976-92bc-441c-b96e-4f3ada7b2d65">Emilia</persName>
           <persName ref="#p-ada27952-76bd-4b83-963c-5b769cbc9f3f">Arcite</persName>
+          <persName ref="#p-61e49353-da19-48f0-9d7d-5c01240cc992">Jailer</persName>
+          <persName ref="#p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f">Pirithous</persName>
+          <persName ref="#p-8d59cd76-1292-41f6-a723-8a55df3e9d2f">Hippolyta</persName>
+          <persName ref="#p-5d98cfd2-35d4-4ff5-8223-2f0cba3c8b8f">First Knight</persName>
+          <persName ref="#p-c1320993-7a2c-4343-bf6b-a0225b2d225f">Second Knight</persName>
+          <persName ref="#p-cf6c44dc-680d-419a-ac67-a360f4200131">Third Knight</persName>
+          <persName ref="#p-bc140e20-89e1-4d4c-bc09-5b1ed842894b">Second Messenger</persName>
+          <persName ref="#p-4cfa3cdf-f1a1-47fc-8187-2c06c196911c">Executioner</persName>
+          <persName ref="#p-8b4d7223-fd71-4951-b06a-92ef0e2408f9">Guard</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
-      <annotation target="#epilogue-3425" xml:id="meta-epilogue-3425">
+      <annotation target="#epilogue-3424" xml:id="meta-epilogue-3424">
         <note type="sceneMetadata">
           <persName ref="#p-0dda8c4f-9834-4dce-b6bf-e6af5efe9941">Epilogue</persName>
         </note>
@@ -708,7 +714,7 @@
         </castItem>
         <castItem corresp="#p-614973dd-8a90-4abb-9ee1-acb6ae337c26">
           <role gender="male">Timothy the Taborer</role>
-          <roleDesc>Timothy the Taborer plays the tabor in the Morris dancer, giving the beat.</roleDesc>
+          <roleDesc>Timothy the Taborer plays the tabor in the Morris dance, giving the beat.</roleDesc>
         </castItem>
         <castItem corresp="#p-a4e7a393-4119-440d-bc2a-a6bed7d486e4">
           <role gender="male">First Messenger</role>
@@ -716,7 +722,7 @@
         </castItem>
         <castItem corresp="#p-bc140e20-89e1-4d4c-bc09-5b1ed842894b">
           <role gender="male">Second Messenger</role>
-          <roleDesc>The Second Messenger rushes in to tell the Jailer that he is late for the battle between Palamon and Arcite.</roleDesc>
+          <roleDesc>The Second Messenger rushes in to stop Palamon’s execution.</roleDesc>
         </castItem>
         <castItem corresp="#p-b03908fe-d669-462b-b806-0ef046ad7e69">
           <role gender="male">Gentleman</role>
@@ -819,7 +825,7 @@
           <roleDesc>Barbary is a curvy country wench dancing in the Morris.</roleDesc>
         </castItem>
         <castItem corresp="#p-03e12201-bd3f-43e9-ad1e-ed86bbc79e28">
-          <role gender="male">Nymphs</role>
+          <role gender="female">Nymphs</role>
         </castItem>
         <castItem corresp="#p-360cc7d1-a047-45bb-8304-11d231557a29">
           <role gender="male">Attendants</role>
@@ -835,9 +841,6 @@
         </castItem>
         <castItem corresp="#p-664b81a8-664a-4178-a3bc-f27cfee0a75e">
           <role gender="female">Maid</role>
-        </castItem>
-        <castItem corresp="#p-686ca7d8-41ad-44e3-bb36-502458b072f1">
-          <role gender="male">Servants</role>
         </castItem>
         <castItem corresp="#p-8b4d7223-fd71-4951-b06a-92ef0e2408f9">
           <role gender="male">Guard</role>
@@ -890,7 +893,7 @@
         <div type="scene" n="1.1" xml:id="scene-1.1">
           <head>Scene 1</head>
           <stage type="setting">Athens. Before a temple.</stage>
-          <stage type="entrance" who="#p-8d608fa7-8f01-4c24-8e06-3c8992f123c8 #p-ee45b6f3-58ab-4a90-8658-8037f353c1ce #p-696ef731-0910-4678-90f1-da700653ade9 #p-8d59cd76-1292-41f6-a723-8a55df3e9d2f #p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f #p-491e6976-92bc-441c-b96e-4f3ada7b2d65 #p-b78417a8-78fc-419b-b7fc-903d216848aa" n="0.01" ana="#action-enter" xml:id="sd32.02">Enter Hymen with a torch burning; a Boy, in a white robe, before, singing and strewing flowers; after Hymen, a Nymph, encompassed in her tresses, bearing a wheaten garland. Then Theseus between two other Nymphs with wheaten chaplets on their heads. Then Hippolyta, the bride, led by Pirithous, and another holding a garland over her head (her tresses likewise hanging). After her, Emilia, holding up her train; Artesius and Attendants.</stage>
+          <stage type="entrance" who="#p-8d608fa7-8f01-4c24-8e06-3c8992f123c8 #p-ee45b6f3-58ab-4a90-8658-8037f353c1ce #p-03e12201-bd3f-43e9-ad1e-ed86bbc79e28 #p-696ef731-0910-4678-90f1-da700653ade9 #p-8d59cd76-1292-41f6-a723-8a55df3e9d2f #p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f #p-491e6976-92bc-441c-b96e-4f3ada7b2d65 #p-b78417a8-78fc-419b-b7fc-903d216848aa #p-360cc7d1-a047-45bb-8304-11d231557a29" n="0.01" ana="#action-enter" xml:id="sd32.02">Enter Hymen with a torch burning; a Boy, in a white robe, before, singing and strewing flowers; after Hymen, a Nymph, encompassed in her tresses, bearing a wheaten garland. Then Theseus between two other Nymphs with wheaten chaplets on their heads. Then Hippolyta, the bride, led by Pirithous, and another holding a garland over her head (her tresses likewise hanging). After her, Emilia, holding up her train; Artesius and Attendants.</stage>
           <sp who="#p-ee45b6f3-58ab-4a90-8658-8037f353c1ce">
             <speaker>BOY.</speaker>
             <stage type="delivery" who="#p-ee45b6f3-58ab-4a90-8658-8037f353c1ce" n="0.02" ana="#action-song" xml:id="sd32.03">Music. The Song by the Boy.</stage>
@@ -1301,7 +1304,7 @@
             <l n="233" xml:id="l298">We lose our human title. Good cheer, ladies.</l>
             <l n="234" xml:id="l299">Now turn we towards your comforts.</l>
           </sp>
-          <stage type="exit" who="#p-8d608fa7-8f01-4c24-8e06-3c8992f123c8 #p-ee45b6f3-58ab-4a90-8658-8037f353c1ce #p-696ef731-0910-4678-90f1-da700653ade9 #p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f #p-491e6976-92bc-441c-b96e-4f3ada7b2d65 #p-e90a44b9-f348-4c5a-a3a2-01c747f9dc13 #p-95c7b462-d952-439f-99c0-0575c6b361a8 #p-214eb0b4-1c81-403b-815b-b8797f3bf9d5" n="234.01" ana="#action-exit" xml:id="sd299.01">Flourish. Exeunt.</stage>
+          <stage type="exit" who="#p-8d608fa7-8f01-4c24-8e06-3c8992f123c8 #p-ee45b6f3-58ab-4a90-8658-8037f353c1ce #p-03e12201-bd3f-43e9-ad1e-ed86bbc79e28 #p-696ef731-0910-4678-90f1-da700653ade9 #p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f #p-491e6976-92bc-441c-b96e-4f3ada7b2d65 #p-360cc7d1-a047-45bb-8304-11d231557a29 #p-e90a44b9-f348-4c5a-a3a2-01c747f9dc13 #p-95c7b462-d952-439f-99c0-0575c6b361a8 #p-214eb0b4-1c81-403b-815b-b8797f3bf9d5" n="234.01" ana="#action-exit" xml:id="sd299.01">Flourish. Exeunt.</stage>
         </div>
         <div type="scene" n="1.2" xml:id="scene-1.2">
           <head>Scene 2</head>
@@ -1666,7 +1669,7 @@
           <head>Scene 4</head>
           <stage type="setting">A field before Thebes.</stage>
           <stage type="sound business" n="0.01" ana="#action-sound #action-fight" xml:id="sd542.02">Cornets. A battle struck within; then a retreat; flourish.</stage>
-          <stage type="entrance" who="#p-696ef731-0910-4678-90f1-da700653ade9" n="0.02" ana="#action-enter" xml:id="sd542.03">Then enter Theseus, victor, with his Lords.</stage>
+          <stage type="entrance" who="#p-696ef731-0910-4678-90f1-da700653ade9 #p-6b0bfb79-9cc1-477c-b4e8-1fea38138a86" n="0.02" ana="#action-enter" xml:id="sd542.03">Then enter Theseus, victor, with his Lords.</stage>
           <stage type="entrance business" who="#p-e90a44b9-f348-4c5a-a3a2-01c747f9dc13 #p-95c7b462-d952-439f-99c0-0575c6b361a8 #p-214eb0b4-1c81-403b-815b-b8797f3bf9d5" n="0.03" ana="#action-enter #action-action" xml:id="sd542.04">The three Queens meet him and fall on their faces before him.</stage>
           <sp who="#p-e90a44b9-f348-4c5a-a3a2-01c747f9dc13">
             <speaker>1. QUEEN.</speaker>
@@ -1695,7 +1698,7 @@
             <l n="12" ana="#rhyme" xml:id="l556">Our haste does leave imperfect. So <foreign xml:lang="fr">adieu</foreign>,</l>
             <l n="13" ana="#rhyme" xml:id="l557">And heaven’s good eyes look on you!</l>
             <stage type="exit" who="#p-e90a44b9-f348-4c5a-a3a2-01c747f9dc13 #p-95c7b462-d952-439f-99c0-0575c6b361a8 #p-214eb0b4-1c81-403b-815b-b8797f3bf9d5" n="13.01" ana="#action-exit" xml:id="sd557.01">Exeunt Queens.</stage>
-            <stage type="entrance" who="#p-e908ed3c-3869-423f-9f10-c91bff2c037b #p-d2c4bcf1-b27b-4043-a08c-b5e63247c68c #p-ada27952-76bd-4b83-963c-5b769cbc9f3f" n="13.02" ana="#action-enter" xml:id="sd557.02">Enter Herald with Attendants bearing Palamon and Arcite on two hearses.</stage>
+            <stage type="entrance" who="#p-e908ed3c-3869-423f-9f10-c91bff2c037b #p-360cc7d1-a047-45bb-8304-11d231557a29" toWhom="#p-d2c4bcf1-b27b-4043-a08c-b5e63247c68c #p-ada27952-76bd-4b83-963c-5b769cbc9f3f" n="13.02" ana="#action-enter" xml:id="sd557.02">Enter Herald with Attendants bearing Palamon and Arcite on two hearses.</stage>
             <l n="13" rend="indent(8)" xml:id="l558">What are those?</l>
           </sp>
           <sp who="#p-e908ed3c-3869-423f-9f10-c91bff2c037b">
@@ -1755,12 +1758,12 @@
             <l n="48" xml:id="l596">Where having bound things scatter’d, we will post</l>
             <l n="49" xml:id="l597">To Athens ’fore our army.</l>
           </sp>
-          <stage type="exit" who="#p-696ef731-0910-4678-90f1-da700653ade9 #p-e908ed3c-3869-423f-9f10-c91bff2c037b #p-d2c4bcf1-b27b-4043-a08c-b5e63247c68c #p-ada27952-76bd-4b83-963c-5b769cbc9f3f" n="49.01" ana="#action-exit" xml:id="sd597.01">Flourish. Exeunt, Attendants bearing Palamon and Arcite.</stage>
+          <stage type="exit" who="#p-696ef731-0910-4678-90f1-da700653ade9 #p-6b0bfb79-9cc1-477c-b4e8-1fea38138a86 #p-e908ed3c-3869-423f-9f10-c91bff2c037b #p-360cc7d1-a047-45bb-8304-11d231557a29" toWhom="#p-d2c4bcf1-b27b-4043-a08c-b5e63247c68c #p-ada27952-76bd-4b83-963c-5b769cbc9f3f" n="49.01" ana="#action-exit" xml:id="sd597.01">Flourish. Exeunt, Attendants bearing Palamon and Arcite.</stage>
         </div>
         <div type="scene" n="1.5" xml:id="scene-1.5">
           <head>Scene 5</head>
           <stage type="setting">Another part of a field before Thebes.</stage>
-          <stage type="sound entrance" who="#p-e90a44b9-f348-4c5a-a3a2-01c747f9dc13 #p-95c7b462-d952-439f-99c0-0575c6b361a8 #p-214eb0b4-1c81-403b-815b-b8797f3bf9d5" n="0.01" ana="#action-sound #action-enter" xml:id="sd597.02">Music. Enter the Queens with the hearses of their Knights in a funeral solemnity, etc.</stage>
+          <stage type="sound entrance" who="#p-e90a44b9-f348-4c5a-a3a2-01c747f9dc13 #p-95c7b462-d952-439f-99c0-0575c6b361a8 #p-214eb0b4-1c81-403b-815b-b8797f3bf9d5 #p-2929fb9a-db64-4c5d-ba33-11a74d35300f" n="0.01" ana="#action-sound #action-enter" xml:id="sd597.02">Music. Enter the Queens with the hearses of their Knights in a funeral solemnity, etc.</stage>
           <sp who="#p-e90a44b9-f348-4c5a-a3a2-01c747f9dc13 #p-95c7b462-d952-439f-99c0-0575c6b361a8 #p-214eb0b4-1c81-403b-815b-b8797f3bf9d5">
             <speaker>ALL QUEENS.</speaker>
             <stage type="delivery" who="#p-e90a44b9-f348-4c5a-a3a2-01c747f9dc13 #p-95c7b462-d952-439f-99c0-0575c6b361a8 #p-214eb0b4-1c81-403b-815b-b8797f3bf9d5" n="0.02" ana="#action-song" xml:id="sd597.03">Song.</stage>
@@ -1794,7 +1797,7 @@
             <l n="15" ana="#rhyme" xml:id="l613">This world’s a city full of straying streets,</l>
             <l n="16" ana="#rhyme" xml:id="l614">And death’s the market-place, where each one meets.</l>
           </sp>
-          <stage type="exit" who="#p-e90a44b9-f348-4c5a-a3a2-01c747f9dc13 #p-95c7b462-d952-439f-99c0-0575c6b361a8 #p-214eb0b4-1c81-403b-815b-b8797f3bf9d5" n="16.01" ana="#action-exit" xml:id="sd614.01">Exeunt severally.</stage>
+          <stage type="exit" who="#p-e90a44b9-f348-4c5a-a3a2-01c747f9dc13 #p-95c7b462-d952-439f-99c0-0575c6b361a8 #p-214eb0b4-1c81-403b-815b-b8797f3bf9d5 #p-2929fb9a-db64-4c5d-ba33-11a74d35300f" n="16.01" ana="#action-exit" xml:id="sd614.01">Exeunt severally.</stage>
         </div>
       </div>
       <div type="act" n="2" xml:id="act-2">
@@ -3917,10 +3920,10 @@
           </sp>
           <sp who="#p-1d412531-b4c7-4605-9e69-846f6f34af1e">
             <speaker>SCHOOL.</speaker>
-            <stage type="business" n="136.01" ana="#action-action" xml:id="sd1675.01">Knock for school.</stage>
+            <stage type="sound" n="136.01" ana="#action-sound" xml:id="sd1675.01">Knock for school.</stage>
             <l n="137" xml:id="l1676">
           <foreign xml:lang="la">Intrate, filii</foreign>; come forth, and foot it.</l>
-            <stage type="entrance business" n="137.01" ana="#action-enter #action-action" xml:id="sd1676.01">Enter the Dancers. Music. Dance.</stage>
+            <stage type="entrance business" who="#p-7e50fbff-34bb-4736-858e-a620b44c4a10" n="137.01" ana="#action-enter #action-action" xml:id="sd1676.01">Enter the Dancers. Music. Dance.</stage>
             <l n="138" ana="#rhyme" xml:id="l1677">Ladies, if we have been merry,</l>
             <l n="139" ana="#rhyme" xml:id="l1678">And have pleas’d ye with a derry,</l>
             <l n="140" ana="#rhyme" xml:id="l1679">And a derry, and a down,</l>
@@ -3970,7 +3973,7 @@
             <l n="158" xml:id="l1700">Come, we are all made. <foreign xml:lang="la">Dii deaeque omnes</foreign>!</l>
             <l n="159" xml:id="l1701">Ye have danc’d rarely, wenches.</l>
           </sp>
-          <stage type="exit" who="#p-1d412531-b4c7-4605-9e69-846f6f34af1e" n="159.01" ana="#action-exit" xml:id="sd1701.01">Exeunt.</stage>
+          <stage type="exit" who="#p-1d412531-b4c7-4605-9e69-846f6f34af1e #p-7e50fbff-34bb-4736-858e-a620b44c4a10" n="159.01" ana="#action-exit" xml:id="sd1701.01">Exeunt.</stage>
         </div>
         <div type="scene" n="3.6" xml:id="scene-3.6">
           <head>Scene 6</head>
@@ -4436,7 +4439,7 @@
             <l n="194" xml:id="l1939">The powers of all women will be with us.</l>
             <l n="195" xml:id="l1940">Most royal brother⁠—</l>
           </sp>
-          <stage type="business" who="#p-d2c4bcf1-b27b-4043-a08c-b5e63247c68c #p-ada27952-76bd-4b83-963c-5b769cbc9f3f" n="195.01" ana="#action-action" xml:id="sd1940.01">They kneel.</stage>
+          <stage type="business" who="#p-8d59cd76-1292-41f6-a723-8a55df3e9d2f #p-491e6976-92bc-441c-b96e-4f3ada7b2d65" n="195.01" ana="#action-action" xml:id="sd1940.01">They kneel.</stage>
           <sp who="#p-8d59cd76-1292-41f6-a723-8a55df3e9d2f">
             <speaker>HIP.</speaker>
             <l n="195" rend="indent(4)" xml:id="l1941">Sir, by our tie of marriage⁠—</l>
@@ -5275,7 +5278,7 @@
             <l n="63" xml:id="l2345">Made mothers joy—must be the sacrifice</l>
             <l n="64" xml:id="l2346">To my unhappy beauty?</l>
           </sp>
-          <stage type="entrance" who="#p-696ef731-0910-4678-90f1-da700653ade9 #p-8d59cd76-1292-41f6-a723-8a55df3e9d2f #p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f" n="64.01" ana="#action-enter" xml:id="sd2346.01">Enter Theseus, Hippolyta, Pirithous, and Attendants.</stage>
+          <stage type="entrance" who="#p-696ef731-0910-4678-90f1-da700653ade9 #p-8d59cd76-1292-41f6-a723-8a55df3e9d2f #p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f #p-360cc7d1-a047-45bb-8304-11d231557a29" n="64.01" ana="#action-enter" xml:id="sd2346.01">Enter Theseus, Hippolyta, Pirithous, and Attendants.</stage>
           <sp who="#p-696ef731-0910-4678-90f1-da700653ade9">
             <speaker>THE.</speaker>
             <l n="64" rend="indent(5)" xml:id="l2347">Bring ’em in</l>
@@ -5474,11 +5477,11 @@
             <l n="155" ana="#rhyme" xml:id="l2455">Poor wench, go weep, for whosoever wins</l>
             <l n="156" ana="#rhyme" xml:id="l2456">Loses a noble cousin for thy sins.</l>
           </sp>
-          <stage type="exit" who="#p-491e6976-92bc-441c-b96e-4f3ada7b2d65 #p-b03908fe-d669-462b-b806-0ef046ad7e69 #p-696ef731-0910-4678-90f1-da700653ade9 #p-8d59cd76-1292-41f6-a723-8a55df3e9d2f #p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f #p-a4e7a393-4119-440d-bc2a-a6bed7d486e4" n="156.01" ana="#action-exit" xml:id="sd2456.01">Exeunt.</stage>
+          <stage type="exit" who="#p-491e6976-92bc-441c-b96e-4f3ada7b2d65 #p-b03908fe-d669-462b-b806-0ef046ad7e69 #p-696ef731-0910-4678-90f1-da700653ade9 #p-8d59cd76-1292-41f6-a723-8a55df3e9d2f #p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f #p-360cc7d1-a047-45bb-8304-11d231557a29 #p-a4e7a393-4119-440d-bc2a-a6bed7d486e4" n="156.01" ana="#action-exit" xml:id="sd2456.01">Exeunt.</stage>
         </div>
         <div type="scene" n="4.3" xml:id="scene-4.3">
           <head>Scene 3</head>
-          <stage type="setting">A room in the prison.</stage>
+          <stage type="setting">Athens. A room in the prison.</stage>
           <stage type="entrance" who="#p-61e49353-da19-48f0-9d7d-5c01240cc992 #p-67b365d7-254a-47df-905e-5f97dd26dd7f #p-3362ec3e-ce9f-49cb-b6c1-3e719384cc3a" n="0.01" ana="#action-enter" xml:id="sd2456.02">Enter Jailer, Wooer, Doctor.</stage>
           <sp who="#p-3362ec3e-ce9f-49cb-b6c1-3e719384cc3a">
             <speaker>DOCT.</speaker>
@@ -5571,7 +5574,7 @@
         <div type="scene" n="5.1" xml:id="scene-5.1">
           <head>Scene 1</head>
           <stage type="setting">Before the Temples of Mars, Venus, and Diana.</stage>
-          <stage type="entrance" who="#p-696ef731-0910-4678-90f1-da700653ade9 #p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f #p-8d59cd76-1292-41f6-a723-8a55df3e9d2f" n="0.01" ana="#action-enter" xml:id="sd2477.02">Three altars erected—to Mars, Venus, and Diana. Flourish. Enter Theseus, Pirithous, Hippolyta, Attendants.</stage>
+          <stage type="entrance" who="#p-696ef731-0910-4678-90f1-da700653ade9 #p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f #p-8d59cd76-1292-41f6-a723-8a55df3e9d2f #p-360cc7d1-a047-45bb-8304-11d231557a29" n="0.01" ana="#action-enter" xml:id="sd2477.02">Three altars erected—to Mars, Venus, and Diana. Flourish. Enter Theseus, Pirithous, Hippolyta, Attendants.</stage>
           <sp who="#p-696ef731-0910-4678-90f1-da700653ade9">
             <speaker>THE.</speaker>
             <l n="1" xml:id="l2478">Now let ’em enter, and before the gods</l>
@@ -5604,7 +5607,7 @@
             <speaker>PIR.</speaker>
             <l n="17" rend="indent(4)" xml:id="l2496">Honor crown the worthiest!</l>
           </sp>
-          <stage type="exit" who="#p-696ef731-0910-4678-90f1-da700653ade9 #p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f #p-8d59cd76-1292-41f6-a723-8a55df3e9d2f" n="17.01" ana="#action-exit" xml:id="sd2496.01">Exeunt Theseus and his Train.</stage>
+          <stage type="exit" who="#p-696ef731-0910-4678-90f1-da700653ade9 #p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f #p-8d59cd76-1292-41f6-a723-8a55df3e9d2f #p-360cc7d1-a047-45bb-8304-11d231557a29" n="17.01" ana="#action-exit" xml:id="sd2496.01">Exeunt Theseus and his Train.</stage>
           <sp who="#p-d2c4bcf1-b27b-4043-a08c-b5e63247c68c">
             <speaker>PAL.</speaker>
             <l n="18" xml:id="l2497">The glass is running now that cannot finish</l>
@@ -5758,7 +5761,7 @@
             <l n="136" xml:id="l2619">And bow before the goddess. Time comes on.</l>
           </sp>
           <stage type="exit" who="#p-d2c4bcf1-b27b-4043-a08c-b5e63247c68c #p-5d98cfd2-35d4-4ff5-8223-2f0cba3c8b8f #p-c1320993-7a2c-4343-bf6b-a0225b2d225f #p-cf6c44dc-680d-419a-ac67-a360f4200131" n="136.01" ana="#action-exit" xml:id="sd2619.01">They bow. Exeunt.</stage>
-          <stage type="entrance business" who="#p-491e6976-92bc-441c-b96e-4f3ada7b2d65" n="136.02" ana="#action-enter #action-action" xml:id="sd2619.02">Still music of records. Enter Emilia in white, her hair about her shoulders, and wearing a wheaten wreath; one in white holding up her train, her hair stuck with flowers; one before her carrying a silver hind, in which is convey’d incense and sweet odors, which being set upon the altar of Diana, her maids standing aloof, she sets fire to it; then they curtsy and kneel.</stage>
+          <stage type="entrance business" who="#p-491e6976-92bc-441c-b96e-4f3ada7b2d65 #p-360cc7d1-a047-45bb-8304-11d231557a29" n="136.02" ana="#action-enter #action-action" xml:id="sd2619.02">Still music of records. Enter Emilia in white, her hair about her shoulders, and wearing a wheaten wreath; one in white holding up her train, her hair stuck with flowers; one before her carrying a silver hind, in which is convey’d incense and sweet odors, which being set upon the altar of Diana, her maids standing aloof, she sets fire to it; then they curtsy and kneel.</stage>
           <sp who="#p-491e6976-92bc-441c-b96e-4f3ada7b2d65">
             <speaker>EMIL.</speaker>
             <l n="137" xml:id="l2620">O sacred, shadowy, cold, and constant queen,</l>
@@ -5801,7 +5804,7 @@
             <l n="172" xml:id="l2655">Unclasp thy mystery.—I hope she’s pleas’d,</l>
             <l n="173" xml:id="l2656">Her signs were gracious.</l>
           </sp>
-          <stage type="exit" who="#p-491e6976-92bc-441c-b96e-4f3ada7b2d65" n="173.01" ana="#action-exit" xml:id="sd2656.01">They curtsy and exeunt.</stage>
+          <stage type="exit" who="#p-491e6976-92bc-441c-b96e-4f3ada7b2d65 #p-360cc7d1-a047-45bb-8304-11d231557a29" n="173.01" ana="#action-exit" xml:id="sd2656.01">They curtsy and exeunt.</stage>
         </div>
         <div type="scene" n="5.2" xml:id="scene-5.2">
           <head>Scene 2</head>
@@ -5941,7 +5944,7 @@
             <speaker>WOOER.</speaker>
             <l n="39" xml:id="l2709">I am of your mind, doctor.</l>
           </sp>
-          <stage type="entrance" who="#p-61e49353-da19-48f0-9d7d-5c01240cc992 #p-64eaf616-404d-436c-9755-dbf0d7d87af1" n="39.01" ana="#action-enter" xml:id="sd2709.01">Enter Jailer, Daughter, Maid.</stage>
+          <stage type="entrance" who="#p-61e49353-da19-48f0-9d7d-5c01240cc992 #p-64eaf616-404d-436c-9755-dbf0d7d87af1 #p-664b81a8-664a-4178-a3bc-f27cfee0a75e" n="39.01" ana="#action-enter" xml:id="sd2709.01">Enter Jailer, Daughter, Maid.</stage>
           <sp who="#p-3362ec3e-ce9f-49cb-b6c1-3e719384cc3a">
             <speaker>DOCT.</speaker>
             <l n="40" xml:id="l2710">You’ll find it so. She comes. Pray humor her.</l>
@@ -6252,12 +6255,12 @@
             <speaker>DAUGH.</speaker>
             <l n="112" rend="indent(4)" xml:id="l2819">If you do, love, I’ll cry.</l>
           </sp>
-          <stage type="exit" who="#p-3362ec3e-ce9f-49cb-b6c1-3e719384cc3a #p-67b365d7-254a-47df-905e-5f97dd26dd7f #p-61e49353-da19-48f0-9d7d-5c01240cc992 #p-64eaf616-404d-436c-9755-dbf0d7d87af1 #p-a4e7a393-4119-440d-bc2a-a6bed7d486e4" n="112.01" ana="#action-exit" xml:id="sd2819.01">Exeunt.</stage>
+          <stage type="exit" who="#p-3362ec3e-ce9f-49cb-b6c1-3e719384cc3a #p-67b365d7-254a-47df-905e-5f97dd26dd7f #p-61e49353-da19-48f0-9d7d-5c01240cc992 #p-64eaf616-404d-436c-9755-dbf0d7d87af1 #p-664b81a8-664a-4178-a3bc-f27cfee0a75e #p-a4e7a393-4119-440d-bc2a-a6bed7d486e4" n="112.01" ana="#action-exit" xml:id="sd2819.01">Exeunt.</stage>
         </div>
         <div type="scene" n="5.3" xml:id="scene-5.3">
           <head>Scene 3</head>
           <stage type="setting">A place near the Lists.</stage>
-          <stage type="entrance" who="#p-696ef731-0910-4678-90f1-da700653ade9 #p-8d59cd76-1292-41f6-a723-8a55df3e9d2f #p-491e6976-92bc-441c-b96e-4f3ada7b2d65 #p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f" n="0.01" ana="#action-enter" xml:id="sd2819.02">Flourish. Enter Theseus, Hippolyta, Emilia, Pirithous, and some Attendants.</stage>
+          <stage type="entrance" who="#p-696ef731-0910-4678-90f1-da700653ade9 #p-8d59cd76-1292-41f6-a723-8a55df3e9d2f #p-491e6976-92bc-441c-b96e-4f3ada7b2d65 #p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f #p-360cc7d1-a047-45bb-8304-11d231557a29" n="0.01" ana="#action-enter" xml:id="sd2819.02">Flourish. Enter Theseus, Hippolyta, Emilia, Pirithous, and some Attendants.</stage>
           <sp who="#p-491e6976-92bc-441c-b96e-4f3ada7b2d65">
             <speaker>EMIL.</speaker>
             <l n="1" xml:id="l2820">I’ll no step further.</l>
@@ -6351,7 +6354,7 @@
             <l n="39" xml:id="l2869">Do of the two know best, I pray them he</l>
             <l n="40" xml:id="l2870">Be made your lot.</l>
           </sp>
-          <stage type="exit" who="#p-696ef731-0910-4678-90f1-da700653ade9 #p-8d59cd76-1292-41f6-a723-8a55df3e9d2f #p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f" n="40.01" ana="#action-exit" xml:id="sd2870.01">Exeunt Theseus, Hippolyta, Pirithous, etc.</stage>
+          <stage type="exit" who="#p-696ef731-0910-4678-90f1-da700653ade9 #p-8d59cd76-1292-41f6-a723-8a55df3e9d2f #p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f #p-360cc7d1-a047-45bb-8304-11d231557a29" n="40.01" ana="#action-exit" xml:id="sd2870.01">Exeunt Theseus, Hippolyta, Pirithous, etc.</stage>
           <sp who="#p-491e6976-92bc-441c-b96e-4f3ada7b2d65">
             <speaker>EMIL.</speaker>
             <l n="41" xml:id="l2871">Arcite is gently visag’d; yet his eye</l>
@@ -6369,7 +6372,7 @@
             <l n="53" xml:id="l2883">And sadness merry; those darker humors that</l>
             <l n="54" xml:id="l2884">Stick misbecomingly on others, on him</l>
             <l n="55" xml:id="l2885">Live in fair dwelling.</l>
-            <stage type="sound" n="55.01" ana="#action-sound" xml:id="sd2885.01">Cornets. Trumpets sound as to a charge.</stage>
+            <stage type="sound" n="55.01" ana="#action-sound #offstage" xml:id="sd2885.01">Cornets. Trumpets sound as to a charge.</stage>
             <l n="56" xml:id="l2886">Hark how yon spurs to spirit do incite</l>
             <l n="57" xml:id="l2887">The princes to their proof! Arcite may win me,</l>
             <l n="58" xml:id="l2888">And yet may Palamon wound Arcite to</l>
@@ -6381,7 +6384,7 @@
             <l n="64" xml:id="l2894">Which crav’d that very time. It is much better</l>
             <l n="65" xml:id="l2895">I am not there. O, better never born</l>
             <l n="66" xml:id="l2896">Than minister to such harm!</l>
-            <stage type="sound" n="66.01" ana="#action-sound" xml:id="sd2896.01">Cornets. A great cry and noise within, crying “A Palamon!”</stage>
+            <stage type="sound delivery" n="66.01" ana="#action-sound #action-speak #offstage" xml:id="sd2896.01">Cornets. A great cry and noise within, crying “A Palamon!”</stage>
             <stage type="entrance" who="#p-0cd4a6e3-cb68-4d50-b4c4-800243feddfb" n="66.02" ana="#action-enter" xml:id="sd2896.02">Enter Servant.</stage>
             <l n="66" rend="indent(6)" xml:id="l2897">What is the chance?</l>
           </sp>
@@ -6396,7 +6399,7 @@
             <l n="70" xml:id="l2901">Doubtless the prim’st of men. I prithee run</l>
             <l n="71" xml:id="l2902">And tell me how it goes.</l>
           </sp>
-          <stage type="sound" n="71.01" ana="#action-sound" xml:id="sd2902.01">Shout and cornets. Crying “A Palamon!” within.</stage>
+          <stage type="sound delivery" n="71.01" ana="#action-sound #action-speak #offstage" xml:id="sd2902.01">Shout and cornets. Crying “A Palamon!” within.</stage>
           <sp who="#p-0cd4a6e3-cb68-4d50-b4c4-800243feddfb">
             <speaker>SERV.</speaker>
             <l n="72" xml:id="l2903">Still “Palamon!”</l>
@@ -6411,7 +6414,7 @@
             <l n="76" xml:id="l2908">I had no end in’t else; chance would have it so.</l>
             <l n="77" xml:id="l2909">On the sinister side the heart lies; Palamon</l>
             <l n="78" xml:id="l2910">Had the best-boding chance.</l>
-            <stage type="sound" n="78.01" ana="#action-sound" xml:id="sd2910.01">Another cry, and shout within, and cornets.</stage>
+            <stage type="sound delivery" n="78.01" ana="#action-sound #action-speak #offstage" xml:id="sd2910.01">Another cry, and shout within, and cornets.</stage>
             <l n="78" rend="indent(6)" xml:id="l2911">This burst of clamor</l>
             <l n="79" xml:id="l2912">Is sure th’ end o’ th’ combat.</l>
           </sp>
@@ -6433,7 +6436,7 @@
             <l n="88" xml:id="l2922">Their nobleness peculiar to them, gives</l>
             <l n="89" xml:id="l2923">The prejudice of disparity, value’s shortness,</l>
             <l n="90" xml:id="l2924">To any lady breathing.</l>
-            <stage type="business" n="90.01" ana="#action-action" xml:id="sd2924.01">Cornets. Cry within, “Arcite, Arcite!”</stage>
+            <stage type="sound delivery" n="90.01" ana="#action-sound #action-speak #offstage" xml:id="sd2924.01">Cornets. Cry within, “Arcite, Arcite!”</stage>
             <l n="90" rend="indent(5)" xml:id="l2925">More exulting?</l>
             <l n="91" xml:id="l2926">“Palamon” still?</l>
           </sp>
@@ -6446,7 +6449,7 @@
             <l n="92" xml:id="l2928">I prithee lay attention to the cry;</l>
             <l n="93" xml:id="l2929">Set both thine ears to th’ business.</l>
           </sp>
-          <stage type="sound" n="93.01" ana="#action-sound" xml:id="sd2929.01">Cornets. A great shout and cry, “Arcite! Victory!”</stage>
+          <stage type="sound delivery" n="93.01" ana="#action-sound #action-speak #offstage" xml:id="sd2929.01">Cornets. A great shout and cry, “Arcite! Victory!”</stage>
           <sp who="#p-0cd4a6e3-cb68-4d50-b4c4-800243feddfb">
             <speaker>SERV.</speaker>
             <l n="93" rend="indent(7)" xml:id="l2930">The cry is</l>
@@ -6468,7 +6471,7 @@
             <l n="105" xml:id="l2943">Alas, poor Palamon!</l>
           </sp>
           <stage type="sound" n="105.01" ana="#action-sound" xml:id="sd2943.01">Cornets.</stage>
-          <stage type="entrance" who="#p-696ef731-0910-4678-90f1-da700653ade9 #p-8d59cd76-1292-41f6-a723-8a55df3e9d2f #p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f #p-ada27952-76bd-4b83-963c-5b769cbc9f3f" n="105.02" ana="#action-enter" xml:id="sd2943.02">Enter Theseus, Hippolyta, Pirithous, Arcite as victor, and Attendants, etc.</stage>
+          <stage type="entrance" who="#p-696ef731-0910-4678-90f1-da700653ade9 #p-8d59cd76-1292-41f6-a723-8a55df3e9d2f #p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f #p-ada27952-76bd-4b83-963c-5b769cbc9f3f #p-360cc7d1-a047-45bb-8304-11d231557a29" n="105.02" ana="#action-enter" xml:id="sd2943.02">Enter Theseus, Hippolyta, Pirithous, Arcite as victor, and Attendants, etc.</stage>
           <sp who="#p-696ef731-0910-4678-90f1-da700653ade9">
             <speaker>THE.</speaker>
             <l n="106" xml:id="l2944">Lo, where our sister is in expectation,</l>
@@ -6534,12 +6537,12 @@
             <speaker>THE.</speaker>
             <l n="147" rend="indent(8)" xml:id="l2990">So it is.</l>
           </sp>
-          <stage type="exit" who="#p-491e6976-92bc-441c-b96e-4f3ada7b2d65 #p-0cd4a6e3-cb68-4d50-b4c4-800243feddfb #p-696ef731-0910-4678-90f1-da700653ade9 #p-8d59cd76-1292-41f6-a723-8a55df3e9d2f #p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f #p-ada27952-76bd-4b83-963c-5b769cbc9f3f" n="147.01" ana="#action-exit" xml:id="sd2990.01">Flourish. Exeunt.</stage>
+          <stage type="exit" who="#p-491e6976-92bc-441c-b96e-4f3ada7b2d65 #p-0cd4a6e3-cb68-4d50-b4c4-800243feddfb #p-696ef731-0910-4678-90f1-da700653ade9 #p-8d59cd76-1292-41f6-a723-8a55df3e9d2f #p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f #p-ada27952-76bd-4b83-963c-5b769cbc9f3f #p-360cc7d1-a047-45bb-8304-11d231557a29" n="147.01" ana="#action-exit" xml:id="sd2990.01">Flourish. Exeunt.</stage>
         </div>
         <div type="scene" n="5.4" xml:id="scene-5.4">
           <head>Scene 4</head>
           <stage type="setting">A place near the Lists. A block prepared.</stage>
-          <stage type="entrance" who="#p-d2c4bcf1-b27b-4043-a08c-b5e63247c68c #p-5d98cfd2-35d4-4ff5-8223-2f0cba3c8b8f #p-c1320993-7a2c-4343-bf6b-a0225b2d225f #p-cf6c44dc-680d-419a-ac67-a360f4200131 #p-61e49353-da19-48f0-9d7d-5c01240cc992 #p-4cfa3cdf-f1a1-47fc-8187-2c06c196911c" n="0.01" ana="#action-enter" xml:id="sd2990.02">A block ready. Enter Palamon and his Knights pinion’d, Jailer, Executioner, etc., Guard.</stage>
+          <stage type="entrance" who="#p-d2c4bcf1-b27b-4043-a08c-b5e63247c68c #p-5d98cfd2-35d4-4ff5-8223-2f0cba3c8b8f #p-c1320993-7a2c-4343-bf6b-a0225b2d225f #p-cf6c44dc-680d-419a-ac67-a360f4200131 #p-61e49353-da19-48f0-9d7d-5c01240cc992 #p-4cfa3cdf-f1a1-47fc-8187-2c06c196911c #p-8b4d7223-fd71-4951-b06a-92ef0e2408f9" n="0.01" ana="#action-enter" xml:id="sd2990.02">A block ready. Enter Palamon and his Knights pinion’d, Jailer, Executioner, etc., Guard.</stage>
           <sp who="#p-d2c4bcf1-b27b-4043-a08c-b5e63247c68c">
             <speaker>PAL.</speaker>
             <l n="1" xml:id="l2991">There’s many a man alive that hath outliv’d</l>
@@ -6600,7 +6603,7 @@
             <l n="31" xml:id="l3027">Commend me to her, and to piece her portion</l>
             <l n="32" xml:id="l3028">Tender her this.</l>
           </sp>
-          <stage type="business" who="#p-d2c4bcf1-b27b-4043-a08c-b5e63247c68c" n="32.01" ana="#action-action" xml:id="sd3028.01">Gives purse.</stage>
+          <stage type="business" who="#p-d2c4bcf1-b27b-4043-a08c-b5e63247c68c" toWhom="#p-61e49353-da19-48f0-9d7d-5c01240cc992" n="32.01" ana="#action-action" xml:id="sd3028.01">Gives purse.</stage>
           <sp who="#p-5d98cfd2-35d4-4ff5-8223-2f0cba3c8b8f">
             <speaker>1. KNIGHT.</speaker>
             <l n="32" rend="indent(3)" xml:id="l3029">Nay, let’s be offerers all.</l>
@@ -6619,7 +6622,7 @@
             <speaker>ALL KNIGHTS.</speaker>
             <l n="35" rend="indent(6)" xml:id="l3034">Commend us to her.</l>
           </sp>
-          <stage type="business" who="#p-5d98cfd2-35d4-4ff5-8223-2f0cba3c8b8f #p-c1320993-7a2c-4343-bf6b-a0225b2d225f #p-cf6c44dc-680d-419a-ac67-a360f4200131" n="35.01" ana="#action-action" xml:id="sd3034.01">They give their purses.</stage>
+          <stage type="business" who="#p-5d98cfd2-35d4-4ff5-8223-2f0cba3c8b8f #p-c1320993-7a2c-4343-bf6b-a0225b2d225f #p-cf6c44dc-680d-419a-ac67-a360f4200131" toWhom="#p-61e49353-da19-48f0-9d7d-5c01240cc992" n="35.01" ana="#action-action" xml:id="sd3034.01">They give their purses.</stage>
           <sp who="#p-61e49353-da19-48f0-9d7d-5c01240cc992">
             <speaker>JAIL.</speaker>
             <l n="36" xml:id="l3035">The gods requite you all, and make her thankful!</l>
@@ -6639,7 +6642,7 @@
             <speaker>BOTH 1. KNIGHT. AND 2. KNIGHT.</speaker>
             <l n="39" xml:id="l3039">We’ll follow cheerfully.</l>
           </sp>
-          <stage type="business" n="39.01" ana="#action-action" xml:id="sd3039.01">A great noise within crying “Run! Save! Hold!”</stage>
+          <stage type="sound delivery" n="39.01" ana="#action-sound #action-speak #offstage" xml:id="sd3039.01">A great noise within crying “Run! Save! Hold!”</stage>
           <stage type="entrance" who="#p-bc140e20-89e1-4d4c-bc09-5b1ed842894b" n="39.02" ana="#action-enter" xml:id="sd3039.02">Enter in haste a Messenger.</stage>
           <sp who="#p-bc140e20-89e1-4d4c-bc09-5b1ed842894b">
             <speaker>2. MESS.</speaker>
@@ -6794,10 +6797,10 @@
             <l n="137" xml:id="l3144">That are above our question. Let’s go off,</l>
             <l n="138" xml:id="l3145">And bear us like the time.</l>
           </sp>
-          <stage type="exit" who="#p-d2c4bcf1-b27b-4043-a08c-b5e63247c68c #p-5d98cfd2-35d4-4ff5-8223-2f0cba3c8b8f #p-c1320993-7a2c-4343-bf6b-a0225b2d225f #p-cf6c44dc-680d-419a-ac67-a360f4200131 #p-61e49353-da19-48f0-9d7d-5c01240cc992 #p-4cfa3cdf-f1a1-47fc-8187-2c06c196911c #p-bc140e20-89e1-4d4c-bc09-5b1ed842894b #p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f #p-696ef731-0910-4678-90f1-da700653ade9 #p-8d59cd76-1292-41f6-a723-8a55df3e9d2f #p-491e6976-92bc-441c-b96e-4f3ada7b2d65" n="138.01" ana="#action-exit" xml:id="sd3145.01">Flourish. Exeunt.</stage>
+          <stage type="exit" who="#p-d2c4bcf1-b27b-4043-a08c-b5e63247c68c #p-5d98cfd2-35d4-4ff5-8223-2f0cba3c8b8f #p-c1320993-7a2c-4343-bf6b-a0225b2d225f #p-cf6c44dc-680d-419a-ac67-a360f4200131 #p-61e49353-da19-48f0-9d7d-5c01240cc992 #p-4cfa3cdf-f1a1-47fc-8187-2c06c196911c #p-8b4d7223-fd71-4951-b06a-92ef0e2408f9 #p-bc140e20-89e1-4d4c-bc09-5b1ed842894b #p-aa97c8b7-ace2-4578-aac4-f4e10dfbc05f #p-696ef731-0910-4678-90f1-da700653ade9 #p-8d59cd76-1292-41f6-a723-8a55df3e9d2f #p-491e6976-92bc-441c-b96e-4f3ada7b2d65" n="138.01" ana="#action-exit" xml:id="sd3145.01">Flourish. Exeunt.</stage>
         </div>
       </div>
-      <div type="epilogue" xml:id="epilogue-3425">
+      <div type="epilogue" xml:id="epilogue-3424">
         <head>Epilogue</head>
         <sp who="#p-0dda8c4f-9834-4dce-b6bf-e6af5efe9941">
           <speaker>EPILOGUE</speaker>
@@ -6820,7 +6823,7 @@
           <l n="17" ana="#rhyme" xml:id="l3162">Your old loves to us. We, and all our might,</l>
           <l n="18" ana="#rhyme" xml:id="l3163">Rest at your service. Gentlemen, good night.</l>
         </sp>
-        <stage type="business" n="18.01" ana="#action-action" xml:id="sd3163.01">Flourish.</stage>
+        <stage type="sound" n="18.01" ana="#action-sound" xml:id="sd3163.01">Flourish.</stage>
       </div>
     </body>
   </text>

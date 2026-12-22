@@ -5,7 +5,7 @@
     <title type="main">The Tragedy of Titus Andronicus</title>
     <title type="short">Titus Andronicus</title>
     <title type="abbr">Tit</title>
-    <title type="translated" xml:lang="ar">يتوس آندرونيكوس</title>
+    <title type="translated" xml:lang="ar">تيتوس أندرونيكوس</title>
     <title type="translated" xml:lang="zh">泰特斯·安特洛尼克斯</title>
     <title type="translated" xml:lang="cs">Titus Andronikus</title>
     <title type="translated" xml:lang="da">Titus Andronicus</title>
@@ -34,13 +34,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="Titus Andronicus">
@@ -209,26 +209,26 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Rome. Before the Capitol.</scenelocation>
       <scenepersonae>
-        <scenepersona short="MARC.">Marcus Andronicus</scenepersona>
-        <scenepersona short="TRIB.">Tribune</scenepersona>
-        <scenepersona short="SENATORS">Senators</scenepersona>
-        <scenepersona short="SAT.">Saturninus</scenepersona>
-        <scenepersona short="FOLLOWERS.">Followers</scenepersona>
-        <scenepersona short="BAS.">Bassianus</scenepersona>
-        <scenepersona short="SOLDIERS.">Soldiers</scenepersona>
-        <scenepersona short="ROM. CAP.">Roman Captain</scenepersona>
-        <scenepersona short="MART.">Martius</scenepersona>
-        <scenepersona short="MUT.">Mutius</scenepersona>
-        <scenepersona short="MEN.">Men</scenepersona>
-        <scenepersona short="LUC.">Lucius</scenepersona>
-        <scenepersona short="QUIN.">Quintus</scenepersona>
         <scenepersona short="TIT.">Titus Andronicus</scenepersona>
         <scenepersona short="TAM.">Tamora</scenepersona>
-        <scenepersona short="ALAR.">Alarbus</scenepersona>
+        <scenepersona short="AAR.">Aaron the Moor</scenepersona>
+        <scenepersona short="MARC.">Marcus Andronicus</scenepersona>
+        <scenepersona short="SAT.">Saturninus</scenepersona>
+        <scenepersona short="BAS.">Bassianus</scenepersona>
+        <scenepersona short="MART.">Martius</scenepersona>
+        <scenepersona short="LUC.">Lucius</scenepersona>
+        <scenepersona short="QUIN.">Quintus</scenepersona>
         <scenepersona short="CHI.">Chiron</scenepersona>
         <scenepersona short="DEM.">Demetrius</scenepersona>
-        <scenepersona short="AAR.">Aaron the Moor</scenepersona>
         <scenepersona short="LAV.">Lavinia</scenepersona>
+        <scenepersona short="TRIB.">Tribune</scenepersona>
+        <scenepersona short="ROM. CAP.">Roman Captain</scenepersona>
+        <scenepersona short="MUT.">Mutius</scenepersona>
+        <scenepersona short="SENATORS">Senators</scenepersona>
+        <scenepersona short="ALAR.">Alarbus</scenepersona>
+        <scenepersona short="FOLLOWERS.">Followers</scenepersona>
+        <scenepersona short="SOLDIERS.">Soldiers</scenepersona>
+        <scenepersona short="MEN.">Men</scenepersona>
       </scenepersonae>
       <stage sgn="0.01" sn="0.01">
         <dir>Enter the Tribunes, among them Marcus Andronicus, and Senators aloft, and then enter, below, Saturninus and his followers at one door, and Bassianus and his followers at the other, with Drums and Trumpets.</dir>
@@ -237,9 +237,9 @@
           <actor>TRIB.</actor>
           <actor>SENATORS</actor>
           <actor>SAT.</actor>
-          <actor>Followers</actor>
+          <actor>FOLLOWERS.</actor>
           <actor>BAS.</actor>
-          <actor>Soldiers</actor>
+          <actor>SOLDIERS.</actor>
         </action>
       </stage>
       <sp>
@@ -321,7 +321,7 @@
       <stage sgn="55.01" sn="55.01">
         <dir>Exeunt Soldiers of Bassianus.</dir>
         <action type="exit">
-          <actor>Soldiers</actor>
+          <actor>SOLDIERS.</actor>
         </action>
       </stage>
       <sp>
@@ -333,7 +333,7 @@
         <stage sgn="59.01" sn="59.01">
           <dir>Exeunt Soldiers of Saturninus.</dir>
           <action type="exit">
-            <actor>Followers</actor>
+            <actor>FOLLOWERS.</actor>
           </action>
         </stage>
         <l gn="60" n="60" form="verse">Rome, be as just and gracious unto me</l>
@@ -376,7 +376,7 @@
         <action type="enter">
           <actor>MART.</actor>
           <actor>MUT.</actor>
-          <actor>Men</actor>
+          <actor>MEN.</actor>
           <actor>LUC.</actor>
           <actor>QUIN.</actor>
           <actor>TIT.</actor>
@@ -390,7 +390,7 @@
       <stage sgn="69.02" sn="69.02">
         <dir>Then set down the coffin, and Titus speaks.</dir>
         <action type="action">
-          <actor>Men</actor>
+          <actor>MEN.</actor>
         </action>
       </stage>
       <sp>
@@ -418,7 +418,7 @@
         <stage sgn="89.01" sn="89.01">
           <dir>They open the tomb.</dir>
           <action type="action">
-            <actor>Men</actor>
+            <actor>MEN.</actor>
           </action>
         </stage>
         <l gn="90" n="90" form="verse">There greet in silence, as the dead are wont,</l>
@@ -536,6 +536,8 @@
         <l gn="149" n="149" form="verse">Make this his latest farewell to their souls.</l>
         <stage sgn="149.01" sn="149.01">
           <dir>Sound trumpets, and lay the coffin in the tomb.</dir>
+          <action type="sound">
+	</action>
           <action type="action">
 	</action>
         </stage>
@@ -995,7 +997,7 @@
           <actor>TRIB.</actor>
           <actor>SENATORS</actor>
           <actor>ROM. CAP.</actor>
-          <actor>Men</actor>
+          <actor>MEN.</actor>
         </action>
       </stage>
       <sp>
@@ -1184,6 +1186,7 @@
           <actor>TAM.</actor>
           <actor>CHI.</actor>
           <actor>DEM.</actor>
+          <actor>AAR.</actor>
           <actor>BAS.</actor>
           <actor>LAV.</actor>
         </action>
@@ -1683,12 +1686,12 @@
       <scenelocation>A forest near Rome.</scenelocation>
       <scenepersonae>
         <scenepersona short="TIT.">Titus Andronicus</scenepersona>
+        <scenepersona short="TAM.">Tamora</scenepersona>
         <scenepersona short="LUC.">Lucius</scenepersona>
         <scenepersona short="QUIN.">Quintus</scenepersona>
         <scenepersona short="MART.">Martius</scenepersona>
         <scenepersona short="MARC.">Marcus</scenepersona>
         <scenepersona short="SAT.">Saturninus</scenepersona>
-        <scenepersona short="TAM.">Tamora</scenepersona>
         <scenepersona short="BAS.">Bassianus</scenepersona>
         <scenepersona short="LAV.">Lavinia</scenepersona>
         <scenepersona short="CHI.">Chiron</scenepersona>
@@ -1796,7 +1799,7 @@
           <actor>LAV.</actor>
           <actor>CHI.</actor>
           <actor>DEM.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
     </scene>
@@ -1806,6 +1809,7 @@
       <scenepersonae>
         <scenepersona short="AAR.">Aaron the Moor</scenepersona>
         <scenepersona short="TAM.">Tamora</scenepersona>
+        <scenepersona short="TIT.">Titus Andronicus</scenepersona>
         <scenepersona short="BAS.">Bassianus</scenepersona>
         <scenepersona short="LAV.">Lavinia</scenepersona>
         <scenepersona short="CHI.">Chiron</scenepersona>
@@ -1815,7 +1819,6 @@
         <scenepersona short="SAT.">Emperor Saturnine</scenepersona>
         <scenepersona short="LUC.">Lucius</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
-        <scenepersona short="TIT.">Titus Andronicus</scenepersona>
       </scenepersonae>
       <stage sgn="671.02" sn="0.01">
         <dir>Enter Aaron alone with a bag of gold.</dir>
@@ -2527,9 +2530,10 @@
           <actor>SAT.</actor>
           <actor>AAR.</actor>
           <actor>TAM.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
           <actor>TIT.</actor>
           <actor>LUC.</actor>
+          <actor>QUIN.</actor>
           <actor>MART.</actor>
         </action>
       </stage>
@@ -2662,17 +2666,17 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Rome. A street.</scenelocation>
       <scenepersonae>
-        <scenepersona short="JUDGES">Judges</scenepersona>
-        <scenepersona short="SENATORS">Senators</scenepersona>
-        <scenepersona short="TRIBUNES.">Tribunes</scenepersona>
+        <scenepersona short="TIT.">Titus</scenepersona>
+        <scenepersona short="AAR.">Aaron the Moor</scenepersona>
         <scenepersona short="MART.">Martius</scenepersona>
         <scenepersona short="QUIN.">Quintus</scenepersona>
-        <scenepersona short="TIT.">Titus</scenepersona>
         <scenepersona short="LUC.">Lucius</scenepersona>
         <scenepersona short="MARC.">Marcus</scenepersona>
         <scenepersona short="LAV.">Lavinia</scenepersona>
-        <scenepersona short="AAR.">Aaron the Moor</scenepersona>
         <scenepersona short="MESS.">Messenger</scenepersona>
+        <scenepersona short="JUDGES">Judges</scenepersona>
+        <scenepersona short="SENATORS">Senators</scenepersona>
+        <scenepersona short="TRIBUNES.">Tribunes</scenepersona>
       </scenepersonae>
       <stage sgn="1034.02" sn="0.01">
         <dir>Enter the Judges and Senators and Tribunes, with Titus&#8217; two sons Martius and Quintus bound, passing on the stage to the place of execution, and Titus going before, pleading.</dir>
@@ -3466,9 +3470,9 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Rome. Titus&#8217; garden.</scenelocation>
       <scenepersonae>
+        <scenepersona short="TIT.">Titus</scenepersona>
         <scenepersona short="Y. LUC.">Young Lucius</scenepersona>
         <scenepersona short="LAV.">Lavinia</scenepersona>
-        <scenepersona short="TIT.">Titus</scenepersona>
         <scenepersona short="MARC.">Marcus</scenepersona>
       </scenepersonae>
       <stage sgn="1422.02" sn="0.01">
@@ -3750,9 +3754,9 @@
         <scenepersona short="CHI.">Chiron</scenepersona>
         <scenepersona short="DEM.">Demetrius</scenepersona>
         <scenepersona short="Y. LUC.">Young Lucius</scenepersona>
-        <scenepersona short="ATTENDANT.">Attendant</scenepersona>
         <scenepersona short="NUR.">Nurse</scenepersona>
         <scenepersona short="BL. CHILD.">Black Child</scenepersona>
+        <scenepersona short="ATTENDANT.">Attendant</scenepersona>
       </scenepersonae>
       <stage sgn="1552.02" sn="0.01">
         <dir>Enter Aaron, Chiron, and Demetrius at one door; and at the other door Young Lucius and another with a bundle of weapons, and verses writ upon them.</dir>
@@ -3761,7 +3765,7 @@
           <actor>CHI.</actor>
           <actor>DEM.</actor>
           <actor>Y. LUC.</actor>
-          <actor>Attendant</actor>
+          <actor>ATTENDANT.</actor>
         </action>
       </stage>
       <sp>
@@ -3819,7 +3823,7 @@
         <dir>Exit with Attendant.</dir>
         <action type="exit">
           <actor>Y. LUC.</actor>
-          <actor>Attendant</actor>
+          <actor>ATTENDANT.</actor>
         </action>
       </stage>
       <sp>
@@ -4250,9 +4254,9 @@
         <scenepersona short="MARC.">Marcus</scenepersona>
         <scenepersona short="Y. LUC.">Young Lucius</scenepersona>
         <scenepersona short="PUB.">Publius</scenepersona>
+        <scenepersona short="CLO.">Clown</scenepersona>
         <scenepersona short="SEMP.">Sempronius</scenepersona>
         <scenepersona short="CAI.">Caius</scenepersona>
-        <scenepersona short="CLO.">Clown</scenepersona>
       </scenepersonae>
       <stage sgn="1736.02" sn="0.01">
         <dir>Enter Titus, old Marcus, young Lucius, and other gentlemen (Publius, Sempronius, Caius) with bows; and Titus bears the arrows with letters on the ends of them.</dir>
@@ -4511,13 +4515,13 @@
       <scenetitle>Scene 4</scenetitle>
       <scenelocation>Rome. Before the Palace.</scenelocation>
       <scenepersonae>
-        <scenepersona short="SAT.">Saturninus</scenepersona>
         <scenepersona short="TAM.">Tamora</scenepersona>
+        <scenepersona short="SAT.">Saturninus</scenepersona>
         <scenepersona short="DEM.">Demetrius</scenepersona>
         <scenepersona short="CHI.">Chiron</scenepersona>
-        <scenepersona short="LORDS.">Lords</scenepersona>
         <scenepersona short="CLO.">Clown</scenepersona>
         <scenepersona short="AEMIL.">Nuntius Aemilius</scenepersona>
+        <scenepersona short="LORDS.">Lords</scenepersona>
       </scenepersonae>
       <stage sgn="1842.02" sn="0.01">
         <dir>Enter Emperor and Empress and her two sons (Demetrius and Chiron), Lords, and others; the Emperor brings the arrow in his hand that Titus shot at him.</dir>
@@ -4526,7 +4530,7 @@
           <actor>TAM.</actor>
           <actor>DEM.</actor>
           <actor>CHI.</actor>
-          <actor>Lords</actor>
+          <actor>LORDS.</actor>
         </action>
       </stage>
       <sp>
@@ -4756,7 +4760,7 @@
           <actor>TAM.</actor>
           <actor>DEM.</actor>
           <actor>CHI.</actor>
-          <actor>Lords</actor>
+          <actor>LORDS.</actor>
         </action>
       </stage>
     </scene>
@@ -4767,13 +4771,13 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Plains near Rome.</scenelocation>
       <scenepersonae>
+        <scenepersona short="AAR.">Aaron the Moor</scenepersona>
         <scenepersona short="LUC.">Lucius</scenepersona>
+        <scenepersona short="AEMIL.">Aemilius</scenepersona>
         <scenepersona short="1. GOTH.">First Goth</scenepersona>
         <scenepersona short="2. GOTH.">Second Goth</scenepersona>
         <scenepersona short="3. GOTH.">Third Goth</scenepersona>
-        <scenepersona short="AAR.">Aaron the Moor</scenepersona>
         <scenepersona short="BL. CHILD.">Black Child</scenepersona>
-        <scenepersona short="AEMIL.">Aemilius</scenepersona>
       </scenepersonae>
       <stage sgn="1953.02" sn="0.01">
         <dir>Flourish. Enter Lucius with an army of Goths, with Drums and Soldiers.</dir>
@@ -5092,14 +5096,14 @@
       <scenelocation>Rome. Before Titus&#8217; house.</scenelocation>
       <scenepersonae>
         <scenepersona short="TAM." alias="REV.">Tamora</scenepersona>
+        <scenepersona short="TIT.">Titus</scenepersona>
         <scenepersona short="DEM." alias="MURD.">Demetrius</scenepersona>
         <scenepersona short="CHI." alias="RAPE.">Chiron</scenepersona>
-        <scenepersona short="TIT.">Titus</scenepersona>
         <scenepersona short="MARC.">Marcus</scenepersona>
         <scenepersona short="PUB.">Publius</scenepersona>
+        <scenepersona short="LAV.">Lavinia</scenepersona>
         <scenepersona short="CAI.">Caius</scenepersona>
         <scenepersona short="VAL.">Valentine</scenepersona>
-        <scenepersona short="LAV.">Lavinia</scenepersona>
       </scenepersonae>
       <stage sgn="2119.02" sn="0.01">
         <dir>Enter Tamora and her two sons, Demetrius and Chiron, disguised.</dir>
@@ -5549,24 +5553,25 @@
     </scene>
     <scene actnum="5" num="3">
       <scenetitle>Scene 3</scenetitle>
-      <scenelocation>Court of Titus&#8217;s house.</scenelocation>
+      <scenelocation>Court of Titus&#8217; house.</scenelocation>
       <scenepersonae>
+        <scenepersona short="AAR.">Aaron</scenepersona>
+        <scenepersona short="TAM.">Tamora</scenepersona>
+        <scenepersona short="TIT." alias="COOK.">Titus</scenepersona>
         <scenepersona short="LUC.">Lucius</scenepersona>
         <scenepersona short="MARC.">Marcus</scenepersona>
+        <scenepersona short="SAT.">Saturninus</scenepersona>
+        <scenepersona short="AEMIL.">Aemilius</scenepersona>
+        <scenepersona short="LAV.">Lavinia</scenepersona>
+        <scenepersona short="Y. LUC.">Young Lucius</scenepersona>
         <scenepersona short="1. GOTH.">First Goth</scenepersona>
         <scenepersona short="2. GOTH.">Second Goth</scenepersona>
         <scenepersona short="3. GOTH.">Third Goth</scenepersona>
-        <scenepersona short="AAR.">Aaron</scenepersona>
         <scenepersona short="BL. CHILD.">Black Child</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
-        <scenepersona short="SAT.">Saturninus</scenepersona>
-        <scenepersona short="TAM.">Tamora</scenepersona>
-        <scenepersona short="AEMIL.">Aemilius</scenepersona>
         <scenepersona short="TRIBUNES.">Tribunes</scenepersona>
         <scenepersona short="SENATORS">Senators</scenepersona>
-        <scenepersona short="TIT." alias="COOK.">Titus</scenepersona>
-        <scenepersona short="LAV.">Lavinia</scenepersona>
-        <scenepersona short="Y. LUC.">Young Lucius</scenepersona>
+        <scenepersona short="ATTENDANT.">Attendant</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="2324.02" sn="0.01">
         <dir>Enter Lucius, Marcus, and the Goths with Aaron prisoner, and his child in the arms of an Attendant.</dir>
@@ -5578,7 +5583,7 @@
           <actor>3. GOTH.</actor>
           <actor>AAR.</actor>
           <actor>BL. CHILD.</actor>
-          <actor>Attendant</actor>
+          <actor>ATTENDANT.</actor>
         </action>
       </stage>
       <sp>
@@ -5725,9 +5730,12 @@
       </sp>
       <stage sgn="2371.01" sn="47.01">
         <dir>He kills her.</dir>
-        <action type="death">
+        <action type="action">
           <actor>TIT.</actor>
           <recipient>LAV.</recipient>
+        </action>
+        <action type="death">
+          <actor>LAV.</actor>
         </action>
       </stage>
       <sp>
@@ -5791,7 +5799,7 @@
           <recipient>TIT.</recipient>
         </action>
         <action type="death">
-          <recipient>TIT.</recipient>
+          <actor>TIT.</actor>
         </action>
       </stage>
       <sp>
@@ -5801,9 +5809,12 @@
       </sp>
       <stage sgn="2390.01" sn="66.01">
         <dir>Kills Saturninus. A great tumult.</dir>
-        <action type="death">
+        <action type="action">
           <actor>LUC.</actor>
           <recipient>SAT.</recipient>
+        </action>
+        <action type="death">
+          <actor>SAT.</actor>
         </action>
       </stage>
       <stage sgn="2390.02" sn="66.02">
@@ -5817,6 +5828,7 @@
           <actor>LUC.</actor>
           <actor>AEMIL.</actor>
           <actor>MARC.</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -5895,6 +5907,7 @@
           <action type="action">
             <actor>MARC.</actor>
             <recipient>BL. CHILD.</recipient>
+            <recipient>ATTENDANT.</recipient>
           </action>
         </stage>
         <l gn="2444" n="120" form="verse">Of this was Tamora delivered,</l>
@@ -5932,7 +5945,7 @@
           <dir>To Attendants.</dir>
           <action type="speak">
             <actor>MARC.</actor>
-            <recipient>Attendant</recipient>
+            <recipient>ATTENDANTS.</recipient>
           </action>
         </stage>
         <l gn="2466" n="142" form="verse">Go, go into old Titus&#8217; sorrowful house,</l>
@@ -5943,7 +5956,7 @@
       <stage sgn="2469.01" sn="145.01">
         <dir>Exeunt Attendants.</dir>
         <action type="exit">
-          <actor>Attendant</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <stage sgn="2469.02" sn="145.02">
@@ -6012,7 +6025,7 @@
       <stage sgn="2499.01" sn="175.01">
         <dir>Enter Attendants with Aaron.</dir>
         <action type="enter">
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
           <actor>AAR.</actor>
         </action>
       </stage>
@@ -6059,13 +6072,12 @@
           <actor>LUC.</actor>
           <actor>MARC.</actor>
           <actor>BL. CHILD.</actor>
-          <actor>Attendant</actor>
-          <actor>TAM.</actor>
+          <actor>ATTENDANT.</actor>
           <actor>AEMIL.</actor>
           <actor>TRIBUNES.</actor>
           <actor>SENATORS</actor>
           <actor>Y. LUC.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
           <actor>AAR.</actor>
         </action>
         <action type="death">

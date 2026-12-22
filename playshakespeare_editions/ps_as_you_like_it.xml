@@ -33,13 +33,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="As You Like It">
@@ -151,10 +151,16 @@
     </castItem>
     <castItem gender="male" id="9b8a6a84-b169-42ca-a5d1-688c48a85bef">
       <role short="1. PAGE.">First Page</role>
+      <persaliases>
+        <role short="BOTH PAGES.">Both Pages</role>
+      </persaliases>
       <roleDesc>First Page is one of Duke Senior&#8217;s company.</roleDesc>
     </castItem>
     <castItem gender="male" id="dd95d009-0a9b-4fbe-b4bc-0c5fc8f84653">
       <role short="2. PAGE.">Second Page</role>
+      <persaliases>
+        <role short="BOTH PAGES.">Both Pages</role>
+      </persaliases>
       <roleDesc>Second Page is one of Duke Senior&#8217;s company, and an enthusiastic singer.</roleDesc>
     </castItem>
     <castItem gender="male" id="bce85f0f-bba8-42e1-89fa-fb50fea45e9c">
@@ -171,8 +177,8 @@
       <scenelocation>An orchard of Oliver&#8217;s house.</scenelocation>
       <scenepersonae>
         <scenepersona short="ORL.">Orlando</scenepersona>
-        <scenepersona short="ADAM.">Adam</scenepersona>
         <scenepersona short="OLIV.">Oliver</scenepersona>
+        <scenepersona short="ADAM.">Adam</scenepersona>
         <scenepersona short="DEN.">Dennis</scenepersona>
         <scenepersona short="CHA.">Charles</scenepersona>
       </scenepersonae>
@@ -412,12 +418,12 @@
       <scenepersonae>
         <scenepersona short="ROS.">Rosalind</scenepersona>
         <scenepersona short="CEL.">Celia</scenepersona>
+        <scenepersona short="ORL.">Orlando</scenepersona>
         <scenepersona short="TOUCH.">Touchstone</scenepersona>
-        <scenepersona short="LE BEAU.">Le Beau</scenepersona>
         <scenepersona short="DUKE F.">Duke Frederick</scenepersona>
+        <scenepersona short="LE BEAU.">Le Beau</scenepersona>
         <scenepersona short="1. LORD. COURT.">First Lord at Court</scenepersona>
         <scenepersona short="2. LORD. COURT.">Second Lord at Court</scenepersona>
-        <scenepersona short="ORL.">Orlando</scenepersona>
         <scenepersona short="CHA.">Charles</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
@@ -684,7 +690,7 @@
           <actor>CHA.</actor>
           <actor>1. LORD. COURT.</actor>
           <actor>2. LORD. COURT.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -861,7 +867,7 @@
           <actor>2. LORD. COURT.</actor>
           <actor>LE BEAU.</actor>
           <actor>TOUCH.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -1641,8 +1647,8 @@
         <scenepersona short="ROS." alias="GAN.">Rosalind</scenepersona>
         <scenepersona short="CEL." alias="ALI.">Celia</scenepersona>
         <scenepersona short="TOUCH.">Touchstone</scenepersona>
-        <scenepersona short="COR.">Corin</scenepersona>
         <scenepersona short="SIL.">Silvius</scenepersona>
+        <scenepersona short="COR.">Corin</scenepersona>
       </scenepersonae>
       <stage sgn="500.02" sn="0.01">
         <dir>Enter Rosalind as Ganymede, Celia as Aliena, and Clown, alias Touchstone.</dir>
@@ -1863,8 +1869,8 @@
       <scenetitle>Scene 5</scenetitle>
       <scenelocation>Another part of the Forest of Arden.</scenelocation>
       <scenepersonae>
-        <scenepersona short="AMI.">Amiens</scenepersona>
         <scenepersona short="JAQ.">Jaques</scenepersona>
+        <scenepersona short="AMI.">Amiens</scenepersona>
         <scenepersona short="LORDS.">Lords</scenepersona>
       </scenepersonae>
       <stage sgn="579.02" sn="0.01">
@@ -1872,7 +1878,7 @@
         <action type="enter">
           <actor>AMI.</actor>
           <actor>JAQ.</actor>
-          <actor>Lords</actor>
+          <actor>LORDS.</actor>
         </action>
       </stage>
       <stage sgn="579.03" sn="0.02">
@@ -1943,7 +1949,7 @@
           <action type="song">
             <actor>AMI.</actor>
             <actor>JAQ.</actor>
-            <actor>Lords</actor>
+            <actor>LORDS.</actor>
           </action>
         </stage>
         <l gn="599" n="20" form="lyric" rend="indent(1)">Who doth ambition shun,</l>
@@ -1968,10 +1974,13 @@
         <l gn="609" n="30" form="prose">Thus it goes:</l>
       </sp>
       <stage sgn="609.01" sn="30.01">
-        <dir>Gives him a paper.</dir>
+        <dir>Gives him a paper. He sings.</dir>
         <action type="action">
           <actor>JAQ.</actor>
           <recipient>AMI.</recipient>
+        </action>
+        <action type="song">
+          <actor>AMI.</actor>
         </action>
       </stage>
       <sp>
@@ -2002,7 +2011,7 @@
         <action type="exit">
           <actor>AMI.</actor>
           <actor>JAQ.</actor>
-          <actor>Lords</actor>
+          <actor>LORDS.</actor>
         </action>
       </stage>
     </scene>
@@ -2040,13 +2049,13 @@
       <scenetitle>Scene 7</scenetitle>
       <scenelocation>Another part of the Forest of Arden.</scenelocation>
       <scenepersonae>
+        <scenepersona short="JAQ.">Jaques</scenepersona>
+        <scenepersona short="ORL.">Orlando</scenepersona>
         <scenepersona short="DUKE S.">Duke Senior</scenepersona>
+        <scenepersona short="ADAM.">Adam</scenepersona>
         <scenepersona short="AMI.">Amiens</scenepersona>
         <scenepersona short="1. LORD. ARD.">First Lord in Arden</scenepersona>
         <scenepersona short="2. LORD. ARD.">Second Lord in Arden</scenepersona>
-        <scenepersona short="JAQ.">Jaques</scenepersona>
-        <scenepersona short="ORL.">Orlando</scenepersona>
-        <scenepersona short="ADAM.">Adam</scenepersona>
       </scenepersonae>
       <stage sgn="622.02" sn="0.01">
         <dir>A table set out. Enter Duke Senior, Amiens, and Lords, like outlaws.</dir>
@@ -2425,10 +2434,10 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>The Duke&#8217;s palace.</scenelocation>
       <scenepersonae>
+        <scenepersona short="OLIV.">Oliver</scenepersona>
         <scenepersona short="DUKE F.">Duke Frederick</scenepersona>
         <scenepersona short="1. LORD. COURT.">First Lord at Court</scenepersona>
         <scenepersona short="2. LORD. COURT.">Second Lord at Court</scenepersona>
-        <scenepersona short="OLIV.">Oliver</scenepersona>
       </scenepersonae>
       <stage sgn="828.02" sn="0.01">
         <dir>Enter Duke Frederick, Lords, and Oliver.</dir>
@@ -2481,11 +2490,11 @@
       <scenelocation>The Forest of Arden.</scenelocation>
       <scenepersonae>
         <scenepersona short="ORL.">Orlando</scenepersona>
-        <scenepersona short="COR.">Corin</scenepersona>
-        <scenepersona short="TOUCH.">Touchstone</scenepersona>
         <scenepersona short="ROS." alias="GAN.">Rosalind</scenepersona>
         <scenepersona short="CEL." alias="ALI.">Celia</scenepersona>
         <scenepersona short="JAQ.">Jaques</scenepersona>
+        <scenepersona short="TOUCH.">Touchstone</scenepersona>
+        <scenepersona short="COR.">Corin</scenepersona>
       </scenepersonae>
       <stage sgn="846.02" sn="0.01">
         <dir>Enter Orlando with a paper.</dir>
@@ -3275,9 +3284,9 @@
       <scenetitle>Scene 3</scenetitle>
       <scenelocation>Another part of the Forest of Arden.</scenelocation>
       <scenepersonae>
+        <scenepersona short="JAQ.">Jaques</scenepersona>
         <scenepersona short="TOUCH.">Touchstone</scenepersona>
         <scenepersona short="AUD.">Audrey</scenepersona>
-        <scenepersona short="JAQ.">Jaques</scenepersona>
         <scenepersona short="SIR OLIV.">Sir Oliver Martext</scenepersona>
       </scenepersonae>
       <stage sgn="1049.02" sn="0.01">
@@ -3620,10 +3629,10 @@
       <scenetitle>Scene 5</scenetitle>
       <scenelocation>Another part of the Forest of Arden.</scenelocation>
       <scenepersonae>
-        <scenepersona short="SIL.">Silvius</scenepersona>
-        <scenepersona short="PHE.">Phebe</scenepersona>
         <scenepersona short="ROS." alias="GAN.">Rosalind</scenepersona>
         <scenepersona short="CEL." alias="ALI.">Celia</scenepersona>
+        <scenepersona short="SIL.">Silvius</scenepersona>
+        <scenepersona short="PHE.">Phebe</scenepersona>
         <scenepersona short="COR.">Corin</scenepersona>
       </scenepersonae>
       <stage sgn="1125.02" sn="0.01">
@@ -4288,7 +4297,7 @@
       </sp>
       <stage sgn="1353.01" sn="5.01">
         <dir>Music.</dir>
-        <action type="song">
+        <action type="sound">
           <actor>2. LORD. ARD.</actor>
         </action>
       </stage>
@@ -4331,8 +4340,8 @@
       <scenepersonae>
         <scenepersona short="ROS." alias="GAN.">Rosalind</scenepersona>
         <scenepersona short="CEL." alias="ALI.">Celia</scenepersona>
-        <scenepersona short="SIL.">Silvius</scenepersona>
         <scenepersona short="OLIV.">Oliver</scenepersona>
+        <scenepersona short="SIL.">Silvius</scenepersona>
       </scenepersonae>
       <stage sgn="1362.02" sn="0.01">
         <dir>Enter Rosalind and Celia.</dir>
@@ -5256,12 +5265,16 @@
       <sp>
         <speaker long="Second Page">2. PAGE.</speaker>
         <l gn="1627" n="7" form="prose">I&#8217;faith, i&#8217;faith, and both in a tune, like two gypsies on a horse.</l>
-        <stage sgn="1627.01" sn="7.01">
-          <dir>Song.</dir>
-          <action type="song">
-            <actor>2. PAGE.</actor>
-          </action>
-        </stage>
+      </sp>
+      <stage sgn="1627.01" sn="7.01">
+        <dir>Song.</dir>
+        <action type="song">
+          <actor>1. PAGE.</actor>
+          <actor>2. PAGE.</actor>
+        </action>
+      </stage>
+      <sp>
+        <speaker long="Both Pages">BOTH PAGES.</speaker>
         <l gn="1628" n="8" form="lyric" rend="indent(1)">It was a lover and his lass,</l>
         <l gn="1629" n="9" form="lyric" rend="indent(2)">With a hey, and a ho, and a hey nonino,</l>
         <l gn="1630" n="10" form="lyric" rend="indent(1)">That o&#8217;er the green corn-field did pass,</l>
@@ -5313,16 +5326,16 @@
       <scenetitle>Scene 4</scenetitle>
       <scenelocation>Another part of the Forest of Arden.</scenelocation>
       <scenepersonae>
-        <scenepersona short="DUKE S.">Duke Senior</scenepersona>
-        <scenepersona short="AMI.">Amiens</scenepersona>
         <scenepersona short="JAQ.">Jaques</scenepersona>
         <scenepersona short="ORL.">Orlando</scenepersona>
         <scenepersona short="OLIV.">Oliver</scenepersona>
         <scenepersona short="CEL." alias="ALI.">Celia</scenepersona>
         <scenepersona short="ROS." alias="GAN.">Rosalind</scenepersona>
+        <scenepersona short="DUKE S.">Duke Senior</scenepersona>
         <scenepersona short="SIL.">Silvius</scenepersona>
         <scenepersona short="PHE.">Phebe</scenepersona>
         <scenepersona short="TOUCH.">Touchstone</scenepersona>
+        <scenepersona short="AMI.">Amiens</scenepersona>
         <scenepersona short="AUD.">Audrey</scenepersona>
         <scenepersona short="HYM.">Hymen</scenepersona>
         <scenepersona short="JAQ. DE B.">Jaques De Boys</scenepersona>
@@ -5782,7 +5795,7 @@
       </sp>
       <stage sgn="1799.01" sn="143.01">
         <dir>A dance.</dir>
-        <action type="song">
+        <action type="dance">
           <actor>DUKE S.</actor>
           <actor>AMI.</actor>
           <actor>ORL.</actor>

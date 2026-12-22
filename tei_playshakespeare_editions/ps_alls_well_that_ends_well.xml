@@ -9,7 +9,7 @@
         <title type="abbr">AW</title>
         <title type="translated" xml:lang="ar">الأمور بخواتمها</title>
         <title type="translated" xml:lang="zh">终成眷属</title>
-        <title type="translated" xml:lang="cs">Dobry konec všechno spravi</title>
+        <title type="translated" xml:lang="cs">Konec dobrý, všechno dobré</title>
         <title type="translated" xml:lang="da">Når enden er god</title>
         <title type="translated" xml:lang="nl">Eind goed, al goed</title>
         <title type="translated" xml:lang="fr">Tout est bien qui finit bien</title>
@@ -22,7 +22,7 @@
         <title type="translated" xml:lang="lv">Beigas labas, viss labs</title>
         <title type="translated" xml:lang="pt">Bem Está o que Bem Acaba</title>
         <title type="translated" xml:lang="sr">Sve je dobro što se dobro svrši</title>
-        <title type="translated" xml:lang="sk">Konec dobry, všechno dobré</title>
+        <title type="translated" xml:lang="sk">Koniec dobrý, všetko dobré</title>
         <title type="translated" xml:lang="sw">Mwisho Mwema Hufanya Yote Kuwa Mema</title>
         <title type="translated" xml:lang="es">A buen fin no hay mal principio</title>
         <title type="translated" xml:lang="uk">Все добре, що добре закінчується</title>
@@ -34,14 +34,14 @@
         </respStmt>
       </titleStmt>
       <editionStmt>
-        <edition n="6.0">PlayShakespeare.com edition</edition>
+        <edition n="6.2">PlayShakespeare.com edition</edition>
       </editionStmt>
       <publicationStmt>
         <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
         <address>
           <addrLine><email>william at playshakespeare.com</email></addrLine>
         </address>
-        <date from="2005" to="2026">2005-2026</date>
+        <date from="2005" to="2027">2005-2027</date>
         <availability status="free">
           <licence>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</licence>
         </availability>
@@ -242,11 +242,12 @@
       <annotation target="#scene-1.2" xml:id="meta-scene-1.2">
         <note type="sceneMetadata">
           <persName ref="#p-f0a503de-1eb6-430e-84e9-0cc157f0f4c3">King of France</persName>
-          <persName ref="#p-fb9d9e28-c77b-4111-bac1-fd4716138fee #p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a">Lords</persName>
-          <persName ref="#p-93022fac-876b-4bbd-8663-6c0492706271">King’s Attendants</persName>
           <persName ref="#p-e4b51df2-2a4c-45d4-a657-4130838ebcfc">Bertram</persName>
+          <persName ref="#p-fb9d9e28-c77b-4111-bac1-fd4716138fee">First French Lord Dumaine</persName>
+          <persName ref="#p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a">Second French Lord Dumaine</persName>
           <persName ref="#p-df4e2ad0-6dcc-46f1-af74-c3c99d483ce2">Lafew</persName>
           <persName ref="#p-0d19dfab-51a6-4e51-9a58-1d899d1dafb5">Parolles</persName>
+          <persName ref="#p-93022fac-876b-4bbd-8663-6c0492706271">King’s Attendants</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -254,9 +255,9 @@
       <annotation target="#scene-1.3" xml:id="meta-scene-1.3">
         <note type="sceneMetadata">
           <persName ref="#p-ee491ff4-9d43-4e07-9a75-fabfbf07878c">Countess</persName>
-          <persName ref="#p-ede8c958-ccb1-4ccb-9385-39cc3fc6aa18">Steward Rinaldo</persName>
-          <persName ref="#p-9f513b4c-b30a-4efe-b082-2a133a0042ff">Clown Lavatch</persName>
           <persName ref="#p-033d23a3-2998-489c-b4a7-c254b994155d">Helena</persName>
+          <persName ref="#p-9f513b4c-b30a-4efe-b082-2a133a0042ff">Clown Lavatch</persName>
+          <persName ref="#p-ede8c958-ccb1-4ccb-9385-39cc3fc6aa18">Steward Rinaldo</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -264,11 +265,12 @@
       <annotation target="#scene-2.1" xml:id="meta-scene-2.1">
         <note type="sceneMetadata">
           <persName ref="#p-f0a503de-1eb6-430e-84e9-0cc157f0f4c3">King</persName>
-          <persName ref="#p-fb9d9e28-c77b-4111-bac1-fd4716138fee #p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a">Lords</persName>
           <persName ref="#p-e4b51df2-2a4c-45d4-a657-4130838ebcfc">Bertram Count Roussillon</persName>
+          <persName ref="#p-033d23a3-2998-489c-b4a7-c254b994155d">Helena</persName>
+          <persName ref="#p-fb9d9e28-c77b-4111-bac1-fd4716138fee">First French Lord Dumaine</persName>
+          <persName ref="#p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a">Second French Lord Dumaine</persName>
           <persName ref="#p-0d19dfab-51a6-4e51-9a58-1d899d1dafb5">Parolles</persName>
           <persName ref="#p-df4e2ad0-6dcc-46f1-af74-c3c99d483ce2">Lafew</persName>
-          <persName ref="#p-033d23a3-2998-489c-b4a7-c254b994155d">Helena</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -284,16 +286,15 @@
       <annotation target="#scene-2.3" xml:id="meta-scene-2.3">
         <note type="sceneMetadata">
           <persName ref="#p-e4b51df2-2a4c-45d4-a657-4130838ebcfc">Bertram</persName>
-          <persName ref="#p-df4e2ad0-6dcc-46f1-af74-c3c99d483ce2">Lafew</persName>
-          <persName ref="#p-0d19dfab-51a6-4e51-9a58-1d899d1dafb5">Parolles</persName>
           <persName ref="#p-f0a503de-1eb6-430e-84e9-0cc157f0f4c3">King</persName>
           <persName ref="#p-033d23a3-2998-489c-b4a7-c254b994155d">Helena</persName>
-          <persName ref="#p-383bc0e3-05f2-4a15-ae9a-3102d1a96f0b">Attendants</persName>
-          <persName ref="#p-fb9d9e28-c77b-4111-bac1-fd4716138fee #p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a">Lords</persName>
+          <persName ref="#p-df4e2ad0-6dcc-46f1-af74-c3c99d483ce2">Lafew</persName>
+          <persName ref="#p-0d19dfab-51a6-4e51-9a58-1d899d1dafb5">Parolles</persName>
           <persName ref="#p-9006a178-c3de-44d0-9c7a-87ed0077c2be">First French Lord</persName>
           <persName ref="#p-f1e15c83-43c1-47e0-a607-752b095ff86c">Second French Lord</persName>
           <persName ref="#p-cab9fc17-65a1-40ea-a85b-b4c562b60ef4">Third French Lord</persName>
           <persName ref="#p-490e7233-09f6-4e87-a673-496f98784320">Fourth French Lord</persName>
+          <persName ref="#p-93022fac-876b-4bbd-8663-6c0492706271">King’s Attendants</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -309,18 +310,19 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-2.5" xml:id="meta-scene-2.5">
         <note type="sceneMetadata">
-          <persName ref="#p-df4e2ad0-6dcc-46f1-af74-c3c99d483ce2">Lafew</persName>
           <persName ref="#p-e4b51df2-2a4c-45d4-a657-4130838ebcfc">Bertram</persName>
-          <persName ref="#p-0d19dfab-51a6-4e51-9a58-1d899d1dafb5">Parolles</persName>
           <persName ref="#p-033d23a3-2998-489c-b4a7-c254b994155d">Helena</persName>
+          <persName ref="#p-df4e2ad0-6dcc-46f1-af74-c3c99d483ce2">Lafew</persName>
+          <persName ref="#p-0d19dfab-51a6-4e51-9a58-1d899d1dafb5">Parolles</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-3.1" xml:id="meta-scene-3.1">
         <note type="sceneMetadata">
+          <persName ref="#p-fb9d9e28-c77b-4111-bac1-fd4716138fee">First French Lord Dumaine</persName>
+          <persName ref="#p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a">Second French Lord Dumaine</persName>
           <persName ref="#p-a6a2517e-b033-4103-a8c5-b27994fc4474">Duke of Florence</persName>
-          <persName ref="#p-fb9d9e28-c77b-4111-bac1-fd4716138fee #p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a">Two French Lords</persName>
           <persName ref="#p-6aa463e3-5682-4a1f-a710-c35f1fdb0974">First Soldier as Interpreter</persName>
           <persName ref="#p-2d30834d-a2cc-4bc3-85ff-d439bb98cda6">Second Soldier</persName>
         </note>
@@ -330,20 +332,21 @@
       <annotation target="#scene-3.2" xml:id="meta-scene-3.2">
         <note type="sceneMetadata">
           <persName ref="#p-ee491ff4-9d43-4e07-9a75-fabfbf07878c">Countess</persName>
-          <persName ref="#p-9f513b4c-b30a-4efe-b082-2a133a0042ff">Clown</persName>
           <persName ref="#p-033d23a3-2998-489c-b4a7-c254b994155d">Helena</persName>
-          <persName ref="#p-fb9d9e28-c77b-4111-bac1-fd4716138fee #p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a">Two French Lords</persName>
+          <persName ref="#p-9f513b4c-b30a-4efe-b082-2a133a0042ff">Clown</persName>
+          <persName ref="#p-fb9d9e28-c77b-4111-bac1-fd4716138fee">First French Lord Dumaine</persName>
+          <persName ref="#p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a">Second French Lord Dumaine</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-3.3" xml:id="meta-scene-3.3">
         <note type="sceneMetadata">
-          <persName ref="#p-a6a2517e-b033-4103-a8c5-b27994fc4474">Duke of Florence</persName>
           <persName ref="#p-e4b51df2-2a4c-45d4-a657-4130838ebcfc">Bertram Count of Roussillon</persName>
+          <persName ref="#p-0d19dfab-51a6-4e51-9a58-1d899d1dafb5">Parolles</persName>
+          <persName ref="#p-a6a2517e-b033-4103-a8c5-b27994fc4474">Duke of Florence</persName>
           <persName ref="#p-6aa463e3-5682-4a1f-a710-c35f1fdb0974">First Soldier as Interpreter</persName>
           <persName ref="#p-2d30834d-a2cc-4bc3-85ff-d439bb98cda6">Second Soldier</persName>
-          <persName ref="#p-0d19dfab-51a6-4e51-9a58-1d899d1dafb5">Parolles</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -358,14 +361,14 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-3.5" xml:id="meta-scene-3.5">
         <note type="sceneMetadata">
-          <persName ref="#p-4a2fbd89-cc9e-41cd-b043-46c0c1c27087">Old Widow of Florence</persName>
-          <persName ref="#p-5a136d39-d258-4078-a54d-ecb5a576667c">Diana</persName>
-          <persName ref="#p-72834791-8d5b-4a70-af0d-6d2594612ef1">Violenta</persName>
-          <persName ref="#p-be61d1d5-da28-42c0-b9f8-1be9f80b6f9c">Mariana</persName>
-          <persName ref="#p-279c2fb0-bf05-4345-a29f-820ebc8f6b9a">Citizens</persName>
           <persName ref="#p-033d23a3-2998-489c-b4a7-c254b994155d">Helena</persName>
           <persName ref="#p-e4b51df2-2a4c-45d4-a657-4130838ebcfc">Bertram Count Roussillon</persName>
+          <persName ref="#p-4a2fbd89-cc9e-41cd-b043-46c0c1c27087">Old Widow of Florence</persName>
+          <persName ref="#p-5a136d39-d258-4078-a54d-ecb5a576667c">Diana</persName>
           <persName ref="#p-0d19dfab-51a6-4e51-9a58-1d899d1dafb5">Parolles</persName>
+          <persName ref="#p-be61d1d5-da28-42c0-b9f8-1be9f80b6f9c">Mariana</persName>
+          <persName ref="#p-72834791-8d5b-4a70-af0d-6d2594612ef1">Violenta</persName>
+          <persName ref="#p-279c2fb0-bf05-4345-a29f-820ebc8f6b9a">Citizens</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -373,7 +376,8 @@
       <annotation target="#scene-3.6" xml:id="meta-scene-3.6">
         <note type="sceneMetadata">
           <persName ref="#p-e4b51df2-2a4c-45d4-a657-4130838ebcfc">Bertram Count Roussillon</persName>
-          <persName ref="#p-fb9d9e28-c77b-4111-bac1-fd4716138fee #p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a">Two French Lords</persName>
+          <persName ref="#p-fb9d9e28-c77b-4111-bac1-fd4716138fee">First French Lord Dumaine</persName>
+          <persName ref="#p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a">Second French Lord Dumaine</persName>
           <persName ref="#p-0d19dfab-51a6-4e51-9a58-1d899d1dafb5">Parolles</persName>
         </note>
       </annotation>
@@ -390,9 +394,9 @@
       <annotation target="#scene-4.1" xml:id="meta-scene-4.1">
         <note type="sceneMetadata">
           <persName ref="#p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a">Second French Lord</persName>
+          <persName ref="#p-0d19dfab-51a6-4e51-9a58-1d899d1dafb5">Parolles</persName>
           <persName ref="#p-6aa463e3-5682-4a1f-a710-c35f1fdb0974">First Soldier as Interpreter</persName>
           <persName ref="#p-2d30834d-a2cc-4bc3-85ff-d439bb98cda6">Second Soldier</persName>
-          <persName ref="#p-0d19dfab-51a6-4e51-9a58-1d899d1dafb5">Parolles</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -407,12 +411,13 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-4.3" xml:id="meta-scene-4.3">
         <note type="sceneMetadata">
-          <persName ref="#p-fb9d9e28-c77b-4111-bac1-fd4716138fee #p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a">French Lords</persName>
+          <persName ref="#p-e4b51df2-2a4c-45d4-a657-4130838ebcfc">Bertram</persName>
+          <persName ref="#p-fb9d9e28-c77b-4111-bac1-fd4716138fee">First French Lord Dumaine</persName>
+          <persName ref="#p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a">Second French Lord Dumaine</persName>
+          <persName ref="#p-0d19dfab-51a6-4e51-9a58-1d899d1dafb5">Parolles</persName>
           <persName ref="#p-6aa463e3-5682-4a1f-a710-c35f1fdb0974">First Soldier as Interpreter</persName>
           <persName ref="#p-2d30834d-a2cc-4bc3-85ff-d439bb98cda6">Second Soldier</persName>
           <persName ref="#p-f016e062-43a6-445f-a95e-581cef21ef2a">Messenger</persName>
-          <persName ref="#p-e4b51df2-2a4c-45d4-a657-4130838ebcfc">Bertram</persName>
-          <persName ref="#p-0d19dfab-51a6-4e51-9a58-1d899d1dafb5">Parolles</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -428,8 +433,8 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-4.5" xml:id="meta-scene-4.5">
         <note type="sceneMetadata">
-          <persName ref="#p-9f513b4c-b30a-4efe-b082-2a133a0042ff">Clown</persName>
           <persName ref="#p-ee491ff4-9d43-4e07-9a75-fabfbf07878c">Countess of Roussillon</persName>
+          <persName ref="#p-9f513b4c-b30a-4efe-b082-2a133a0042ff">Clown</persName>
           <persName ref="#p-df4e2ad0-6dcc-46f1-af74-c3c99d483ce2">Lafew</persName>
         </note>
       </annotation>
@@ -440,8 +445,8 @@
           <persName ref="#p-033d23a3-2998-489c-b4a7-c254b994155d">Helena</persName>
           <persName ref="#p-4a2fbd89-cc9e-41cd-b043-46c0c1c27087">Old Widow of Florence</persName>
           <persName ref="#p-5a136d39-d258-4078-a54d-ecb5a576667c">Diana</persName>
-          <persName ref="#p-383bc0e3-05f2-4a15-ae9a-3102d1a96f0b">Attendants</persName>
           <persName ref="#p-844267de-ebb5-4638-aea9-75eb0c754bf0">Gentleman</persName>
+          <persName ref="#p-383bc0e3-05f2-4a15-ae9a-3102d1a96f0b">Attendants</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -459,15 +464,16 @@
         <note type="sceneMetadata">
           <persName ref="#p-f0a503de-1eb6-430e-84e9-0cc157f0f4c3">King</persName>
           <persName ref="#p-ee491ff4-9d43-4e07-9a75-fabfbf07878c">Countess of Roussillon</persName>
-          <persName ref="#p-df4e2ad0-6dcc-46f1-af74-c3c99d483ce2">Lafew</persName>
-          <persName ref="#p-fb9d9e28-c77b-4111-bac1-fd4716138fee #p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a">Two French Lords</persName>
-          <persName ref="#p-93022fac-876b-4bbd-8663-6c0492706271">King’s Attendants</persName>
           <persName ref="#p-e4b51df2-2a4c-45d4-a657-4130838ebcfc">Bertram</persName>
-          <persName ref="#p-844267de-ebb5-4638-aea9-75eb0c754bf0">Gentleman</persName>
+          <persName ref="#p-033d23a3-2998-489c-b4a7-c254b994155d">Helena</persName>
+          <persName ref="#p-df4e2ad0-6dcc-46f1-af74-c3c99d483ce2">Lafew</persName>
+          <persName ref="#p-fb9d9e28-c77b-4111-bac1-fd4716138fee">First French Lord Dumaine</persName>
+          <persName ref="#p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a">Second French Lord Dumaine</persName>
           <persName ref="#p-4a2fbd89-cc9e-41cd-b043-46c0c1c27087">Old Widow of Florence</persName>
           <persName ref="#p-5a136d39-d258-4078-a54d-ecb5a576667c">Diana</persName>
           <persName ref="#p-0d19dfab-51a6-4e51-9a58-1d899d1dafb5">Parolles</persName>
-          <persName ref="#p-033d23a3-2998-489c-b4a7-c254b994155d">Helena</persName>
+          <persName ref="#p-844267de-ebb5-4638-aea9-75eb0c754bf0">Gentleman</persName>
+          <persName ref="#p-93022fac-876b-4bbd-8663-6c0492706271">King’s Attendants</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -933,7 +939,7 @@
         <div type="scene" n="1.2" xml:id="scene-1.2">
           <head>Scene 2</head>
           <stage type="setting">Paris. The King’s palace.</stage>
-          <stage type="sound entrance" who="#p-f0a503de-1eb6-430e-84e9-0cc157f0f4c3 #p-fb9d9e28-c77b-4111-bac1-fd4716138fee #p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a" n="0.01" ana="#action-sound #action-enter" xml:id="sd135.02">Flourish cornets. Enter the King of France with letters, Lords, and diverse Attendants.</stage>
+          <stage type="sound entrance" who="#p-f0a503de-1eb6-430e-84e9-0cc157f0f4c3 #p-fb9d9e28-c77b-4111-bac1-fd4716138fee #p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a #p-93022fac-876b-4bbd-8663-6c0492706271" n="0.01" ana="#action-sound #action-enter" xml:id="sd135.02">Flourish cornets. Enter the King of France with letters, Lords, and diverse Attendants.</stage>
           <sp who="#p-f0a503de-1eb6-430e-84e9-0cc157f0f4c3">
             <speaker>KING.</speaker>
             <l n="1" xml:id="l136">The Florentines and Senoys are by th’ ears,</l>
@@ -1075,7 +1081,7 @@
             <speaker>BER.</speaker>
             <l n="76" rend="indent(4)" xml:id="l221">Thank your Majesty.</l>
           </sp>
-          <stage type="exit" who="#p-e4b51df2-2a4c-45d4-a657-4130838ebcfc #p-df4e2ad0-6dcc-46f1-af74-c3c99d483ce2 #p-0d19dfab-51a6-4e51-9a58-1d899d1dafb5 #p-f0a503de-1eb6-430e-84e9-0cc157f0f4c3 #p-fb9d9e28-c77b-4111-bac1-fd4716138fee #p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a" n="76.01" ana="#action-exit" xml:id="sd221.01">Exeunt. Flourish.</stage>
+          <stage type="exit" who="#p-e4b51df2-2a4c-45d4-a657-4130838ebcfc #p-df4e2ad0-6dcc-46f1-af74-c3c99d483ce2 #p-0d19dfab-51a6-4e51-9a58-1d899d1dafb5 #p-f0a503de-1eb6-430e-84e9-0cc157f0f4c3 #p-fb9d9e28-c77b-4111-bac1-fd4716138fee #p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a #p-93022fac-876b-4bbd-8663-6c0492706271" n="76.01" ana="#action-exit" xml:id="sd221.01">Exeunt. Flourish.</stage>
         </div>
         <div type="scene" n="1.3" xml:id="scene-1.3">
           <head>Scene 3</head>
@@ -2117,7 +2123,7 @@
             <speaker>LAF.</speaker>
             <p n="24" xml:id="l682">Generally thankful.</p>
           </sp>
-          <stage type="entrance" who="#p-f0a503de-1eb6-430e-84e9-0cc157f0f4c3 #p-033d23a3-2998-489c-b4a7-c254b994155d" n="24.01" ana="#action-enter" xml:id="sd682.01">Enter King, Helena, and Attendants.</stage>
+          <stage type="entrance" who="#p-f0a503de-1eb6-430e-84e9-0cc157f0f4c3 #p-033d23a3-2998-489c-b4a7-c254b994155d #p-93022fac-876b-4bbd-8663-6c0492706271" n="24.01" ana="#action-enter" xml:id="sd682.01">Enter King, Helena, and Attendants.</stage>
           <sp who="#p-0d19dfab-51a6-4e51-9a58-1d899d1dafb5">
             <speaker>PAR.</speaker>
             <p n="25" xml:id="l683">I would have said it; you say well. Here comes the King.</p>
@@ -2144,7 +2150,7 @@
             <l n="32" xml:id="l690">Thou hast repeal’d, a second time receive</l>
             <l n="33" xml:id="l691">The confirmation of my promis’d gift,</l>
             <l n="34" xml:id="l692">Which but attends thy naming.</l>
-            <stage type="entrance" who="#p-9006a178-c3de-44d0-9c7a-87ed0077c2be #p-f1e15c83-43c1-47e0-a607-752b095ff86c #p-cab9fc17-65a1-40ea-a85b-b4c562b60ef4 #p-490e7233-09f6-4e87-a673-496f98784320" n="34.01" ana="#action-enter" xml:id="sd692.01">Enter three or four Lords.</stage>
+            <stage type="entrance" who="#p-9006a178-c3de-44d0-9c7a-87ed0077c2be #p-f1e15c83-43c1-47e0-a607-752b095ff86c #p-cab9fc17-65a1-40ea-a85b-b4c562b60ef4 #p-490e7233-09f6-4e87-a673-496f98784320" n="34.01" ana="#action-enter" xml:id="sd692.01">Enter four Lords.</stage>
             <l n="35" xml:id="l693">Fair maid, send forth thine eye. This youthful parcel</l>
             <l n="36" xml:id="l694">Of noble bachelors stand at my bestowing,</l>
             <l n="37" xml:id="l695">O’er whom both sovereign power and father’s voice</l>
@@ -2393,7 +2399,7 @@
             <l n="160" xml:id="l825">Expecting absent friends. As thou lov’st her,</l>
             <l n="161" xml:id="l826">Thy love’s to me religious; else, does err.</l>
           </sp>
-          <stage type="exit" who="#p-f0a503de-1eb6-430e-84e9-0cc157f0f4c3 #p-e4b51df2-2a4c-45d4-a657-4130838ebcfc #p-033d23a3-2998-489c-b4a7-c254b994155d #p-9006a178-c3de-44d0-9c7a-87ed0077c2be #p-f1e15c83-43c1-47e0-a607-752b095ff86c #p-cab9fc17-65a1-40ea-a85b-b4c562b60ef4 #p-490e7233-09f6-4e87-a673-496f98784320" n="161.01" ana="#action-exit" xml:id="sd826.01">Exeunt.</stage>
+          <stage type="exit" who="#p-f0a503de-1eb6-430e-84e9-0cc157f0f4c3 #p-e4b51df2-2a4c-45d4-a657-4130838ebcfc #p-033d23a3-2998-489c-b4a7-c254b994155d #p-9006a178-c3de-44d0-9c7a-87ed0077c2be #p-f1e15c83-43c1-47e0-a607-752b095ff86c #p-cab9fc17-65a1-40ea-a85b-b4c562b60ef4 #p-490e7233-09f6-4e87-a673-496f98784320 #p-93022fac-876b-4bbd-8663-6c0492706271" n="161.01" ana="#action-exit" xml:id="sd826.01">Exeunt.</stage>
           <stage type="business" who="#p-df4e2ad0-6dcc-46f1-af74-c3c99d483ce2 #p-0d19dfab-51a6-4e51-9a58-1d899d1dafb5" n="161.02" ana="#action-action" xml:id="sd826.02">Lafew and Parolles stay behind, commenting of this wedding.</stage>
           <sp who="#p-df4e2ad0-6dcc-46f1-af74-c3c99d483ce2">
             <speaker>LAF.</speaker>
@@ -2938,7 +2944,7 @@
         <div type="scene" n="3.1" xml:id="scene-3.1">
           <head>Scene 1</head>
           <stage type="setting">Florence. The Duke’s palace.</stage>
-          <stage type="entrance" who="#p-a6a2517e-b033-4103-a8c5-b27994fc4474 #p-fb9d9e28-c77b-4111-bac1-fd4716138fee #p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a" n="0.01" ana="#action-enter" xml:id="sd1007.02">Flourish. Enter the Duke of Florence, the two French Lords, with a troop of soldiers.</stage>
+          <stage type="entrance" who="#p-a6a2517e-b033-4103-a8c5-b27994fc4474 #p-fb9d9e28-c77b-4111-bac1-fd4716138fee #p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a #p-6aa463e3-5682-4a1f-a710-c35f1fdb0974 #p-2d30834d-a2cc-4bc3-85ff-d439bb98cda6" n="0.01" ana="#action-enter" xml:id="sd1007.02">Flourish. Enter the Duke of Florence, the two French Lords, with a troop of soldiers.</stage>
           <sp who="#p-a6a2517e-b033-4103-a8c5-b27994fc4474">
             <speaker>DUKE.</speaker>
             <l n="1" xml:id="l1008">So that from point to point now have you heard</l>
@@ -2987,7 +2993,7 @@
             <l n="22" ana="#rhyme" xml:id="l1033">When better fall, for your avails they fell.</l>
             <l n="23" xml:id="l1034">Tomorrow to th’ field.</l>
           </sp>
-          <stage type="exit" who="#p-a6a2517e-b033-4103-a8c5-b27994fc4474 #p-fb9d9e28-c77b-4111-bac1-fd4716138fee #p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a" n="23.01" ana="#action-exit" xml:id="sd1034.01">Flourish. Exeunt.</stage>
+          <stage type="exit" who="#p-a6a2517e-b033-4103-a8c5-b27994fc4474 #p-fb9d9e28-c77b-4111-bac1-fd4716138fee #p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a #p-6aa463e3-5682-4a1f-a710-c35f1fdb0974 #p-2d30834d-a2cc-4bc3-85ff-d439bb98cda6" n="23.01" ana="#action-exit" xml:id="sd1034.01">Flourish. Exeunt.</stage>
         </div>
         <div type="scene" n="3.2" xml:id="scene-3.2">
           <head>Scene 2</head>
@@ -3377,7 +3383,7 @@
         <div type="scene" n="3.5" xml:id="scene-3.5">
           <head>Scene 5</head>
           <stage type="setting">Without the walls of Florence.</stage>
-          <stage type="sound entrance" who="#p-4a2fbd89-cc9e-41cd-b043-46c0c1c27087 #p-5a136d39-d258-4078-a54d-ecb5a576667c #p-be61d1d5-da28-42c0-b9f8-1be9f80b6f9c #p-72834791-8d5b-4a70-af0d-6d2594612ef1" n="0.01" ana="#action-sound #action-enter" xml:id="sd1202.02">A tucket afar off. Enter old Widow of Florence, her daughter, Diana, Violenta, and Mariana, with other Citizens.</stage>
+          <stage type="sound entrance" who="#p-4a2fbd89-cc9e-41cd-b043-46c0c1c27087 #p-5a136d39-d258-4078-a54d-ecb5a576667c #p-be61d1d5-da28-42c0-b9f8-1be9f80b6f9c #p-72834791-8d5b-4a70-af0d-6d2594612ef1 #p-279c2fb0-bf05-4345-a29f-820ebc8f6b9a" n="0.01" ana="#action-sound #action-enter" xml:id="sd1202.02">A tucket afar off. Enter old Widow of Florence, her daughter, Diana, Violenta, and Mariana, with other Citizens.</stage>
           <sp who="#p-4a2fbd89-cc9e-41cd-b043-46c0c1c27087">
             <speaker>WID.</speaker>
             <p n="1" xml:id="l1203">Nay, come, for if they do approach the city, we shall lose all the sight.</p>
@@ -3613,7 +3619,7 @@
             <speaker>BOTH MAR. AND WID.</speaker>
             <l n="74" rend="indent(4)" xml:id="l1291">We’ll take your offer kindly.</l>
           </sp>
-          <stage type="exit" who="#p-4a2fbd89-cc9e-41cd-b043-46c0c1c27087 #p-5a136d39-d258-4078-a54d-ecb5a576667c #p-be61d1d5-da28-42c0-b9f8-1be9f80b6f9c #p-72834791-8d5b-4a70-af0d-6d2594612ef1 #p-033d23a3-2998-489c-b4a7-c254b994155d" n="74.01" ana="#action-exit" xml:id="sd1291.01">Exeunt.</stage>
+          <stage type="exit" who="#p-4a2fbd89-cc9e-41cd-b043-46c0c1c27087 #p-5a136d39-d258-4078-a54d-ecb5a576667c #p-be61d1d5-da28-42c0-b9f8-1be9f80b6f9c #p-72834791-8d5b-4a70-af0d-6d2594612ef1 #p-279c2fb0-bf05-4345-a29f-820ebc8f6b9a #p-033d23a3-2998-489c-b4a7-c254b994155d" n="74.01" ana="#action-exit" xml:id="sd1291.01">Exeunt.</stage>
         </div>
         <div type="scene" n="3.6" xml:id="scene-3.6">
           <head>Scene 6</head>
@@ -4247,7 +4253,7 @@
         <div type="scene" n="4.3" xml:id="scene-4.3">
           <head>Scene 3</head>
           <stage type="setting">The Florentine camp.</stage>
-          <stage type="entrance" who="#p-fb9d9e28-c77b-4111-bac1-fd4716138fee #p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a" n="0.01" ana="#action-enter" xml:id="sd1533.02">Enter the two French Lords and some two or three Soldiers.</stage>
+          <stage type="entrance" who="#p-fb9d9e28-c77b-4111-bac1-fd4716138fee #p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a #p-6aa463e3-5682-4a1f-a710-c35f1fdb0974 #p-2d30834d-a2cc-4bc3-85ff-d439bb98cda6" n="0.01" ana="#action-enter" xml:id="sd1533.02">Enter the two French Lords and some two or three Soldiers.</stage>
           <sp who="#p-fb9d9e28-c77b-4111-bac1-fd4716138fee">
             <speaker>1. LORD. DUM.</speaker>
             <p n="1" xml:id="l1534">You have not given him his mother’s letter?</p>
@@ -4388,7 +4394,7 @@
             <speaker>2. LORD. DUM.</speaker>
             <p n="35" xml:id="l1568">Bring him forth, h’as sate i’ th’ stocks all night, poor gallant knave.</p>
           </sp>
-          <stage type="exit" n="35.01" ana="#action-exit" xml:id="sd1568.01">Exeunt Soldiers.</stage>
+          <stage type="exit" who="#p-6aa463e3-5682-4a1f-a710-c35f1fdb0974 #p-2d30834d-a2cc-4bc3-85ff-d439bb98cda6" n="35.01" ana="#action-exit" xml:id="sd1568.01">Exeunt Soldiers.</stage>
           <sp who="#p-e4b51df2-2a4c-45d4-a657-4130838ebcfc">
             <speaker>BER.</speaker>
             <p n="36" xml:id="l1569">No matter, his heels have deserv’d it, in usurping his spurs so long. How does he carry himself?</p>
@@ -4405,7 +4411,7 @@
             <speaker>2. LORD. DUM.</speaker>
             <p n="39" xml:id="l1572">His confession is taken, and it shall be read to his face. If your lordship be in’t, as I believe you are, you must have the patience to hear it.</p>
           </sp>
-          <stage type="entrance" who="#p-0d19dfab-51a6-4e51-9a58-1d899d1dafb5 #p-6aa463e3-5682-4a1f-a710-c35f1fdb0974" n="39.01" ana="#action-enter" xml:id="sd1572.01">Enter Soldiers and Parolles, with First Soldier as his Interpreter.</stage>
+          <stage type="entrance" who="#p-0d19dfab-51a6-4e51-9a58-1d899d1dafb5 #p-6aa463e3-5682-4a1f-a710-c35f1fdb0974 #p-2d30834d-a2cc-4bc3-85ff-d439bb98cda6" n="39.01" ana="#action-enter" xml:id="sd1572.01">Enter Soldiers and Parolles, with First Soldier as his Interpreter.</stage>
           <sp who="#p-e4b51df2-2a4c-45d4-a657-4130838ebcfc">
             <speaker>BER.</speaker>
             <p n="40" xml:id="l1573">A plague upon him! Muffled! He can say nothing of me.</p>
@@ -4753,7 +4759,7 @@
           <sp who="#p-6aa463e3-5682-4a1f-a710-c35f1fdb0974">
             <speaker>1. SOLD. AS INTERPRETER.</speaker>
             <p n="126" xml:id="l1659">That shall you, and take your leave of all your friends.</p>
-            <stage type="business" who="#p-6aa463e3-5682-4a1f-a710-c35f1fdb0974" toWhom="#p-0d19dfab-51a6-4e51-9a58-1d899d1dafb5" n="126.01" ana="#action-action" xml:id="sd1659.01">Unblinding him.</stage>
+            <stage type="business" who="#p-6aa463e3-5682-4a1f-a710-c35f1fdb0974 #p-2d30834d-a2cc-4bc3-85ff-d439bb98cda6" toWhom="#p-0d19dfab-51a6-4e51-9a58-1d899d1dafb5" n="126.01" ana="#action-action" xml:id="sd1659.01">Unblinding him.</stage>
             <p n="127" xml:id="l1660">So, look about you. Know you any here?</p>
           </sp>
           <sp who="#p-e4b51df2-2a4c-45d4-a657-4130838ebcfc">
@@ -4789,7 +4795,7 @@
             <speaker>1. SOLD. AS INTERPRETER.</speaker>
             <p n="135" xml:id="l1668">If you could find out a country where but women were that had receiv’d so much shame, you might begin an impudent nation. Fare ye well, sir, I am for France too. We shall speak of you there.</p>
           </sp>
-          <stage type="exit" who="#p-6aa463e3-5682-4a1f-a710-c35f1fdb0974" n="135.01" ana="#action-exit" xml:id="sd1668.01">Exit with Soldiers.</stage>
+          <stage type="exit" who="#p-6aa463e3-5682-4a1f-a710-c35f1fdb0974 #p-2d30834d-a2cc-4bc3-85ff-d439bb98cda6" n="135.01" ana="#action-exit" xml:id="sd1668.01">Exit with Soldiers.</stage>
           <sp who="#p-0d19dfab-51a6-4e51-9a58-1d899d1dafb5">
             <speaker>PAR.</speaker>
             <l n="136" xml:id="l1669">Yet am I thankful. If my heart were great,</l>
@@ -5033,7 +5039,7 @@
         <div type="scene" n="5.1" xml:id="scene-5.1">
           <head>Scene 1</head>
           <stage type="setting">Marseilles. A street.</stage>
-          <stage type="entrance" who="#p-033d23a3-2998-489c-b4a7-c254b994155d #p-4a2fbd89-cc9e-41cd-b043-46c0c1c27087 #p-5a136d39-d258-4078-a54d-ecb5a576667c" n="0.01" ana="#action-enter" xml:id="sd1757.02">Enter Helena, Widow, and Diana, with two Attendants.</stage>
+          <stage type="entrance" who="#p-033d23a3-2998-489c-b4a7-c254b994155d #p-4a2fbd89-cc9e-41cd-b043-46c0c1c27087 #p-5a136d39-d258-4078-a54d-ecb5a576667c #p-383bc0e3-05f2-4a15-ae9a-3102d1a96f0b" n="0.01" ana="#action-enter" xml:id="sd1757.02">Enter Helena, Widow, and Diana, with two Attendants.</stage>
           <sp who="#p-033d23a3-2998-489c-b4a7-c254b994155d">
             <speaker>HEL.</speaker>
             <l n="1" xml:id="l1758">But this exceeding posting day and night</l>
@@ -5128,7 +5134,7 @@
             <l n="37" xml:id="l1801">What e’er falls more. We must to horse again.</l>
             <l n="38" xml:id="l1802">Go, go, provide.</l>
           </sp>
-          <stage type="exit" who="#p-033d23a3-2998-489c-b4a7-c254b994155d #p-4a2fbd89-cc9e-41cd-b043-46c0c1c27087 #p-5a136d39-d258-4078-a54d-ecb5a576667c #p-844267de-ebb5-4638-aea9-75eb0c754bf0" n="38.01" ana="#action-exit" xml:id="sd1802.01">Exeunt.</stage>
+          <stage type="exit" who="#p-033d23a3-2998-489c-b4a7-c254b994155d #p-4a2fbd89-cc9e-41cd-b043-46c0c1c27087 #p-5a136d39-d258-4078-a54d-ecb5a576667c #p-844267de-ebb5-4638-aea9-75eb0c754bf0 #p-383bc0e3-05f2-4a15-ae9a-3102d1a96f0b" n="38.01" ana="#action-exit" xml:id="sd1802.01">Exeunt.</stage>
         </div>
         <div type="scene" n="5.2" xml:id="scene-5.2">
           <head>Scene 2</head>
@@ -5212,7 +5218,7 @@
         <div type="scene" n="5.3" xml:id="scene-5.3">
           <head>Scene 3</head>
           <stage type="setting">Roussillon. The Count’s palace.</stage>
-          <stage type="entrance" who="#p-f0a503de-1eb6-430e-84e9-0cc157f0f4c3 #p-ee491ff4-9d43-4e07-9a75-fabfbf07878c #p-df4e2ad0-6dcc-46f1-af74-c3c99d483ce2 #p-fb9d9e28-c77b-4111-bac1-fd4716138fee #p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a #p-844267de-ebb5-4638-aea9-75eb0c754bf0" n="0.01" ana="#action-enter" xml:id="sd1821.02">Flourish. Enter King, old Lady Countess, Lafew, the two French Lords, with Attendants.</stage>
+          <stage type="entrance" who="#p-f0a503de-1eb6-430e-84e9-0cc157f0f4c3 #p-ee491ff4-9d43-4e07-9a75-fabfbf07878c #p-df4e2ad0-6dcc-46f1-af74-c3c99d483ce2 #p-fb9d9e28-c77b-4111-bac1-fd4716138fee #p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a #p-844267de-ebb5-4638-aea9-75eb0c754bf0 #p-93022fac-876b-4bbd-8663-6c0492706271" n="0.01" ana="#action-enter" xml:id="sd1821.02">Flourish. Enter King, old Lady Countess, Lafew, the two French Lords, with Attendants.</stage>
           <sp who="#p-f0a503de-1eb6-430e-84e9-0cc157f0f4c3">
             <speaker>KING.</speaker>
             <l n="1" xml:id="l1822">We lost a jewel of her, and our esteem</l>
@@ -5429,7 +5435,7 @@
             <l n="118" xml:id="l1955">And she is dead, which nothing but to close</l>
             <l n="119" xml:id="l1956">Her eyes myself could win me to believe,</l>
             <l n="120" xml:id="l1957">More than to see this ring. Take him away.</l>
-            <stage type="business" toWhom="#p-e4b51df2-2a4c-45d4-a657-4130838ebcfc" n="120.01" ana="#action-action" xml:id="sd1957.01">Guards seize Bertram.</stage>
+            <stage type="business" who="#p-93022fac-876b-4bbd-8663-6c0492706271" toWhom="#p-e4b51df2-2a4c-45d4-a657-4130838ebcfc" n="120.01" ana="#action-action" xml:id="sd1957.01">Guards seize Bertram.</stage>
             <l n="121" xml:id="l1958">My fore-past proofs, howe’er the matter fall,</l>
             <l n="122" xml:id="l1959">Shall tax my fears of little vanity,</l>
             <l n="123" xml:id="l1960">Having vainly fear’d too little. Away with him!</l>
@@ -5442,7 +5448,7 @@
             <l n="126" xml:id="l1964">Prove that I husbanded her bed in Florence,</l>
             <l n="127" xml:id="l1965">Where yet she never was.</l>
           </sp>
-          <stage type="exit" who="#p-e4b51df2-2a4c-45d4-a657-4130838ebcfc" n="127.01" ana="#action-exit" xml:id="sd1965.01">Exit guarded.</stage>
+          <stage type="exit entrance" who="#p-e4b51df2-2a4c-45d4-a657-4130838ebcfc #p-93022fac-876b-4bbd-8663-6c0492706271" n="127.01" ana="#action-exit #action-enter" xml:id="sd1965.01">Exit guarded.</stage>
           <stage type="entrance" who="#p-844267de-ebb5-4638-aea9-75eb0c754bf0" n="127.02" ana="#action-enter" xml:id="sd1965.02">Enter a Gentleman, the astringer.</stage>
           <sp who="#p-f0a503de-1eb6-430e-84e9-0cc157f0f4c3">
             <speaker>KING.</speaker>
@@ -5478,7 +5484,7 @@
             <l n="141" xml:id="l1980">The heavens have thought well on thee, Lafew,</l>
             <l n="142" xml:id="l1981">To bring forth this discov’ry. Seek these suitors.</l>
             <l n="143" xml:id="l1982">Go speedily, and bring again the Count.</l>
-            <stage type="exit" n="143.01" ana="#action-exit" xml:id="sd1982.01">Exeunt some Attendants.</stage>
+            <stage type="exit" who="#p-93022fac-876b-4bbd-8663-6c0492706271" n="143.01" ana="#action-exit" xml:id="sd1982.01">Exeunt some Attendants.</stage>
             <l n="144" xml:id="l1983">I am afeard the life of Helen, lady,</l>
             <l n="145" xml:id="l1984">Was foully snatch’d.</l>
           </sp>
@@ -5486,7 +5492,7 @@
             <speaker>COUNT.</speaker>
             <l n="145" rend="indent(4)" xml:id="l1985">Now, justice on the doers!</l>
           </sp>
-          <stage type="entrance" who="#p-e4b51df2-2a4c-45d4-a657-4130838ebcfc" n="145.01" ana="#action-enter" xml:id="sd1985.01">Enter Bertram guarded.</stage>
+          <stage type="entrance" who="#p-e4b51df2-2a4c-45d4-a657-4130838ebcfc #p-93022fac-876b-4bbd-8663-6c0492706271" n="145.01" ana="#action-enter" xml:id="sd1985.01">Enter Bertram guarded.</stage>
           <sp who="#p-f0a503de-1eb6-430e-84e9-0cc157f0f4c3">
             <speaker>KING.</speaker>
             <l n="146" xml:id="l1986">I wonder, sir, sith wives are monsters to you,</l>
@@ -5602,7 +5608,7 @@
             <speaker>KING.</speaker>
             <l n="194" xml:id="l2039">Find him, and bring him hither.</l>
           </sp>
-          <stage type="exit" n="194.01" ana="#action-exit" xml:id="sd2039.01">Exit an Attendant.</stage>
+          <stage type="exit" who="#p-93022fac-876b-4bbd-8663-6c0492706271" n="194.01" ana="#action-exit" xml:id="sd2039.01">Exit an Attendant.</stage>
           <sp who="#p-e4b51df2-2a4c-45d4-a657-4130838ebcfc">
             <speaker>BER.</speaker>
             <l n="194" rend="indent(7)" xml:id="l2040">What of him?</l>
@@ -5915,7 +5921,7 @@
             <l n="303" ana="#rhyme" xml:id="l2164">All yet seems well, and if it end so meet,</l>
             <l n="304" ana="#rhyme" xml:id="l2165">The bitter past, more welcome is the sweet.</l>
           </sp>
-          <stage type="exit" who="#p-f0a503de-1eb6-430e-84e9-0cc157f0f4c3 #p-ee491ff4-9d43-4e07-9a75-fabfbf07878c #p-df4e2ad0-6dcc-46f1-af74-c3c99d483ce2 #p-fb9d9e28-c77b-4111-bac1-fd4716138fee #p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a #p-844267de-ebb5-4638-aea9-75eb0c754bf0 #p-e4b51df2-2a4c-45d4-a657-4130838ebcfc #p-5a136d39-d258-4078-a54d-ecb5a576667c #p-0d19dfab-51a6-4e51-9a58-1d899d1dafb5 #p-4a2fbd89-cc9e-41cd-b043-46c0c1c27087 #p-033d23a3-2998-489c-b4a7-c254b994155d" n="304.01" ana="#action-exit" xml:id="sd2165.01">Flourish.</stage>
+          <stage type="sound exit" who="#p-f0a503de-1eb6-430e-84e9-0cc157f0f4c3 #p-ee491ff4-9d43-4e07-9a75-fabfbf07878c #p-df4e2ad0-6dcc-46f1-af74-c3c99d483ce2 #p-fb9d9e28-c77b-4111-bac1-fd4716138fee #p-9ce15e84-1106-4254-b4bd-fbfd3d3d690a #p-844267de-ebb5-4638-aea9-75eb0c754bf0 #p-e4b51df2-2a4c-45d4-a657-4130838ebcfc #p-5a136d39-d258-4078-a54d-ecb5a576667c #p-0d19dfab-51a6-4e51-9a58-1d899d1dafb5 #p-4a2fbd89-cc9e-41cd-b043-46c0c1c27087 #p-033d23a3-2998-489c-b4a7-c254b994155d #p-93022fac-876b-4bbd-8663-6c0492706271" n="304.01" ana="#action-sound #action-exit" xml:id="sd2165.01">Flourish.</stage>
         </div>
       </div>
       <div type="epilogue" xml:id="epilogue-2408">

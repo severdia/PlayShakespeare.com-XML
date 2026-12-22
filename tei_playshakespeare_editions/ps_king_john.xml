@@ -22,7 +22,7 @@
         <title type="translated" xml:lang="lv">Karalis Džons</title>
         <title type="translated" xml:lang="pt">O Rei João, Vida e morte do Rei João</title>
         <title type="translated" xml:lang="sr">Kralj Džon</title>
-        <title type="translated" xml:lang="sk">Král Jan</title>
+        <title type="translated" xml:lang="sk">Kráľ Ján</title>
         <title type="translated" xml:lang="sw">Mfalme John</title>
         <title type="translated" xml:lang="es">El Rey Juan (La vida y la muerte del Rey Juan)</title>
         <title type="translated" xml:lang="uk">Король Іоанн</title>
@@ -33,14 +33,14 @@
         </respStmt>
       </titleStmt>
       <editionStmt>
-        <edition n="6.0">PlayShakespeare.com edition</edition>
+        <edition n="6.2">PlayShakespeare.com edition</edition>
       </editionStmt>
       <publicationStmt>
         <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
         <address>
           <addrLine><email>william at playshakespeare.com</email></addrLine>
         </address>
-        <date from="2005" to="2026">2005-2026</date>
+        <date from="2005" to="2027">2005-2027</date>
         <availability status="free">
           <licence>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</licence>
         </availability>
@@ -79,6 +79,9 @@
           </category>
           <category xml:id="action-speak">
             <catDesc>action-speak</catDesc>
+          </category>
+          <category xml:id="offstage">
+            <catDesc>offstage</catDesc>
           </category>
           <category xml:id="rhyme">
             <catDesc>rhyme</catDesc>
@@ -232,37 +235,37 @@
       <annotation target="#scene-1.1" xml:id="meta-scene-1.1">
         <note type="sceneMetadata">
           <persName ref="#p-2e84c424-6b86-435d-a219-abbd40113b2f">King John</persName>
+          <persName ref="#p-51f8aa7f-2b57-445d-a702-1ff3133840e1">Philip the Bastard</persName>
           <persName ref="#p-fbbbc09c-45cc-476c-9548-aaf6ac0575ed">Queen Elinor</persName>
           <persName ref="#p-c245b081-d7cf-4ac4-9fdc-2e56308c9af9">Pembroke</persName>
-          <persName ref="#p-e3744369-9ff6-42a8-a314-59f51d2c402a">Essex</persName>
           <persName ref="#p-965a58fb-5522-40f4-811a-ec8014eca586">Salisbury</persName>
           <persName ref="#p-ca542e95-64a1-4931-bcaa-8fb54535677c">Chatillon of France</persName>
-          <persName ref="#p-7e975150-47af-407c-bfa3-ece3188b504b">Sheriff</persName>
           <persName ref="#p-d45558f7-cfe6-4301-968d-1cf08c2dc7cb">Robert Faulconbridge</persName>
-          <persName ref="#p-51f8aa7f-2b57-445d-a702-1ff3133840e1">Philip the Bastard</persName>
           <persName ref="#p-491b3c88-3a69-47c2-ba58-9500291a6020">Lady Faulconbridge</persName>
+          <persName ref="#p-e3744369-9ff6-42a8-a314-59f51d2c402a">Essex</persName>
           <persName ref="#p-e193367a-45c3-4298-ad78-0b88333bd2f6">James Gurney</persName>
+          <persName ref="#p-7e975150-47af-407c-bfa3-ece3188b504b">Sheriff</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-2.1" xml:id="meta-scene-2.1">
         <note type="sceneMetadata">
+          <persName ref="#p-68431a54-e2b7-4f2b-afbd-4cf86f554962">Constance</persName>
+          <persName ref="#p-2e84c424-6b86-435d-a219-abbd40113b2f">King John of England</persName>
+          <persName ref="#p-51f8aa7f-2b57-445d-a702-1ff3133840e1">Philip the Bastard</persName>
           <persName ref="#p-07126f79-3835-4423-bd56-349c60438a46">King of France</persName>
           <persName ref="#p-1f5e0047-f0e6-4b9f-a5d0-5cfe30d09810">Lewis the Dauphin</persName>
-          <persName ref="#p-68431a54-e2b7-4f2b-afbd-4cf86f554962">Constance</persName>
           <persName ref="#p-1715fe85-0a1c-416d-be40-0ad07edadffe">Arthur</persName>
           <persName ref="#p-a51f0042-cc82-4a53-8727-6c71be4d3ca2">Austria</persName>
           <persName ref="#p-ca542e95-64a1-4931-bcaa-8fb54535677c">Chatillon</persName>
-          <persName ref="#p-2e84c424-6b86-435d-a219-abbd40113b2f">King John of England</persName>
-          <persName ref="#p-51f8aa7f-2b57-445d-a702-1ff3133840e1">Philip the Bastard</persName>
           <persName ref="#p-fbbbc09c-45cc-476c-9548-aaf6ac0575ed">Queen Elinor</persName>
           <persName ref="#p-18d47937-802b-4965-97ce-d25dc6b292b3">Blanch</persName>
           <persName ref="#p-c245b081-d7cf-4ac4-9fdc-2e56308c9af9">Pembroke</persName>
           <persName ref="#p-4e433d48-d4fe-4ab8-bcaf-161a163b3ee0">Hubert</persName>
-          <persName ref="#p-b49f4e79-ffa9-4e35-bba5-748dbd9fef97">Citizens</persName>
           <persName ref="#p-acce5c93-8315-4631-9887-bb003b7e59cf">Herald of France</persName>
           <persName ref="#p-0e6f2441-01f4-44e7-9e30-52ee08c0ac14">English Herald</persName>
+          <persName ref="#p-b49f4e79-ffa9-4e35-bba5-748dbd9fef97">Citizens</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -270,17 +273,17 @@
       <annotation target="#scene-3.1" xml:id="meta-scene-3.1">
         <note type="sceneMetadata">
           <persName ref="#p-68431a54-e2b7-4f2b-afbd-4cf86f554962">Constance</persName>
+          <persName ref="#p-2e84c424-6b86-435d-a219-abbd40113b2f">King John</persName>
+          <persName ref="#p-51f8aa7f-2b57-445d-a702-1ff3133840e1">Philip the Bastard</persName>
           <persName ref="#p-1715fe85-0a1c-416d-be40-0ad07edadffe">Arthur</persName>
           <persName ref="#p-965a58fb-5522-40f4-811a-ec8014eca586">Salisbury</persName>
-          <persName ref="#p-2e84c424-6b86-435d-a219-abbd40113b2f">King John</persName>
           <persName ref="#p-07126f79-3835-4423-bd56-349c60438a46">King Philip of France</persName>
           <persName ref="#p-1f5e0047-f0e6-4b9f-a5d0-5cfe30d09810">Lewis the Dauphin</persName>
           <persName ref="#p-18d47937-802b-4965-97ce-d25dc6b292b3">Blanch</persName>
           <persName ref="#p-fbbbc09c-45cc-476c-9548-aaf6ac0575ed">Elinor</persName>
-          <persName ref="#p-51f8aa7f-2b57-445d-a702-1ff3133840e1">Philip the Bastard</persName>
           <persName ref="#p-a51f0042-cc82-4a53-8727-6c71be4d3ca2">Austria</persName>
-          <persName ref="#p-1d5f7643-c34c-4c64-902d-e9023140c459">Attendants</persName>
           <persName ref="#p-d9978a63-edb6-4202-a16e-0e4492ebe5ef">Pandulph</persName>
+          <persName ref="#p-1d5f7643-c34c-4c64-902d-e9023140c459">Attendants</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -298,9 +301,9 @@
       <annotation target="#scene-3.3" xml:id="meta-scene-3.3">
         <note type="sceneMetadata">
           <persName ref="#p-2e84c424-6b86-435d-a219-abbd40113b2f">King John</persName>
+          <persName ref="#p-51f8aa7f-2b57-445d-a702-1ff3133840e1">Philip the Bastard</persName>
           <persName ref="#p-fbbbc09c-45cc-476c-9548-aaf6ac0575ed">Elinor</persName>
           <persName ref="#p-1715fe85-0a1c-416d-be40-0ad07edadffe">Arthur</persName>
-          <persName ref="#p-51f8aa7f-2b57-445d-a702-1ff3133840e1">Philip the Bastard</persName>
           <persName ref="#p-4e433d48-d4fe-4ab8-bcaf-161a163b3ee0">Hubert</persName>
           <persName ref="#p-bb0c3f10-75f3-4548-a38b-bc381b201437">Lords</persName>
         </note>
@@ -309,11 +312,11 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-3.4" xml:id="meta-scene-3.4">
         <note type="sceneMetadata">
+          <persName ref="#p-68431a54-e2b7-4f2b-afbd-4cf86f554962">Constance</persName>
           <persName ref="#p-07126f79-3835-4423-bd56-349c60438a46">King Philip of France</persName>
           <persName ref="#p-1f5e0047-f0e6-4b9f-a5d0-5cfe30d09810">Lewis the Dauphin</persName>
           <persName ref="#p-d9978a63-edb6-4202-a16e-0e4492ebe5ef">Pandulph</persName>
           <persName ref="#p-1d5f7643-c34c-4c64-902d-e9023140c459">Attendants</persName>
-          <persName ref="#p-68431a54-e2b7-4f2b-afbd-4cf86f554962">Constance</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -321,8 +324,8 @@
       <annotation target="#scene-4.1" xml:id="meta-scene-4.1">
         <note type="sceneMetadata">
           <persName ref="#p-4e433d48-d4fe-4ab8-bcaf-161a163b3ee0">Hubert</persName>
-          <persName ref="#p-e3e199ff-22d4-4cdb-acc4-ada6d1d1946f">Executioners</persName>
           <persName ref="#p-1715fe85-0a1c-416d-be40-0ad07edadffe">Arthur</persName>
+          <persName ref="#p-e3e199ff-22d4-4cdb-acc4-ada6d1d1946f">Executioners</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -330,25 +333,25 @@
       <annotation target="#scene-4.2" xml:id="meta-scene-4.2">
         <note type="sceneMetadata">
           <persName ref="#p-2e84c424-6b86-435d-a219-abbd40113b2f">King John</persName>
+          <persName ref="#p-51f8aa7f-2b57-445d-a702-1ff3133840e1">Philip the Bastard</persName>
           <persName ref="#p-c245b081-d7cf-4ac4-9fdc-2e56308c9af9">Pembroke</persName>
           <persName ref="#p-965a58fb-5522-40f4-811a-ec8014eca586">Salisbury</persName>
-          <persName ref="#p-bb0c3f10-75f3-4548-a38b-bc381b201437">Lords</persName>
           <persName ref="#p-4e433d48-d4fe-4ab8-bcaf-161a163b3ee0">Hubert</persName>
           <persName ref="#p-4c713bd4-b906-413b-b7a8-2a4ba894aa19">Messenger</persName>
-          <persName ref="#p-51f8aa7f-2b57-445d-a702-1ff3133840e1">Philip the Bastard</persName>
           <persName ref="#p-d6752e56-77bc-4afe-b5fe-cbdec13b7d75">Peter of Pomfret</persName>
+          <persName ref="#p-bb0c3f10-75f3-4548-a38b-bc381b201437">Lords</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-4.3" xml:id="meta-scene-4.3">
         <note type="sceneMetadata">
+          <persName ref="#p-51f8aa7f-2b57-445d-a702-1ff3133840e1">Philip the Bastard</persName>
           <persName ref="#p-1715fe85-0a1c-416d-be40-0ad07edadffe">Arthur</persName>
           <persName ref="#p-c245b081-d7cf-4ac4-9fdc-2e56308c9af9">Pembroke</persName>
           <persName ref="#p-965a58fb-5522-40f4-811a-ec8014eca586">Salisbury</persName>
-          <persName ref="#p-5382b021-36a9-4d21-aa83-3fc6ecb286b8">Bigot</persName>
-          <persName ref="#p-51f8aa7f-2b57-445d-a702-1ff3133840e1">Philip the Bastard</persName>
           <persName ref="#p-4e433d48-d4fe-4ab8-bcaf-161a163b3ee0">Hubert de Burgh</persName>
+          <persName ref="#p-5382b021-36a9-4d21-aa83-3fc6ecb286b8">Bigot</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -356,23 +359,23 @@
       <annotation target="#scene-5.1" xml:id="meta-scene-5.1">
         <note type="sceneMetadata">
           <persName ref="#p-2e84c424-6b86-435d-a219-abbd40113b2f">King John</persName>
+          <persName ref="#p-51f8aa7f-2b57-445d-a702-1ff3133840e1">Philip the Bastard</persName>
           <persName ref="#p-d9978a63-edb6-4202-a16e-0e4492ebe5ef">Pandulph</persName>
           <persName ref="#p-1d5f7643-c34c-4c64-902d-e9023140c459">Attendants</persName>
-          <persName ref="#p-51f8aa7f-2b57-445d-a702-1ff3133840e1">Philip the Bastard</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-5.2" xml:id="meta-scene-5.2">
         <note type="sceneMetadata">
+          <persName ref="#p-51f8aa7f-2b57-445d-a702-1ff3133840e1">Philip the Bastard</persName>
           <persName ref="#p-1f5e0047-f0e6-4b9f-a5d0-5cfe30d09810">Lewis the Dauphin</persName>
           <persName ref="#p-965a58fb-5522-40f4-811a-ec8014eca586">Salisbury</persName>
           <persName ref="#p-01c4a090-b245-4842-a6db-0529630aa217">Melune</persName>
           <persName ref="#p-c245b081-d7cf-4ac4-9fdc-2e56308c9af9">Pembroke</persName>
+          <persName ref="#p-d9978a63-edb6-4202-a16e-0e4492ebe5ef">Pandulph</persName>
           <persName ref="#p-5382b021-36a9-4d21-aa83-3fc6ecb286b8">Bigot</persName>
           <persName ref="#p-3cc56efd-db16-4ace-b7a3-f31038ae6ef6">Soldiers</persName>
-          <persName ref="#p-d9978a63-edb6-4202-a16e-0e4492ebe5ef">Pandulph</persName>
-          <persName ref="#p-51f8aa7f-2b57-445d-a702-1ff3133840e1">Philip the Bastard</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -390,8 +393,8 @@
         <note type="sceneMetadata">
           <persName ref="#p-965a58fb-5522-40f4-811a-ec8014eca586">Salisbury</persName>
           <persName ref="#p-c245b081-d7cf-4ac4-9fdc-2e56308c9af9">Pembroke</persName>
-          <persName ref="#p-5382b021-36a9-4d21-aa83-3fc6ecb286b8">Bigot</persName>
           <persName ref="#p-01c4a090-b245-4842-a6db-0529630aa217">Melune</persName>
+          <persName ref="#p-5382b021-36a9-4d21-aa83-3fc6ecb286b8">Bigot</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -414,12 +417,12 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-5.7" xml:id="meta-scene-5.7">
         <note type="sceneMetadata">
-          <persName ref="#p-6300a3a6-201f-461b-90fd-c5ade9e15e64">Prince Henry</persName>
-          <persName ref="#p-965a58fb-5522-40f4-811a-ec8014eca586">Salisbury</persName>
-          <persName ref="#p-5382b021-36a9-4d21-aa83-3fc6ecb286b8">Bigot</persName>
-          <persName ref="#p-c245b081-d7cf-4ac4-9fdc-2e56308c9af9">Pembroke</persName>
           <persName ref="#p-2e84c424-6b86-435d-a219-abbd40113b2f">King John</persName>
           <persName ref="#p-51f8aa7f-2b57-445d-a702-1ff3133840e1">Philip the Bastard</persName>
+          <persName ref="#p-6300a3a6-201f-461b-90fd-c5ade9e15e64">Prince Henry</persName>
+          <persName ref="#p-965a58fb-5522-40f4-811a-ec8014eca586">Salisbury</persName>
+          <persName ref="#p-c245b081-d7cf-4ac4-9fdc-2e56308c9af9">Pembroke</persName>
+          <persName ref="#p-5382b021-36a9-4d21-aa83-3fc6ecb286b8">Bigot</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -1378,7 +1381,7 @@
             <l n="199" xml:id="l482">These men of Angiers; let us hear them speak</l>
             <l n="200" xml:id="l483">Whose title they admit, Arthur’s or John’s.</l>
           </sp>
-          <stage type="entrance" who="#p-4e433d48-d4fe-4ab8-bcaf-161a163b3ee0" n="200.01" ana="#action-enter" xml:id="sd483.01">Trumpet sounds. Enter Hubert and other Citizens upon the walls.</stage>
+          <stage type="entrance" who="#p-4e433d48-d4fe-4ab8-bcaf-161a163b3ee0 #p-b49f4e79-ffa9-4e35-bba5-748dbd9fef97" n="200.01" ana="#action-enter" xml:id="sd483.01">Trumpet sounds. Enter Hubert and other Citizens upon the walls.</stage>
           <sp who="#p-4e433d48-d4fe-4ab8-bcaf-161a163b3ee0">
             <speaker>HUB.</speaker>
             <l n="201" xml:id="l484">Who is it that hath warn’d us to the walls?</l>
@@ -1600,7 +1603,7 @@
             <l n="332" xml:id="l618">One must prove greatest. While they weigh so even,</l>
             <l n="333" xml:id="l619">We hold our town for neither; yet for both.</l>
           </sp>
-          <stage type="entrance" who="#p-07126f79-3835-4423-bd56-349c60438a46 #p-1f5e0047-f0e6-4b9f-a5d0-5cfe30d09810 #p-68431a54-e2b7-4f2b-afbd-4cf86f554962 #p-1715fe85-0a1c-416d-be40-0ad07edadffe #p-a51f0042-cc82-4a53-8727-6c71be4d3ca2 #p-ca542e95-64a1-4931-bcaa-8fb54535677c #p-2e84c424-6b86-435d-a219-abbd40113b2f #p-51f8aa7f-2b57-445d-a702-1ff3133840e1 #p-fbbbc09c-45cc-476c-9548-aaf6ac0575ed #p-18d47937-802b-4965-97ce-d25dc6b292b3 #p-c245b081-d7cf-4ac4-9fdc-2e56308c9af9" n="333.01" ana="#action-enter" xml:id="sd619.01">Enter the two Kings with their powers at several doors.</stage>
+          <stage type="entrance" who="#p-07126f79-3835-4423-bd56-349c60438a46 #p-1f5e0047-f0e6-4b9f-a5d0-5cfe30d09810 #p-a51f0042-cc82-4a53-8727-6c71be4d3ca2 #p-ca542e95-64a1-4931-bcaa-8fb54535677c #p-2e84c424-6b86-435d-a219-abbd40113b2f #p-51f8aa7f-2b57-445d-a702-1ff3133840e1 #p-fbbbc09c-45cc-476c-9548-aaf6ac0575ed #p-18d47937-802b-4965-97ce-d25dc6b292b3 #p-c245b081-d7cf-4ac4-9fdc-2e56308c9af9" n="333.01" ana="#action-enter" xml:id="sd619.01">Enter the two Kings with their powers at several doors.</stage>
           <sp who="#p-2e84c424-6b86-435d-a219-abbd40113b2f">
             <speaker>K. JOHN.</speaker>
             <l n="334" xml:id="l620">France, hast thou yet more blood to cast away?</l>
@@ -1954,7 +1957,7 @@
             <l n="559" xml:id="l848">Go we, as well as haste will suffer us,</l>
             <l n="560" xml:id="l849">To this unlook’d-for, unprepared pomp.</l>
           </sp>
-          <stage type="exit" who="#p-07126f79-3835-4423-bd56-349c60438a46 #p-2e84c424-6b86-435d-a219-abbd40113b2f #p-1f5e0047-f0e6-4b9f-a5d0-5cfe30d09810 #p-68431a54-e2b7-4f2b-afbd-4cf86f554962 #p-1715fe85-0a1c-416d-be40-0ad07edadffe #p-a51f0042-cc82-4a53-8727-6c71be4d3ca2 #p-ca542e95-64a1-4931-bcaa-8fb54535677c #p-fbbbc09c-45cc-476c-9548-aaf6ac0575ed #p-18d47937-802b-4965-97ce-d25dc6b292b3 #p-c245b081-d7cf-4ac4-9fdc-2e56308c9af9 #p-4e433d48-d4fe-4ab8-bcaf-161a163b3ee0 #p-0e6f2441-01f4-44e7-9e30-52ee08c0ac14 #p-acce5c93-8315-4631-9887-bb003b7e59cf" n="560.01" ana="#action-exit" xml:id="sd849.01">Exeunt all but the Bastard.</stage>
+          <stage type="exit" who="#p-07126f79-3835-4423-bd56-349c60438a46 #p-2e84c424-6b86-435d-a219-abbd40113b2f #p-1f5e0047-f0e6-4b9f-a5d0-5cfe30d09810 #p-a51f0042-cc82-4a53-8727-6c71be4d3ca2 #p-ca542e95-64a1-4931-bcaa-8fb54535677c #p-fbbbc09c-45cc-476c-9548-aaf6ac0575ed #p-18d47937-802b-4965-97ce-d25dc6b292b3 #p-c245b081-d7cf-4ac4-9fdc-2e56308c9af9 #p-4e433d48-d4fe-4ab8-bcaf-161a163b3ee0 #p-b49f4e79-ffa9-4e35-bba5-748dbd9fef97 #p-0e6f2441-01f4-44e7-9e30-52ee08c0ac14 #p-acce5c93-8315-4631-9887-bb003b7e59cf" n="560.01" ana="#action-exit" xml:id="sd849.01">Exeunt all but the Bastard.</stage>
           <sp who="#p-51f8aa7f-2b57-445d-a702-1ff3133840e1">
             <speaker>BAST.</speaker>
             <l n="561" xml:id="l850">Mad world, mad kings, mad composition!</l>
@@ -2109,7 +2112,7 @@
             <l n="74" xml:id="l962">Here I and sorrows sit;</l>
             <l n="75" xml:id="l963">Here is my throne, bid kings come bow to it.</l>
           </sp>
-          <stage type="entrance" who="#p-2e84c424-6b86-435d-a219-abbd40113b2f #p-07126f79-3835-4423-bd56-349c60438a46 #p-1f5e0047-f0e6-4b9f-a5d0-5cfe30d09810 #p-18d47937-802b-4965-97ce-d25dc6b292b3 #p-fbbbc09c-45cc-476c-9548-aaf6ac0575ed #p-51f8aa7f-2b57-445d-a702-1ff3133840e1 #p-a51f0042-cc82-4a53-8727-6c71be4d3ca2" n="75.01" ana="#action-enter" xml:id="sd963.01">Enter King John, King Philip of France, Lewis the Dauphin, Blanch, Elinor, Philip the Bastard, Austria, and Attendants.</stage>
+          <stage type="entrance" who="#p-2e84c424-6b86-435d-a219-abbd40113b2f #p-07126f79-3835-4423-bd56-349c60438a46 #p-1f5e0047-f0e6-4b9f-a5d0-5cfe30d09810 #p-18d47937-802b-4965-97ce-d25dc6b292b3 #p-fbbbc09c-45cc-476c-9548-aaf6ac0575ed #p-51f8aa7f-2b57-445d-a702-1ff3133840e1 #p-a51f0042-cc82-4a53-8727-6c71be4d3ca2 #p-1d5f7643-c34c-4c64-902d-e9023140c459" n="75.01" ana="#action-enter" xml:id="sd963.01">Enter King John, King Philip of France, Lewis the Dauphin, Blanch, Elinor, Philip the Bastard, Austria, and Attendants.</stage>
           <sp who="#p-07126f79-3835-4423-bd56-349c60438a46">
             <speaker>K. PHI.</speaker>
             <l n="76" xml:id="l964">’Tis true, fair daughter, and this blessed day</l>
@@ -2586,12 +2589,12 @@
             <speaker>K. JOHN.</speaker>
             <l n="348" ana="#rhyme" xml:id="l1244">No more than he that threats. To arms let’s hie!</l>
           </sp>
-          <stage type="exit" who="#p-68431a54-e2b7-4f2b-afbd-4cf86f554962 #p-1715fe85-0a1c-416d-be40-0ad07edadffe #p-965a58fb-5522-40f4-811a-ec8014eca586 #p-2e84c424-6b86-435d-a219-abbd40113b2f #p-07126f79-3835-4423-bd56-349c60438a46 #p-1f5e0047-f0e6-4b9f-a5d0-5cfe30d09810 #p-18d47937-802b-4965-97ce-d25dc6b292b3 #p-fbbbc09c-45cc-476c-9548-aaf6ac0575ed #p-d9978a63-edb6-4202-a16e-0e4492ebe5ef #p-a51f0042-cc82-4a53-8727-6c71be4d3ca2" n="348.01" ana="#action-exit" xml:id="sd1244.01">Exeunt.</stage>
+          <stage type="exit" who="#p-68431a54-e2b7-4f2b-afbd-4cf86f554962 #p-1715fe85-0a1c-416d-be40-0ad07edadffe #p-965a58fb-5522-40f4-811a-ec8014eca586 #p-2e84c424-6b86-435d-a219-abbd40113b2f #p-07126f79-3835-4423-bd56-349c60438a46 #p-1f5e0047-f0e6-4b9f-a5d0-5cfe30d09810 #p-18d47937-802b-4965-97ce-d25dc6b292b3 #p-fbbbc09c-45cc-476c-9548-aaf6ac0575ed #p-d9978a63-edb6-4202-a16e-0e4492ebe5ef #p-a51f0042-cc82-4a53-8727-6c71be4d3ca2 #p-1d5f7643-c34c-4c64-902d-e9023140c459" n="348.01" ana="#action-exit" xml:id="sd1244.01">Exeunt.</stage>
         </div>
         <div type="scene" n="3.2" xml:id="scene-3.2">
           <head>Scene 2</head>
           <stage type="setting">The plains near Angiers.</stage>
-          <stage type="sound entrance business" who="#p-51f8aa7f-2b57-445d-a702-1ff3133840e1 #p-a51f0042-cc82-4a53-8727-6c71be4d3ca2" n="0.01" ana="#action-sound #action-enter #action-death" xml:id="sd1244.02">Alarums, excursions. Enter Bastard with Austria’s head.</stage>
+          <stage type="sound entrance business" who="#p-51f8aa7f-2b57-445d-a702-1ff3133840e1 #p-a51f0042-cc82-4a53-8727-6c71be4d3ca2" n="0.01" ana="#action-sound #action-enter #action-death #offstage" xml:id="sd1244.02">Alarums, excursions. Enter Bastard with Austria’s head.</stage>
           <sp who="#p-51f8aa7f-2b57-445d-a702-1ff3133840e1">
             <speaker>BAST.</speaker>
             <l n="1" xml:id="l1245">Now by my life, this day grows wondrous hot;</l>
@@ -2618,7 +2621,7 @@
         <div type="scene" n="3.3" xml:id="scene-3.3">
           <head>Scene 3</head>
           <stage type="setting">The plains near Angiers.</stage>
-          <stage type="sound entrance" who="#p-2e84c424-6b86-435d-a219-abbd40113b2f #p-fbbbc09c-45cc-476c-9548-aaf6ac0575ed #p-1715fe85-0a1c-416d-be40-0ad07edadffe #p-51f8aa7f-2b57-445d-a702-1ff3133840e1 #p-4e433d48-d4fe-4ab8-bcaf-161a163b3ee0" n="0.01" ana="#action-sound #action-enter" xml:id="sd1255.02">Alarums, excursions, retreat. Enter King John, Elinor, Arthur, Bastard, Hubert, Lords.</stage>
+          <stage type="sound entrance" who="#p-2e84c424-6b86-435d-a219-abbd40113b2f #p-fbbbc09c-45cc-476c-9548-aaf6ac0575ed #p-1715fe85-0a1c-416d-be40-0ad07edadffe #p-51f8aa7f-2b57-445d-a702-1ff3133840e1 #p-4e433d48-d4fe-4ab8-bcaf-161a163b3ee0 #p-bb0c3f10-75f3-4548-a38b-bc381b201437" n="0.01" ana="#action-sound #action-enter" xml:id="sd1255.02">Alarums, excursions, retreat. Enter King John, Elinor, Arthur, Bastard, Hubert, Lords.</stage>
           <sp who="#p-2e84c424-6b86-435d-a219-abbd40113b2f">
             <speaker>K. JOHN.</speaker>
             <stage type="delivery" who="#p-2e84c424-6b86-435d-a219-abbd40113b2f" toWhom="#p-fbbbc09c-45cc-476c-9548-aaf6ac0575ed" n="0.02" ana="#action-speak" xml:id="sd1255.03">To Elinor.</stage>
@@ -2664,7 +2667,7 @@
             <speaker>Q. EL.</speaker>
             <l n="18" xml:id="l1275">Come hither, little kinsman, hark, a word.</l>
           </sp>
-          <stage type="delivery" who="#p-fbbbc09c-45cc-476c-9548-aaf6ac0575ed" toWhom="#p-1715fe85-0a1c-416d-be40-0ad07edadffe" n="18.01" ana="#action-aside" xml:id="sd1275.01">Takes Arthur aside.</stage>
+          <stage type="business" who="#p-fbbbc09c-45cc-476c-9548-aaf6ac0575ed" toWhom="#p-1715fe85-0a1c-416d-be40-0ad07edadffe" n="18.01" ana="#action-action" xml:id="sd1275.01">Takes Arthur aside.</stage>
           <sp who="#p-2e84c424-6b86-435d-a219-abbd40113b2f">
             <speaker>K. JOHN.</speaker>
             <l n="19" xml:id="l1276">Come hither, Hubert. O my gentle Hubert,</l>
@@ -2766,12 +2769,12 @@
             <l n="72" xml:id="l1336">Hubert shall be your man, attend on you</l>
             <l n="73" xml:id="l1337">With all true duty. On toward Calais, ho!</l>
           </sp>
-          <stage type="exit" who="#p-2e84c424-6b86-435d-a219-abbd40113b2f #p-fbbbc09c-45cc-476c-9548-aaf6ac0575ed #p-1715fe85-0a1c-416d-be40-0ad07edadffe #p-4e433d48-d4fe-4ab8-bcaf-161a163b3ee0" n="73.01" ana="#action-exit" xml:id="sd1337.01">Exeunt.</stage>
+          <stage type="exit" who="#p-2e84c424-6b86-435d-a219-abbd40113b2f #p-fbbbc09c-45cc-476c-9548-aaf6ac0575ed #p-1715fe85-0a1c-416d-be40-0ad07edadffe #p-4e433d48-d4fe-4ab8-bcaf-161a163b3ee0 #p-bb0c3f10-75f3-4548-a38b-bc381b201437" n="73.01" ana="#action-exit" xml:id="sd1337.01">Exeunt.</stage>
         </div>
         <div type="scene" n="3.4" xml:id="scene-3.4">
           <head>Scene 4</head>
           <stage type="setting">The plains near Angiers. King Philip’s tent.</stage>
-          <stage type="entrance" who="#p-07126f79-3835-4423-bd56-349c60438a46 #p-1f5e0047-f0e6-4b9f-a5d0-5cfe30d09810 #p-d9978a63-edb6-4202-a16e-0e4492ebe5ef" n="0.01" ana="#action-enter" xml:id="sd1337.02">Enter King Philip of France, Lewis the Dauphin, Pandulph, Attendants.</stage>
+          <stage type="entrance" who="#p-07126f79-3835-4423-bd56-349c60438a46 #p-1f5e0047-f0e6-4b9f-a5d0-5cfe30d09810 #p-d9978a63-edb6-4202-a16e-0e4492ebe5ef #p-1d5f7643-c34c-4c64-902d-e9023140c459" n="0.01" ana="#action-enter" xml:id="sd1337.02">Enter King Philip of France, Lewis the Dauphin, Pandulph, Attendants.</stage>
           <sp who="#p-07126f79-3835-4423-bd56-349c60438a46">
             <speaker>K. PHI.</speaker>
             <l n="1" xml:id="l1338">So by a roaring tempest on the flood,</l>
@@ -3063,7 +3066,7 @@
             <l n="182" ana="#rhyme" xml:id="l1521">Strong reasons makes strange actions. Let us go;</l>
             <l n="183" ana="#rhyme" xml:id="l1522">If you say ay, the King will not say no.</l>
           </sp>
-          <stage type="exit" who="#p-1f5e0047-f0e6-4b9f-a5d0-5cfe30d09810 #p-d9978a63-edb6-4202-a16e-0e4492ebe5ef" n="183.01" ana="#action-exit" xml:id="sd1522.01">Exeunt.</stage>
+          <stage type="exit" who="#p-1f5e0047-f0e6-4b9f-a5d0-5cfe30d09810 #p-d9978a63-edb6-4202-a16e-0e4492ebe5ef #p-1d5f7643-c34c-4c64-902d-e9023140c459" n="183.01" ana="#action-exit" xml:id="sd1522.01">Exeunt.</stage>
         </div>
       </div>
       <div type="act" n="4" xml:id="act-4">
@@ -3351,7 +3354,7 @@
         <div type="scene" n="4.2" xml:id="scene-4.2">
           <head>Scene 2</head>
           <stage type="setting">A room in King John’s castle.</stage>
-          <stage type="entrance" who="#p-2e84c424-6b86-435d-a219-abbd40113b2f #p-c245b081-d7cf-4ac4-9fdc-2e56308c9af9 #p-965a58fb-5522-40f4-811a-ec8014eca586" n="0.01" ana="#action-enter" xml:id="sd1667.02">Enter King John, Pembroke, Salisbury, and other Lords.</stage>
+          <stage type="entrance" who="#p-2e84c424-6b86-435d-a219-abbd40113b2f #p-c245b081-d7cf-4ac4-9fdc-2e56308c9af9 #p-965a58fb-5522-40f4-811a-ec8014eca586 #p-bb0c3f10-75f3-4548-a38b-bc381b201437" n="0.01" ana="#action-enter" xml:id="sd1667.02">Enter King John, Pembroke, Salisbury, and other Lords.</stage>
           <sp who="#p-2e84c424-6b86-435d-a219-abbd40113b2f">
             <speaker>K. JOHN.</speaker>
             <l n="1" xml:id="l1668">Here once again we sit; once again crown’d,</l>
@@ -3451,7 +3454,7 @@
             <l n="67" xml:id="l1734">Let it be so; I do commit his youth</l>
             <l n="68" xml:id="l1735">To your direction. Hubert, what news with you?</l>
           </sp>
-          <stage type="delivery" who="#p-2e84c424-6b86-435d-a219-abbd40113b2f" toWhom="#p-4e433d48-d4fe-4ab8-bcaf-161a163b3ee0" n="68.01" ana="#action-aside" xml:id="sd1735.01">Taking him aside.</stage>
+          <stage type="business" who="#p-2e84c424-6b86-435d-a219-abbd40113b2f" toWhom="#p-4e433d48-d4fe-4ab8-bcaf-161a163b3ee0" n="68.01" ana="#action-action" xml:id="sd1735.01">Taking him aside.</stage>
           <sp who="#p-c245b081-d7cf-4ac4-9fdc-2e56308c9af9">
             <speaker>PEM.</speaker>
             <l n="69" xml:id="l1736">This is the man should do the bloody deed;</l>
@@ -3513,7 +3516,7 @@
             <l n="101" xml:id="l1768">This must not be thus borne. This will break out</l>
             <l n="102" xml:id="l1769">To all our sorrows, and ere long I doubt.</l>
           </sp>
-          <stage type="exit" n="102.01" ana="#action-exit" xml:id="sd1769.01">Exeunt Lords.</stage>
+          <stage type="exit" who="#p-c245b081-d7cf-4ac4-9fdc-2e56308c9af9 #p-965a58fb-5522-40f4-811a-ec8014eca586 #p-bb0c3f10-75f3-4548-a38b-bc381b201437" n="102.01" ana="#action-exit" xml:id="sd1769.01">Exeunt Lords.</stage>
           <sp who="#p-2e84c424-6b86-435d-a219-abbd40113b2f">
             <speaker>K. JOHN.</speaker>
             <l n="103" xml:id="l1770">They burn in indignation. I repent.</l>
@@ -3793,7 +3796,7 @@
             <l n="268" ana="#rhyme" xml:id="l1942">The angry lords with all expedient haste.</l>
             <l n="269" ana="#rhyme" xml:id="l1943">I conjure thee but slowly; run more fast.</l>
           </sp>
-          <stage type="exit" who="#p-2e84c424-6b86-435d-a219-abbd40113b2f #p-c245b081-d7cf-4ac4-9fdc-2e56308c9af9 #p-965a58fb-5522-40f4-811a-ec8014eca586 #p-4e433d48-d4fe-4ab8-bcaf-161a163b3ee0" n="269.01" ana="#action-exit" xml:id="sd1943.01">Exeunt.</stage>
+          <stage type="exit" who="#p-2e84c424-6b86-435d-a219-abbd40113b2f #p-4e433d48-d4fe-4ab8-bcaf-161a163b3ee0" n="269.01" ana="#action-exit" xml:id="sd1943.01">Exeunt.</stage>
         </div>
         <div type="scene" n="4.3" xml:id="scene-4.3">
           <head>Scene 3</head>
@@ -4135,7 +4138,7 @@
         <div type="scene" n="5.1" xml:id="scene-5.1">
           <head>Scene 1</head>
           <stage type="setting">King John’s palace.</stage>
-          <stage type="entrance" who="#p-2e84c424-6b86-435d-a219-abbd40113b2f #p-d9978a63-edb6-4202-a16e-0e4492ebe5ef" n="0.01" ana="#action-enter" xml:id="sd2110.02">Enter King John and Pandulph, Attendants.</stage>
+          <stage type="entrance" who="#p-2e84c424-6b86-435d-a219-abbd40113b2f #p-d9978a63-edb6-4202-a16e-0e4492ebe5ef #p-1d5f7643-c34c-4c64-902d-e9023140c459" n="0.01" ana="#action-enter" xml:id="sd2110.02">Enter King John and Pandulph, Attendants.</stage>
           <sp who="#p-2e84c424-6b86-435d-a219-abbd40113b2f">
             <speaker>K. JOHN.</speaker>
             <l n="1" xml:id="l2111">Thus have I yielded up into your hand</l>
@@ -4262,12 +4265,12 @@
             <l n="78" ana="#rhyme" xml:id="l2190">Away then with good courage! Yet I know</l>
             <l n="79" ana="#rhyme" xml:id="l2191">Our party may well meet a prouder foe.</l>
           </sp>
-          <stage type="exit" who="#p-2e84c424-6b86-435d-a219-abbd40113b2f #p-51f8aa7f-2b57-445d-a702-1ff3133840e1" n="79.01" ana="#action-exit" xml:id="sd2191.01">Exeunt.</stage>
+          <stage type="exit" who="#p-2e84c424-6b86-435d-a219-abbd40113b2f #p-51f8aa7f-2b57-445d-a702-1ff3133840e1 #p-1d5f7643-c34c-4c64-902d-e9023140c459" n="79.01" ana="#action-exit" xml:id="sd2191.01">Exeunt.</stage>
         </div>
         <div type="scene" n="5.2" xml:id="scene-5.2">
           <head>Scene 2</head>
           <stage type="setting">The French camp at Saint Edmundsbury.</stage>
-          <stage type="entrance" who="#p-1f5e0047-f0e6-4b9f-a5d0-5cfe30d09810 #p-965a58fb-5522-40f4-811a-ec8014eca586 #p-01c4a090-b245-4842-a6db-0529630aa217 #p-c245b081-d7cf-4ac4-9fdc-2e56308c9af9 #p-5382b021-36a9-4d21-aa83-3fc6ecb286b8" n="0.01" ana="#action-enter" xml:id="sd2191.02">Enter, in arms, Lewis the Dauphin, Salisbury, Melune, Pembroke, Bigot, Soldiers.</stage>
+          <stage type="entrance" who="#p-1f5e0047-f0e6-4b9f-a5d0-5cfe30d09810 #p-965a58fb-5522-40f4-811a-ec8014eca586 #p-01c4a090-b245-4842-a6db-0529630aa217 #p-c245b081-d7cf-4ac4-9fdc-2e56308c9af9 #p-5382b021-36a9-4d21-aa83-3fc6ecb286b8 #p-3cc56efd-db16-4ace-b7a3-f31038ae6ef6" n="0.01" ana="#action-enter" xml:id="sd2191.02">Enter, in arms, Lewis the Dauphin, Salisbury, Melune, Pembroke, Bigot, Soldiers.</stage>
           <sp who="#p-1f5e0047-f0e6-4b9f-a5d0-5cfe30d09810">
             <speaker>LEW.</speaker>
             <l n="1" xml:id="l2192">My Lord Melune, let this be copied out,</l>
@@ -4506,7 +4509,7 @@
             <speaker>BAST.</speaker>
             <l n="180" ana="#rhyme" xml:id="l2374">And thou shalt find it, Dauphin, do not doubt.</l>
           </sp>
-          <stage type="exit" who="#p-1f5e0047-f0e6-4b9f-a5d0-5cfe30d09810 #p-965a58fb-5522-40f4-811a-ec8014eca586 #p-01c4a090-b245-4842-a6db-0529630aa217 #p-c245b081-d7cf-4ac4-9fdc-2e56308c9af9 #p-5382b021-36a9-4d21-aa83-3fc6ecb286b8 #p-d9978a63-edb6-4202-a16e-0e4492ebe5ef #p-51f8aa7f-2b57-445d-a702-1ff3133840e1" n="180.01" ana="#action-exit" xml:id="sd2374.01">Exeunt.</stage>
+          <stage type="exit" who="#p-1f5e0047-f0e6-4b9f-a5d0-5cfe30d09810 #p-965a58fb-5522-40f4-811a-ec8014eca586 #p-01c4a090-b245-4842-a6db-0529630aa217 #p-c245b081-d7cf-4ac4-9fdc-2e56308c9af9 #p-5382b021-36a9-4d21-aa83-3fc6ecb286b8 #p-3cc56efd-db16-4ace-b7a3-f31038ae6ef6 #p-d9978a63-edb6-4202-a16e-0e4492ebe5ef #p-51f8aa7f-2b57-445d-a702-1ff3133840e1" n="180.01" ana="#action-exit" xml:id="sd2374.01">Exeunt.</stage>
         </div>
         <div type="scene" n="5.3" xml:id="scene-5.3">
           <head>Scene 3</head>

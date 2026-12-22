@@ -7,11 +7,11 @@
     <title type="abbr">TNK</title>
     <title type="translated" xml:lang="ar">القريبان النبيلان</title>
     <title type="translated" xml:lang="zh">两贵亲</title>
-    <title type="translated" xml:lang="cs">Dva vzneseni pribuzni</title>
+    <title type="translated" xml:lang="cs">Dva vznešení příbuzní</title>
     <title type="translated" xml:lang="da">De to ædle slægtninge</title>
     <title type="translated" xml:lang="nl">Twee edele verwanten</title>
     <title type="translated" xml:lang="fr">Les Deux Nobles Cousins</title>
-    <title type="translated" xml:lang="de">Zwei edle Könige</title>
+    <title type="translated" xml:lang="de">Die beiden edlen Vettern</title>
     <title type="translated" xml:lang="el">Οι Δύο Ευγενείς Συγγενείς</title>
     <title type="translated" xml:lang="hi">दो महान बंधु</title>
     <title type="translated" xml:lang="hu">A két nemes rokon</title>
@@ -20,7 +20,7 @@
     <title type="translated" xml:lang="lv">Divi dižciltīgie radinieki</title>
     <title type="translated" xml:lang="pt">Os Dois Nobres Parentes</title>
     <title type="translated" xml:lang="sr">Dva plemenita rođaka</title>
-    <title type="translated" xml:lang="sk">Dva vzneseni pribuzni</title>
+    <title type="translated" xml:lang="sk">Dvaja vznešení príbuzní</title>
     <title type="translated" xml:lang="sw">Walinzi Wawili wa Mfalme</title>
     <title type="translated" xml:lang="es">Los dos nobles caballeros</title>
     <title type="translated" xml:lang="uk">Два знатних родичі</title>
@@ -34,13 +34,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="Two Noble Kinsmen">
@@ -134,7 +134,7 @@
     </castItem>
     <castItem gender="male" id="614973dd-8a90-4abb-9ee1-acb6ae337c26">
       <role short="TABORER.">Timothy the Taborer</role>
-      <roleDesc>Timothy the Taborer plays the tabor in the Morris dancer, giving the beat.</roleDesc>
+      <roleDesc>Timothy the Taborer plays the tabor in the Morris dance, giving the beat.</roleDesc>
     </castItem>
     <castItem gender="male" id="a4e7a393-4119-440d-bc2a-a6bed7d486e4">
       <role short="1. MESS.">First Messenger</role>
@@ -142,7 +142,7 @@
     </castItem>
     <castItem gender="male" id="bc140e20-89e1-4d4c-bc09-5b1ed842894b">
       <role short="2. MESS.">Second Messenger</role>
-      <roleDesc>The Second Messenger rushes in to tell the Jailer that he is late for the battle between Palamon and Arcite.</roleDesc>
+      <roleDesc>The Second Messenger rushes in to stop Palamon&#8217;s execution.</roleDesc>
     </castItem>
     <castItem gender="male" id="b03908fe-d669-462b-b806-0ef046ad7e69">
       <role short="GENT.">Gentleman</role>
@@ -258,7 +258,7 @@
       <role short="BARB.">Barbary</role>
       <roleDesc>Barbary is a curvy country wench dancing in the Morris.</roleDesc>
     </castItem>
-    <castItem gender="male" id="03e12201-bd3f-43e9-ad1e-ed86bbc79e28">
+    <castItem gender="female" id="03e12201-bd3f-43e9-ad1e-ed86bbc79e28">
       <role short="NYMPHS.">Nymphs</role>
     </castItem>
     <castItem gender="male" id="360cc7d1-a047-45bb-8304-11d231557a29">
@@ -275,9 +275,6 @@
     </castItem>
     <castItem gender="female" id="664b81a8-664a-4178-a3bc-f27cfee0a75e">
       <role short="MAID.">Maid</role>
-    </castItem>
-    <castItem gender="male" id="686ca7d8-41ad-44e3-bb36-502458b072f1">
-      <role short="SERVANTS.">Servants</role>
     </castItem>
     <castItem gender="male" id="8b4d7223-fd71-4951-b06a-92ef0e2408f9">
       <role short="GUARD.">Guard</role>
@@ -340,29 +337,31 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Athens. Before a temple.</scenelocation>
       <scenepersonae>
-        <scenepersona short="HYM.">Hymen</scenepersona>
-        <scenepersona short="BOY.">Boy</scenepersona>
-        <scenepersona short="NYMPHS.">Nymphs</scenepersona>
         <scenepersona short="THE.">Theseus</scenepersona>
+        <scenepersona short="EMIL.">Emilia</scenepersona>
         <scenepersona short="HIP.">Hippolyta</scenepersona>
         <scenepersona short="PIR.">Pirithous</scenepersona>
-        <scenepersona short="EMIL.">Emilia</scenepersona>
+        <scenepersona short="1. QUEEN.">First Queen</scenepersona>
+        <scenepersona short="2. QUEEN.">Second Queen</scenepersona>
+        <scenepersona short="3. QUEEN.">Third Queen</scenepersona>
+        <scenepersona short="BOY.">Boy</scenepersona>
+        <scenepersona short="HYM.">Hymen</scenepersona>
         <scenepersona short="ART.">Artesius</scenepersona>
+        <scenepersona short="NYMPHS.">Nymphs</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
-        <scenepersona short="ALL QUEENS.">Three Queens</scenepersona>
       </scenepersonae>
       <stage sgn="32.02" sn="0.01">
         <dir>Enter Hymen with a torch burning; a Boy, in a white robe, before, singing and strewing flowers; after Hymen, a Nymph, encompassed in her tresses, bearing a wheaten garland. Then Theseus between two other Nymphs with wheaten chaplets on their heads. Then Hippolyta, the bride, led by Pirithous, and another holding a garland over her head (her tresses likewise hanging). After her, Emilia, holding up her train; Artesius and Attendants.</dir>
         <action type="enter">
           <actor>HYM.</actor>
           <actor>BOY.</actor>
-          <actor>Nymphs</actor>
+          <actor>NYMPHS.</actor>
           <actor>THE.</actor>
           <actor>HIP.</actor>
           <actor>PIR.</actor>
           <actor>EMIL.</actor>
           <actor>ART.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -866,11 +865,11 @@
         <action type="exit">
           <actor>HYM.</actor>
           <actor>BOY.</actor>
-          <actor>Nymphs</actor>
+          <actor>NYMPHS.</actor>
           <actor>THE.</actor>
           <actor>PIR.</actor>
           <actor>EMIL.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
           <actor>ALL QUEENS.</actor>
         </action>
       </stage>
@@ -1099,9 +1098,9 @@
       <scenetitle>Scene 3</scenetitle>
       <scenelocation>Before the gates of Athens.</scenelocation>
       <scenepersonae>
+        <scenepersona short="EMIL.">Emilia</scenepersona>
         <scenepersona short="PIR.">Pirithous</scenepersona>
         <scenepersona short="HIP.">Hippolyta</scenepersona>
-        <scenepersona short="EMIL.">Emilia</scenepersona>
       </scenepersonae>
       <stage sgn="432.02" sn="0.01">
         <dir>Enter Pirithous, Hippolyta, Emilia.</dir>
@@ -1285,12 +1284,14 @@
       <scenelocation>A field before Thebes.</scenelocation>
       <scenepersonae>
         <scenepersona short="THE.">Theseus</scenepersona>
-        <scenepersona short="LORDS.">Lords</scenepersona>
-        <scenepersona short="ALL QUEENS.">Three Queens</scenepersona>
-        <scenepersona short="HER.">Herald</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
         <scenepersona short="PAL.">Palamon</scenepersona>
         <scenepersona short="ARC.">Arcite</scenepersona>
+        <scenepersona short="1. QUEEN.">First Queen</scenepersona>
+        <scenepersona short="2. QUEEN.">Second Queen</scenepersona>
+        <scenepersona short="3. QUEEN.">Third Queen</scenepersona>
+        <scenepersona short="HER.">Herald</scenepersona>
+        <scenepersona short="LORDS.">Lords</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="542.02" sn="0.01">
         <dir>Cornets. A battle struck within; then a retreat; flourish.</dir>
@@ -1303,7 +1304,7 @@
         <dir>Then enter Theseus, victor, with his Lords.</dir>
         <action type="enter">
           <actor>THE.</actor>
-          <actor>Lords</actor>
+          <actor>LORDS.</actor>
         </action>
       </stage>
       <stage sgn="542.04" sn="0.03">
@@ -1351,9 +1352,9 @@
           <dir>Enter Herald with Attendants bearing Palamon and Arcite on two hearses.</dir>
           <action type="enter">
             <actor>HER.</actor>
-            <actor>Attendants</actor>
-            <actor>PAL.</actor>
-            <actor>ARC.</actor>
+            <actor>ATTENDANTS.</actor>
+            <recipient>PAL.</recipient>
+            <recipient>ARC.</recipient>
           </action>
         </stage>
         <l gn="558" n="13" form="verse" rend="indent(8)">What are those?</l>
@@ -1419,11 +1420,11 @@
         <dir>Flourish. Exeunt, Attendants bearing Palamon and Arcite.</dir>
         <action type="exit">
           <actor>THE.</actor>
-          <actor>Lords</actor>
+          <actor>LORDS.</actor>
           <actor>HER.</actor>
-          <actor>Attendants</actor>
-          <actor>PAL.</actor>
-          <actor>ARC.</actor>
+          <actor>ATTENDANTS.</actor>
+          <recipient>PAL.</recipient>
+          <recipient>ARC.</recipient>
         </action>
       </stage>
     </scene>
@@ -1431,7 +1432,9 @@
       <scenetitle>Scene 5</scenetitle>
       <scenelocation>Another part of a field before Thebes.</scenelocation>
       <scenepersonae>
-        <scenepersona short="ALL QUEENS.">Three Queens</scenepersona>
+        <scenepersona short="1. QUEEN.">First Queen</scenepersona>
+        <scenepersona short="2. QUEEN.">Second Queen</scenepersona>
+        <scenepersona short="3. QUEEN.">Third Queen</scenepersona>
         <scenepersona short="KNIGHTS.">Knights</scenepersona>
       </scenepersonae>
       <stage sgn="597.02" sn="0.01">
@@ -1440,7 +1443,7 @@
 	</action>
         <action type="enter">
           <actor>ALL QUEENS.</actor>
-          <actor>Knights</actor>
+          <actor>KNIGHTS.</actor>
         </action>
       </stage>
       <sp>
@@ -1485,7 +1488,7 @@
         <dir>Exeunt severally.</dir>
         <action type="exit">
           <actor>ALL QUEENS.</actor>
-          <actor>Knights</actor>
+          <actor>KNIGHTS.</actor>
         </action>
       </stage>
     </scene>
@@ -1496,11 +1499,11 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Athens. A garden, with a prison in the background.</scenelocation>
       <scenepersonae>
+        <scenepersona short="PAL.">Palamon</scenepersona>
+        <scenepersona short="ARC.">Arcite</scenepersona>
         <scenepersona short="JAIL.">Jailer</scenepersona>
         <scenepersona short="WOOER.">Wooer</scenepersona>
         <scenepersona short="DAUGH.">Jailer&#8217;s Daughter</scenepersona>
-        <scenepersona short="PAL.">Palamon</scenepersona>
-        <scenepersona short="ARC.">Arcite</scenepersona>
       </scenepersonae>
       <stage sgn="614.02" sn="0.01">
         <dir>Enter Jailer and Wooer.</dir>
@@ -1611,8 +1614,8 @@
         <scenepersona short="PAL.">Palamon</scenepersona>
         <scenepersona short="ARC.">Arcite</scenepersona>
         <scenepersona short="EMIL.">Emilia</scenepersona>
-        <scenepersona short="WOMAN.">Woman</scenepersona>
         <scenepersona short="JAIL.">Jailer</scenepersona>
+        <scenepersona short="WOMAN.">Woman</scenepersona>
       </scenepersonae>
       <stage sgn="632.02" sn="0.01">
         <dir>Enter Palamon, and Arcite in prison.</dir>
@@ -2678,10 +2681,10 @@
       <scenelocation>Athens. An open place.</scenelocation>
       <scenepersonae>
         <scenepersona short="THE.">Theseus</scenepersona>
-        <scenepersona short="HIP.">Hippolyta</scenepersona>
-        <scenepersona short="PIR.">Pirithous</scenepersona>
         <scenepersona short="EMIL.">Emilia</scenepersona>
         <scenepersona short="ARC." alias="COM.">Arcite</scenepersona>
+        <scenepersona short="HIP.">Hippolyta</scenepersona>
+        <scenepersona short="PIR.">Pirithous</scenepersona>
       </scenepersonae>
       <stage sgn="1109.02" sn="0.01">
         <dir>This short flourish of cornets, and shouts within. Enter Theseus, Hippolyta, Pirithous, Emilia, Arcite disguised, with a garland, etc.</dir>
@@ -2703,7 +2706,7 @@
         <l gn="1113" n="4" form="verse">That these times can allow.</l>
       </sp>
       <sp>
-        <speaker long="Arcite (as a Commoner)" alias="COM.">ARC.</speaker>
+        <speaker long="Arcite (as Commoner)" alias="COM.">ARC.</speaker>
         <l gn="1114" n="4" form="verse" rend="indent(5)">I am proud to please you.</l>
       </sp>
       <sp>
@@ -2711,7 +2714,7 @@
         <l gn="1115" n="5" form="verse">What country bred you?</l>
       </sp>
       <sp>
-        <speaker long="Arcite (as a Commoner)" alias="COM.">ARC.</speaker>
+        <speaker long="Arcite (as Commoner)" alias="COM.">ARC.</speaker>
         <l gn="1116" n="5" form="verse" rend="indent(5)">This; but far off, prince.</l>
       </sp>
       <sp>
@@ -2719,7 +2722,7 @@
         <l gn="1117" n="6" form="verse">Are you a gentleman?</l>
       </sp>
       <sp>
-        <speaker long="Arcite (as a Commoner)" alias="COM.">ARC.</speaker>
+        <speaker long="Arcite (as Commoner)" alias="COM.">ARC.</speaker>
         <l gn="1118" n="6" form="verse" rend="indent(4)">My father said so;</l>
         <l gn="1119" n="7" form="verse">And to those gentle uses gave me life.</l>
       </sp>
@@ -2728,7 +2731,7 @@
         <l gn="1120" n="8" form="verse">Are you his heir?</l>
       </sp>
       <sp>
-        <speaker long="Arcite (as a Commoner)" alias="COM.">ARC.</speaker>
+        <speaker long="Arcite (as Commoner)" alias="COM.">ARC.</speaker>
         <l gn="1121" n="8" form="verse" rend="indent(4)">His youngest, sir.</l>
       </sp>
       <sp>
@@ -2737,7 +2740,7 @@
         <l gn="1123" n="9" form="verse">Sure is a happy sire then. What proves you?</l>
       </sp>
       <sp>
-        <speaker long="Arcite (as a Commoner)" alias="COM.">ARC.</speaker>
+        <speaker long="Arcite (as Commoner)" alias="COM.">ARC.</speaker>
         <l gn="1124" n="10" form="verse">A little of all noble qualities:</l>
         <l gn="1125" n="11" form="verse">I could have kept a hawk, and well have hollow&#8217;d</l>
         <l gn="1126" n="12" form="verse">To a deep cry of dogs; I dare not praise</l>
@@ -2792,7 +2795,7 @@
         <l gn="1145" n="25" form="verse">What made you seek this place, sir?</l>
       </sp>
       <sp>
-        <speaker long="Arcite (as a Commoner)" alias="COM.">ARC.</speaker>
+        <speaker long="Arcite (as Commoner)" alias="COM.">ARC.</speaker>
         <l gn="1146" n="25" form="verse" rend="indent(7)">Noble Theseus,</l>
         <l gn="1147" n="26" form="verse">To purchase name, and do my ablest service</l>
         <l gn="1148" n="27" form="verse">To such a well-found wonder as thy worth,</l>
@@ -2819,7 +2822,7 @@
         <l gn="1160" n="37" form="verse">And as your due y&#8217; are hers. Kiss her fair hand, sir.</l>
       </sp>
       <sp>
-        <speaker long="Arcite (as a Commoner)" alias="COM.">ARC.</speaker>
+        <speaker long="Arcite (as Commoner)" alias="COM.">ARC.</speaker>
         <l gn="1161" n="38" form="verse">Sir, y&#8217; are a noble giver. Dearest beauty,</l>
         <l gn="1162" n="39" form="verse">Thus let me seal my vow&#8217;d faith.</l>
         <stage sgn="1162.01" sn="39.01">
@@ -2846,7 +2849,7 @@
         <l gn="1171" n="47" form="verse">This afternoon to ride, but &#8217;tis a rough one.</l>
       </sp>
       <sp>
-        <speaker long="Arcite (as a Commoner)" alias="COM.">ARC.</speaker>
+        <speaker long="Arcite (as Commoner)" alias="COM.">ARC.</speaker>
         <l gn="1172" n="48" form="verse">I like him better, prince, I shall not then</l>
         <l gn="1173" n="49" form="verse">Freeze in my saddle.</l>
       </sp>
@@ -2868,7 +2871,7 @@
         <l gn="1184" n="58" form="verse">You&#8217;ll find a loving mistress.</l>
       </sp>
       <sp>
-        <speaker long="Arcite (as a Commoner)" alias="COM.">ARC.</speaker>
+        <speaker long="Arcite (as Commoner)" alias="COM.">ARC.</speaker>
         <l gn="1185" n="58" form="verse" rend="indent(6)">If I do not,</l>
         <l gn="1186" n="59" form="verse">Let me find that my father ever hated,</l>
         <l gn="1187" n="60" form="verse">Disgrace and blows.</l>
@@ -3594,24 +3597,24 @@
       <scenetitle>Scene 5</scenetitle>
       <scenelocation>Another part of the forest near Athens.</scenelocation>
       <scenepersonae>
+        <scenepersona short="THE.">Theseus</scenepersona>
+        <scenepersona short="EMIL.">Emilia</scenepersona>
+        <scenepersona short="ARC.">Arcite</scenepersona>
         <scenepersona short="SCHOOL.">Schoolmaster Gerald</scenepersona>
+        <scenepersona short="DAUGH.">Jailer&#8217;s Daughter</scenepersona>
+        <scenepersona short="PIR.">Pirithous</scenepersona>
+        <scenepersona short="HIP.">Hippolyta</scenepersona>
         <scenepersona short="1. COUN.">First Country Folk</scenepersona>
         <scenepersona short="2. COUN.">Second Country Folk</scenepersona>
         <scenepersona short="3. COUN.">Third Country Folk</scenepersona>
         <scenepersona short="4. COUN.">Fourth Country Folk</scenepersona>
         <scenepersona short="BAVIAN.">Bavian</scenepersona>
         <scenepersona short="NELL.">Nell</scenepersona>
+        <scenepersona short="TABORER.">Taborer</scenepersona>
         <scenepersona short="FRIZ.">Friz</scenepersona>
         <scenepersona short="MAUD.">Maudline</scenepersona>
         <scenepersona short="LUCE.">Luce</scenepersona>
         <scenepersona short="BARB.">Barbary</scenepersona>
-        <scenepersona short="TABORER.">Taborer</scenepersona>
-        <scenepersona short="DAUGH.">Jailer&#8217;s Daughter</scenepersona>
-        <scenepersona short="THE.">Theseus</scenepersona>
-        <scenepersona short="PIR.">Pirithous</scenepersona>
-        <scenepersona short="HIP.">Hippolyta</scenepersona>
-        <scenepersona short="EMIL.">Emilia</scenepersona>
-        <scenepersona short="ARC.">Arcite</scenepersona>
         <scenepersona short="DANCERS.">Dancers</scenepersona>
       </scenepersonae>
       <stage sgn="1522.02" sn="0.01">
@@ -3984,7 +3987,7 @@
         <speaker long="Gerald">SCHOOL.</speaker>
         <stage sgn="1675.01" sn="136.01">
           <dir>Knock for school.</dir>
-          <action type="action">
+          <action type="sound">
 	</action>
         </stage>
         <l gn="1676" n="137" form="verse">
@@ -3992,10 +3995,10 @@
         <stage sgn="1676.01" sn="137.01">
           <dir>Enter the Dancers. Music. Dance.</dir>
           <action type="enter">
-            <actor>Dancers</actor>
+            <actor>DANCERS.</actor>
           </action>
           <action type="action">
-            <actor>Dancers</actor>
+            <actor>DANCERS.</actor>
           </action>
         </stage>
         <l gn="1677" n="138" form="rhyme">Ladies, if we have been merry,</l>
@@ -4065,7 +4068,7 @@
         <dir>Exeunt.</dir>
         <action type="exit">
           <actor>SCHOOL.</actor>
-          <actor>Dancers</actor>
+          <actor>DANCERS.</actor>
         </action>
       </stage>
     </scene>
@@ -4076,8 +4079,8 @@
         <scenepersona short="PAL.">Palamon</scenepersona>
         <scenepersona short="ARC.">Arcite</scenepersona>
         <scenepersona short="THE.">Theseus</scenepersona>
-        <scenepersona short="HIP.">Hippolyta</scenepersona>
         <scenepersona short="EMIL.">Emilia</scenepersona>
+        <scenepersona short="HIP.">Hippolyta</scenepersona>
         <scenepersona short="PIR.">Pirithous</scenepersona>
       </scenepersonae>
       <stage sgn="1701.02" sn="0.01">
@@ -4584,8 +4587,8 @@
       <stage sgn="1940.01" sn="195.01">
         <dir>They kneel.</dir>
         <action type="action">
-          <actor>PAL.</actor>
-          <actor>ARC.</actor>
+          <actor>HIP.</actor>
+          <actor>EMIL.</actor>
         </action>
       </stage>
       <sp>
@@ -4895,11 +4898,11 @@
       <scenelocation>Athens. A room in the prison.</scenelocation>
       <scenepersonae>
         <scenepersona short="JAIL.">Jailer</scenepersona>
+        <scenepersona short="WOOER.">Wooer</scenepersona>
+        <scenepersona short="DAUGH.">Jailer&#8217;s Daughter</scenepersona>
         <scenepersona short="1. FRIEND.">Jailer&#8217;s First Friend</scenepersona>
         <scenepersona short="2. FRIEND.">Jailer&#8217;s Second Friend</scenepersona>
-        <scenepersona short="WOOER.">Wooer</scenepersona>
         <scenepersona short="JAIL. BROTH.">Jailer&#8217;s Brother</scenepersona>
-        <scenepersona short="DAUGH.">Jailer&#8217;s Daughter</scenepersona>
       </scenepersonae>
       <stage sgn="2077.02" sn="0.01">
         <dir>Enter Jailer and his Friend.</dir>
@@ -5420,12 +5423,12 @@
       <scenelocation>A room in the palace.</scenelocation>
       <scenepersonae>
         <scenepersona short="EMIL.">Emilia</scenepersona>
-        <scenepersona short="GENT.">Gentleman</scenepersona>
         <scenepersona short="THE.">Theseus</scenepersona>
         <scenepersona short="HIP.">Hippolyta</scenepersona>
         <scenepersona short="PIR.">Pirithous</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
+        <scenepersona short="GENT.">Gentleman</scenepersona>
         <scenepersona short="1. MESS.">First Messenger</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="2279.02" sn="0.01">
         <dir>Enter Emilia alone, with two pictures.</dir>
@@ -5527,7 +5530,7 @@
           <actor>THE.</actor>
           <actor>HIP.</actor>
           <actor>PIR.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -5741,14 +5744,14 @@
           <actor>THE.</actor>
           <actor>HIP.</actor>
           <actor>PIR.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
           <actor>1. MESS.</actor>
         </action>
       </stage>
     </scene>
     <scene actnum="4" num="3">
       <scenetitle>Scene 3</scenetitle>
-      <scenelocation>A room in the prison.</scenelocation>
+      <scenelocation>Athens. A room in the prison.</scenelocation>
       <scenepersonae>
         <scenepersona short="JAIL.">Jailer</scenepersona>
         <scenepersona short="WOOER.">Wooer</scenepersona>
@@ -5888,18 +5891,18 @@
       <scenelocation>Before the Temples of Mars, Venus, and Diana.</scenelocation>
       <scenepersonae>
         <scenepersona short="THE.">Theseus</scenepersona>
-        <scenepersona short="PIR.">Pirithous</scenepersona>
-        <scenepersona short="HIP.">Hippolyta</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
         <scenepersona short="PAL.">Palamon</scenepersona>
         <scenepersona short="ARC.">Arcite</scenepersona>
-        <scenepersona short="1. KNIGHT. ARC.">First Knight Attending Arcite</scenepersona>
-        <scenepersona short="2. KNIGHT. ARC.">Second Knight Attending Arcite</scenepersona>
-        <scenepersona short="3. KNIGHT. ARC.">Third Knight Attending Arcite</scenepersona>
+        <scenepersona short="EMIL.">Emilia</scenepersona>
+        <scenepersona short="PIR.">Pirithous</scenepersona>
+        <scenepersona short="HIP.">Hippolyta</scenepersona>
         <scenepersona short="1. KNIGHT.">First Knight</scenepersona>
         <scenepersona short="2. KNIGHT.">Second Knight</scenepersona>
         <scenepersona short="3. KNIGHT.">Third Knight</scenepersona>
-        <scenepersona short="EMIL.">Emilia</scenepersona>
+        <scenepersona short="1. KNIGHT. ARC.">First Knight Attending Arcite</scenepersona>
+        <scenepersona short="2. KNIGHT. ARC.">Second Knight Attending Arcite</scenepersona>
+        <scenepersona short="3. KNIGHT. ARC.">Third Knight Attending Arcite</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="2477.02" sn="0.01">
         <dir>Three altars erected&#8212;to Mars, Venus, and Diana. Flourish. Enter Theseus, Pirithous, Hippolyta, Attendants.</dir>
@@ -5907,7 +5910,7 @@
           <actor>THE.</actor>
           <actor>PIR.</actor>
           <actor>HIP.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -5962,7 +5965,7 @@
           <actor>THE.</actor>
           <actor>PIR.</actor>
           <actor>HIP.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -6192,11 +6195,11 @@
         <dir>Still music of records. Enter Emilia in white, her hair about her shoulders, and wearing a wheaten wreath; one in white holding up her train, her hair stuck with flowers; one before her carrying a silver hind, in which is convey&#8217;d incense and sweet odors, which being set upon the altar of Diana, her maids standing aloof, she sets fire to it; then they curtsy and kneel.</dir>
         <action type="enter">
           <actor>EMIL.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
         <action type="action">
           <actor>EMIL.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -6253,7 +6256,7 @@
         <dir>They curtsy and exeunt.</dir>
         <action type="exit">
           <actor>EMIL.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
     </scene>
@@ -6265,8 +6268,8 @@
         <scenepersona short="JAIL.">Jailer</scenepersona>
         <scenepersona short="WOOER.">Wooer</scenepersona>
         <scenepersona short="DAUGH.">Jailer&#8217;s Daughter</scenepersona>
-        <scenepersona short="MAID.">Maid</scenepersona>
         <scenepersona short="1. MESS.">First Messenger</scenepersona>
+        <scenepersona short="MAID.">Maid</scenepersona>
       </scenepersonae>
       <stage sgn="2656.02" sn="0.01">
         <dir>Enter Doctor, Jailer, and Wooer in habit of Palamon.</dir>
@@ -6420,7 +6423,7 @@
         <action type="enter">
           <actor>JAIL.</actor>
           <actor>DAUGH.</actor>
-          <actor>Maid</actor>
+          <actor>MAID.</actor>
         </action>
       </stage>
       <sp>
@@ -6767,7 +6770,7 @@
           <actor>WOOER.</actor>
           <actor>JAIL.</actor>
           <actor>DAUGH.</actor>
-          <actor>Maid</actor>
+          <actor>MAID.</actor>
           <actor>1. MESS.</actor>
         </action>
       </stage>
@@ -6777,13 +6780,12 @@
       <scenelocation>A place near the Lists.</scenelocation>
       <scenepersonae>
         <scenepersona short="THE.">Theseus</scenepersona>
-        <scenepersona short="HIP.">Hippolyta</scenepersona>
         <scenepersona short="EMIL.">Emilia</scenepersona>
-        <scenepersona short="PIR.">Pirithous</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
-        <scenepersona short="SERVANTS.">Servants</scenepersona>
         <scenepersona short="ARC.">Arcite</scenepersona>
+        <scenepersona short="HIP.">Hippolyta</scenepersona>
+        <scenepersona short="PIR.">Pirithous</scenepersona>
         <scenepersona short="SERV.">Servant</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="2819.02" sn="0.01">
         <dir>Flourish. Enter Theseus, Hippolyta, Emilia, Pirithous, and some Attendants.</dir>
@@ -6792,7 +6794,7 @@
           <actor>HIP.</actor>
           <actor>EMIL.</actor>
           <actor>PIR.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -6894,7 +6896,7 @@
           <actor>THE.</actor>
           <actor>HIP.</actor>
           <actor>PIR.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -6916,7 +6918,7 @@
         <l gn="2885" n="55" form="verse">Live in fair dwelling.</l>
         <stage sgn="2885.01" sn="55.01">
           <dir>Cornets. Trumpets sound as to a charge.</dir>
-          <action type="sound">
+          <action type="sound" offstage="true">
 	</action>
         </stage>
         <l gn="2886" n="56" form="verse">Hark how yon spurs to spirit do incite</l>
@@ -6932,7 +6934,9 @@
         <l gn="2896" n="66" form="verse">Than minister to such harm!</l>
         <stage sgn="2896.01" sn="66.01">
           <dir>Cornets. A great cry and noise within, crying &#8220;A Palamon!&#8221;</dir>
-          <action type="sound">
+          <action type="sound" offstage="true">
+	</action>
+          <action type="speak" offstage="true">
 	</action>
         </stage>
         <stage sgn="2896.02" sn="66.02">
@@ -6956,7 +6960,9 @@
       </sp>
       <stage sgn="2902.01" sn="71.01">
         <dir>Shout and cornets. Crying &#8220;A Palamon!&#8221; within.</dir>
-        <action type="sound">
+        <action type="sound" offstage="true">
+	</action>
+        <action type="speak" offstage="true">
 	</action>
       </stage>
       <sp>
@@ -6981,6 +6987,8 @@
         <stage sgn="2910.01" sn="78.01">
           <dir>Another cry, and shout within, and cornets.</dir>
           <action type="sound">
+	</action>
+          <action type="speak" offstage="true">
 	</action>
         </stage>
         <l gn="2911" n="78" form="verse" rend="indent(6)">This burst of clamor</l>
@@ -7011,7 +7019,9 @@
         <l gn="2924" n="90" form="verse">To any lady breathing.</l>
         <stage sgn="2924.01" sn="90.01">
           <dir>Cornets. Cry within, &#8220;Arcite, Arcite!&#8221;</dir>
-          <action type="action">
+          <action type="sound" offstage="true">
+	</action>
+          <action type="speak" offstage="true">
 	</action>
         </stage>
         <l gn="2925" n="90" form="verse" rend="indent(5)">More exulting?</l>
@@ -7028,7 +7038,9 @@
       </sp>
       <stage sgn="2929.01" sn="93.01">
         <dir>Cornets. A great shout and cry, &#8220;Arcite! Victory!&#8221;</dir>
-        <action type="sound">
+        <action type="sound" offstage="true">
+	</action>
+        <action type="speak" offstage="true">
 	</action>
       </stage>
       <sp>
@@ -7063,7 +7075,7 @@
           <actor>HIP.</actor>
           <actor>PIR.</actor>
           <actor>ARC.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -7140,7 +7152,7 @@
           <actor>HIP.</actor>
           <actor>PIR.</actor>
           <actor>ARC.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
     </scene>
@@ -7149,16 +7161,18 @@
       <scenelocation>A place near the Lists. A block prepared.</scenelocation>
       <scenepersonae>
         <scenepersona short="PAL.">Palamon</scenepersona>
-        <scenepersona short="ALL KNIGHTS.">Three Knights</scenepersona>
-        <scenepersona short="JAIL.">Jailer</scenepersona>
-        <scenepersona short="EXEC.">Executioner</scenepersona>
-        <scenepersona short="GUARD.">Guard</scenepersona>
-        <scenepersona short="2. MESS.">Second Messenger</scenepersona>
-        <scenepersona short="PIR.">Pirithous</scenepersona>
         <scenepersona short="THE.">Theseus</scenepersona>
-        <scenepersona short="HIP.">Hippolyta</scenepersona>
         <scenepersona short="EMIL.">Emilia</scenepersona>
         <scenepersona short="ARC.">Arcite</scenepersona>
+        <scenepersona short="JAIL.">Jailer</scenepersona>
+        <scenepersona short="PIR.">Pirithous</scenepersona>
+        <scenepersona short="HIP.">Hippolyta</scenepersona>
+        <scenepersona short="1. KNIGHT.">First Knight</scenepersona>
+        <scenepersona short="2. KNIGHT.">Second Knight</scenepersona>
+        <scenepersona short="3. KNIGHT.">Third Knight</scenepersona>
+        <scenepersona short="2. MESS.">Second Messenger</scenepersona>
+        <scenepersona short="EXEC.">Executioner</scenepersona>
+        <scenepersona short="GUARD.">Guard</scenepersona>
       </scenepersonae>
       <stage sgn="2990.02" sn="0.01">
         <dir>A block ready. Enter Palamon and his Knights pinion&#8217;d, Jailer, Executioner, etc., Guard.</dir>
@@ -7167,7 +7181,7 @@
           <actor>ALL KNIGHTS.</actor>
           <actor>JAIL.</actor>
           <actor>EXEC.</actor>
-          <actor>Guard</actor>
+          <actor>GUARD.</actor>
         </action>
       </stage>
       <sp>
@@ -7240,6 +7254,7 @@
         <dir>Gives purse.</dir>
         <action type="action">
           <actor>PAL.</actor>
+          <recipient>JAIL.</recipient>
         </action>
       </stage>
       <sp>
@@ -7264,6 +7279,7 @@
         <dir>They give their purses.</dir>
         <action type="action">
           <actor>ALL KNIGHTS.</actor>
+          <recipient>JAIL.</recipient>
         </action>
       </stage>
       <sp>
@@ -7292,7 +7308,9 @@
       </sp>
       <stage sgn="3039.01" sn="39.01">
         <dir>A great noise within crying &#8220;Run! Save! Hold!&#8221;</dir>
-        <action type="action">
+        <action type="sound" offstage="true">
+	</action>
+        <action type="speak" offstage="true">
 	</action>
       </stage>
       <stage sgn="3039.02" sn="39.02">
@@ -7489,7 +7507,7 @@
           <actor>ALL KNIGHTS.</actor>
           <actor>JAIL.</actor>
           <actor>EXEC.</actor>
-          <actor>Guard</actor>
+          <actor>GUARD.</actor>
           <actor>2. MESS.</actor>
           <actor>PIR.</actor>
           <actor>THE.</actor>
@@ -7527,7 +7545,7 @@
     </sp>
     <stage sgn="3163.01" sn="18.01">
       <dir>Flourish.</dir>
-      <action type="action">
+      <action type="sound">
 	</action>
     </stage>
   </epilogue>

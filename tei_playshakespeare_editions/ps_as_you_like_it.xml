@@ -33,14 +33,14 @@
         </respStmt>
       </titleStmt>
       <editionStmt>
-        <edition n="6.0">PlayShakespeare.com edition</edition>
+        <edition n="6.2">PlayShakespeare.com edition</edition>
       </editionStmt>
       <publicationStmt>
         <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
         <address>
           <addrLine><email>william at playshakespeare.com</email></addrLine>
         </address>
-        <date from="2005" to="2026">2005-2026</date>
+        <date from="2005" to="2027">2005-2027</date>
         <availability status="free">
           <licence>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</licence>
         </availability>
@@ -65,6 +65,9 @@
           <category xml:id="action-aside">
             <catDesc>action-aside</catDesc>
           </category>
+          <category xml:id="action-dance">
+            <catDesc>action-dance</catDesc>
+          </category>
           <category xml:id="action-enter">
             <catDesc>action-enter</catDesc>
           </category>
@@ -79,6 +82,9 @@
           </category>
           <category xml:id="action-song">
             <catDesc>action-song</catDesc>
+          </category>
+          <category xml:id="action-sound">
+            <catDesc>action-sound</catDesc>
           </category>
           <category xml:id="action-speak">
             <catDesc>action-speak</catDesc>
@@ -206,10 +212,12 @@
           <person gender="male" xml:id="p-9b8a6a84-b169-42ca-a5d1-688c48a85bef">
             <persName type="full">First Page</persName>
             <persName type="speechPrefix">1. PAGE.</persName>
+            <persName type="alias">Both Pages</persName>
           </person>
           <person gender="male" xml:id="p-dd95d009-0a9b-4fbe-b4bc-0c5fc8f84653">
             <persName type="full">Second Page</persName>
             <persName type="speechPrefix">2. PAGE.</persName>
+            <persName type="alias">Both Pages</persName>
           </person>
           <person gender="male" xml:id="p-bce85f0f-bba8-42e1-89fa-fb50fea45e9c">
             <persName type="full">Attendants</persName>
@@ -228,8 +236,8 @@
       <annotation target="#scene-1.1" xml:id="meta-scene-1.1">
         <note type="sceneMetadata">
           <persName ref="#p-31575828-a13b-49f2-ab86-5dc4f1b8f5ef">Orlando</persName>
-          <persName ref="#p-628151bd-8845-474f-9e04-8ac98702e10d">Adam</persName>
           <persName ref="#p-edb4ab8d-d940-45df-8739-b01f4dfc29ef">Oliver</persName>
+          <persName ref="#p-628151bd-8845-474f-9e04-8ac98702e10d">Adam</persName>
           <persName ref="#p-fb76e2f4-b591-470f-a89b-a5ff4d944e9a">Dennis</persName>
           <persName ref="#p-d83a0ba5-8c0d-422f-bc9b-fa55d3301f75">Charles</persName>
         </note>
@@ -240,12 +248,12 @@
         <note type="sceneMetadata">
           <persName ref="#p-539fa0ce-0d32-4a98-b59d-7bd59e45892d">Rosalind</persName>
           <persName ref="#p-205477b9-3677-43b8-9d53-487eac64a266">Celia</persName>
+          <persName ref="#p-31575828-a13b-49f2-ab86-5dc4f1b8f5ef">Orlando</persName>
           <persName ref="#p-275cd1fb-e7e4-4318-8502-5a2f716780b2">Touchstone</persName>
-          <persName ref="#p-f9cf448b-3882-4de7-a257-e809f16625ef">Le Beau</persName>
           <persName ref="#p-09fcc4ba-2356-421e-b052-bba450d1a322">Duke Frederick</persName>
+          <persName ref="#p-f9cf448b-3882-4de7-a257-e809f16625ef">Le Beau</persName>
           <persName ref="#p-62fd0931-6155-4bb2-9d42-0de66e3dded1">First Lord at Court</persName>
           <persName ref="#p-a1ade477-8092-40dd-a0b0-742e8a204269">Second Lord at Court</persName>
-          <persName ref="#p-31575828-a13b-49f2-ab86-5dc4f1b8f5ef">Orlando</persName>
           <persName ref="#p-d83a0ba5-8c0d-422f-bc9b-fa55d3301f75">Charles</persName>
           <persName ref="#p-bce85f0f-bba8-42e1-89fa-fb50fea45e9c">Attendants</persName>
         </note>
@@ -295,16 +303,16 @@
           <persName ref="#p-539fa0ce-0d32-4a98-b59d-7bd59e45892d">Rosalind</persName>
           <persName ref="#p-205477b9-3677-43b8-9d53-487eac64a266">Celia</persName>
           <persName ref="#p-275cd1fb-e7e4-4318-8502-5a2f716780b2">Touchstone</persName>
-          <persName ref="#p-955fecaf-d868-4d7f-8414-b0dc1fb3f20b">Corin</persName>
           <persName ref="#p-fbc2c690-fbd8-43c6-82a1-93b3d2082dc3">Silvius</persName>
+          <persName ref="#p-955fecaf-d868-4d7f-8414-b0dc1fb3f20b">Corin</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-2.5" xml:id="meta-scene-2.5">
         <note type="sceneMetadata">
-          <persName ref="#p-483810ae-0520-475c-afc3-e34177703966">Amiens</persName>
           <persName ref="#p-342752f4-eed9-407a-8f51-e496f355898a">Jaques</persName>
+          <persName ref="#p-483810ae-0520-475c-afc3-e34177703966">Amiens</persName>
           <persName ref="#p-9a91587b-61e1-4360-bcb4-12f175d84be2">Lords</persName>
         </note>
       </annotation>
@@ -320,23 +328,23 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-2.7" xml:id="meta-scene-2.7">
         <note type="sceneMetadata">
+          <persName ref="#p-342752f4-eed9-407a-8f51-e496f355898a">Jaques</persName>
+          <persName ref="#p-31575828-a13b-49f2-ab86-5dc4f1b8f5ef">Orlando</persName>
           <persName ref="#p-14b9acd4-6d8d-4af6-8f88-16992d57a43a">Duke Senior</persName>
+          <persName ref="#p-628151bd-8845-474f-9e04-8ac98702e10d">Adam</persName>
           <persName ref="#p-483810ae-0520-475c-afc3-e34177703966">Amiens</persName>
           <persName ref="#p-3a169635-721c-47f3-a086-dc0ad010e4aa">First Lord in Arden</persName>
           <persName ref="#p-024c387d-56be-48f1-8826-1282f65bfea5">Second Lord in Arden</persName>
-          <persName ref="#p-342752f4-eed9-407a-8f51-e496f355898a">Jaques</persName>
-          <persName ref="#p-31575828-a13b-49f2-ab86-5dc4f1b8f5ef">Orlando</persName>
-          <persName ref="#p-628151bd-8845-474f-9e04-8ac98702e10d">Adam</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-3.1" xml:id="meta-scene-3.1">
         <note type="sceneMetadata">
+          <persName ref="#p-edb4ab8d-d940-45df-8739-b01f4dfc29ef">Oliver</persName>
           <persName ref="#p-09fcc4ba-2356-421e-b052-bba450d1a322">Duke Frederick</persName>
           <persName ref="#p-62fd0931-6155-4bb2-9d42-0de66e3dded1">First Lord at Court</persName>
           <persName ref="#p-a1ade477-8092-40dd-a0b0-742e8a204269">Second Lord at Court</persName>
-          <persName ref="#p-edb4ab8d-d940-45df-8739-b01f4dfc29ef">Oliver</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -344,20 +352,20 @@
       <annotation target="#scene-3.2" xml:id="meta-scene-3.2">
         <note type="sceneMetadata">
           <persName ref="#p-31575828-a13b-49f2-ab86-5dc4f1b8f5ef">Orlando</persName>
-          <persName ref="#p-955fecaf-d868-4d7f-8414-b0dc1fb3f20b">Corin</persName>
-          <persName ref="#p-275cd1fb-e7e4-4318-8502-5a2f716780b2">Touchstone</persName>
           <persName ref="#p-539fa0ce-0d32-4a98-b59d-7bd59e45892d">Rosalind</persName>
           <persName ref="#p-205477b9-3677-43b8-9d53-487eac64a266">Celia</persName>
           <persName ref="#p-342752f4-eed9-407a-8f51-e496f355898a">Jaques</persName>
+          <persName ref="#p-275cd1fb-e7e4-4318-8502-5a2f716780b2">Touchstone</persName>
+          <persName ref="#p-955fecaf-d868-4d7f-8414-b0dc1fb3f20b">Corin</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-3.3" xml:id="meta-scene-3.3">
         <note type="sceneMetadata">
+          <persName ref="#p-342752f4-eed9-407a-8f51-e496f355898a">Jaques</persName>
           <persName ref="#p-275cd1fb-e7e4-4318-8502-5a2f716780b2">Touchstone</persName>
           <persName ref="#p-433ecddc-3463-4687-af19-c4d8bc396904">Audrey</persName>
-          <persName ref="#p-342752f4-eed9-407a-8f51-e496f355898a">Jaques</persName>
           <persName ref="#p-7bb262f4-e02d-40c9-948c-6292c7eebb93">Sir Oliver Martext</persName>
         </note>
       </annotation>
@@ -374,10 +382,10 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-3.5" xml:id="meta-scene-3.5">
         <note type="sceneMetadata">
-          <persName ref="#p-fbc2c690-fbd8-43c6-82a1-93b3d2082dc3">Silvius</persName>
-          <persName ref="#p-0b620da9-395b-4ee2-9f14-025e9e80f7b4">Phebe</persName>
           <persName ref="#p-539fa0ce-0d32-4a98-b59d-7bd59e45892d">Rosalind</persName>
           <persName ref="#p-205477b9-3677-43b8-9d53-487eac64a266">Celia</persName>
+          <persName ref="#p-fbc2c690-fbd8-43c6-82a1-93b3d2082dc3">Silvius</persName>
+          <persName ref="#p-0b620da9-395b-4ee2-9f14-025e9e80f7b4">Phebe</persName>
           <persName ref="#p-955fecaf-d868-4d7f-8414-b0dc1fb3f20b">Corin</persName>
         </note>
       </annotation>
@@ -406,8 +414,8 @@
         <note type="sceneMetadata">
           <persName ref="#p-539fa0ce-0d32-4a98-b59d-7bd59e45892d">Rosalind</persName>
           <persName ref="#p-205477b9-3677-43b8-9d53-487eac64a266">Celia</persName>
-          <persName ref="#p-fbc2c690-fbd8-43c6-82a1-93b3d2082dc3">Silvius</persName>
           <persName ref="#p-edb4ab8d-d940-45df-8739-b01f4dfc29ef">Oliver</persName>
+          <persName ref="#p-fbc2c690-fbd8-43c6-82a1-93b3d2082dc3">Silvius</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -445,16 +453,16 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-5.4" xml:id="meta-scene-5.4">
         <note type="sceneMetadata">
-          <persName ref="#p-14b9acd4-6d8d-4af6-8f88-16992d57a43a">Duke Senior</persName>
-          <persName ref="#p-483810ae-0520-475c-afc3-e34177703966">Amiens</persName>
           <persName ref="#p-342752f4-eed9-407a-8f51-e496f355898a">Jaques</persName>
           <persName ref="#p-31575828-a13b-49f2-ab86-5dc4f1b8f5ef">Orlando</persName>
           <persName ref="#p-edb4ab8d-d940-45df-8739-b01f4dfc29ef">Oliver</persName>
           <persName ref="#p-205477b9-3677-43b8-9d53-487eac64a266">Celia</persName>
           <persName ref="#p-539fa0ce-0d32-4a98-b59d-7bd59e45892d">Rosalind</persName>
+          <persName ref="#p-14b9acd4-6d8d-4af6-8f88-16992d57a43a">Duke Senior</persName>
           <persName ref="#p-fbc2c690-fbd8-43c6-82a1-93b3d2082dc3">Silvius</persName>
           <persName ref="#p-0b620da9-395b-4ee2-9f14-025e9e80f7b4">Phebe</persName>
           <persName ref="#p-275cd1fb-e7e4-4318-8502-5a2f716780b2">Touchstone</persName>
+          <persName ref="#p-483810ae-0520-475c-afc3-e34177703966">Amiens</persName>
           <persName ref="#p-433ecddc-3463-4687-af19-c4d8bc396904">Audrey</persName>
           <persName ref="#p-dae071a1-541b-4876-880c-802ba5e2fbde">Hymen</persName>
           <persName ref="#p-282ae52a-d3a0-45cb-b9c1-dd583ae0ba94">Jaques De Boys</persName>
@@ -1013,7 +1021,7 @@
             <speaker>CEL.</speaker>
             <p n="59" xml:id="l101">Yonder sure they are coming. Let us now stay and see it.</p>
           </sp>
-          <stage type="entrance" who="#p-09fcc4ba-2356-421e-b052-bba450d1a322 #p-31575828-a13b-49f2-ab86-5dc4f1b8f5ef #p-d83a0ba5-8c0d-422f-bc9b-fa55d3301f75 #p-62fd0931-6155-4bb2-9d42-0de66e3dded1 #p-a1ade477-8092-40dd-a0b0-742e8a204269" n="59.01" ana="#action-enter" xml:id="sd101.01">Flourish. Enter Duke Frederick, Lords, Orlando, Charles, and Attendants.</stage>
+          <stage type="entrance" who="#p-09fcc4ba-2356-421e-b052-bba450d1a322 #p-31575828-a13b-49f2-ab86-5dc4f1b8f5ef #p-d83a0ba5-8c0d-422f-bc9b-fa55d3301f75 #p-62fd0931-6155-4bb2-9d42-0de66e3dded1 #p-a1ade477-8092-40dd-a0b0-742e8a204269 #p-bce85f0f-bba8-42e1-89fa-fb50fea45e9c" n="59.01" ana="#action-enter" xml:id="sd101.01">Flourish. Enter Duke Frederick, Lords, Orlando, Charles, and Attendants.</stage>
           <sp who="#p-09fcc4ba-2356-421e-b052-bba450d1a322">
             <speaker>DUKE F.</speaker>
             <p n="60" xml:id="l102">Come on. Since the youth will not be entreated, his own peril on his forwardness.</p>
@@ -1167,7 +1175,7 @@
             <l n="100" xml:id="l142">But fare thee well, thou art a gallant youth.</l>
             <l n="101" xml:id="l143">I would thou hadst told me of another father.</l>
           </sp>
-          <stage type="exit" who="#p-09fcc4ba-2356-421e-b052-bba450d1a322 #p-d83a0ba5-8c0d-422f-bc9b-fa55d3301f75 #p-62fd0931-6155-4bb2-9d42-0de66e3dded1 #p-a1ade477-8092-40dd-a0b0-742e8a204269 #p-f9cf448b-3882-4de7-a257-e809f16625ef #p-275cd1fb-e7e4-4318-8502-5a2f716780b2" n="101.01" ana="#action-exit" xml:id="sd143.01">Exit Duke with Train and Le Beau.</stage>
+          <stage type="exit" who="#p-09fcc4ba-2356-421e-b052-bba450d1a322 #p-d83a0ba5-8c0d-422f-bc9b-fa55d3301f75 #p-62fd0931-6155-4bb2-9d42-0de66e3dded1 #p-a1ade477-8092-40dd-a0b0-742e8a204269 #p-f9cf448b-3882-4de7-a257-e809f16625ef #p-275cd1fb-e7e4-4318-8502-5a2f716780b2 #p-bce85f0f-bba8-42e1-89fa-fb50fea45e9c" n="101.01" ana="#action-exit" xml:id="sd143.01">Exit Duke with Train and Le Beau.</stage>
           <sp who="#p-205477b9-3677-43b8-9d53-487eac64a266">
             <speaker>CEL.</speaker>
             <l n="102" xml:id="l144">Were I my father, coz, would I do this?</l>
@@ -2016,7 +2024,7 @@
         <div type="scene" n="2.5" xml:id="scene-2.5">
           <head>Scene 5</head>
           <stage type="setting">Another part of the Forest of Arden.</stage>
-          <stage type="entrance" who="#p-483810ae-0520-475c-afc3-e34177703966 #p-342752f4-eed9-407a-8f51-e496f355898a" n="0.01" ana="#action-enter" xml:id="sd579.02">Enter Amiens, Jaques, and others.</stage>
+          <stage type="entrance" who="#p-483810ae-0520-475c-afc3-e34177703966 #p-342752f4-eed9-407a-8f51-e496f355898a #p-9a91587b-61e1-4360-bcb4-12f175d84be2" n="0.01" ana="#action-enter" xml:id="sd579.02">Enter Amiens, Jaques, and others.</stage>
           <stage type="delivery" who="#p-483810ae-0520-475c-afc3-e34177703966" n="0.02" ana="#action-song" xml:id="sd579.03">Song.</stage>
           <sp who="#p-483810ae-0520-475c-afc3-e34177703966">
             <speaker>AMI.</speaker>
@@ -2075,7 +2083,7 @@
           </sp>
           <sp who="#p-483810ae-0520-475c-afc3-e34177703966">
             <speaker>AMI.</speaker>
-            <stage type="delivery" who="#p-483810ae-0520-475c-afc3-e34177703966 #p-342752f4-eed9-407a-8f51-e496f355898a" n="19.01" ana="#action-song" xml:id="sd598.01">Song. All together here.</stage>
+            <stage type="delivery" who="#p-483810ae-0520-475c-afc3-e34177703966 #p-342752f4-eed9-407a-8f51-e496f355898a #p-9a91587b-61e1-4360-bcb4-12f175d84be2" n="19.01" ana="#action-song" xml:id="sd598.01">Song. All together here.</stage>
             <l n="20" rend="indent(1)" ana="#lyric" xml:id="l599">Who doth ambition shun,</l>
             <l n="21" rend="indent(2)" ana="#lyric" xml:id="l600">And loves to live i’ th’ sun,</l>
             <l n="22" rend="indent(1)" ana="#lyric" xml:id="l601">Seeking the food he eats,</l>
@@ -2097,7 +2105,7 @@
             <speaker>JAQ.</speaker>
             <p n="30" xml:id="l609">Thus it goes:</p>
           </sp>
-          <stage type="business" who="#p-342752f4-eed9-407a-8f51-e496f355898a" toWhom="#p-483810ae-0520-475c-afc3-e34177703966" n="30.01" ana="#action-action" xml:id="sd609.01">Gives him a paper.</stage>
+          <stage type="business delivery" who="#p-342752f4-eed9-407a-8f51-e496f355898a #p-483810ae-0520-475c-afc3-e34177703966" toWhom="#p-483810ae-0520-475c-afc3-e34177703966" n="30.01" ana="#action-action #action-song" xml:id="sd609.01">Gives him a paper. He sings.</stage>
           <sp who="#p-483810ae-0520-475c-afc3-e34177703966">
             <speaker>AMI.</speaker>
             <l n="31" rend="indent(1)" ana="#lyric" xml:id="l610">If it do come to pass</l>
@@ -2121,7 +2129,7 @@
             <speaker>AMI.</speaker>
             <p n="41" xml:id="l620">And I’ll go seek the Duke, his banquet is prepar’d.</p>
           </sp>
-          <stage type="exit" who="#p-483810ae-0520-475c-afc3-e34177703966 #p-342752f4-eed9-407a-8f51-e496f355898a" n="41.01" ana="#action-exit" xml:id="sd620.01">Exeunt.</stage>
+          <stage type="exit" who="#p-483810ae-0520-475c-afc3-e34177703966 #p-342752f4-eed9-407a-8f51-e496f355898a #p-9a91587b-61e1-4360-bcb4-12f175d84be2" n="41.01" ana="#action-exit" xml:id="sd620.01">Exeunt.</stage>
         </div>
         <div type="scene" n="2.6" xml:id="scene-2.6">
           <head>Scene 6</head>
@@ -4075,7 +4083,7 @@
             <speaker>JAQ.</speaker>
             <p n="5" xml:id="l1353">Sing it. ’Tis no matter how it be in tune, so it make noise enough.</p>
           </sp>
-          <stage type="delivery" who="#p-024c387d-56be-48f1-8826-1282f65bfea5" n="5.01" ana="#action-song" xml:id="sd1353.01">Music.</stage>
+          <stage type="sound" who="#p-024c387d-56be-48f1-8826-1282f65bfea5" n="5.01" ana="#action-sound" xml:id="sd1353.01">Music.</stage>
           <stage type="delivery" who="#p-024c387d-56be-48f1-8826-1282f65bfea5" n="5.02" ana="#action-song" xml:id="sd1353.02">Song.</stage>
           <sp who="#p-024c387d-56be-48f1-8826-1282f65bfea5">
             <speaker>2. LORD. ARD.</speaker>
@@ -4830,7 +4838,10 @@
           <sp who="#p-dd95d009-0a9b-4fbe-b4bc-0c5fc8f84653">
             <speaker>2. PAGE.</speaker>
             <p n="7" xml:id="l1627">I’faith, i’faith, and both in a tune, like two gypsies on a horse.</p>
-            <stage type="delivery" who="#p-dd95d009-0a9b-4fbe-b4bc-0c5fc8f84653" n="7.01" ana="#action-song" xml:id="sd1627.01">Song.</stage>
+          </sp>
+          <stage type="delivery" who="#p-9b8a6a84-b169-42ca-a5d1-688c48a85bef #p-dd95d009-0a9b-4fbe-b4bc-0c5fc8f84653" n="7.01" ana="#action-song" xml:id="sd1627.01">Song.</stage>
+          <sp who="#p-9b8a6a84-b169-42ca-a5d1-688c48a85bef #p-dd95d009-0a9b-4fbe-b4bc-0c5fc8f84653">
+            <speaker>BOTH PAGES.</speaker>
             <l n="8" rend="indent(1)" ana="#lyric" xml:id="l1628">It was a lover and his lass,</l>
             <l n="9" rend="indent(2)" ana="#lyric" xml:id="l1629">With a hey, and a ho, and a hey nonino,</l>
             <l n="10" rend="indent(1)" ana="#lyric" xml:id="l1630">That o’er the green corn-field did pass,</l>
@@ -5206,7 +5217,7 @@
             <l n="142" ana="#rhyme" xml:id="l1798">Proceed, proceed. We’ll begin these rites,</l>
             <l n="143" ana="#rhyme" xml:id="l1799">As we do trust they’ll end, in true delights.</l>
           </sp>
-          <stage type="delivery" who="#p-14b9acd4-6d8d-4af6-8f88-16992d57a43a #p-483810ae-0520-475c-afc3-e34177703966 #p-31575828-a13b-49f2-ab86-5dc4f1b8f5ef #p-edb4ab8d-d940-45df-8739-b01f4dfc29ef #p-205477b9-3677-43b8-9d53-487eac64a266 #p-fbc2c690-fbd8-43c6-82a1-93b3d2082dc3 #p-0b620da9-395b-4ee2-9f14-025e9e80f7b4 #p-275cd1fb-e7e4-4318-8502-5a2f716780b2 #p-433ecddc-3463-4687-af19-c4d8bc396904 #p-dae071a1-541b-4876-880c-802ba5e2fbde #p-539fa0ce-0d32-4a98-b59d-7bd59e45892d #p-282ae52a-d3a0-45cb-b9c1-dd583ae0ba94" n="143.01" ana="#action-song" xml:id="sd1799.01">A dance.</stage>
+          <stage type="business" who="#p-14b9acd4-6d8d-4af6-8f88-16992d57a43a #p-483810ae-0520-475c-afc3-e34177703966 #p-31575828-a13b-49f2-ab86-5dc4f1b8f5ef #p-edb4ab8d-d940-45df-8739-b01f4dfc29ef #p-205477b9-3677-43b8-9d53-487eac64a266 #p-fbc2c690-fbd8-43c6-82a1-93b3d2082dc3 #p-0b620da9-395b-4ee2-9f14-025e9e80f7b4 #p-275cd1fb-e7e4-4318-8502-5a2f716780b2 #p-433ecddc-3463-4687-af19-c4d8bc396904 #p-dae071a1-541b-4876-880c-802ba5e2fbde #p-539fa0ce-0d32-4a98-b59d-7bd59e45892d #p-282ae52a-d3a0-45cb-b9c1-dd583ae0ba94" n="143.01" ana="#action-dance" xml:id="sd1799.01">A dance.</stage>
           <stage type="exit" who="#p-14b9acd4-6d8d-4af6-8f88-16992d57a43a #p-483810ae-0520-475c-afc3-e34177703966 #p-31575828-a13b-49f2-ab86-5dc4f1b8f5ef #p-edb4ab8d-d940-45df-8739-b01f4dfc29ef #p-205477b9-3677-43b8-9d53-487eac64a266 #p-fbc2c690-fbd8-43c6-82a1-93b3d2082dc3 #p-0b620da9-395b-4ee2-9f14-025e9e80f7b4 #p-275cd1fb-e7e4-4318-8502-5a2f716780b2 #p-433ecddc-3463-4687-af19-c4d8bc396904 #p-dae071a1-541b-4876-880c-802ba5e2fbde #p-282ae52a-d3a0-45cb-b9c1-dd583ae0ba94 #p-539fa0ce-0d32-4a98-b59d-7bd59e45892d" n="143.02" ana="#action-exit #action-exit" xml:id="sd1799.02">Exeunt all but Rosalind.</stage>
         </div>
       </div>

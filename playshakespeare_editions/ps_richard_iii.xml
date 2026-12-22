@@ -7,7 +7,7 @@
     <title type="abbr">R3</title>
     <title type="translated" xml:lang="ar">ريتشارد الثالث</title>
     <title type="translated" xml:lang="zh">理查三世</title>
-    <title type="translated" xml:lang="cs">Zivot a smrt krále Richarda III.</title>
+    <title type="translated" xml:lang="cs">Život a smrt krále Richarda III.</title>
     <title type="translated" xml:lang="da">Richard III</title>
     <title type="translated" xml:lang="nl">Richard III</title>
     <title type="translated" xml:lang="fr">Richard III</title>
@@ -33,13 +33,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="Richard III">
@@ -214,7 +214,7 @@
         <role short="GHOST OF V." nameChange="ghost">Ghost of Sir Thomas Vaughan</role>
         <role short="ALL GHOSTS">All Ghosts</role>
       </persaliases>
-      <roleDesc>Sir Thomas Vaughan is a knight in the escort sent to fetch Prince Edward to England.</roleDesc>
+      <roleDesc>Sir Thomas Vaughan is a knight in the escort sent to fetch Prince Edward to London.</roleDesc>
     </castItem>
     <castItem gender="male" id="6d7de65e-9f25-4dff-bab7-9268f1ceecb8">
       <role short="PURS.">Pursuivant</role>
@@ -395,9 +395,9 @@
       <scenepersonae>
         <scenepersona short="GLOU.">Richard Duke of Gloucester</scenepersona>
         <scenepersona short="CLAR.">Clarence</scenepersona>
-        <scenepersona short="GUARD.">Guard</scenepersona>
         <scenepersona short="BRAK.">Brakenbury</scenepersona>
         <scenepersona short="HAST.">Lord Hastings</scenepersona>
+        <scenepersona short="GUARD.">Guard</scenepersona>
       </scenepersonae>
       <stage sgn="0.01" sn="0.01">
         <dir>Enter Richard Duke of Gloucester solus.</dir>
@@ -453,7 +453,7 @@
           <action type="enter">
             <actor>CLAR.</actor>
             <actor>BRAK.</actor>
-            <actor>Guard</actor>
+            <actor>GUARD.</actor>
           </action>
         </stage>
         <l gn="42" n="42" form="verse">Brother, good day. What means this armed guard</l>
@@ -705,13 +705,13 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>London. Another street.</scenelocation>
       <scenepersonae>
-        <scenepersona short="HALB.">Halberdiers</scenepersona>
-        <scenepersona short="ANNE.">Lady Anne</scenepersona>
-        <scenepersona short="TRESS.">Tressel</scenepersona>
-        <scenepersona short="BERK.">Berkeley</scenepersona>
         <scenepersona short="GLOU.">Richard Duke of Gloucester</scenepersona>
+        <scenepersona short="ANNE.">Lady Anne</scenepersona>
         <scenepersona short="GENT.">Gentleman</scenepersona>
         <scenepersona short="CORPSE OF HENRY." type="dead">Corpse of King Henry VI</scenepersona>
+        <scenepersona short="HALB.">Halberdiers</scenepersona>
+        <scenepersona short="TRESS.">Tressel</scenepersona>
+        <scenepersona short="BERK.">Berkeley</scenepersona>
       </scenepersonae>
       <stage sgn="165.02" sn="0.01">
         <dir>Enter the corpse of Henry the Sixth, with Halberds to guard it, Lady Anne being the mourner, attended by Tressel and Berkeley.</dir>
@@ -1330,16 +1330,17 @@
       <scenelocation>London. The palace.</scenelocation>
       <scenepersonae>
         <scenepersona short="Q. ELIZ.">Queen Mother Elizabeth</scenepersona>
+        <scenepersona short="BUCK.">Buckingham</scenepersona>
+        <scenepersona short="GLOU.">Richard Duke of Gloucester</scenepersona>
         <scenepersona short="RIV.">Lord Rivers</scenepersona>
         <scenepersona short="DOR.">Marquess of Dorset</scenepersona>
         <scenepersona short="GREY.">Lord Grey</scenepersona>
-        <scenepersona short="BUCK.">Buckingham</scenepersona>
         <scenepersona short="STAN.">Lord Stanley</scenepersona>
-        <scenepersona short="GLOU.">Richard Duke of Gloucester</scenepersona>
         <scenepersona short="HAST.">Lord Hastings</scenepersona>
         <scenepersona short="Q. MARG.">Queen Margaret</scenepersona>
         <scenepersona short="CATE.">Catesby</scenepersona>
-        <scenepersona short="BOTH 1. MUR. AND 2. MUR.">Murderers</scenepersona>
+        <scenepersona short="1. MUR.">First Murderer</scenepersona>
+        <scenepersona short="2. MUR.">Second Murderer</scenepersona>
       </scenepersonae>
       <stage sgn="440.02" sn="0.01">
         <dir>Enter the Queen Mother Elizabeth, Lord Rivers, Marquess of Dorset, and Lord Grey.</dir>
@@ -2045,7 +2046,7 @@
         <l gn="760" n="317" form="verse">So do I ever&#8288;&#8212;</l>
         <stage sgn="760.01" sn="317.01">
           <dir>Speaks to himself.</dir>
-          <action type="action">
+          <action type="aside">
             <actor>GLOU.</actor>
           </action>
         </stage>
@@ -2104,7 +2105,8 @@
         <stage sgn="781.01" sn="337.01">
           <dir>Enter two Murderers.</dir>
           <action type="enter">
-            <actor>BOTH 1. MUR. AND 2. MUR.</actor>
+            <actor>1. MUR.</actor>
+            <actor>2. MUR.</actor>
           </action>
         </stage>
         <l gn="782" n="338" form="verse">But soft, here come my executioners.</l>
@@ -2152,7 +2154,8 @@
         <dir>Exeunt.</dir>
         <action type="exit">
           <actor>GLOU.</actor>
-          <actor>BOTH 1. MUR. AND 2. MUR.</actor>
+          <actor>1. MUR.</actor>
+          <actor>2. MUR.</actor>
         </action>
       </stage>
     </scene>
@@ -2161,9 +2164,10 @@
       <scenelocation>The Tower of London.</scenelocation>
       <scenepersonae>
         <scenepersona short="CLAR.">Clarence</scenepersona>
-        <scenepersona short="KEEP.">Keeper</scenepersona>
         <scenepersona short="BRAK.">Brakenbury</scenepersona>
-        <scenepersona short="BOTH 1. MUR. AND 2. MUR.">Murderers</scenepersona>
+        <scenepersona short="1. MUR.">First Murderer</scenepersona>
+        <scenepersona short="2. MUR.">Second Murderer</scenepersona>
+        <scenepersona short="KEEP.">Keeper</scenepersona>
       </scenepersonae>
       <stage sgn="799.02" sn="0.01">
         <dir>Enter Clarence and Keeper.</dir>
@@ -2265,7 +2269,7 @@
         <l gn="864" n="65" form="verse">I am afraid (methinks) to hear you tell it.</l>
       </sp>
       <sp>
-        <speaker long="Keeper in the Tower">KEEP.</speaker>
+        <speaker long="George, Duke of Clarence">CLAR.</speaker>
         <l gn="865" n="66" form="verse">Ah, Keeper, Keeper, I have done these things</l>
         <l gn="866" n="67" form="verse">(That now give evidence against my soul)</l>
         <l gn="867" n="68" form="verse">For Edward&#8217;s sake, and see how he requites me!</l>
@@ -2306,7 +2310,8 @@
       <stage sgn="882.01" sn="83.01">
         <dir>Enter two Murderers.</dir>
         <action type="enter">
-          <actor>BOTH 1. MUR. AND 2. MUR.</actor>
+          <actor>1. MUR.</actor>
+          <actor>2. MUR.</actor>
         </action>
       </stage>
       <sp>
@@ -2331,7 +2336,7 @@
       </sp>
       <stage sgn="887.01" sn="88.01">
         <dir>Brakenbury reads it.</dir>
-        <action type="action">
+        <action type="read">
           <actor>BRAK.</actor>
         </action>
       </stage>
@@ -2803,16 +2808,16 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>London. The palace.</scenelocation>
       <scenepersonae>
-        <scenepersona short="K. EDW.">King Edward</scenepersona>
         <scenepersona short="Q. ELIZ.">Queen Elizabeth</scenepersona>
+        <scenepersona short="BUCK.">Buckingham</scenepersona>
+        <scenepersona short="GLOU.">Gloucester</scenepersona>
+        <scenepersona short="K. EDW.">King Edward</scenepersona>
         <scenepersona short="DOR.">Lord Marquess Dorset</scenepersona>
         <scenepersona short="RIV.">Rivers</scenepersona>
         <scenepersona short="HAST.">Hastings</scenepersona>
         <scenepersona short="CATE.">Catesby</scenepersona>
-        <scenepersona short="BUCK.">Buckingham</scenepersona>
         <scenepersona short="GREY.">Grey</scenepersona>
         <scenepersona short="RAT.">Ratcliffe</scenepersona>
-        <scenepersona short="GLOU.">Gloucester</scenepersona>
         <scenepersona short="STAN.">Stanley</scenepersona>
       </scenepersonae>
       <stage sgn="1052.02" sn="0.01">
@@ -3119,6 +3124,7 @@
           <actor>RIV.</actor>
           <actor>CATE.</actor>
           <actor>GREY.</actor>
+          <actor>HAST.</actor>
         </action>
       </stage>
       <sp>
@@ -3137,7 +3143,6 @@
       <stage sgn="1194.01" sn="142.01">
         <dir>Exeunt.</dir>
         <action type="exit">
-          <actor>HAST.</actor>
           <actor>STAN.</actor>
           <actor>GLOU.</actor>
           <actor>BUCK.</actor>
@@ -3149,14 +3154,14 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>London. The palace.</scenelocation>
       <scenepersonae>
+        <scenepersona short="Q. ELIZ.">Queen Elizabeth</scenepersona>
+        <scenepersona short="GLOU.">Richard of Gloucester</scenepersona>
+        <scenepersona short="BUCK.">Buckingham</scenepersona>
         <scenepersona short="DUCH.">Duchess of York</scenepersona>
         <scenepersona short="EDW.">Edward Plantagenet</scenepersona>
         <scenepersona short="MARG.">Margaret Plantagenet</scenepersona>
-        <scenepersona short="Q. ELIZ.">Queen Elizabeth</scenepersona>
         <scenepersona short="RIV.">Rivers</scenepersona>
         <scenepersona short="DOR.">Dorset</scenepersona>
-        <scenepersona short="GLOU.">Richard of Gloucester</scenepersona>
-        <scenepersona short="BUCK.">Buckingham</scenepersona>
         <scenepersona short="STAN.">Earl of Derby</scenepersona>
         <scenepersona short="HAST.">Hastings</scenepersona>
         <scenepersona short="RAT.">Ratcliffe</scenepersona>
@@ -3648,10 +3653,10 @@
       <scenetitle>Scene 4</scenetitle>
       <scenelocation>London. The palace.</scenelocation>
       <scenepersonae>
-        <scenepersona short="ARCH.">Archbishop of York</scenepersona>
-        <scenepersona short="YORK.">Duke of York</scenepersona>
         <scenepersona short="Q. ELIZ.">Queen Elizabeth</scenepersona>
+        <scenepersona short="YORK.">Duke of York</scenepersona>
         <scenepersona short="DUCH.">Duchess of York</scenepersona>
+        <scenepersona short="ARCH.">Archbishop of York</scenepersona>
         <scenepersona short="MESS. QUEEN.">Messenger to the Queen</scenepersona>
       </scenepersonae>
       <stage sgn="1398.02" sn="0.01">
@@ -3877,9 +3882,9 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>London. A street.</scenelocation>
       <scenepersonae>
-        <scenepersona short="PRINCE.">Prince Edward</scenepersona>
         <scenepersona short="GLOU.">Duke of Gloucester</scenepersona>
         <scenepersona short="BUCK.">Duke of Buckingham</scenepersona>
+        <scenepersona short="PRINCE.">Prince Edward</scenepersona>
         <scenepersona short="CARD.">Cardinal Bourchier</scenepersona>
         <scenepersona short="CATE.">Catesby</scenepersona>
         <scenepersona short="MAY.">Lord Mayor</scenepersona>
@@ -4437,13 +4442,13 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>Before Lord Hastings&#8217; house.</scenelocation>
       <scenepersonae>
-        <scenepersona short="STAN. MESS.">Stanley Messenger</scenepersona>
+        <scenepersona short="BUCK.">Buckingham</scenepersona>
         <scenepersona short="HAST.">Lord Hastings</scenepersona>
         <scenepersona short="CATE.">Catesby</scenepersona>
         <scenepersona short="STAN.">Lord Stanley</scenepersona>
+        <scenepersona short="STAN. MESS.">Stanley Messenger</scenepersona>
         <scenepersona short="PURS.">Pursuivant</scenepersona>
         <scenepersona short="PRIEST.">Sir John</scenepersona>
-        <scenepersona short="BUCK.">Buckingham</scenepersona>
       </scenepersonae>
       <stage sgn="1677.02" sn="0.01">
         <dir>Enter a Messenger to the door of Hastings.</dir>
@@ -4817,10 +4822,10 @@
       <scenelocation>Pomfret Castle.</scenelocation>
       <scenepersonae>
         <scenepersona short="RAT.">Sir Richard Ratcliffe</scenepersona>
-        <scenepersona short="HALB.">Halberdiers</scenepersona>
         <scenepersona short="RIV.">Rivers</scenepersona>
         <scenepersona short="GREY.">Grey</scenepersona>
         <scenepersona short="VAUG.">Vaughan</scenepersona>
+        <scenepersona short="HALB.">Halberdiers</scenepersona>
       </scenepersonae>
       <stage sgn="1801.02" sn="0.01">
         <dir>Enter Sir Richard Ratcliffe with Halberdiers, carrying the nobles Rivers, Grey, and Vaughan to death at Pomfret.</dir>
@@ -4913,13 +4918,13 @@
       <scenelocation>The Tower of London.</scenelocation>
       <scenepersonae>
         <scenepersona short="BUCK.">Buckingham</scenepersona>
+        <scenepersona short="GLOU.">Gloucester</scenepersona>
         <scenepersona short="STAN.">Stanley</scenepersona>
         <scenepersona short="HAST.">Hastings</scenepersona>
-        <scenepersona short="ELY.">Bishop of Ely</scenepersona>
         <scenepersona short="NOR.">Norfolk</scenepersona>
         <scenepersona short="RAT.">Ratcliffe</scenepersona>
+        <scenepersona short="ELY.">Bishop of Ely</scenepersona>
         <scenepersona short="LOV.">Lovel</scenepersona>
-        <scenepersona short="GLOU.">Gloucester</scenepersona>
       </scenepersonae>
       <stage sgn="1827.02" sn="0.01">
         <dir>Enter Buckingham, Stanley, Earl of Derby, Hastings, Bishop of Ely, Norfolk, Ratcliffe, Lovel, with others, at a table.</dir>
@@ -5202,8 +5207,8 @@
         <scenepersona short="BUCK.">Buckingham</scenepersona>
         <scenepersona short="MAY.">Mayor</scenepersona>
         <scenepersona short="CATE.">Catesby</scenepersona>
-        <scenepersona short="LOV.">Lovel</scenepersona>
         <scenepersona short="RAT.">Ratcliffe</scenepersona>
+        <scenepersona short="LOV.">Lovel</scenepersona>
       </scenepersonae>
       <stage sgn="1934.02" sn="0.01">
         <dir>Enter Richard of Gloucester and Buckingham in rotten armor, marvelous ill-favored.</dir>
@@ -5497,11 +5502,11 @@
         <scenepersona short="GLOU.">Richard of Gloucester</scenepersona>
         <scenepersona short="BUCK.">Buckingham</scenepersona>
         <scenepersona short="MAY.">Mayor</scenepersona>
+        <scenepersona short="CATE.">Catesby</scenepersona>
         <scenepersona short="ALD.">Aldermen</scenepersona>
         <scenepersona short="1. CIT.">First Citizen</scenepersona>
         <scenepersona short="2. CIT.">Second Citizen</scenepersona>
         <scenepersona short="3. CIT.">Third Citizen</scenepersona>
-        <scenepersona short="CATE.">Catesby</scenepersona>
         <scenepersona short="TWO BISH.">Two Bishops</scenepersona>
       </scenepersonae>
       <stage sgn="2057.02" sn="0.01">
@@ -5915,7 +5920,7 @@
           <action type="enter">
             <actor>BUCK.</actor>
             <actor>MAY.</actor>
-            <actor>Aldermen of London</actor>
+            <actor>ALD.</actor>
             <actor>1. CIT.</actor>
             <actor>2. CIT.</actor>
             <actor>3. CIT.</actor>
@@ -5982,7 +5987,7 @@
           <actor>TWO BISH.</actor>
           <actor>BUCK.</actor>
           <actor>MAY.</actor>
-          <actor>Aldermen of London</actor>
+          <actor>ALD.</actor>
           <actor>1. CIT.</actor>
           <actor>2. CIT.</actor>
           <actor>3. CIT.</actor>
@@ -6273,10 +6278,10 @@
         <scenepersona short="BUCK.">Buckingham</scenepersona>
         <scenepersona short="CATE.">Catesby</scenepersona>
         <scenepersona short="RAT.">Ratcliffe</scenepersona>
-        <scenepersona short="LOV.">Lovel</scenepersona>
-        <scenepersona short="PAGE.">Page</scenepersona>
         <scenepersona short="STAN.">Stanley</scenepersona>
         <scenepersona short="TYR.">Sir James Tyrrel</scenepersona>
+        <scenepersona short="LOV.">Lovel</scenepersona>
+        <scenepersona short="PAGE.">Page</scenepersona>
       </scenepersonae>
       <stage sgn="2410.02" sn="0.01">
         <dir>Sound a sennet. Enter Richard in pomp, crowned; Buckingham, Catesby, Ratcliffe, Lovel, a Page, and others.</dir>
@@ -6678,8 +6683,8 @@
       <scenetitle>Scene 3</scenetitle>
       <scenelocation>London. The palace.</scenelocation>
       <scenepersonae>
-        <scenepersona short="TYR.">Tyrrel</scenepersona>
         <scenepersona short="K. RICH." alias="GLOU.">King Richard</scenepersona>
+        <scenepersona short="TYR.">Tyrrel</scenepersona>
         <scenepersona short="RAT.">Ratcliffe</scenepersona>
       </scenepersonae>
       <stage sgn="2538.02" sn="0.01">
@@ -6820,10 +6825,10 @@
       <scenetitle>Scene 4</scenetitle>
       <scenelocation>London. Before the palace.</scenelocation>
       <scenepersonae>
-        <scenepersona short="Q. MARG.">Queen Margaret</scenepersona>
-        <scenepersona short="DUCH.">Duchess of York</scenepersona>
         <scenepersona short="Q. ELIZ.">Queen Elizabeth</scenepersona>
         <scenepersona short="K. RICH." alias="GLOU.">King Richard</scenepersona>
+        <scenepersona short="Q. MARG.">Queen Margaret</scenepersona>
+        <scenepersona short="DUCH.">Duchess of York</scenepersona>
         <scenepersona short="RAT.">Ratcliffe</scenepersona>
         <scenepersona short="CATE.">Catesby</scenepersona>
         <scenepersona short="STAN.">Lord Stanley</scenepersona>
@@ -8167,8 +8172,8 @@
       <scenelocation>Salisbury. An open place.</scenelocation>
       <scenepersonae>
         <scenepersona short="BUCK.">Buckingham</scenepersona>
-        <scenepersona short="HALB.">Halberdiers/Officers</scenepersona>
         <scenepersona short="SHER.">Sheriff</scenepersona>
+        <scenepersona short="HALB.">Halberdiers/Officers</scenepersona>
       </scenepersonae>
       <stage sgn="3176.02" sn="0.01">
         <dir>Enter Buckingham, with Halberds and the Sheriff, led to execution.</dir>
@@ -8306,34 +8311,33 @@
       <scenelocation>Bosworth Field.</scenelocation>
       <scenepersonae>
         <scenepersona short="K. RICH." alias="GLOU.">King Richard</scenepersona>
+        <scenepersona short="GHOST OF BUCK." alias="BUCK.">Ghost of Buckingham</scenepersona>
         <scenepersona short="NOR.">Norfolk</scenepersona>
         <scenepersona short="RAT.">Ratcliffe</scenepersona>
-        <scenepersona short="SUR.">Earl of Surrey</scenepersona>
-        <scenepersona short="SOLDIERS.">Soldiers</scenepersona>
         <scenepersona short="RICHM.">Richmond</scenepersona>
-        <scenepersona short="BRAND.">Sir William Brandon</scenepersona>
-        <scenepersona short="OXF.">Oxford</scenepersona>
         <scenepersona short="DOR.">Dorset</scenepersona>
-        <scenepersona short="BLUNT.">Blunt</scenepersona>
-        <scenepersona short="HERB.">Herbert</scenepersona>
         <scenepersona short="CATE.">Catesby</scenepersona>
         <scenepersona short="STAN.">Stanley</scenepersona>
-        <scenepersona short="GHOST OF ED.">Ghost of Prince Edward of Lancaster</scenepersona>
-        <scenepersona short="GHOST OF HENRY.">Ghost of King Henry VI</scenepersona>
         <scenepersona short="GHOST OF C." alias="CLAR.">Ghost of Clarence</scenepersona>
         <scenepersona short="GHOST OF R." alias="RIV.">Ghost of Rivers</scenepersona>
         <scenepersona short="GHOST OF G." alias="GREY.">Ghost of Grey</scenepersona>
-        <scenepersona short="GHOST OF V." alias="VAUG.">Ghost of Vaughan</scenepersona>
-        <scenepersona short="GHOSTS. PRINC.">Ghosts of two young Princes</scenepersona>
         <scenepersona short="GHOST OF EDWARD." alias="PRINCE.">Ghost of Prince Edward of Wales</scenepersona>
         <scenepersona short="GHOST OF RICHARD." alias="YORK.">Ghost of Prince Richard of York</scenepersona>
         <scenepersona short="GHOST OF H." alias="HAST.">Ghost of Hastings</scenepersona>
         <scenepersona short="GHOST OF LADY" alias="ANNE.">Ghost of Lady Anne</scenepersona>
-        <scenepersona short="GHOST OF BUCK." alias="BUCK.">Ghost of Buckingham</scenepersona>
+        <scenepersona short="SUR.">Earl of Surrey</scenepersona>
+        <scenepersona short="OXF.">Oxford</scenepersona>
+        <scenepersona short="BLUNT.">Blunt</scenepersona>
+        <scenepersona short="HERB.">Herbert</scenepersona>
+        <scenepersona short="GHOST OF ED.">Ghost of Prince Edward of Lancaster</scenepersona>
+        <scenepersona short="GHOST OF HENRY.">Ghost of King Henry VI</scenepersona>
+        <scenepersona short="GHOST OF V." alias="VAUG.">Ghost of Vaughan</scenepersona>
         <scenepersona short="1. LORD. RICH.">First Lord to Richmond</scenepersona>
         <scenepersona short="2. LORD. RICH.">Second Lord to Richmond</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
         <scenepersona short="5. MESS.">Fifth Messenger</scenepersona>
+        <scenepersona short="BRAND.">Sir William Brandon</scenepersona>
+        <scenepersona short="SOLDIERS.">Soldiers</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="3229.02" sn="0.01">
         <dir>Enter at one door King Richard, in arms, with Norfolk, Ratcliffe, and the Earl of Surrey, with others.</dir>
@@ -8342,7 +8346,7 @@
           <actor>NOR.</actor>
           <actor>RAT.</actor>
           <actor>SUR.</actor>
-          <actor>Soldiers</actor>
+          <actor>SOLDIERS.</actor>
         </action>
       </stage>
       <sp>
@@ -8376,7 +8380,7 @@
         <stage sgn="3237.01" sn="8.01">
           <dir>Soldiers begin to set up the King&#8217;s tent.</dir>
           <action type="action">
-            <actor>Soldiers</actor>
+            <actor>SOLDIERS.</actor>
           </action>
         </stage>
         <l gn="3238" n="9" form="verse">But where tomorrow? Well, all&#8217;s one for that.</l>
@@ -8404,7 +8408,7 @@
           <actor>NOR.</actor>
           <actor>RAT.</actor>
           <actor>SUR.</actor>
-          <actor>Soldiers</actor>
+          <actor>SOLDIERS.</actor>
         </action>
       </stage>
       <stage sgn="3248.02" sn="19.02">
@@ -8416,7 +8420,7 @@
           <actor>DOR.</actor>
           <actor>BLUNT.</actor>
           <actor>HERB.</actor>
-          <actor>Soldiers</actor>
+          <actor>SOLDIERS.</actor>
         </action>
       </stage>
       <sp>
@@ -8656,7 +8660,7 @@
             <actor>DOR.</actor>
             <actor>HERB.</actor>
             <actor>STAN.</actor>
-            <actor>Soldiers</actor>
+            <actor>SOLDIERS.</actor>
           </action>
         </stage>
         <l gn="3343" n="109" form="verse">O Thou whose captain I account myself,</l>
@@ -9145,7 +9149,7 @@
         <action type="enter">
           <actor alias="GLOU.">K. RICH.</actor>
           <actor>RAT.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -9333,7 +9337,7 @@
         <action type="exit">
           <actor alias="GLOU.">K. RICH.</actor>
           <actor>RAT.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
           <actor>NOR.</actor>
           <actor>5. MESS.</actor>
         </action>
@@ -9343,9 +9347,9 @@
       <scenetitle>Scene 4</scenetitle>
       <scenelocation>Another part of Bosworth Field.</scenelocation>
       <scenepersonae>
+        <scenepersona short="K. RICH." alias="GLOU.">King Richard</scenepersona>
         <scenepersona short="NOR.">Norfolk</scenepersona>
         <scenepersona short="CATE.">Catesby</scenepersona>
-        <scenepersona short="K. RICH." alias="GLOU.">King Richard</scenepersona>
       </scenepersonae>
       <stage sgn="3590.02" sn="0.01">
         <dir>Alarum. Excursions. Enter Norfolk and forces fighting; to him Catesby.</dir>

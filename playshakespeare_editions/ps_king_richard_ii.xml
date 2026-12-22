@@ -11,7 +11,7 @@
     <title type="translated" xml:lang="da">Richard II</title>
     <title type="translated" xml:lang="nl">Koning Richard II</title>
     <title type="translated" xml:lang="fr">Richard II</title>
-    <title type="translated" xml:lang="de">König Richard 2</title>
+    <title type="translated" xml:lang="de">König Richard II</title>
     <title type="translated" xml:lang="el">Βασιλιάς Ριχάρδος ο Β'</title>
     <title type="translated" xml:lang="hi">राजा रिचर्ड द्वितीय</title>
     <title type="translated" xml:lang="hu">II. Richárd király</title>
@@ -20,7 +20,7 @@
     <title type="translated" xml:lang="lv">Ričards II</title>
     <title type="translated" xml:lang="pt">Ricardo II, A trag&#233;dia do Rei Ricardo II</title>
     <title type="translated" xml:lang="sr">Kralj Ričard Drugi</title>
-    <title type="translated" xml:lang="sk">Král Richard II.</title>
+    <title type="translated" xml:lang="sk">Kráľ Richard II.</title>
     <title type="translated" xml:lang="sw">Mfalme Richard wa 2</title>
     <title type="translated" xml:lang="es">El Rey Ricardo II</title>
     <title type="translated" xml:lang="uk">Річард II</title>
@@ -33,13 +33,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="King Richard II">
@@ -249,19 +249,19 @@
       <scenelocation>London. King Richard&#8217;s palace.</scenelocation>
       <scenepersonae>
         <scenepersona short="K. RICH.">King Richard</scenepersona>
+        <scenepersona short="BULL.">Bullingbrook</scenepersona>
         <scenepersona short="GAUNT.">John of Gaunt</scenepersona>
+        <scenepersona short="MOW.">Mowbray</scenepersona>
         <scenepersona short="NOBLES.">Nobles</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
-        <scenepersona short="BULL.">Bullingbrook</scenepersona>
-        <scenepersona short="MOW.">Mowbray</scenepersona>
       </scenepersonae>
       <stage sgn="0.01" sn="0.01">
         <dir>Enter King Richard, John of Gaunt, with other Nobles and Attendants.</dir>
         <action type="enter">
           <actor>K. RICH.</actor>
           <actor>GAUNT.</actor>
-          <actor>Nobles</actor>
-          <actor>Attendants</actor>
+          <actor>NOBLES.</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -575,8 +575,8 @@
         <dir>Exeunt.</dir>
         <action type="exit">
           <actor>K. RICH.</actor>
-          <actor>Nobles</actor>
-          <actor>Attendants</actor>
+          <actor>NOBLES.</actor>
+          <actor>ATTENDANTS.</actor>
           <actor>BULL.</actor>
           <actor>MOW.</actor>
         </action>
@@ -706,9 +706,10 @@
       <scenetitle>Scene 3</scenetitle>
       <scenelocation>The lists at Coventry.</scenelocation>
       <scenepersonae>
+        <scenepersona short="K. RICH.">King Richard</scenepersona>
+        <scenepersona short="BULL.">Duke Henry of Herford</scenepersona>
         <scenepersona short="MAR.">Lord Marshal</scenepersona>
         <scenepersona short="AUM.">Duke Aumerle</scenepersona>
-        <scenepersona short="K. RICH.">King Richard</scenepersona>
         <scenepersona short="GAUNT.">Gaunt</scenepersona>
         <scenepersona short="BUSHY.">Bushy</scenepersona>
         <scenepersona short="BAGOT.">Bagot</scenepersona>
@@ -716,7 +717,6 @@
         <scenepersona short="MOW.">Thomas Mowbray, Duke of Norfolk</scenepersona>
         <scenepersona short="1. HER.">First Herald</scenepersona>
         <scenepersona short="2. HER.">Second Herald</scenepersona>
-        <scenepersona short="BULL.">Duke Henry of Herford</scenepersona>
         <scenepersona short="OFFICER.">Officer</scenepersona>
       </scenepersonae>
       <stage sgn="281.02" sn="0.01">
@@ -1170,6 +1170,9 @@
         <dir>Flourish. Exit with his Train.</dir>
         <action type="exit">
           <actor>K. RICH.</actor>
+          <actor>BUSHY.</actor>
+          <actor>BAGOT.</actor>
+          <actor>GREEN.</actor>
         </action>
       </stage>
       <sp>
@@ -1287,9 +1290,6 @@
           <actor>MAR.</actor>
           <actor>AUM.</actor>
           <actor>GAUNT.</actor>
-          <actor>BUSHY.</actor>
-          <actor>BAGOT.</actor>
-          <actor>GREEN.</actor>
           <actor>1. HER.</actor>
           <actor>BULL.</actor>
           <actor>2. HER.</actor>
@@ -1446,25 +1446,25 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Ely House.</scenelocation>
       <scenepersonae>
-        <scenepersona short="GAUNT.">John of Gaunt</scenepersona>
         <scenepersona short="YORK.">Duke of York</scenepersona>
         <scenepersona short="K. RICH.">King Richard</scenepersona>
+        <scenepersona short="GAUNT.">John of Gaunt</scenepersona>
         <scenepersona short="QUEEN.">Queen</scenepersona>
         <scenepersona short="AUM.">Aumerle</scenepersona>
         <scenepersona short="BUSHY.">Bushy</scenepersona>
         <scenepersona short="GREEN.">Green</scenepersona>
         <scenepersona short="BAGOT.">Bagot</scenepersona>
         <scenepersona short="ROSS.">Ross</scenepersona>
+        <scenepersona short="NORTH.">Northumberland</scenepersona>
         <scenepersona short="WILLO.">Willoughby</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
-        <scenepersona short="NORTH.">Northumberland</scenepersona>
       </scenepersonae>
       <stage sgn="656.02" sn="0.01">
         <dir>Enter John of Gaunt, sick, with the Duke of York, etc.</dir>
         <action type="enter">
           <actor>GAUNT.</actor>
           <actor>YORK.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -1680,7 +1680,7 @@
         <dir>Exit, borne off by his Attendants.</dir>
         <action type="exit">
           <actor>GAUNT.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -1997,11 +1997,11 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>Windsor Castle.</scenelocation>
       <scenepersonae>
+        <scenepersona short="YORK.">York</scenepersona>
         <scenepersona short="QUEEN.">Queen</scenepersona>
         <scenepersona short="BUSHY.">Bushy</scenepersona>
         <scenepersona short="BAGOT.">Bagot</scenepersona>
         <scenepersona short="GREEN.">Green</scenepersona>
-        <scenepersona short="YORK.">York</scenepersona>
         <scenepersona short="SERV.">Servingman</scenepersona>
       </scenepersonae>
       <stage sgn="959.02" sn="0.01">
@@ -2320,12 +2320,12 @@
       <scenelocation>Wilds in Gloucestershire.</scenelocation>
       <scenepersonae>
         <scenepersona short="BULL.">Duke Henry of Herford</scenepersona>
+        <scenepersona short="YORK.">York</scenepersona>
         <scenepersona short="NORTH.">Northumberland</scenepersona>
         <scenepersona short="PERCY.">Harry Percy</scenepersona>
         <scenepersona short="ROSS.">Ross</scenepersona>
         <scenepersona short="WILLO.">Willoughby</scenepersona>
         <scenepersona short="BERK.">Berkeley</scenepersona>
-        <scenepersona short="YORK.">York</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="1111.02" sn="0.01">
@@ -2669,7 +2669,7 @@
           <actor>WILLO.</actor>
           <actor>BERK.</actor>
           <actor>YORK.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
     </scene>
@@ -2748,9 +2748,9 @@
         <scenepersona short="NORTH.">Northumberland</scenepersona>
         <scenepersona short="ROSS.">Ross</scenepersona>
         <scenepersona short="PERCY.">Percy</scenepersona>
-        <scenepersona short="WILLO.">Willoughby</scenepersona>
         <scenepersona short="BUSHY.">Bushy</scenepersona>
         <scenepersona short="GREEN.">Green</scenepersona>
+        <scenepersona short="WILLO.">Willoughby</scenepersona>
       </scenepersonae>
       <stage sgn="1307.02" sn="0.01">
         <dir>Enter Bullingbrook, Duke of Herford, York, Northumberland, Ross, Percy, Willoughby, with Bushy and Green prisoners.</dir>
@@ -2853,9 +2853,9 @@
         <scenepersona short="K. RICH.">King Richard</scenepersona>
         <scenepersona short="AUM.">Aumerle</scenepersona>
         <scenepersona short="CAR.">Bishop of Carlisle</scenepersona>
-        <scenepersona short="SOLDIERS.">Soldiers</scenepersona>
         <scenepersona short="SAL.">Salisbury</scenepersona>
         <scenepersona short="SCROOP.">Scroop</scenepersona>
+        <scenepersona short="SOLDIERS.">Soldiers</scenepersona>
       </scenepersonae>
       <stage sgn="1351.02" sn="0.01">
         <dir>Drums: flourish and colors. Enter the King, Aumerle, the Bishop of Carlisle, and Soldiers.</dir>
@@ -2863,7 +2863,7 @@
           <actor>K. RICH.</actor>
           <actor>AUM.</actor>
           <actor>CAR.</actor>
-          <actor>Soldiers</actor>
+          <actor>SOLDIERS.</actor>
         </action>
       </stage>
       <sp>
@@ -3198,7 +3198,7 @@
           <actor>K. RICH.</actor>
           <actor>AUM.</actor>
           <actor>CAR.</actor>
-          <actor>Soldiers</actor>
+          <actor>SOLDIERS.</actor>
           <actor>SAL.</actor>
           <actor>SCROOP.</actor>
         </action>
@@ -3210,14 +3210,14 @@
       <scenepersonae>
         <scenepersona short="BULL.">Bullingbrook</scenepersona>
         <scenepersona short="YORK.">York</scenepersona>
-        <scenepersona short="NORTH.">Northumberland</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
-        <scenepersona short="PERCY.">Harry Percy</scenepersona>
         <scenepersona short="K. RICH.">King Richard</scenepersona>
+        <scenepersona short="NORTH.">Northumberland</scenepersona>
+        <scenepersona short="PERCY.">Harry Percy</scenepersona>
         <scenepersona short="CAR.">Carlisle</scenepersona>
         <scenepersona short="AUM.">Aumerle</scenepersona>
         <scenepersona short="SCROOP.">Scroop</scenepersona>
         <scenepersona short="SAL.">Salisbury</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="1571.02" sn="0.01">
         <dir>Enter, with Drum and Colors, Bullingbrook, York, Northumberland, Attendants, and forces.</dir>
@@ -3225,7 +3225,7 @@
           <actor>BULL.</actor>
           <actor>YORK.</actor>
           <actor>NORTH.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -3633,7 +3633,7 @@
           <actor>BULL.</actor>
           <actor>YORK.</actor>
           <actor>NORTH.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
           <actor>PERCY.</actor>
           <actor>K. RICH.</actor>
           <actor>CAR.</actor>
@@ -3892,19 +3892,19 @@
       <scenelocation>Westminster Hall.</scenelocation>
       <scenepersonae>
         <scenepersona short="BULL.">Bullingbrook</scenepersona>
+        <scenepersona short="YORK.">York</scenepersona>
+        <scenepersona short="K. RICH.">King Richard</scenepersona>
         <scenepersona short="AUM.">Aumerle</scenepersona>
         <scenepersona short="NORTH.">Northumberland</scenepersona>
         <scenepersona short="PERCY.">Percy</scenepersona>
         <scenepersona short="FITZ.">Fitzwater</scenepersona>
-        <scenepersona short="SURREY.">Surrey</scenepersona>
         <scenepersona short="CAR.">Bishop of Carlisle</scenepersona>
         <scenepersona short="ABBOT.">Abbot of Westminster</scenepersona>
+        <scenepersona short="BAGOT.">Sir John Bagot</scenepersona>
+        <scenepersona short="SURREY.">Surrey</scenepersona>
         <scenepersona short="ANOTHER LORD.">Another Lord</scenepersona>
         <scenepersona short="1. HER.">First Herald</scenepersona>
         <scenepersona short="OFFICERS.">Officers</scenepersona>
-        <scenepersona short="BAGOT.">Sir John Bagot</scenepersona>
-        <scenepersona short="YORK.">York</scenepersona>
-        <scenepersona short="K. RICH.">King Richard</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="1896.02" sn="0.01">
@@ -3928,7 +3928,7 @@
         <stage sgn="1897.01" sn="1.01">
           <dir>Enter Officers with Bagot.</dir>
           <action type="enter">
-            <actor>Officers</actor>
+            <actor>OFFICERS.</actor>
             <actor>BAGOT.</actor>
           </action>
         </stage>
@@ -4122,7 +4122,7 @@
         <dir>Enter York attended.</dir>
         <action type="enter">
           <actor>YORK.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -4199,7 +4199,7 @@
         <dir>Exit.</dir>
         <action type="exit">
           <actor>YORK.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -4214,7 +4214,7 @@
         <action type="enter">
           <actor>K. RICH.</actor>
           <actor>YORK.</actor>
-          <actor>Attendant</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -4382,7 +4382,7 @@
       <stage sgn="2168.01" sn="268.01">
         <dir>Exit an Attendant.</dir>
         <action type="exit">
-          <actor>Attendant</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -4409,7 +4409,7 @@
         <stage sgn="2175.01" sn="275.01">
           <dir>Enter Attendant with a glass.</dir>
           <action type="enter">
-            <actor>Attendant</actor>
+            <actor>ATTENDANTS.</actor>
           </action>
         </stage>
         <l gn="2176" n="276" form="verse">Give me that glass, and therein will I read.</l>
@@ -4505,8 +4505,8 @@
         <action type="exit">
           <actor>K. RICH.</actor>
           <actor>ANOTHER LORD.</actor>
-          <actor>Attendant</actor>
-          <actor>Officers</actor>
+          <actor>ATTENDANTS.</actor>
+          <actor>OFFICERS.</actor>
         </action>
       </stage>
       <sp>
@@ -4569,17 +4569,17 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>London. A street leading to the Tower.</scenelocation>
       <scenepersonae>
-        <scenepersona short="QUEEN.">Queen</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
         <scenepersona short="K. RICH.">King Richard</scenepersona>
-        <scenepersona short="GUARD.">Guard</scenepersona>
+        <scenepersona short="QUEEN.">Queen</scenepersona>
         <scenepersona short="NORTH.">Northumberland</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
+        <scenepersona short="GUARD.">Guard</scenepersona>
       </scenepersonae>
       <stage sgn="2236.02" sn="0.01">
         <dir>Enter the Queen with her Attendants.</dir>
         <action type="enter">
           <actor>QUEEN.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -4594,7 +4594,7 @@
           <dir>Enter Richard and Guard.</dir>
           <action type="enter">
             <actor>K. RICH.</actor>
-            <actor>Guard</actor>
+            <actor>GUARD.</actor>
           </action>
         </stage>
         <l gn="2243" n="7" form="verse">But soft, but see, or rather do not see,</l>
@@ -4755,9 +4755,9 @@
         <dir>Exeunt.</dir>
         <action type="exit">
           <actor>QUEEN.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
           <actor>K. RICH.</actor>
-          <actor>Guard</actor>
+          <actor>GUARD.</actor>
           <actor>NORTH.</actor>
         </action>
       </stage>
@@ -4930,7 +4930,7 @@
         <l gn="2413" n="71" form="verse">I will be satisfied, let me see it, I say.</l>
         <stage sgn="2413.01" sn="71.01">
           <dir>He plucks it out of his bosom and reads it.</dir>
-          <action type="action">
+          <action type="read">
             <actor>YORK.</actor>
           </action>
         </stage>
@@ -4946,7 +4946,7 @@
         <stage sgn="2416.01" sn="74.01">
           <dir>Enter a Servant.</dir>
           <action type="enter">
-            <actor>Servant</actor>
+            <actor>SERVANT.</actor>
           </action>
         </stage>
         <l gn="2417" n="74" form="verse" rend="indent(5)">Saddle my horse.</l>
@@ -4962,7 +4962,7 @@
         <stage sgn="2420.01" sn="77.01">
           <dir>Exit Servant.</dir>
           <action type="exit">
-            <actor>Servant</actor>
+            <actor>SERVANT.</actor>
           </action>
         </stage>
         <l gn="2421" n="78" form="verse">Now by mine honor, by my life, by my troth,</l>
@@ -4996,7 +4996,7 @@
       <stage sgn="2429.01" sn="84.01">
         <dir>His Man enters with his boots.</dir>
         <action type="enter">
-          <actor>Man</actor>
+          <actor>MAN.</actor>
         </action>
       </stage>
       <sp>
@@ -5011,11 +5011,11 @@
       <stage sgn="2432.01" sn="87.01">
         <dir>His Man helps him on with his boots and exit.</dir>
         <action type="action">
-          <actor>Man</actor>
+          <actor>MAN.</actor>
           <recipient>YORK.</recipient>
         </action>
         <action type="exit">
-          <actor>Man</actor>
+          <actor>MAN.</actor>
         </action>
       </stage>
       <sp>
@@ -5091,18 +5091,18 @@
       <scenelocation>A royal palace.</scenelocation>
       <scenepersonae>
         <scenepersona short="K. HEN." alias="BULL.">King Henry</scenepersona>
-        <scenepersona short="PERCY.">Percy</scenepersona>
-        <scenepersona short="LORDS.">Lords</scenepersona>
-        <scenepersona short="AUM.">Aumerle</scenepersona>
         <scenepersona short="YORK.">Duke of York</scenepersona>
+        <scenepersona short="PERCY.">Percy</scenepersona>
+        <scenepersona short="AUM.">Aumerle</scenepersona>
         <scenepersona short="DUCH. YORK.">Duchess of York</scenepersona>
+        <scenepersona short="LORDS.">Lords</scenepersona>
       </scenepersonae>
       <stage sgn="2465.02" sn="0.01">
         <dir>Enter the King Henry with his nobles Percy and other Lords.</dir>
         <action type="enter">
           <actor alias="BULL.">K. HEN.</actor>
           <actor>PERCY.</actor>
-          <actor>Lords</actor>
+          <actor>LORDS.</actor>
         </action>
       </stage>
       <sp>
@@ -5169,7 +5169,7 @@
           <dir>Exeunt Percy and Lords.</dir>
           <action type="exit">
             <actor>PERCY.</actor>
-            <actor>Lords</actor>
+            <actor>LORDS.</actor>
           </action>
         </stage>
         <l gn="2494" n="29" form="verse">What is the matter with our cousin now?</l>
@@ -5561,9 +5561,9 @@
       <scenelocation>The dungeon of Pomfret Castle.</scenelocation>
       <scenepersonae>
         <scenepersona short="K. RICH.">King Richard</scenepersona>
+        <scenepersona short="EXTON.">Exton</scenepersona>
         <scenepersona short="GROOM.">Groom of the Stable</scenepersona>
         <scenepersona short="KEEP.">Keeper</scenepersona>
-        <scenepersona short="EXTON.">Exton</scenepersona>
         <scenepersona short="1. EXT. SERV.">Exton&#8217;s First Servant</scenepersona>
         <scenepersona short="2. EXT. SERV.">Exton&#8217;s Second Servant</scenepersona>
       </scenepersonae>
@@ -5618,7 +5618,7 @@
         <l gn="2669" n="41" form="verse">With being nothing.</l>
         <stage sgn="2669.01" sn="41.01">
           <dir>The music plays.</dir>
-          <action type="song">
+          <action type="sound">
 	</action>
         </stage>
         <l gn="2670" n="41" form="verse" rend="indent(4)">Music do I hear?</l>
@@ -5828,20 +5828,21 @@
       <scenepersonae>
         <scenepersona short="K. HEN." alias="BULL.">King Henry</scenepersona>
         <scenepersona short="YORK.">Duke of York</scenepersona>
-        <scenepersona short="LORDS.">Lords</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
         <scenepersona short="NORTH.">Northumberland</scenepersona>
         <scenepersona short="FITZ.">Lord Fitzwater</scenepersona>
         <scenepersona short="PERCY.">Harry Percy</scenepersona>
         <scenepersona short="CAR.">Bishop of Carlisle</scenepersona>
         <scenepersona short="EXTON.">Exton</scenepersona>
+        <scenepersona short="LORDS.">Lords</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="2748.02" sn="0.01">
         <dir>Flourish. Enter Bullingbrook, now King Henry, with the Duke of York with other Lords and Attendants.</dir>
         <action type="enter">
           <actor alias="BULL.">K. HEN.</actor>
           <actor>YORK.</actor>
-          <actor>Lords</actor>
+          <actor>LORDS.</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -5917,7 +5918,7 @@
         <dir>Enter Exton with Attendants bearing the coffin.</dir>
         <action type="enter">
           <actor>EXTON.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -5960,8 +5961,8 @@
         <action type="exit">
           <actor alias="BULL.">K. HEN.</actor>
           <actor>YORK.</actor>
-          <actor>Lords</actor>
-          <actor>Attendants</actor>
+          <actor>LORDS.</actor>
+          <actor>ATTENDANTS.</actor>
           <actor>NORTH.</actor>
           <actor>FITZ.</actor>
           <actor>PERCY.</actor>

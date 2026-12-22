@@ -33,13 +33,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="King Lear">
@@ -197,14 +197,14 @@
         <scenepersona short="GLOU.">Gloucester</scenepersona>
         <scenepersona short="EDM.">Edmund</scenepersona>
         <scenepersona short="LEAR.">King Lear</scenepersona>
-        <scenepersona short="CORN.">Cornwall</scenepersona>
-        <scenepersona short="ALB.">Albany</scenepersona>
         <scenepersona short="GON.">Goneril</scenepersona>
         <scenepersona short="REG.">Regan</scenepersona>
+        <scenepersona short="CORN.">Cornwall</scenepersona>
+        <scenepersona short="ALB.">Albany</scenepersona>
         <scenepersona short="COR.">Cordelia</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
         <scenepersona short="FRANCE.">France</scenepersona>
         <scenepersona short="BUR.">Burgundy</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="0.01" sn="0.01">
         <dir>Enter Kent, Gloucester, and Edmund.</dir>
@@ -285,7 +285,7 @@
           <actor>GON.</actor>
           <actor>REG.</actor>
           <actor>COR.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -623,7 +623,7 @@
           <actor>GLOU.</actor>
           <actor>FRANCE.</actor>
           <actor>BUR.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -792,7 +792,7 @@
           <actor>ALB.</actor>
           <actor>GLOU.</actor>
           <actor>BUR.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -1085,7 +1085,7 @@
       </sp>
       <stage sgn="356.01" sn="59.01">
         <dir>Humming these notes.</dir>
-        <action type="song">
+        <action type="sound">
           <actor>EDM.</actor>
         </action>
       </stage>
@@ -1261,12 +1261,12 @@
       <scenepersonae>
         <scenepersona short="KENT." alias="CAIUS.">Earl of Kent</scenepersona>
         <scenepersona short="LEAR.">Lear</scenepersona>
-        <scenepersona short="KNIGHT.">Knights</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
+        <scenepersona short="GON.">Goneril</scenepersona>
         <scenepersona short="OSW.">Oswald</scenepersona>
         <scenepersona short="FOOL.">Fool</scenepersona>
-        <scenepersona short="GON.">Goneril</scenepersona>
         <scenepersona short="ALB.">Albany</scenepersona>
+        <scenepersona short="KNIGHT.">Knights</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="407.02" sn="0.01">
         <dir>Enter Kent disguised as Caius.</dir>
@@ -1291,7 +1291,7 @@
         <action type="enter">
           <actor>LEAR.</actor>
           <actor>KNIGHT.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -1300,7 +1300,7 @@
         <stage sgn="415.01" sn="8.01">
           <dir>Exit an Attendant.</dir>
           <action type="exit">
-            <actor>Attendant</actor>
+            <actor>ATTENDANTS.</actor>
           </action>
         </stage>
         <l gn="416" n="9" form="prose">How now, what art thou?</l>
@@ -1379,7 +1379,7 @@
         <stage sgn="434.01" sn="27.01">
           <dir>Exit an Attendant.</dir>
           <action type="exit">
-            <actor>Attendant</actor>
+            <actor>ATTENDANTS.</actor>
           </action>
         </stage>
         <stage sgn="434.02" sn="27.02">
@@ -1460,14 +1460,14 @@
         <stage sgn="449.01" sn="42.01">
           <dir>Exit an Attendant.</dir>
           <action type="exit">
-            <actor>Attendant</actor>
+            <actor>ATTENDANTS.</actor>
           </action>
         </stage>
         <l gn="450" n="43" form="prose">Go you call hither my Fool.</l>
         <stage sgn="450.01" sn="43.01">
           <dir>Exit another Attendant.</dir>
           <action type="exit">
-            <actor>Attendant</actor>
+            <actor>ATTENDANTS.</actor>
           </action>
         </stage>
         <stage sgn="450.02" sn="43.02">
@@ -2335,12 +2335,12 @@
       <scenelocation>The Earl of Gloucester&#8217;s castle.</scenelocation>
       <scenepersonae>
         <scenepersona short="EDM.">Edmund</scenepersona>
-        <scenepersona short="CUR.">Curan</scenepersona>
         <scenepersona short="EDG.">Edgar</scenepersona>
         <scenepersona short="GLOU.">Gloucester</scenepersona>
-        <scenepersona short="SERVANTS.">Servants</scenepersona>
-        <scenepersona short="CORN.">Cornwall</scenepersona>
         <scenepersona short="REG.">Regan</scenepersona>
+        <scenepersona short="CORN.">Cornwall</scenepersona>
+        <scenepersona short="CUR.">Curan</scenepersona>
+        <scenepersona short="SERVANTS.">Servants</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="712.02" sn="0.01">
@@ -2443,7 +2443,7 @@
         <dir>Enter Gloucester, and Servants with torches.</dir>
         <action type="enter">
           <actor>GLOU.</actor>
-          <actor>Servants</actor>
+          <actor>SERVANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -2478,7 +2478,7 @@
         <stage sgn="753.01" sn="39.01">
           <dir>Exeunt some Servants.</dir>
           <action type="exit">
-            <actor>Servants</actor>
+            <actor>SERVANTS.</actor>
           </action>
         </stage>
         <l gn="754" n="39" form="verse" rend="indent(5)">By no means what?</l>
@@ -2549,7 +2549,7 @@
         <action type="enter">
           <actor>CORN.</actor>
           <actor>REG.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -2669,7 +2669,7 @@
           <actor>GLOU.</actor>
           <actor>CORN.</actor>
           <actor>REG.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
     </scene>
@@ -2678,11 +2678,11 @@
       <scenelocation>Before Gloucester&#8217;s castle.</scenelocation>
       <scenepersonae>
         <scenepersona short="KENT." alias="CAIUS.">Earl of Kent</scenepersona>
-        <scenepersona short="OSW.">Oswald</scenepersona>
         <scenepersona short="EDM.">Edmund</scenepersona>
-        <scenepersona short="CORN.">Cornwall</scenepersona>
         <scenepersona short="REG.">Regan</scenepersona>
         <scenepersona short="GLOU.">Gloucester</scenepersona>
+        <scenepersona short="OSW.">Oswald</scenepersona>
+        <scenepersona short="CORN.">Cornwall</scenepersona>
         <scenepersona short="SERVANTS.">Servants</scenepersona>
       </scenepersonae>
       <stage sgn="848.02" sn="0.01">
@@ -2802,7 +2802,7 @@
           <actor>CORN.</actor>
           <actor>REG.</actor>
           <actor>GLOU.</actor>
-          <actor>Servants</actor>
+          <actor>SERVANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -3039,7 +3039,7 @@
           <actor>CORN.</actor>
           <actor>REG.</actor>
           <actor>EDM.</actor>
-          <actor>Servants</actor>
+          <actor>SERVANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -3154,15 +3154,15 @@
       <scenelocation>Before Gloucester&#8217;s castle.</scenelocation>
       <scenepersonae>
         <scenepersona short="LEAR.">Lear</scenepersona>
-        <scenepersona short="FOOL.">Fool</scenepersona>
-        <scenepersona short="1. GENT.">First Gentleman</scenepersona>
         <scenepersona short="KENT." alias="CAIUS.">Earl of Kent</scenepersona>
         <scenepersona short="GLOU.">Gloucester</scenepersona>
-        <scenepersona short="CORN.">Cornwall</scenepersona>
         <scenepersona short="REG.">Regan</scenepersona>
-        <scenepersona short="SERVANTS.">Servants</scenepersona>
-        <scenepersona short="OSW.">Oswald</scenepersona>
         <scenepersona short="GON.">Goneril</scenepersona>
+        <scenepersona short="FOOL.">Fool</scenepersona>
+        <scenepersona short="CORN.">Cornwall</scenepersona>
+        <scenepersona short="OSW.">Oswald</scenepersona>
+        <scenepersona short="1. GENT.">First Gentleman</scenepersona>
+        <scenepersona short="SERVANTS.">Servants</scenepersona>
       </scenepersonae>
       <stage sgn="1014.02" sn="0.01">
         <dir>Enter Lear, Fool, and First Gentleman. Kent, disguised as Caius, in the stocks.</dir>
@@ -3339,6 +3339,12 @@
       <sp>
         <speaker long="Fool">FOOL.</speaker>
         <l gn="1081" n="57" form="prose" lb="2">We&#8217;ll set thee to school to an ant, to teach thee there&#8217;s no laboring i&#8217; th&#8217; winter. All that follow their noses are led by their eyes but blind men, and there&#8217;s not a nose among twenty but can smell him that&#8217;s stinking. Let go thy hold when a great wheel runs down a hill, lest it break thy neck with following; but the great one that goes upward, let him draw thee after. When a wise man gives thee better counsel, give me mine again, I would have none but knaves follow it, since a fool gives it.</l>
+        <stage sgn="1081.01" sn="57.01">
+          <dir>Sings.</dir>
+          <action type="song">
+            <actor>FOOL.</actor>
+          </action>
+        </stage>
         <l gn="1082" n="58" form="lyric" rend="indent(1)">That sir which serves and seeks for gain,</l>
         <l gn="1083" n="59" form="lyric" rend="indent(2)">And follows but for form,</l>
         <l gn="1084" n="60" form="lyric" rend="indent(1)">Will pack when it begins to rain,</l>
@@ -3449,7 +3455,7 @@
           <actor>CORN.</actor>
           <actor>REG.</actor>
           <actor>GLOU.</actor>
-          <actor>Servants</actor>
+          <actor>SERVANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -3942,7 +3948,7 @@
         <action type="exit">
           <actor>CORN.</actor>
           <actor>REG.</actor>
-          <actor>Servants</actor>
+          <actor>SERVANTS.</actor>
           <actor>OSW.</actor>
           <actor>GON.</actor>
           <actor>GLOU.</actor>
@@ -4070,8 +4076,8 @@
       <scenelocation>Another part of the heath.</scenelocation>
       <scenepersonae>
         <scenepersona short="LEAR.">Lear</scenepersona>
-        <scenepersona short="FOOL.">Fool</scenepersona>
         <scenepersona short="KENT." alias="CAIUS.">Earl of Kent</scenepersona>
+        <scenepersona short="FOOL.">Fool</scenepersona>
       </scenepersonae>
       <stage sgn="1395.02" sn="0.01">
         <dir>Storm still. Enter Lear and Fool.</dir>
@@ -4337,9 +4343,9 @@
       <scenepersonae>
         <scenepersona short="LEAR.">Lear</scenepersona>
         <scenepersona short="KENT." alias="CAIUS.">Earl of Kent</scenepersona>
-        <scenepersona short="FOOL.">Fool</scenepersona>
         <scenepersona short="EDG." alias="TOM.">Edgar</scenepersona>
         <scenepersona short="GLOU.">Gloucester</scenepersona>
+        <scenepersona short="FOOL.">Fool</scenepersona>
       </scenepersonae>
       <stage sgn="1493.02" sn="0.01">
         <dir>Enter Lear, Kent disguised as Caius, and Fool.</dir>
@@ -4512,6 +4518,12 @@
       </sp>
       <sp>
         <speaker long="Edgar (as Poor Tom)" alias="TOM.">EDG.</speaker>
+        <stage sgn="1550.01" sn="54.01">
+          <dir>Sings.</dir>
+          <action type="song">
+            <actor alias="TOM.">EDG.</actor>
+          </action>
+        </stage>
         <l gn="1551" n="55" form="lyric" rend="indent(1)">Pillicock sat on Pillicock-Hill, alow! Alow, loo, loo!</l>
       </sp>
       <sp>
@@ -4749,8 +4761,8 @@
       <scenetitle>Scene 5</scenetitle>
       <scenelocation>Gloucester&#8217;s castle.</scenelocation>
       <scenepersonae>
-        <scenepersona short="CORN.">Cornwall</scenepersona>
         <scenepersona short="EDM.">Edmund</scenepersona>
+        <scenepersona short="CORN.">Cornwall</scenepersona>
       </scenepersonae>
       <stage sgn="1619.02" sn="0.01">
         <dir>Enter Cornwall and Edmund.</dir>
@@ -5159,15 +5171,15 @@
       <scenetitle>Scene 7</scenetitle>
       <scenelocation>Gloucester&#8217;s castle.</scenelocation>
       <scenepersonae>
-        <scenepersona short="CORN.">Cornwall</scenepersona>
         <scenepersona short="REG.">Regan</scenepersona>
         <scenepersona short="GON.">Goneril</scenepersona>
         <scenepersona short="EDM.">Edmund</scenepersona>
+        <scenepersona short="GLOU.">Gloucester</scenepersona>
+        <scenepersona short="CORN.">Cornwall</scenepersona>
+        <scenepersona short="OSW.">Oswald</scenepersona>
         <scenepersona short="1. SERV.">First Servant</scenepersona>
         <scenepersona short="2. SERV.">Second Servant</scenepersona>
         <scenepersona short="3. SERV.">Third Servant</scenepersona>
-        <scenepersona short="OSW.">Oswald</scenepersona>
-        <scenepersona short="GLOU.">Gloucester</scenepersona>
       </scenepersonae>
       <stage sgn="1724.02" sn="0.01">
         <dir>Enter Cornwall, Regan, Goneril, Bastard Edmund, and Servants.</dir>
@@ -6216,17 +6228,17 @@
       <scenepersonae>
         <scenepersona short="COR.">Cordelia</scenepersona>
         <scenepersona short="DOCT.">Doctor</scenepersona>
+        <scenepersona short="FR. MESS.">French Messenger</scenepersona>
         <scenepersona short="SOLDIERS.">Soldiers</scenepersona>
         <scenepersona short="OFFICER.">Officer</scenepersona>
-        <scenepersona short="FR. MESS.">French Messenger</scenepersona>
       </scenepersonae>
       <stage sgn="2085.02" sn="0.01">
         <dir>Enter, with Drum and Colors, Cordelia, Doctor, and Soldiers.</dir>
         <action type="enter">
           <actor>COR.</actor>
           <actor>DOCT.</actor>
-          <actor>Soldiers</actor>
-          <actor>Officer</actor>
+          <actor>SOLDIERS.</actor>
+          <actor>OFFICER.</actor>
         </action>
       </stage>
       <sp>
@@ -6242,7 +6254,7 @@
         <stage sgn="2093.01" sn="8.01">
           <dir>Exit an Officer.</dir>
           <action type="exit">
-            <actor>Officer</actor>
+            <actor>OFFICER.</actor>
           </action>
         </stage>
         <l gn="2094" n="8" form="verse" rend="indent(5)">What can man&#8217;s wisdom</l>
@@ -6293,7 +6305,7 @@
         <action type="exit">
           <actor>COR.</actor>
           <actor>DOCT.</actor>
-          <actor>Soldiers</actor>
+          <actor>SOLDIERS.</actor>
           <actor>FR. MESS.</actor>
         </action>
       </stage>
@@ -6429,9 +6441,9 @@
         <scenepersona short="GLOU.">Gloucester</scenepersona>
         <scenepersona short="EDG." alias="TOM.">Edgar</scenepersona>
         <scenepersona short="LEAR.">Lear</scenepersona>
+        <scenepersona short="OSW.">Oswald</scenepersona>
         <scenepersona short="1. GENT.">First Gentleman</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
-        <scenepersona short="OSW.">Oswald</scenepersona>
       </scenepersonae>
       <stage sgn="2162.02" sn="0.01">
         <dir>Enter Gloucester and Edgar dressed like a peasant.</dir>
@@ -6827,7 +6839,7 @@
         <dir>Enter First Gentleman with Attendants.</dir>
         <action type="enter">
           <actor>1. GENT.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -6875,7 +6887,7 @@
         <dir>Exit running; Attendants follow.</dir>
         <action type="exit">
           <actor>LEAR.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -7101,12 +7113,12 @@
       <scenetitle>Scene 7</scenetitle>
       <scenelocation>The French camp near Dover. A tent.</scenelocation>
       <scenepersonae>
-        <scenepersona short="COR.">Cordelia</scenepersona>
         <scenepersona short="KENT." alias="CAIUS.">Earl of Kent</scenepersona>
-        <scenepersona short="DOCT.">Doctor</scenepersona>
         <scenepersona short="LEAR.">Lear</scenepersona>
-        <scenepersona short="SERVANTS.">Servants</scenepersona>
+        <scenepersona short="COR.">Cordelia</scenepersona>
+        <scenepersona short="DOCT.">Doctor</scenepersona>
         <scenepersona short="1. GENT.">First Gentleman</scenepersona>
+        <scenepersona short="SERVANTS.">Servants</scenepersona>
       </scenepersonae>
       <stage sgn="2432.02" sn="0.01">
         <dir>Enter Cordelia, Kent still dressed as Caius, and Doctor.</dir>
@@ -7114,6 +7126,7 @@
           <actor>COR.</actor>
           <actor alias="CAIUS.">KENT.</actor>
           <actor>DOCT.</actor>
+          <actor>1. GENT.</actor>
         </action>
       </stage>
       <sp>
@@ -7192,7 +7205,9 @@
         <dir>Enter Lear in a chair carried by Servants. First Gentleman in attendance. Soft music.</dir>
         <action type="enter">
           <actor>LEAR.</actor>
-          <actor>Servants</actor>
+          <actor>SERVANTS.</actor>
+        </action>
+        <action type="action">
           <actor>1. GENT.</actor>
         </action>
       </stage>
@@ -7339,7 +7354,7 @@
           <actor>COR.</actor>
           <actor>DOCT.</actor>
           <actor>LEAR.</actor>
-          <actor>Servants</actor>
+          <actor>SERVANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -7397,12 +7412,12 @@
       <scenepersonae>
         <scenepersona short="EDM.">Edmund</scenepersona>
         <scenepersona short="REG.">Regan</scenepersona>
+        <scenepersona short="GON.">Goneril</scenepersona>
+        <scenepersona short="EDG." alias="TOM.">Edgar</scenepersona>
+        <scenepersona short="ALB.">Albany</scenepersona>
         <scenepersona short="1. GENT.">First Gentleman</scenepersona>
         <scenepersona short="2. GENT.">Second Gentleman</scenepersona>
-        <scenepersona short="ALB.">Albany</scenepersona>
-        <scenepersona short="GON.">Goneril</scenepersona>
         <scenepersona short="SOLDIERS.">Soldiers</scenepersona>
-        <scenepersona short="EDG." alias="TOM.">Edgar</scenepersona>
       </scenepersonae>
       <stage sgn="2538.02" sn="0.01">
         <dir>Enter, with Drum and Colors, Edmund, Regan, Gentlemen, and Soldiers.</dir>
@@ -7411,7 +7426,7 @@
           <actor>REG.</actor>
           <actor>1. GENT.</actor>
           <actor>2. GENT.</actor>
-          <actor>Soldiers</actor>
+          <actor>SOLDIERS.</actor>
         </action>
       </stage>
       <sp>
@@ -7483,7 +7498,7 @@
         <action type="enter">
           <actor>ALB.</actor>
           <actor>GON.</actor>
-          <actor>Soldiers</actor>
+          <actor>SOLDIERS.</actor>
         </action>
       </stage>
       <sp>
@@ -7556,7 +7571,8 @@
       <stage sgn="2581.01" sn="37.01">
         <dir>Exeunt both the armies.</dir>
         <action type="exit">
-	</action>
+          <actor>SOLDIERS.</actor>
+        </action>
       </stage>
       <stage sgn="2581.02" sn="37.02">
         <dir>As they are going out, enter Edgar disguised. Albany remains.</dir>
@@ -7565,7 +7581,6 @@
           <actor>REG.</actor>
           <actor>1. GENT.</actor>
           <actor>GON.</actor>
-          <actor>Soldiers</actor>
         </action>
         <action type="enter">
           <actor alias="TOM.">EDG.</actor>
@@ -7662,23 +7677,23 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>The battlefield between the two camps.</scenelocation>
       <scenepersonae>
-        <scenepersona short="POWERS FRANCE.">Powers of France</scenepersona>
-        <scenepersona short="COR.">Cordelia</scenepersona>
         <scenepersona short="LEAR.">Lear</scenepersona>
-        <scenepersona short="EDG.">Edgar</scenepersona>
+        <scenepersona short="EDG." alias="TOM.">Edgar</scenepersona>
         <scenepersona short="GLOU.">Gloucester</scenepersona>
+        <scenepersona short="COR.">Cordelia</scenepersona>
+        <scenepersona short="POWERS FRANCE.">Powers of France</scenepersona>
       </scenepersonae>
       <stage sgn="2616.02" sn="0.01">
         <dir>Alarum within. Enter, with Drum and Colors, the Powers of France over the stage, Cordelia with her Father in her hand, and exeunt.</dir>
         <action type="sound">
 	</action>
         <action type="enter">
-          <actor>Powers of France</actor>
+          <actor>POWERS FRANCE.</actor>
           <actor>LEAR.</actor>
           <actor>COR.</actor>
         </action>
         <action type="exit">
-          <actor>Powers of France</actor>
+          <actor>POWERS FRANCE.</actor>
           <actor>LEAR.</actor>
           <actor>COR.</actor>
         </action>
@@ -7686,12 +7701,12 @@
       <stage sgn="2616.03" sn="0.02">
         <dir>Enter Edgar and Gloucester.</dir>
         <action type="enter">
-          <actor>EDG.</actor>
+          <actor alias="TOM.">EDG.</actor>
           <actor>GLOU.</actor>
         </action>
       </stage>
       <sp>
-        <speaker long="Edgar">EDG.</speaker>
+        <speaker long="Edgar (as Poor Tom)" alias="TOM.">EDG.</speaker>
         <l gn="2617" n="1" form="verse">Here, father, take the shadow of this tree</l>
         <l gn="2618" n="2" form="verse">For your good host; pray that the right may thrive.</l>
         <l gn="2619" n="3" form="verse">If ever I return to you again,</l>
@@ -7704,7 +7719,7 @@
       <stage sgn="2621.01" sn="4.01">
         <dir>Exit Edgar.</dir>
         <action type="exit">
-          <actor>EDG.</actor>
+          <actor alias="TOM.">EDG.</actor>
         </action>
       </stage>
       <stage sgn="2621.02" sn="4.02">
@@ -7715,11 +7730,11 @@
       <stage sgn="2621.03" sn="4.03">
         <dir>Enter Edgar.</dir>
         <action type="enter">
-          <actor>EDG.</actor>
+          <actor alias="TOM.">EDG.</actor>
         </action>
       </stage>
       <sp>
-        <speaker long="Edgar">EDG.</speaker>
+        <speaker long="Edgar (as Poor Tom)" alias="TOM.">EDG.</speaker>
         <l gn="2622" n="5" form="verse">Away, old man, give me thy hand, away!</l>
         <l gn="2623" n="6" form="verse">King Lear hath lost, he and his daughter ta&#8217;en.</l>
         <l gn="2624" n="7" form="verse">Give me thy hand; come on.</l>
@@ -7729,7 +7744,7 @@
         <l gn="2625" n="8" form="verse">No further, sir, a man may rot even here.</l>
       </sp>
       <sp>
-        <speaker long="Edgar">EDG.</speaker>
+        <speaker long="Edgar (as Poor Tom)" alias="TOM.">EDG.</speaker>
         <l gn="2626" n="9" form="verse">What, in ill thoughts again? Men must endure</l>
         <l gn="2627" n="10" form="verse">Their going hence even as their coming hither,</l>
         <l gn="2628" n="11" form="verse">Ripeness is all. Come on.</l>
@@ -7741,7 +7756,7 @@
       <stage sgn="2629.01" sn="11.01">
         <dir>Exeunt.</dir>
         <action type="exit">
-          <actor>EDG.</actor>
+          <actor alias="TOM.">EDG.</actor>
           <actor>GLOU.</actor>
         </action>
       </stage>
@@ -7752,18 +7767,18 @@
       <scenepersonae>
         <scenepersona short="EDM.">Edmund</scenepersona>
         <scenepersona short="LEAR.">Lear</scenepersona>
-        <scenepersona short="COR.">Cordelia</scenepersona>
-        <scenepersona short="SOLDIERS.">Soldiers</scenepersona>
-        <scenepersona short="1. CAPT.">First Captain</scenepersona>
-        <scenepersona short="2. CAPT.">Second Captain</scenepersona>
-        <scenepersona short="ALB.">Albany</scenepersona>
         <scenepersona short="GON.">Goneril</scenepersona>
         <scenepersona short="REG.">Regan</scenepersona>
-        <scenepersona short="HER.">Herald</scenepersona>
         <scenepersona short="EDG." alias="TOM.">Edgar</scenepersona>
-        <scenepersona short="2. GENT.">Second Gentleman</scenepersona>
         <scenepersona short="KENT.">Kent</scenepersona>
+        <scenepersona short="COR.">Cordelia</scenepersona>
+        <scenepersona short="ALB.">Albany</scenepersona>
+        <scenepersona short="1. CAPT.">First Captain</scenepersona>
+        <scenepersona short="2. CAPT.">Second Captain</scenepersona>
+        <scenepersona short="HER.">Herald</scenepersona>
+        <scenepersona short="2. GENT.">Second Gentleman</scenepersona>
         <scenepersona short="2. MESS.">Second Messenger</scenepersona>
+        <scenepersona short="SOLDIERS.">Soldiers</scenepersona>
       </scenepersonae>
       <stage sgn="2629.02" sn="0.01">
         <dir>Enter in conquest, with Drum and Colors, Edmund, Lear and Cordelia as prisoners, Soldiers, Captain.</dir>
@@ -7771,7 +7786,7 @@
           <actor>EDM.</actor>
           <actor>LEAR.</actor>
           <actor>COR.</actor>
-          <actor>Soldiers</actor>
+          <actor>SOLDIERS.</actor>
           <actor>1. CAPT.</actor>
         </action>
       </stage>
@@ -7873,7 +7888,7 @@
           <actor>GON.</actor>
           <actor>REG.</actor>
           <actor>2. CAPT.</actor>
-          <actor>Soldiers</actor>
+          <actor>SOLDIERS.</actor>
         </action>
       </stage>
       <sp>
@@ -8499,7 +8514,7 @@
       <stage sgn="2926.01" sn="253.01">
         <dir>Edmund is borne off.</dir>
         <action type="exit">
-          <actor>Soldiers</actor>
+          <actor>SOLDIERS.</actor>
           <recipient>EDM.</recipient>
         </action>
       </stage>
@@ -8747,13 +8762,14 @@
         <action type="exit">
           <actor>ALB.</actor>
           <actor>2. CAPT.</actor>
-          <actor>Soldiers</actor>
+          <actor>SOLDIERS.</actor>
           <actor>HER.</actor>
           <actor>KENT.</actor>
-          <actor>COR.</actor>
           <actor>EDG.</actor>
           <actor>2. GENT.</actor>
           <actor>2. MESS.</actor>
+          <recipient>LEAR.</recipient>
+          <recipient>COR.</recipient>
         </action>
       </stage>
     </scene>

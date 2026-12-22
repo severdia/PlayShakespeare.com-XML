@@ -7,7 +7,7 @@
     <title type="abbr">WT</title>
     <title type="translated" xml:lang="ar">حكاية الشتاء</title>
     <title type="translated" xml:lang="zh">冬天的故事</title>
-    <title type="translated" xml:lang="cs">Zimni pohádka</title>
+    <title type="translated" xml:lang="cs">Zimní pohádka</title>
     <title type="translated" xml:lang="da">Vintereventyret</title>
     <title type="translated" xml:lang="nl">Wintersprookje</title>
     <title type="translated" xml:lang="fr">Le Conte d&#8217;hiver</title>
@@ -33,13 +33,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="The Winter&#8217;s Tale">
@@ -49,14 +49,23 @@
     </castItem>
     <castItem gender="male" id="129a2f2a-0def-4c80-9b2a-f5a91895bd66">
       <role short="CAM.">Camillo</role>
+      <persaliases>
+        <role short="2. STRANGER." nameChange="disguise">Second Stranger</role>
+      </persaliases>
       <roleDesc>Camillo is a highly honorable, honest, and loyal Sicilian lord, though he is not above a little trickery in a good cause.</roleDesc>
     </castItem>
     <castItem gender="male" id="b0ea4474-47f6-4499-9e56-2b394a3619b2">
       <role short="POL.">Polixenes, King of Bohemia</role>
+      <persaliases>
+        <role short="1. STRANGER." nameChange="disguise">First Stranger</role>
+      </persaliases>
       <roleDesc>Polixenes is the King of Bohemia.</roleDesc>
     </castItem>
     <castItem gender="male" id="a2c07261-6d68-4453-b245-98dc5a3a720b">
       <role short="FLO.">Florizel</role>
+      <persaliases>
+        <role short="DORIC." nameChange="disguise">Doricles</role>
+      </persaliases>
       <roleDesc>Florizel is Polixenes&#8217;s son.</roleDesc>
     </castItem>
     <castItem gender="male" id="3a64b0d3-231f-492f-9473-9f0c49362a57">
@@ -77,7 +86,7 @@
     </castItem>
     <castItem gender="male" id="df8af978-06d1-4aaf-9a8a-b85445f5a396">
       <role short="TIME.">Time, as Chorus</role>
-      <roleDesc>Time, the Chorus serves as a bridge for the sixteen years that pass between Acts One and Four.</roleDesc>
+      <roleDesc>Time, the Chorus, serves as a bridge for the sixteen years that pass between Acts Three and Four.</roleDesc>
     </castItem>
     <castItem gender="male" id="b9b7866b-41e1-4154-9e25-d22c8c3e9db6">
       <role short="DION.">Dion</role>
@@ -151,7 +160,7 @@
     <castItem gender="male" id="07ffa186-1bed-4f3c-8bc0-acf0f1e93a31">
       <role short="1. LORD.">First Lord</role>
       <persaliases>
-        <role short="LORDS.">All Lords</role>
+        <role short="ALL LORDS.">All Lords</role>
       </persaliases>
       <roleDesc>The First Lord at Leontes&#8217;s court witnessed Polixenes&#8217;s flight with Camillo.</roleDesc>
     </castItem>
@@ -208,11 +217,12 @@
     <castItem gender="female" id="c8382df1-27cd-4f18-a331-ae8085332090">
       <role short="LADIES.">Ladies</role>
     </castItem>
-    <castItem gender="male" id="a6d9b987-27ad-45a8-8677-866ad7c6d33c">
-      <role short="SHEPHERD.">Shepherd</role>
-    </castItem>
     <castItem gender="male" id="e969fd44-ba43-470f-bbc6-cca346add6ca">
       <role short="LORDS.">Lords</role>
+      <persaliases>
+        <role short="ALL LORDS.">All Lords</role>
+      </persaliases>
+      <roleDesc>The Lords are courtiers at Leontes&#8217;s court in Sicilia. They plead with him that Antigonus is not to blame for Paulina bringing in the baby, rejoice at Apollo&#8217;s oracle at Hermione&#8217;s trial, and are present when the statue comes to life.</roleDesc>
     </castItem>
   </castList>
   <act num="1">
@@ -310,7 +320,7 @@
           <actor>MAM.</actor>
           <actor>POL.</actor>
           <actor>CAM.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -706,7 +716,7 @@
           <action type="exit">
             <actor>POL.</actor>
             <actor>HER.</actor>
-            <actor>Attendants</actor>
+            <actor>ATTENDANTS.</actor>
           </action>
         </stage>
         <l gn="234" n="185" form="verse" rend="indent(6)">Gone already!</l>
@@ -1249,12 +1259,14 @@
       <scenelocation>Sicilia. A room in Leontes&#8217; palace.</scenelocation>
       <scenepersonae>
         <scenepersona short="HER.">Queen Hermione</scenepersona>
+        <scenepersona short="LEON.">Leontes</scenepersona>
         <scenepersona short="MAM.">Mamillius</scenepersona>
+        <scenepersona short="ANT.">Antigonus</scenepersona>
         <scenepersona short="1. LADY">First Lady</scenepersona>
         <scenepersona short="2. LADY">Second Lady</scenepersona>
-        <scenepersona short="LEON.">Leontes</scenepersona>
-        <scenepersona short="ANT.">Antigonus</scenepersona>
         <scenepersona short="LORDS.">Lords</scenepersona>
+        <scenepersona short="1. LORD.">First Lord</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="549.02" sn="0.01">
         <dir>Enter Hermione, Mamillius, Ladies.</dir>
@@ -1380,6 +1392,8 @@
           <actor>LEON.</actor>
           <actor>ANT.</actor>
           <actor>LORDS.</actor>
+          <actor>1. LORD.</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -1437,6 +1451,13 @@
         <l gn="625" n="61" form="verse">With that she&#8217;s big with, for &#8217;tis Polixenes</l>
         <l gn="626" n="62" form="verse">Has made thee swell thus.</l>
       </sp>
+      <stage sgn="626.01" sn="62.01">
+        <dir>Exit Mamillius guarded.</dir>
+        <action type="exit">
+          <actor>ATTENDANTS.</actor>
+          <actor>MAM.</actor>
+        </action>
+      </stage>
       <sp>
         <speaker long="Hermione">HER.</speaker>
         <l gn="627" n="62" form="verse" rend="indent(5)">But I&#8217;d say he had not;</l>
@@ -1706,10 +1727,10 @@
       <stage sgn="783.01" sn="199.01">
         <dir>Exeunt.</dir>
         <action type="exit">
-          <actor>MAM.</actor>
           <actor>LEON.</actor>
           <actor>ANT.</actor>
           <actor>LORDS.</actor>
+          <actor>1. LORD.</actor>
         </action>
       </stage>
     </scene>
@@ -1718,17 +1739,17 @@
       <scenelocation>Sicilia. The outer room of a prison.</scenelocation>
       <scenepersonae>
         <scenepersona short="PAUL.">Paulina</scenepersona>
+        <scenepersona short="EMIL.">Emilia</scenepersona>
+        <scenepersona short="JAIL.">Jailer</scenepersona>
         <scenepersona short="GENT. ATT.">Gentleman Attendant</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
-        <scenepersona short="JAIL.">Jailer</scenepersona>
-        <scenepersona short="EMIL.">Emilia</scenepersona>
       </scenepersonae>
       <stage sgn="783.02" sn="0.01">
         <dir>Enter Paulina, a Gentleman, and Attendants.</dir>
         <action type="enter">
           <actor>PAUL.</actor>
           <actor>GENT. ATT.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -1791,7 +1812,7 @@
         <dir>Exeunt Gentleman and Attendants.</dir>
         <action type="exit">
           <actor>GENT. ATT.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -1918,11 +1939,11 @@
       <scenelocation>Sicilia. A room in Leontes&#8217; palace.</scenelocation>
       <scenepersonae>
         <scenepersona short="LEON.">Leontes</scenepersona>
-        <scenepersona short="SERVANTS.">Servants</scenepersona>
         <scenepersona short="PAUL.">Paulina</scenepersona>
         <scenepersona short="INFANT.">Infant</scenepersona>
         <scenepersona short="ANT.">Antigonus</scenepersona>
         <scenepersona short="LORDS.">Lords</scenepersona>
+        <scenepersona short="1. LORD.">First Lord</scenepersona>
         <scenepersona short="1. SERV.">First Servant</scenepersona>
         <scenepersona short="2. SERV.">Second Servant</scenepersona>
         <scenepersona short="3. SERV.">Third Servant</scenepersona>
@@ -1997,6 +2018,7 @@
           <actor>PAUL.</actor>
           <recipient>INFANT.</recipient>
           <actor>ANT.</actor>
+          <actor>1. LORD.</actor>
           <actor>LORDS.</actor>
         </action>
       </stage>
@@ -2286,7 +2308,7 @@
         <l gn="1037" n="144" form="verse">Can clear me in&#8217;t.</l>
       </sp>
       <sp>
-        <speaker long="Lords">LORDS.</speaker>
+        <speaker long="All Lords">ALL LORDS.</speaker>
         <l gn="1038" n="144" form="verse" rend="indent(4)">We can. My royal liege,</l>
         <l gn="1039" n="145" form="verse">He is not guilty of her coming hither.</l>
       </sp>
@@ -2419,6 +2441,7 @@
         <dir>Exeunt.</dir>
         <action type="exit">
           <actor>LEON.</actor>
+          <actor>1. LORD.</actor>
           <actor>LORDS.</actor>
           <actor>2. SERV.</actor>
           <actor>3. SERV.</actor>
@@ -2500,19 +2523,21 @@
       <scenelocation>Sicilia. A court of justice.</scenelocation>
       <scenepersonae>
         <scenepersona short="LEON.">Leontes</scenepersona>
-        <scenepersona short="LORDS.">Lords</scenepersona>
         <scenepersona short="HER.">Hermione</scenepersona>
         <scenepersona short="PAUL.">Paulina</scenepersona>
-        <scenepersona short="LADIES.">Ladies</scenepersona>
-        <scenepersona short="OFF.">Officers</scenepersona>
         <scenepersona short="CLEO.">Cleomines</scenepersona>
         <scenepersona short="DION.">Dion</scenepersona>
+        <scenepersona short="1. LORD.">First Lord</scenepersona>
+        <scenepersona short="LORDS.">Lords</scenepersona>
+        <scenepersona short="OFF.">Officers</scenepersona>
         <scenepersona short="1. SERV.">Servant</scenepersona>
+        <scenepersona short="LADIES.">Ladies</scenepersona>
       </scenepersonae>
       <stage sgn="1135.02" sn="0.01">
         <dir>Enter Leontes, Lords, Officers.</dir>
         <action type="enter">
           <actor>LEON.</actor>
+          <actor>1. LORD.</actor>
           <actor>LORDS.</actor>
           <actor>OFF.</actor>
         </action>
@@ -2537,7 +2562,7 @@
           <action type="enter">
             <actor>HER.</actor>
             <actor>PAUL.</actor>
-            <actor>Ladies</actor>
+            <actor>LADIES.</actor>
           </action>
         </stage>
         <l gn="1146" n="10" form="verse" rend="indent(7)">Silence!</l>
@@ -2744,7 +2769,7 @@
         </l>
       </sp>
       <sp>
-        <speaker long="Lords">LORDS.</speaker>
+        <speaker long="All Lords">ALL LORDS.</speaker>
         <l gn="1267" n="124" form="verse">Now blessed be the great Apollo!</l>
       </sp>
       <sp>
@@ -2822,7 +2847,7 @@
           <action type="exit">
             <actor>HER.</actor>
             <actor>PAUL.</actor>
-            <actor>Ladies</actor>
+            <actor>LADIES.</actor>
           </action>
         </stage>
         <l gn="1291" n="140" form="verse" rend="indent(5)">Apollo, pardon</l>
@@ -2961,6 +2986,7 @@
         <dir>Exeunt.</dir>
         <action type="exit">
           <actor>LEON.</actor>
+          <actor>1. LORD.</actor>
           <actor>LORDS.</actor>
           <actor>OFF.</actor>
           <actor>CLEO.</actor>
@@ -2975,11 +3001,11 @@
       <scenelocation>Bohemia. A desert country near the sea.</scenelocation>
       <scenepersonae>
         <scenepersona short="ANT.">Antigonus</scenepersona>
-        <scenepersona short="MAR.">Mariner</scenepersona>
         <scenepersona short="INFANT.">Infant</scenepersona>
-        <scenepersona short="BEAR.">Bear</scenepersona>
         <scenepersona short="SHEP.">Old Shepherd</scenepersona>
         <scenepersona short="CLO.">Clown</scenepersona>
+        <scenepersona short="MAR.">Mariner</scenepersona>
+        <scenepersona short="BEAR.">Bear</scenepersona>
       </scenepersonae>
       <stage sgn="1388.02" sn="0.01">
         <dir>Enter Antigonus and a Mariner with the babe.</dir>
@@ -3546,30 +3572,29 @@
       <scenetitle>Scene 4</scenetitle>
       <scenelocation>Bohemia. A shepherd&#8217;s cottage.</scenelocation>
       <scenepersonae>
-        <scenepersona short="FLO.">Florizel</scenepersona>
+        <scenepersona short="FLO." alias="DORIC.">Florizel</scenepersona>
         <scenepersona short="PER.">Perdita</scenepersona>
         <scenepersona short="CLO.">Clown</scenepersona>
-        <scenepersona short="POL.">Polixenes</scenepersona>
-        <scenepersona short="CAM.">Camillo</scenepersona>
+        <scenepersona short="POL." alias="1. STRANGER.">Polixenes</scenepersona>
+        <scenepersona short="CAM." alias="2. STRANGER.">Camillo</scenepersona>
         <scenepersona short="MOP.">Mopsa</scenepersona>
         <scenepersona short="DOR.">Dorcas</scenepersona>
-        <scenepersona short="SERVANTS.">Servants</scenepersona>
         <scenepersona short="SHEP.">Old Shepherd</scenepersona>
+        <scenepersona short="AUT.">Autolycus</scenepersona>
         <scenepersona short="SERV. OLD.">Servant of the Old Shepherd</scenepersona>
         <scenepersona short="SHEPS.">Shepherds and Shepherdesses</scenepersona>
-        <scenepersona short="AUT.">Autolycus</scenepersona>
         <scenepersona short="12. SAT.">Satyrs</scenepersona>
-        <scenepersona short="1. SERV.">First Servant</scenepersona>
+        <scenepersona short="SERVANTS.">Servants</scenepersona>
       </scenepersonae>
       <stage sgn="1571.02" sn="0.01">
         <dir>Enter Florizel, Perdita.</dir>
         <action type="enter">
-          <actor>FLO.</actor>
+          <actor alias="DORIC.">FLO.</actor>
           <actor>PER.</actor>
         </action>
       </stage>
       <sp>
-        <speaker long="Florizel">FLO.</speaker>
+        <speaker long="Florizel (as Doricles)" alias="DORIC.">FLO.</speaker>
         <l gn="1572" n="1" form="verse">These your unusual weeds to each part of you</l>
         <l gn="1573" n="2" form="verse">Does give a life; no shepherdess, but Flora</l>
         <l gn="1574" n="3" form="verse">Peering in April&#8217;s front. This your sheep-shearing</l>
@@ -3590,7 +3615,7 @@
         <l gn="1586" n="14" form="verse">To show myself a glass.</l>
       </sp>
       <sp>
-        <speaker long="Florizel">FLO.</speaker>
+        <speaker long="Florizel (as Doricles)" alias="DORIC.">FLO.</speaker>
         <l gn="1587" n="14" form="verse" rend="indent(5)">I bless the time</l>
         <l gn="1588" n="15" form="verse">When my good falcon made her flight across</l>
         <l gn="1589" n="16" form="verse">Thy father&#8217;s ground.</l>
@@ -3608,7 +3633,7 @@
         <l gn="1598" n="24" form="verse">The sternness of his presence?</l>
       </sp>
       <sp>
-        <speaker long="Florizel">FLO.</speaker>
+        <speaker long="Florizel (as Doricles)" alias="DORIC.">FLO.</speaker>
         <l gn="1599" n="24" form="verse" rend="indent(6)">Apprehend</l>
         <l gn="1600" n="25" form="verse">Nothing but jollity. The gods themselves</l>
         <l gn="1601" n="26" form="verse">(Humbling their deities to love) have taken</l>
@@ -3632,7 +3657,7 @@
         <l gn="1616" n="40" form="verse">Or I my life.</l>
       </sp>
       <sp>
-        <speaker long="Florizel">FLO.</speaker>
+        <speaker long="Florizel (as Doricles)" alias="DORIC.">FLO.</speaker>
         <l gn="1617" n="40" form="verse" rend="indent(3)">Thou dear&#8217;st Perdita,</l>
         <l gn="1618" n="41" form="verse">With these forc&#8217;d thoughts I prithee darken not</l>
         <l gn="1619" n="42" form="verse">The mirth o&#8217; th&#8217; feast. Or I&#8217;ll be thine, my fair,</l>
@@ -3652,7 +3677,7 @@
         <l gn="1630" n="52" form="verse">Stand you auspicious!</l>
       </sp>
       <sp>
-        <speaker long="Florizel">FLO.</speaker>
+        <speaker long="Florizel (as Doricles)" alias="DORIC.">FLO.</speaker>
         <l gn="1631" n="52" form="verse" rend="indent(4)">See, your guests approach,</l>
         <l gn="1632" n="53" form="verse">Address yourself to entertain them sprightly,</l>
         <l gn="1633" n="54" form="verse">And let&#8217;s be red with mirth.</l>
@@ -3662,11 +3687,11 @@
         <action type="enter">
           <actor>SHEP.</actor>
           <actor>CLO.</actor>
-          <actor>POL.</actor>
-          <actor>CAM.</actor>
+          <actor alias="1. STRANGER.">POL.</actor>
+          <actor alias="2. STRANGER.">CAM.</actor>
           <actor>MOP.</actor>
           <actor>DOR.</actor>
-          <actor>Servants</actor>
+          <actor>SERVANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -3694,7 +3719,7 @@
           <dir>To Polixenes.</dir>
           <action type="speak">
             <actor>PER.</actor>
-            <recipient>POL.</recipient>
+            <recipient alias="1. STRANGER.">POL.</recipient>
           </action>
         </stage>
         <l gn="1650" n="70" form="verse" rend="indent(7)">Sir, welcome.</l>
@@ -3704,7 +3729,7 @@
           <dir>To Camillo.</dir>
           <action type="speak">
             <actor>PER.</actor>
-            <recipient>CAM.</recipient>
+            <recipient alias="2. STRANGER.">CAM.</recipient>
           </action>
         </stage>
         <l gn="1653" n="72" form="verse" rend="indent(5)">You&#8217;re welcome, sir.</l>
@@ -3715,7 +3740,7 @@
         <l gn="1658" n="77" form="verse">And welcome to our shearing!</l>
       </sp>
       <sp>
-        <speaker long="Polixenes, King of Bohemia">POL.</speaker>
+        <speaker long="Polixenes, King of Bohemia (as First Stranger)" alias="1. STRANGER.">POL.</speaker>
         <l gn="1659" n="77" form="verse" rend="indent(6)">Shepherdess</l>
         <l gn="1660" n="78" form="verse">(A fair one are you!), well you fit our ages</l>
         <l gn="1661" n="79" form="verse">With flow&#8217;rs of winter.</l>
@@ -3731,7 +3756,7 @@
         <l gn="1668" n="85" form="verse">To get slips of them.</l>
       </sp>
       <sp>
-        <speaker long="Polixenes, King of Bohemia">POL.</speaker>
+        <speaker long="Polixenes, King of Bohemia (as First Stranger)" alias="1. STRANGER.">POL.</speaker>
         <l gn="1669" n="85" form="verse" rend="indent(4)">Wherefore, gentle maiden,</l>
         <l gn="1670" n="86" form="verse">Do you neglect them?</l>
       </sp>
@@ -3742,7 +3767,7 @@
         <l gn="1673" n="88" form="verse">With great creating Nature.</l>
       </sp>
       <sp>
-        <speaker long="Polixenes, King of Bohemia">POL.</speaker>
+        <speaker long="Polixenes, King of Bohemia (as First Stranger)" alias="1. STRANGER.">POL.</speaker>
         <l gn="1674" n="88" form="verse" rend="indent(5)">Say there be;</l>
         <l gn="1675" n="89" form="verse">Yet Nature is made better by no mean</l>
         <l gn="1676" n="90" form="verse">But Nature makes that mean; so over that art</l>
@@ -3759,7 +3784,7 @@
         <l gn="1684" n="97" form="verse" rend="indent(5)">So it is.</l>
       </sp>
       <sp>
-        <speaker long="Polixenes, King of Bohemia">POL.</speaker>
+        <speaker long="Polixenes, King of Bohemia (as First Stranger)" alias="1. STRANGER.">POL.</speaker>
         <l gn="1685" n="98" form="verse">Then make your garden rich in gillyvors,</l>
         <l gn="1686" n="99" form="verse">And do not call them bastards.</l>
       </sp>
@@ -3777,7 +3802,7 @@
         <l gn="1696" n="108" form="verse">To men of middle age. Y&#8217; are very welcome.</l>
       </sp>
       <sp>
-        <speaker long="Camillo">CAM.</speaker>
+        <speaker long="Camillo (as Second Stranger)" alias="2. STRANGER.">CAM.</speaker>
         <l gn="1697" n="109" form="verse">I should leave grazing, were I of your flock,</l>
         <l gn="1698" n="110" form="verse">And only live by gazing.</l>
       </sp>
@@ -3805,7 +3830,7 @@
         <l gn="1718" n="129" form="verse">To strew him o&#8217;er and o&#8217;er!</l>
       </sp>
       <sp>
-        <speaker long="Florizel">FLO.</speaker>
+        <speaker long="Florizel (as Doricles)" alias="DORIC.">FLO.</speaker>
         <l gn="1719" n="129" form="verse" rend="indent(5)">What? Like a corse?</l>
       </sp>
       <sp>
@@ -3818,7 +3843,7 @@
         <l gn="1725" n="135" form="verse">Does change my disposition.</l>
       </sp>
       <sp>
-        <speaker long="Florizel">FLO.</speaker>
+        <speaker long="Florizel (as Doricles)" alias="DORIC.">FLO.</speaker>
         <l gn="1726" n="135" form="verse" rend="indent(6)">What you do</l>
         <l gn="1727" n="136" form="verse">Still betters what is done. When you speak, sweet,</l>
         <l gn="1728" n="137" form="verse">I&#8217;ld have you do it ever; when you sing,</l>
@@ -3842,7 +3867,7 @@
         <l gn="1743" n="151" form="verse">You woo&#8217;d me the false way.</l>
       </sp>
       <sp>
-        <speaker long="Florizel">FLO.</speaker>
+        <speaker long="Florizel (as Doricles)" alias="DORIC.">FLO.</speaker>
         <l gn="1744" n="151" form="verse" rend="indent(6)">I think you have</l>
         <l gn="1745" n="152" form="verse">As little skill to fear as I have purpose</l>
         <l gn="1746" n="153" form="verse">To put you to&#8217;t. But come, our dance, I pray.</l>
@@ -3854,14 +3879,14 @@
         <l gn="1749" n="155" form="verse" rend="indent(5)">I&#8217;ll swear for &#8217;em.</l>
       </sp>
       <sp>
-        <speaker long="Polixenes, King of Bohemia">POL.</speaker>
+        <speaker long="Polixenes, King of Bohemia (as First Stranger)" alias="1. STRANGER.">POL.</speaker>
         <l gn="1750" n="156" form="verse">This is the prettiest low-born lass that ever</l>
         <l gn="1751" n="157" form="verse">Ran on the green-sord. Nothing she does, or seems,</l>
         <l gn="1752" n="158" form="verse">But smacks of something greater than herself,</l>
         <l gn="1753" n="159" form="verse">Too noble for this place.</l>
       </sp>
       <sp>
-        <speaker long="Camillo">CAM.</speaker>
+        <speaker long="Camillo (as Second Stranger)" alias="2. STRANGER.">CAM.</speaker>
         <l gn="1754" n="159" form="verse" rend="indent(5)">He tells her something</l>
         <l gn="1755" n="160" form="verse">That makes her blood look on&#8217;t. Good sooth, she is</l>
         <l gn="1756" n="161" form="verse">The queen of curds and cream.</l>
@@ -3886,7 +3911,7 @@
       </sp>
       <stage sgn="1762.01" sn="165.01">
         <dir>Music.</dir>
-        <action type="song">
+        <action type="sound">
 	</action>
       </stage>
       <stage sgn="1762.02" sn="165.02">
@@ -3894,7 +3919,7 @@
         <action type="enter">
           <actor>SHEPS.</actor>
         </action>
-        <action type="song">
+        <action type="dance">
           <actor>SHEPS.</actor>
         </action>
         <action type="exit">
@@ -3902,7 +3927,7 @@
         </action>
       </stage>
       <sp>
-        <speaker long="Polixenes, King of Bohemia">POL.</speaker>
+        <speaker long="Polixenes, King of Bohemia (as First Stranger)" alias="1. STRANGER.">POL.</speaker>
         <l gn="1763" n="166" form="verse">Pray, good shepherd, what fair swain is this</l>
         <l gn="1764" n="167" form="verse">Which dances with your daughter?</l>
       </sp>
@@ -3919,7 +3944,7 @@
         <l gn="1773" n="176" form="verse">Who loves another best.</l>
       </sp>
       <sp>
-        <speaker long="Polixenes, King of Bohemia">POL.</speaker>
+        <speaker long="Polixenes, King of Bohemia (as First Stranger)" alias="1. STRANGER.">POL.</speaker>
         <l gn="1774" n="176" form="verse" rend="indent(5)">She dances featly.</l>
       </sp>
       <sp>
@@ -3948,7 +3973,7 @@
         <l gn="1781" n="183" form="prose">He hath songs for man or woman, of all sizes; no milliner can so fit his customers with gloves. He has the prettiest love-songs for maids, so without bawdry, which is strange; with such delicate burdens of dildos and fadings, &#8220;jump her and thump her&#8221;; and where some stretch-mouth&#8217;d rascal would (as it were) mean mischief, and break a foul gap into the matter, he makes the maid to answer, &#8220;Whoop, do me no harm, good man&#8221;&#8212;puts him off, slights him, with &#8220;Whoop, do me no harm, good man.&#8221;</l>
       </sp>
       <sp>
-        <speaker long="Polixenes, King of Bohemia">POL.</speaker>
+        <speaker long="Polixenes, King of Bohemia (as First Stranger)" alias="1. STRANGER.">POL.</speaker>
         <l gn="1782" n="184" form="prose">This is a brave fellow.</l>
       </sp>
       <sp>
@@ -4123,6 +4148,8 @@
         <dir>Song.</dir>
         <action type="song">
           <actor>AUT.</actor>
+          <actor>DOR.</actor>
+          <actor>MOP.</actor>
         </action>
       </stage>
       <sp>
@@ -4218,13 +4245,13 @@
         </action>
       </stage>
       <stage sgn="1857.02" sn="259.02">
-        <dir>Enter First Servant.</dir>
+        <dir>Enter Servant of the Old Shepherd.</dir>
         <action type="enter">
-          <actor>1. SERV.</actor>
+          <actor>SERV. OLD.</actor>
         </action>
       </stage>
       <sp>
-        <speaker long="First Servant">1. SERV.</speaker>
+        <speaker long="Servant of the Old Shepherd">SERV. OLD.</speaker>
         <l gn="1858" n="260" form="prose">Master, there is three carters, three shepherds, three neat-herds, three swine-herds, that have made themselves all men of hair. They call themselves Saltiers, and they have a dance which the wenches say is a gallimaufry of gambols, because they are not in&#8217;t; but they themselves are o&#8217; th&#8217; mind (if it be not too rough for some that know little but bowling) it will please plentifully.</l>
       </sp>
       <sp>
@@ -4232,11 +4259,11 @@
         <l gn="1859" n="261" form="prose">Away! We&#8217;ll none on&#8217;t. Here has been too much homely foolery already. I know, sir, we weary you.</l>
       </sp>
       <sp>
-        <speaker long="Polixenes, King of Bohemia">POL.</speaker>
+        <speaker long="Polixenes, King of Bohemia (as First Stranger)" alias="1. STRANGER.">POL.</speaker>
         <l gn="1860" n="262" form="prose">You weary those that refresh us. Pray let&#8217;s see these four threes of herdsmen.</l>
       </sp>
       <sp>
-        <speaker long="First Servant">1. SERV.</speaker>
+        <speaker long="Servant of the Old Shepherd">SERV. OLD.</speaker>
         <l gn="1861" n="263" form="prose">One three of them, by their own report, sir, hath danc&#8217;d before the King; and not the worst of the three but jumps twelve foot and a half by th&#8217; square.</l>
       </sp>
       <sp>
@@ -4244,13 +4271,13 @@
         <l gn="1862" n="264" form="prose">Leave your prating. Since these good men are pleas&#8217;d, let them come in; but quickly now.</l>
       </sp>
       <sp>
-        <speaker long="First Servant">1. SERV.</speaker>
+        <speaker long="Servant of the Old Shepherd">SERV. OLD.</speaker>
         <l gn="1863" n="265" form="prose">Why, they stay at door, sir.</l>
       </sp>
       <stage sgn="1863.01" sn="265.01">
         <dir>Exit.</dir>
         <action type="exit">
-          <actor>1. SERV.</actor>
+          <actor>SERV. OLD.</actor>
         </action>
       </stage>
       <stage sgn="1863.02" sn="265.02">
@@ -4258,7 +4285,7 @@
         <action type="enter">
           <actor>12. SAT.</actor>
         </action>
-        <action type="song">
+        <action type="dance">
           <actor>12. SAT.</actor>
         </action>
         <action type="exit">
@@ -4266,13 +4293,13 @@
         </action>
       </stage>
       <sp>
-        <speaker long="Polixenes, King of Bohemia">POL.</speaker>
+        <speaker long="Polixenes, King of Bohemia (as First Stranger)" alias="1. STRANGER.">POL.</speaker>
         <l gn="1864" n="266" form="verse">O, father, you&#8217;ll know more of that hereafter.</l>
         <stage sgn="1864.01" sn="266.01">
           <dir>To Camillo.</dir>
           <action type="speak">
-            <actor>POL.</actor>
-            <recipient>CAM.</recipient>
+            <actor alias="1. STRANGER.">POL.</actor>
+            <recipient alias="2. STRANGER.">CAM.</recipient>
           </action>
         </stage>
         <l gn="1865" n="267" form="verse">Is it not too far gone? &#8217;Tis time to part them.</l>
@@ -4280,8 +4307,8 @@
         <stage sgn="1866.01" sn="268.01">
           <dir>To Florizel.</dir>
           <action type="speak">
-            <actor>POL.</actor>
-            <recipient>FLO.</recipient>
+            <actor alias="1. STRANGER.">POL.</actor>
+            <recipient alias="DORIC.">FLO.</recipient>
           </action>
         </stage>
         <l gn="1867" n="268" form="verse" rend="indent(6)">How now, fair shepherd?</l>
@@ -4298,7 +4325,7 @@
         <l gn="1878" n="279" form="verse">Of happy holding her.</l>
       </sp>
       <sp>
-        <speaker long="Florizel">FLO.</speaker>
+        <speaker long="Florizel (as Doricles)" alias="DORIC.">FLO.</speaker>
         <l gn="1879" n="279" form="verse" rend="indent(5)">Old sir, I know</l>
         <l gn="1880" n="280" form="verse">She prizes not such trifles as these are.</l>
         <l gn="1881" n="281" form="verse">The gifts she looks from me are pack&#8217;d and lock&#8217;d</l>
@@ -4311,7 +4338,7 @@
         <l gn="1888" n="288" form="verse">By th&#8217; northern blasts twice o&#8217;er.</l>
       </sp>
       <sp>
-        <speaker long="Polixenes, King of Bohemia">POL.</speaker>
+        <speaker long="Polixenes, King of Bohemia (as First Stranger)" alias="1. STRANGER.">POL.</speaker>
         <l gn="1889" n="288" form="verse" rend="indent(7)">What follows this?</l>
         <l gn="1890" n="289" form="verse">How prettily th&#8217; young swain seems to wash</l>
         <l gn="1891" n="290" form="verse">The hand was fair before! I have put you out.</l>
@@ -4319,15 +4346,15 @@
         <l gn="1893" n="292" form="verse">What you profess.</l>
       </sp>
       <sp>
-        <speaker long="Florizel">FLO.</speaker>
+        <speaker long="Florizel (as Doricles)" alias="DORIC.">FLO.</speaker>
         <l gn="1894" n="292" form="verse" rend="indent(4)">Do, and be witness to&#8217;t.</l>
       </sp>
       <sp>
-        <speaker long="Polixenes, King of Bohemia">POL.</speaker>
+        <speaker long="Polixenes, King of Bohemia (as First Stranger)" alias="1. STRANGER.">POL.</speaker>
         <l gn="1895" n="293" form="verse">And this my neighbor too?</l>
       </sp>
       <sp>
-        <speaker long="Florizel">FLO.</speaker>
+        <speaker long="Florizel (as Doricles)" alias="DORIC.">FLO.</speaker>
         <l gn="1896" n="293" form="verse" rend="indent(5)">And he, and more</l>
         <l gn="1897" n="294" form="verse">Than he, and men&#8212;the earth, the heavens, and all:</l>
         <l gn="1898" n="295" form="verse">That were I crown&#8217;d the most imperial monarch,</l>
@@ -4339,11 +4366,11 @@
         <l gn="1904" n="301" form="verse">Or to their own perdition.</l>
       </sp>
       <sp>
-        <speaker long="Polixenes, King of Bohemia">POL.</speaker>
+        <speaker long="Polixenes, King of Bohemia (as First Stranger)" alias="1. STRANGER.">POL.</speaker>
         <l gn="1905" n="301" form="verse" rend="indent(5)">Fairly offer&#8217;d.</l>
       </sp>
       <sp>
-        <speaker long="Camillo">CAM.</speaker>
+        <speaker long="Camillo (as Second Stranger)" alias="2. STRANGER.">CAM.</speaker>
         <l gn="1906" n="302" form="verse">This shows a sound affection.</l>
       </sp>
       <sp>
@@ -4366,7 +4393,7 @@
         <l gn="1916" n="309" form="verse">Her portion equal his.</l>
       </sp>
       <sp>
-        <speaker long="Florizel">FLO.</speaker>
+        <speaker long="Florizel (as Doricles)" alias="DORIC.">FLO.</speaker>
         <l gn="1917" n="309" form="verse" rend="indent(4)">O, that must be</l>
         <l gn="1918" n="310" form="verse">I&#8217; th&#8217; virtue of your daughter. One being dead,</l>
         <l gn="1919" n="311" form="verse">I shall have more than you can dream of yet,</l>
@@ -4379,24 +4406,24 @@
         <l gn="1923" n="314" form="verse">And, daughter, yours.</l>
       </sp>
       <sp>
-        <speaker long="Polixenes, King of Bohemia">POL.</speaker>
+        <speaker long="Polixenes, King of Bohemia (as First Stranger)" alias="1. STRANGER.">POL.</speaker>
         <l gn="1924" n="314" form="verse" rend="indent(4)">Soft, swain, awhile, beseech you.</l>
         <l gn="1925" n="315" form="verse">Have you a father?</l>
       </sp>
       <sp>
-        <speaker long="Florizel">FLO.</speaker>
+        <speaker long="Florizel (as Doricles)" alias="DORIC.">FLO.</speaker>
         <l gn="1926" n="315" form="verse" rend="indent(4)">I have; but what of him?</l>
       </sp>
       <sp>
-        <speaker long="Polixenes, King of Bohemia">POL.</speaker>
+        <speaker long="Polixenes, King of Bohemia (as First Stranger)" alias="1. STRANGER.">POL.</speaker>
         <l gn="1927" n="316" form="verse">Knows he of this?</l>
       </sp>
       <sp>
-        <speaker long="Florizel">FLO.</speaker>
+        <speaker long="Florizel (as Doricles)" alias="DORIC.">FLO.</speaker>
         <l gn="1928" n="316" form="verse" rend="indent(4)">He neither does, nor shall.</l>
       </sp>
       <sp>
-        <speaker long="Polixenes, King of Bohemia">POL.</speaker>
+        <speaker long="Polixenes, King of Bohemia (as First Stranger)" alias="1. STRANGER.">POL.</speaker>
         <l gn="1929" n="317" form="verse">Methinks a father</l>
         <l gn="1930" n="318" form="verse">Is at the nuptial of his son a guest</l>
         <l gn="1931" n="319" form="verse">That best becomes the table. Pray you once more,</l>
@@ -4408,13 +4435,13 @@
         <l gn="1937" n="325" form="verse">But what he did being childish?</l>
       </sp>
       <sp>
-        <speaker long="Florizel">FLO.</speaker>
+        <speaker long="Florizel (as Doricles)" alias="DORIC.">FLO.</speaker>
         <l gn="1938" n="325" form="verse" rend="indent(7)">No, good sir;</l>
         <l gn="1939" n="326" form="verse">He has his health, and ampler strength indeed</l>
         <l gn="1940" n="327" form="verse">Than most have of his age.</l>
       </sp>
       <sp>
-        <speaker long="Polixenes, King of Bohemia">POL.</speaker>
+        <speaker long="Polixenes, King of Bohemia (as First Stranger)" alias="1. STRANGER.">POL.</speaker>
         <l gn="1941" n="327" form="verse" rend="indent(5)">By my white beard,</l>
         <l gn="1942" n="328" form="verse">You offer him, if this be so, a wrong</l>
         <l gn="1943" n="329" form="verse">Something unfilial. Reason my son</l>
@@ -4424,26 +4451,26 @@
         <l gn="1947" n="333" form="verse">In such a business.</l>
       </sp>
       <sp>
-        <speaker long="Florizel">FLO.</speaker>
+        <speaker long="Florizel (as Doricles)" alias="DORIC.">FLO.</speaker>
         <l gn="1948" n="333" form="verse" rend="indent(4)">I yield all this;</l>
         <l gn="1949" n="334" form="verse">But for some other reasons, my grave sir,</l>
         <l gn="1950" n="335" form="verse">Which &#8217;tis not fit you know, I not acquaint</l>
         <l gn="1951" n="336" form="verse">My father of this business.</l>
       </sp>
       <sp>
-        <speaker long="Polixenes, King of Bohemia">POL.</speaker>
+        <speaker long="Polixenes, King of Bohemia (as First Stranger)" alias="1. STRANGER.">POL.</speaker>
         <l gn="1952" n="336" form="verse" rend="indent(5)">Let him know&#8217;t.</l>
       </sp>
       <sp>
-        <speaker long="Florizel">FLO.</speaker>
+        <speaker long="Florizel (as Doricles)" alias="DORIC.">FLO.</speaker>
         <l gn="1953" n="337" form="verse">He shall not.</l>
       </sp>
       <sp>
-        <speaker long="Polixenes, King of Bohemia">POL.</speaker>
+        <speaker long="Polixenes, King of Bohemia (as First Stranger)" alias="1. STRANGER.">POL.</speaker>
         <l gn="1954" n="337" form="verse" rend="indent(3)">Prithee let him.</l>
       </sp>
       <sp>
-        <speaker long="Florizel">FLO.</speaker>
+        <speaker long="Florizel (as Doricles)" alias="DORIC.">FLO.</speaker>
         <l gn="1955" n="337" form="verse" rend="indent(6)">No, he must not.</l>
       </sp>
       <sp>
@@ -4452,17 +4479,17 @@
         <l gn="1957" n="339" form="verse">At knowing of thy choice.</l>
       </sp>
       <sp>
-        <speaker long="Florizel">FLO.</speaker>
+        <speaker long="Florizel (as Doricles)" alias="DORIC.">FLO.</speaker>
         <l gn="1958" n="339" form="verse" rend="indent(5)">Come, come, he must not.</l>
         <l gn="1959" n="340" form="verse">Mark our contract.</l>
       </sp>
       <sp>
-        <speaker long="Polixenes, King of Bohemia">POL.</speaker>
+        <speaker long="Polixenes, King of Bohemia (as First Stranger)" alias="1. STRANGER.">POL.</speaker>
         <l gn="1960" n="340" form="verse" rend="indent(4)">Mark your divorce, young sir,</l>
         <stage sgn="1960.01" sn="340.01">
           <dir>Discovering himself.</dir>
           <action type="action">
-            <actor>POL.</actor>
+            <actor alias="1. STRANGER.">POL.</actor>
           </action>
         </stage>
         <l gn="1961" n="341" form="verse">Whom son I dare not call. Thou art too base</l>
@@ -5035,7 +5062,7 @@
           <actor>CAM.</actor>
           <actor>FLO.</actor>
           <actor>PER.</actor>
-          <actor>Servants</actor>
+          <actor>SERVANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -5303,14 +5330,14 @@
       <scenelocation>Sicilia. A room in Leontes&#8217; palace.</scenelocation>
       <scenepersonae>
         <scenepersona short="LEON.">Leontes</scenepersona>
+        <scenepersona short="PAUL.">Paulina</scenepersona>
         <scenepersona short="CLEO.">Cleomines</scenepersona>
         <scenepersona short="DION.">Dion</scenepersona>
-        <scenepersona short="PAUL.">Paulina</scenepersona>
-        <scenepersona short="SERVANTS.">Servants</scenepersona>
         <scenepersona short="FLO.">Florizel</scenepersona>
         <scenepersona short="PER.">Perdita</scenepersona>
         <scenepersona short="1. LORD.">Lord</scenepersona>
         <scenepersona short="1. SERV.">First Servant</scenepersona>
+        <scenepersona short="SERVANTS.">Servants</scenepersona>
       </scenepersonae>
       <stage sgn="2279.02" sn="0.01">
         <dir>Enter Leontes, Cleomines, Dion, Paulina, Servants.</dir>
@@ -5319,7 +5346,7 @@
           <actor>CLEO.</actor>
           <actor>DION.</actor>
           <actor>PAUL.</actor>
-          <actor>Servants</actor>
+          <actor>SERVANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -5827,7 +5854,7 @@
           <actor>CLEO.</actor>
           <actor>DION.</actor>
           <actor>PAUL.</actor>
-          <actor>Servants</actor>
+          <actor>SERVANTS.</actor>
           <actor>1. SERV.</actor>
           <actor>FLO.</actor>
           <actor>PER.</actor>
@@ -5840,12 +5867,11 @@
       <scenelocation>Sicilia. Before Leontes&#8217; palace.</scenelocation>
       <scenepersonae>
         <scenepersona short="AUT.">Autolycus</scenepersona>
+        <scenepersona short="CLO.">Clown</scenepersona>
+        <scenepersona short="SHEP.">Old Shepherd</scenepersona>
         <scenepersona short="1. GENT.">First Gentleman</scenepersona>
         <scenepersona short="2. GENT.">Second Gentleman</scenepersona>
         <scenepersona short="3. GENT.">Third Gentleman</scenepersona>
-        <scenepersona short="SHEPHERD.">Shepherd</scenepersona>
-        <scenepersona short="CLO.">Clown</scenepersona>
-        <scenepersona short="SHEP.">Old Shepherd</scenepersona>
       </scenepersonae>
       <stage sgn="2560.02" sn="0.01">
         <dir>Enter Autolycus and a Gentleman.</dir>
@@ -5952,7 +5978,7 @@
         <speaker long="Autolycus">AUT.</speaker>
         <l gn="2581" n="21" form="prose">Now, had I not the dash of my former life in me, would preferment drop on my head. I brought the old man and his son aboard the Prince; told him I heard them talk of a fardel, and I know not what; but he at that time, overfond of the shepherd&#8217;s daughter (so he then took her to be), who began to be much sea-sick, and himself little better, extremity of weather continuing, this mystery remain&#8217;d undiscover&#8217;d. But &#8217;tis all one to me; for had I been the finder-out of this secret, it would not have relish&#8217;d among my other discredits.</l>
         <stage sgn="2581.01" sn="21.01">
-          <dir>Enter Shepherd and Clown.</dir>
+          <dir>Enter Old Shepherd and Clown.</dir>
           <action type="enter">
             <actor>SHEP.</actor>
             <actor>CLO.</actor>
@@ -6050,13 +6076,14 @@
       <scenelocation>A chapel in Paulina&#8217;s house.</scenelocation>
       <scenepersonae>
         <scenepersona short="LEON.">Leontes</scenepersona>
+        <scenepersona short="PAUL.">Paulina</scenepersona>
+        <scenepersona short="HER.">Hermione</scenepersona>
         <scenepersona short="POL.">Polixenes</scenepersona>
         <scenepersona short="FLO.">Florizel</scenepersona>
         <scenepersona short="PER.">Perdita</scenepersona>
         <scenepersona short="CAM.">Camillo</scenepersona>
-        <scenepersona short="PAUL.">Paulina</scenepersona>
+        <scenepersona short="1. LORD.">First Lord</scenepersona>
         <scenepersona short="LORDS.">Lords</scenepersona>
-        <scenepersona short="HER.">Hermione</scenepersona>
       </scenepersonae>
       <stage sgn="2601.02" sn="0.01">
         <dir>Enter Leontes, Polixenes, Florizel, Perdita, Camillo, Paulina, Lords, etc.</dir>
@@ -6067,6 +6094,7 @@
           <actor>PER.</actor>
           <actor>CAM.</actor>
           <actor>PAUL.</actor>
+          <actor>1. LORD.</actor>
           <actor>LORDS.</actor>
         </action>
       </stage>
@@ -6291,7 +6319,7 @@
         <l gn="2722" n="98" form="verse" rend="indent(4)">Music! Awake her! Strike!</l>
         <stage sgn="2722.01" sn="98.01">
           <dir>Music.</dir>
-          <action type="song">
+          <action type="sound">
 	</action>
         </stage>
         <l gn="2723" n="99" form="verse">&#8217;Tis time; descend; be stone no more; approach;</l>
@@ -6397,6 +6425,7 @@
           <actor>PER.</actor>
           <actor>CAM.</actor>
           <actor>PAUL.</actor>
+          <actor>1. LORD.</actor>
           <actor>LORDS.</actor>
           <actor>HER.</actor>
         </action>

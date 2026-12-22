@@ -33,14 +33,14 @@
         </respStmt>
       </titleStmt>
       <editionStmt>
-        <edition n="6.0">PlayShakespeare.com edition</edition>
+        <edition n="6.2">PlayShakespeare.com edition</edition>
       </editionStmt>
       <publicationStmt>
         <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
         <address>
           <addrLine><email>william at playshakespeare.com</email></addrLine>
         </address>
-        <date from="2005" to="2026">2005-2026</date>
+        <date from="2005" to="2027">2005-2027</date>
         <availability status="free">
           <licence>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</licence>
         </availability>
@@ -80,14 +80,14 @@
           <category xml:id="action-read">
             <catDesc>action-read</catDesc>
           </category>
-          <category xml:id="action-song">
-            <catDesc>action-song</catDesc>
-          </category>
           <category xml:id="action-sound">
             <catDesc>action-sound</catDesc>
           </category>
           <category xml:id="action-speak">
             <catDesc>action-speak</catDesc>
+          </category>
+          <category xml:id="offstage">
+            <catDesc>offstage</catDesc>
           </category>
           <category xml:id="rhyme">
             <catDesc>rhyme</catDesc>
@@ -237,7 +237,7 @@
           </person>
           <person gender="male" xml:id="p-9ff67665-4f22-450f-9e67-da4d2059ac65">
             <persName type="full">Roman Soldiers</persName>
-            <persName type="speechPrefix">ALL ROM. SOLD.</persName>
+            <persName type="speechPrefix">ROM. SOLD.</persName>
             <persName type="alias">All Roman Soldiers</persName>
           </person>
           <person gender="male" xml:id="p-c78e3982-e85d-4a18-857f-55cc0fe40e80">
@@ -365,7 +365,6 @@
           <person gender="male" xml:id="p-9f343980-84b3-4ada-a150-09ff9132d542">
             <persName type="full">Patrician</persName>
             <persName type="speechPrefix">PATRICIAN</persName>
-            <persName type="alias">Patricians</persName>
           </person>
           <person gender="male" xml:id="p-3ecade68-3bfc-4d5f-8277-45e1d186eefc">
             <persName type="full">Scout</persName>
@@ -386,10 +385,6 @@
           <person gender="male" xml:id="p-7a2f8087-41b5-4c93-be27-66506e822489">
             <persName type="full">Gentry</persName>
             <persName type="speechPrefix">GENTRY.</persName>
-          </person>
-          <person gender="male" xml:id="p-8d11b347-fe67-4391-ae16-13a03032e91c">
-            <persName type="full">Guards</persName>
-            <persName type="speechPrefix">GUARDS.</persName>
           </person>
           <person gender="male" xml:id="p-efddf677-e02e-4856-98c0-ca9b33218c34">
             <persName type="full">Attendants</persName>
@@ -415,15 +410,22 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-1.1" xml:id="meta-scene-1.1">
         <note type="sceneMetadata">
-          <persName ref="#p-6a61ee12-e99b-4213-8a9f-2cce9121b015 #p-0f5da06a-0534-4cfc-98b6-2d325fe6e78e #p-0889f125-a7fa-41ee-8722-72e574166cfa #p-a9f9e077-dabe-4c5f-b2da-804c8e207bec #p-d6186ef6-77a3-410e-93ca-0cf8f7b79698 #p-f5011354-010d-437b-b31e-8db82321c296 #p-d47afa58-ff73-477b-8350-705c5cdc7b87">Roman Citizens</persName>
           <persName ref="#p-c2620194-79bc-4f5e-8e62-a9fa08000bc0">Menenius Agrippa</persName>
           <persName ref="#p-56c00753-f694-4283-bc41-f1d91c5d654c">Caius Martius</persName>
-          <persName ref="#p-69d7e990-c7e3-4210-8cb7-8bd74736f2af">First Messenger</persName>
           <persName ref="#p-d7843742-fc73-4601-ab20-7cf1399f2b51">Sicinius Velutus</persName>
           <persName ref="#p-45b9c7cd-9611-40a8-93fa-fe35549bde01">Junius Brutus</persName>
           <persName ref="#p-4b7e9517-88a9-4cc2-912b-80209f3b4fde">Cominius</persName>
           <persName ref="#p-1123588b-c644-4d78-a45a-fdea6df3fc6b">Titus Lartius</persName>
-          <persName ref="#p-ee8fdbbe-0232-413d-8e3d-3b9f703b5f7c #p-2d744d7e-da0e-492b-b3ee-62e36be59b1d">Roman Senators</persName>
+          <persName ref="#p-6a61ee12-e99b-4213-8a9f-2cce9121b015">First Roman Citizen</persName>
+          <persName ref="#p-0f5da06a-0534-4cfc-98b6-2d325fe6e78e">Second Roman Citizen</persName>
+          <persName ref="#p-0889f125-a7fa-41ee-8722-72e574166cfa">Third Roman Citizen</persName>
+          <persName ref="#p-a9f9e077-dabe-4c5f-b2da-804c8e207bec">Fourth Roman Citizen</persName>
+          <persName ref="#p-d6186ef6-77a3-410e-93ca-0cf8f7b79698">Fifth Roman Citizen</persName>
+          <persName ref="#p-f5011354-010d-437b-b31e-8db82321c296">Sixth Roman Citizen</persName>
+          <persName ref="#p-d47afa58-ff73-477b-8350-705c5cdc7b87">Seventh Roman Citizen</persName>
+          <persName ref="#p-69d7e990-c7e3-4210-8cb7-8bd74736f2af">First Messenger</persName>
+          <persName ref="#p-ee8fdbbe-0232-413d-8e3d-3b9f703b5f7c">First Roman Senator</persName>
+          <persName ref="#p-2d744d7e-da0e-492b-b3ee-62e36be59b1d">Second Roman Senator</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -431,7 +433,8 @@
       <annotation target="#scene-1.2" xml:id="meta-scene-1.2">
         <note type="sceneMetadata">
           <persName ref="#p-1a59a878-9525-4337-9726-75574e1c8b64">Tullus Aufidius</persName>
-          <persName ref="#p-32e01b80-fe4d-45b0-9884-33da85d671f7 #p-61dbba7a-6cf9-4549-b865-27084e2ea6dc">Volscian Senators</persName>
+          <persName ref="#p-32e01b80-fe4d-45b0-9884-33da85d671f7">First Volscian Senator</persName>
+          <persName ref="#p-61dbba7a-6cf9-4549-b865-27084e2ea6dc">Second Volscian Senator</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -451,34 +454,35 @@
         <note type="sceneMetadata">
           <persName ref="#p-56c00753-f694-4283-bc41-f1d91c5d654c">Caius Martius</persName>
           <persName ref="#p-1123588b-c644-4d78-a45a-fdea6df3fc6b">Titus Lartius</persName>
-          <persName ref="#p-d92caac9-4554-4423-9e24-8b50046eb793">Roman Captains</persName>
-          <persName ref="#p-9ff67665-4f22-450f-9e67-da4d2059ac65">Roman Soldiers</persName>
           <persName ref="#p-7d5c538f-0949-40f0-8ca1-1f9763bc9e6a">Second Messenger</persName>
-          <persName ref="#p-32e01b80-fe4d-45b0-9884-33da85d671f7 #p-61dbba7a-6cf9-4549-b865-27084e2ea6dc">Volscian Senators</persName>
-          <persName ref="#p-9ec3d981-05a0-47fa-84b1-d2ade3b63229">Army of the Volsces</persName>
+          <persName ref="#p-32e01b80-fe4d-45b0-9884-33da85d671f7">First Volscian Senator</persName>
+          <persName ref="#p-61dbba7a-6cf9-4549-b865-27084e2ea6dc">Second Volscian Senator</persName>
+          <persName ref="#p-9ff67665-4f22-450f-9e67-da4d2059ac65">Roman Soldiers</persName>
           <persName ref="#p-68236ba5-d83f-4533-8f3d-173b1eaaec7e">First Roman Soldier</persName>
           <persName ref="#p-f418f665-77d8-40fa-ba4f-d25ec12dbb90">Second Roman Soldier</persName>
+          <persName ref="#p-9ec3d981-05a0-47fa-84b1-d2ade3b63229">Army of the Volsces</persName>
+          <persName ref="#p-d92caac9-4554-4423-9e24-8b50046eb793">Roman Captains</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-1.5" xml:id="meta-scene-1.5">
         <note type="sceneMetadata">
+          <persName ref="#p-56c00753-f694-4283-bc41-f1d91c5d654c">Caius Martius</persName>
+          <persName ref="#p-1123588b-c644-4d78-a45a-fdea6df3fc6b">Titus Lartius</persName>
           <persName ref="#p-35b50116-e3f0-4a2a-9d5e-70f4e05ef6f0">First Roman</persName>
           <persName ref="#p-4d383d9a-9aec-4d85-885c-003243b24d38">Second Roman</persName>
           <persName ref="#p-e1c7c0cd-7c48-4675-a223-003e25a79097">Third Roman</persName>
-          <persName ref="#p-56c00753-f694-4283-bc41-f1d91c5d654c">Caius Martius</persName>
-          <persName ref="#p-1123588b-c644-4d78-a45a-fdea6df3fc6b">Titus Lartius</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-1.6" xml:id="meta-scene-1.6">
         <note type="sceneMetadata">
+          <persName ref="#p-56c00753-f694-4283-bc41-f1d91c5d654c">Caius Martius</persName>
           <persName ref="#p-4b7e9517-88a9-4cc2-912b-80209f3b4fde">Cominius</persName>
           <persName ref="#p-9ff67665-4f22-450f-9e67-da4d2059ac65">Roman Soldiers</persName>
           <persName ref="#p-7d5c538f-0949-40f0-8ca1-1f9763bc9e6a">Second Messenger</persName>
-          <persName ref="#p-56c00753-f694-4283-bc41-f1d91c5d654c">Caius Martius</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -486,8 +490,6 @@
       <annotation target="#scene-1.7" xml:id="meta-scene-1.7">
         <note type="sceneMetadata">
           <persName ref="#p-1123588b-c644-4d78-a45a-fdea6df3fc6b">Titus Lartius</persName>
-          <persName ref="#p-4b7e9517-88a9-4cc2-912b-80209f3b4fde">Cominius</persName>
-          <persName ref="#p-56c00753-f694-4283-bc41-f1d91c5d654c">Caius Martius</persName>
           <persName ref="#p-a7ff2e74-aec6-4758-8a7c-9285493bc338">Lieutenant to Lartius</persName>
           <persName ref="#p-9ff67665-4f22-450f-9e67-da4d2059ac65">Roman Soldiers</persName>
           <persName ref="#p-3ecade68-3bfc-4d5f-8277-45e1d186eefc">Scout</persName>
@@ -506,10 +508,10 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-1.9" xml:id="meta-scene-1.9">
         <note type="sceneMetadata">
-          <persName ref="#p-4b7e9517-88a9-4cc2-912b-80209f3b4fde">Cominius</persName>
-          <persName ref="#p-9ff67665-4f22-450f-9e67-da4d2059ac65">Roman Soldiers</persName>
           <persName ref="#p-56c00753-f694-4283-bc41-f1d91c5d654c">Caius Martius</persName>
+          <persName ref="#p-4b7e9517-88a9-4cc2-912b-80209f3b4fde">Cominius</persName>
           <persName ref="#p-1123588b-c644-4d78-a45a-fdea6df3fc6b">Titus Lartius</persName>
+          <persName ref="#p-9ff67665-4f22-450f-9e67-da4d2059ac65">Roman Soldiers</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -526,44 +528,51 @@
       <annotation target="#scene-2.1" xml:id="meta-scene-2.1">
         <note type="sceneMetadata">
           <persName ref="#p-c2620194-79bc-4f5e-8e62-a9fa08000bc0">Menenius</persName>
+          <persName ref="#p-3f87ac86-0813-47a7-855b-8fb230762b79">Volumnia</persName>
+          <persName ref="#p-56c00753-f694-4283-bc41-f1d91c5d654c">Coriolanus</persName>
           <persName ref="#p-d7843742-fc73-4601-ab20-7cf1399f2b51">Sicinius</persName>
           <persName ref="#p-45b9c7cd-9611-40a8-93fa-fe35549bde01">Brutus</persName>
-          <persName ref="#p-3f87ac86-0813-47a7-855b-8fb230762b79">Volumnia</persName>
-          <persName ref="#p-f39393b4-3a53-4cb9-b674-78427863d57a">Virgilia</persName>
-          <persName ref="#p-e51b8c15-2830-476a-ac80-50a3b802350b">Valeria</persName>
           <persName ref="#p-4b7e9517-88a9-4cc2-912b-80209f3b4fde">Cominius</persName>
           <persName ref="#p-1123588b-c644-4d78-a45a-fdea6df3fc6b">Titus Lartius</persName>
-          <persName ref="#p-56c00753-f694-4283-bc41-f1d91c5d654c">Coriolanus</persName>
-          <persName ref="#p-d92caac9-4554-4423-9e24-8b50046eb793">Roman Captains</persName>
+          <persName ref="#p-f39393b4-3a53-4cb9-b674-78427863d57a">Virgilia</persName>
+          <persName ref="#p-e51b8c15-2830-476a-ac80-50a3b802350b">Valeria</persName>
           <persName ref="#p-9ff67665-4f22-450f-9e67-da4d2059ac65">Roman Soldiers</persName>
           <persName ref="#p-6877799d-5638-44c7-a346-924d9ac782aa">Roman Herald</persName>
           <persName ref="#p-ed1659c1-b58f-4b48-bb33-e4d5fba830de">Third Messenger</persName>
+          <persName ref="#p-d92caac9-4554-4423-9e24-8b50046eb793">Roman Captains</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-2.2" xml:id="meta-scene-2.2">
         <note type="sceneMetadata">
-          <persName ref="#p-c7f273d3-4fde-4dc1-9336-03e1c564fdfb">First Officer</persName>
-          <persName ref="#p-6c0cc140-540e-4139-b793-b8b0b9031431">Second Officer</persName>
-          <persName ref="#p-ee8fdbbe-0232-413d-8e3d-3b9f703b5f7c #p-2d744d7e-da0e-492b-b3ee-62e36be59b1d">Senators</persName>
-          <persName ref="#p-d7843742-fc73-4601-ab20-7cf1399f2b51">Sicinius</persName>
-          <persName ref="#p-45b9c7cd-9611-40a8-93fa-fe35549bde01">Brutus</persName>
-          <persName ref="#p-74ca851c-56ca-4502-a26c-ff0c7a9833a0">Lictors</persName>
           <persName ref="#p-56c00753-f694-4283-bc41-f1d91c5d654c">Coriolanus</persName>
           <persName ref="#p-c2620194-79bc-4f5e-8e62-a9fa08000bc0">Menenius</persName>
+          <persName ref="#p-d7843742-fc73-4601-ab20-7cf1399f2b51">Sicinius</persName>
+          <persName ref="#p-45b9c7cd-9611-40a8-93fa-fe35549bde01">Brutus</persName>
           <persName ref="#p-4b7e9517-88a9-4cc2-912b-80209f3b4fde">Cominius</persName>
+          <persName ref="#p-c7f273d3-4fde-4dc1-9336-03e1c564fdfb">First Officer</persName>
+          <persName ref="#p-6c0cc140-540e-4139-b793-b8b0b9031431">Second Officer</persName>
+          <persName ref="#p-ee8fdbbe-0232-413d-8e3d-3b9f703b5f7c">First Roman Senator</persName>
+          <persName ref="#p-2d744d7e-da0e-492b-b3ee-62e36be59b1d">Second Roman Senator</persName>
+          <persName ref="#p-74ca851c-56ca-4502-a26c-ff0c7a9833a0">Lictors</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-2.3" xml:id="meta-scene-2.3">
         <note type="sceneMetadata">
-          <persName ref="#p-6a61ee12-e99b-4213-8a9f-2cce9121b015 #p-0f5da06a-0534-4cfc-98b6-2d325fe6e78e #p-0889f125-a7fa-41ee-8722-72e574166cfa #p-a9f9e077-dabe-4c5f-b2da-804c8e207bec #p-d6186ef6-77a3-410e-93ca-0cf8f7b79698 #p-f5011354-010d-437b-b31e-8db82321c296 #p-d47afa58-ff73-477b-8350-705c5cdc7b87">Roman Citizens</persName>
           <persName ref="#p-56c00753-f694-4283-bc41-f1d91c5d654c">Coriolanus</persName>
           <persName ref="#p-c2620194-79bc-4f5e-8e62-a9fa08000bc0">Menenius</persName>
           <persName ref="#p-45b9c7cd-9611-40a8-93fa-fe35549bde01">Brutus</persName>
           <persName ref="#p-d7843742-fc73-4601-ab20-7cf1399f2b51">Sicinius</persName>
+          <persName ref="#p-6a61ee12-e99b-4213-8a9f-2cce9121b015">First Roman Citizen</persName>
+          <persName ref="#p-0f5da06a-0534-4cfc-98b6-2d325fe6e78e">Second Roman Citizen</persName>
+          <persName ref="#p-0889f125-a7fa-41ee-8722-72e574166cfa">Third Roman Citizen</persName>
+          <persName ref="#p-a9f9e077-dabe-4c5f-b2da-804c8e207bec">Fourth Roman Citizen</persName>
+          <persName ref="#p-d6186ef6-77a3-410e-93ca-0cf8f7b79698">Fifth Roman Citizen</persName>
+          <persName ref="#p-f5011354-010d-437b-b31e-8db82321c296">Sixth Roman Citizen</persName>
+          <persName ref="#p-d47afa58-ff73-477b-8350-705c5cdc7b87">Seventh Roman Citizen</persName>
           <persName ref="#p-6bc977bc-bb36-4200-a20a-d7654dc65768">Plebeians</persName>
         </note>
       </annotation>
@@ -573,17 +582,19 @@
         <note type="sceneMetadata">
           <persName ref="#p-56c00753-f694-4283-bc41-f1d91c5d654c">Coriolanus</persName>
           <persName ref="#p-c2620194-79bc-4f5e-8e62-a9fa08000bc0">Menenius</persName>
-          <persName ref="#p-7a2f8087-41b5-4c93-be27-66506e822489">Gentry</persName>
           <persName ref="#p-4b7e9517-88a9-4cc2-912b-80209f3b4fde">Cominius</persName>
           <persName ref="#p-1123588b-c644-4d78-a45a-fdea6df3fc6b">Titus Lartius</persName>
-          <persName ref="#p-ee8fdbbe-0232-413d-8e3d-3b9f703b5f7c #p-2d744d7e-da0e-492b-b3ee-62e36be59b1d">Roman Senators</persName>
-          <persName ref="#p-d996d735-b807-40be-af89-0e22a6df7246 #p-abb76c13-a535-4afa-a27a-90d3e21d02b3">Aediles</persName>
-          <persName ref="#p-6bc977bc-bb36-4200-a20a-d7654dc65768">Plebeians</persName>
           <persName ref="#p-45b9c7cd-9611-40a8-93fa-fe35549bde01">Junius Brutus</persName>
           <persName ref="#p-d7843742-fc73-4601-ab20-7cf1399f2b51">Sicinius Velutus</persName>
+          <persName ref="#p-ee8fdbbe-0232-413d-8e3d-3b9f703b5f7c">First Roman Senator</persName>
+          <persName ref="#p-2d744d7e-da0e-492b-b3ee-62e36be59b1d">Second Roman Senator</persName>
+          <persName ref="#p-d996d735-b807-40be-af89-0e22a6df7246">First Aedile</persName>
+          <persName ref="#p-abb76c13-a535-4afa-a27a-90d3e21d02b3">Second Aedile</persName>
+          <persName ref="#p-6bc977bc-bb36-4200-a20a-d7654dc65768">Plebeians</persName>
           <persName ref="#p-6a61ee12-e99b-4213-8a9f-2cce9121b015">First Roman Citizen</persName>
           <persName ref="#p-9f343980-84b3-4ada-a150-09ff9132d542">Patrician</persName>
-          <persName ref="#p-9f343980-84b3-4ada-a150-09ff9132d542 #p-54842f37-af21-44ff-9ca6-07d7998a98e3">Patricians</persName>
+          <persName ref="#p-7a2f8087-41b5-4c93-be27-66506e822489">Gentry</persName>
+          <persName ref="#p-54842f37-af21-44ff-9ca6-07d7998a98e3">Patricians</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -593,25 +604,27 @@
           <persName ref="#p-56c00753-f694-4283-bc41-f1d91c5d654c">Coriolanus</persName>
           <persName ref="#p-3f87ac86-0813-47a7-855b-8fb230762b79">Volumnia</persName>
           <persName ref="#p-c2620194-79bc-4f5e-8e62-a9fa08000bc0">Menenius</persName>
-          <persName ref="#p-ee8fdbbe-0232-413d-8e3d-3b9f703b5f7c #p-2d744d7e-da0e-492b-b3ee-62e36be59b1d">Senators</persName>
           <persName ref="#p-4b7e9517-88a9-4cc2-912b-80209f3b4fde">Cominius</persName>
+          <persName ref="#p-ee8fdbbe-0232-413d-8e3d-3b9f703b5f7c">First Roman Senator</persName>
+          <persName ref="#p-2d744d7e-da0e-492b-b3ee-62e36be59b1d">Second Roman Senator</persName>
           <persName ref="#p-9f343980-84b3-4ada-a150-09ff9132d542">Patrician</persName>
-          <persName ref="#p-9f343980-84b3-4ada-a150-09ff9132d542 #p-54842f37-af21-44ff-9ca6-07d7998a98e3">Patricians</persName>
+          <persName ref="#p-54842f37-af21-44ff-9ca6-07d7998a98e3">Patricians</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-3.3" xml:id="meta-scene-3.3">
         <note type="sceneMetadata">
-          <persName ref="#p-d7843742-fc73-4601-ab20-7cf1399f2b51">Sicinius</persName>
-          <persName ref="#p-45b9c7cd-9611-40a8-93fa-fe35549bde01">Brutus</persName>
-          <persName ref="#p-d996d735-b807-40be-af89-0e22a6df7246">First Aedile</persName>
           <persName ref="#p-56c00753-f694-4283-bc41-f1d91c5d654c">Coriolanus</persName>
           <persName ref="#p-c2620194-79bc-4f5e-8e62-a9fa08000bc0">Menenius</persName>
+          <persName ref="#p-d7843742-fc73-4601-ab20-7cf1399f2b51">Sicinius</persName>
+          <persName ref="#p-45b9c7cd-9611-40a8-93fa-fe35549bde01">Brutus</persName>
           <persName ref="#p-4b7e9517-88a9-4cc2-912b-80209f3b4fde">Cominius</persName>
-          <persName ref="#p-ee8fdbbe-0232-413d-8e3d-3b9f703b5f7c #p-2d744d7e-da0e-492b-b3ee-62e36be59b1d">Senators</persName>
-          <persName ref="#p-9f343980-84b3-4ada-a150-09ff9132d542 #p-54842f37-af21-44ff-9ca6-07d7998a98e3">All Patricians</persName>
+          <persName ref="#p-d996d735-b807-40be-af89-0e22a6df7246">First Aedile</persName>
+          <persName ref="#p-ee8fdbbe-0232-413d-8e3d-3b9f703b5f7c">First Roman Senator</persName>
+          <persName ref="#p-2d744d7e-da0e-492b-b3ee-62e36be59b1d">Second Roman Senator</persName>
           <persName ref="#p-6bc977bc-bb36-4200-a20a-d7654dc65768">Plebeians</persName>
+          <persName ref="#p-54842f37-af21-44ff-9ca6-07d7998a98e3">All Patricians</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -620,21 +633,21 @@
         <note type="sceneMetadata">
           <persName ref="#p-56c00753-f694-4283-bc41-f1d91c5d654c">Coriolanus</persName>
           <persName ref="#p-3f87ac86-0813-47a7-855b-8fb230762b79">Volumnia</persName>
-          <persName ref="#p-f39393b4-3a53-4cb9-b674-78427863d57a">Virgilia</persName>
           <persName ref="#p-c2620194-79bc-4f5e-8e62-a9fa08000bc0">Menenius</persName>
           <persName ref="#p-4b7e9517-88a9-4cc2-912b-80209f3b4fde">Cominius</persName>
+          <persName ref="#p-f39393b4-3a53-4cb9-b674-78427863d57a">Virgilia</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-4.2" xml:id="meta-scene-4.2">
         <note type="sceneMetadata">
+          <persName ref="#p-3f87ac86-0813-47a7-855b-8fb230762b79">Volumnia</persName>
+          <persName ref="#p-c2620194-79bc-4f5e-8e62-a9fa08000bc0">Menenius</persName>
           <persName ref="#p-d7843742-fc73-4601-ab20-7cf1399f2b51">Sicinius</persName>
           <persName ref="#p-45b9c7cd-9611-40a8-93fa-fe35549bde01">Brutus</persName>
           <persName ref="#p-d996d735-b807-40be-af89-0e22a6df7246">First Aedile</persName>
-          <persName ref="#p-3f87ac86-0813-47a7-855b-8fb230762b79">Volumnia</persName>
           <persName ref="#p-f39393b4-3a53-4cb9-b674-78427863d57a">Virgilia</persName>
-          <persName ref="#p-c2620194-79bc-4f5e-8e62-a9fa08000bc0">Menenius</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -657,25 +670,31 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-4.5" xml:id="meta-scene-4.5">
         <note type="sceneMetadata">
+          <persName ref="#p-56c00753-f694-4283-bc41-f1d91c5d654c">Coriolanus</persName>
+          <persName ref="#p-1a59a878-9525-4337-9726-75574e1c8b64">Aufidius</persName>
           <persName ref="#p-1bf2284a-201d-4992-917b-630b058a46a1">First Servingman</persName>
           <persName ref="#p-62225f5b-23b3-4760-9c20-dc9fda9d9f6b">Second Servingman</persName>
           <persName ref="#p-e1845f9a-5438-461e-9cd6-bf6ab276b188">Third Servingman</persName>
-          <persName ref="#p-56c00753-f694-4283-bc41-f1d91c5d654c">Coriolanus</persName>
-          <persName ref="#p-1a59a878-9525-4337-9726-75574e1c8b64">Aufidius</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-4.6" xml:id="meta-scene-4.6">
         <note type="sceneMetadata">
+          <persName ref="#p-c2620194-79bc-4f5e-8e62-a9fa08000bc0">Menenius</persName>
           <persName ref="#p-d7843742-fc73-4601-ab20-7cf1399f2b51">Sicinius</persName>
           <persName ref="#p-45b9c7cd-9611-40a8-93fa-fe35549bde01">Brutus</persName>
-          <persName ref="#p-c2620194-79bc-4f5e-8e62-a9fa08000bc0">Menenius</persName>
-          <persName ref="#p-6a61ee12-e99b-4213-8a9f-2cce9121b015 #p-0f5da06a-0534-4cfc-98b6-2d325fe6e78e #p-0889f125-a7fa-41ee-8722-72e574166cfa #p-a9f9e077-dabe-4c5f-b2da-804c8e207bec #p-d6186ef6-77a3-410e-93ca-0cf8f7b79698 #p-f5011354-010d-437b-b31e-8db82321c296 #p-d47afa58-ff73-477b-8350-705c5cdc7b87">Roman Citizens</persName>
+          <persName ref="#p-4b7e9517-88a9-4cc2-912b-80209f3b4fde">Cominius</persName>
+          <persName ref="#p-6a61ee12-e99b-4213-8a9f-2cce9121b015">First Roman Citizen</persName>
+          <persName ref="#p-0f5da06a-0534-4cfc-98b6-2d325fe6e78e">Second Roman Citizen</persName>
+          <persName ref="#p-0889f125-a7fa-41ee-8722-72e574166cfa">Third Roman Citizen</persName>
+          <persName ref="#p-a9f9e077-dabe-4c5f-b2da-804c8e207bec">Fourth Roman Citizen</persName>
+          <persName ref="#p-d6186ef6-77a3-410e-93ca-0cf8f7b79698">Fifth Roman Citizen</persName>
+          <persName ref="#p-f5011354-010d-437b-b31e-8db82321c296">Sixth Roman Citizen</persName>
+          <persName ref="#p-d47afa58-ff73-477b-8350-705c5cdc7b87">Seventh Roman Citizen</persName>
           <persName ref="#p-d996d735-b807-40be-af89-0e22a6df7246">First Aedile</persName>
           <persName ref="#p-69d7e990-c7e3-4210-8cb7-8bd74736f2af">First Messenger</persName>
           <persName ref="#p-7d5c538f-0949-40f0-8ca1-1f9763bc9e6a">Second Messenger</persName>
-          <persName ref="#p-4b7e9517-88a9-4cc2-912b-80209f3b4fde">Cominius</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -701,11 +720,10 @@
       <annotation target="#scene-5.2" xml:id="meta-scene-5.2">
         <note type="sceneMetadata">
           <persName ref="#p-c2620194-79bc-4f5e-8e62-a9fa08000bc0">Menenius</persName>
-          <persName ref="#p-cf16a9f2-eed5-4635-8105-3b22d23cf97d">First Watchman</persName>
-          <persName ref="#p-8d7c491f-68c1-4daa-a42e-819a8e2ea71c">Second Watchman</persName>
-          <persName ref="#p-8d11b347-fe67-4391-ae16-13a03032e91c">Guards</persName>
           <persName ref="#p-56c00753-f694-4283-bc41-f1d91c5d654c">Coriolanus</persName>
           <persName ref="#p-1a59a878-9525-4337-9726-75574e1c8b64">Aufidius</persName>
+          <persName ref="#p-cf16a9f2-eed5-4635-8105-3b22d23cf97d">First Watchman</persName>
+          <persName ref="#p-8d7c491f-68c1-4daa-a42e-819a8e2ea71c">Second Watchman</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -714,8 +732,8 @@
         <note type="sceneMetadata">
           <persName ref="#p-56c00753-f694-4283-bc41-f1d91c5d654c">Coriolanus</persName>
           <persName ref="#p-1a59a878-9525-4337-9726-75574e1c8b64">Aufidius</persName>
-          <persName ref="#p-f39393b4-3a53-4cb9-b674-78427863d57a">Virgilia</persName>
           <persName ref="#p-3f87ac86-0813-47a7-855b-8fb230762b79">Volumnia</persName>
+          <persName ref="#p-f39393b4-3a53-4cb9-b674-78427863d57a">Virgilia</persName>
           <persName ref="#p-e51b8c15-2830-476a-ac80-50a3b802350b">Valeria</persName>
           <persName ref="#p-8c124dee-23a4-439d-b6e0-314c0061ac72">Young Martius</persName>
           <persName ref="#p-efddf677-e02e-4856-98c0-ca9b33218c34">Attendants</persName>
@@ -735,8 +753,9 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-5.5" xml:id="meta-scene-5.5">
         <note type="sceneMetadata">
-          <persName ref="#p-ee8fdbbe-0232-413d-8e3d-3b9f703b5f7c #p-2d744d7e-da0e-492b-b3ee-62e36be59b1d">Senators</persName>
           <persName ref="#p-3f87ac86-0813-47a7-855b-8fb230762b79">Volumnia</persName>
+          <persName ref="#p-ee8fdbbe-0232-413d-8e3d-3b9f703b5f7c">First Roman Senator</persName>
+          <persName ref="#p-2d744d7e-da0e-492b-b3ee-62e36be59b1d">Second Roman Senator</persName>
           <persName ref="#p-f39393b4-3a53-4cb9-b674-78427863d57a">Virgilia</persName>
           <persName ref="#p-e51b8c15-2830-476a-ac80-50a3b802350b">Valeria</persName>
           <persName ref="#p-40cb8792-aea9-4393-8266-fec6786ea59f">Lords</persName>
@@ -747,12 +766,15 @@
       <annotation target="#scene-5.6" xml:id="meta-scene-5.6">
         <note type="sceneMetadata">
           <persName ref="#p-1a59a878-9525-4337-9726-75574e1c8b64">Tullus Aufidius</persName>
-          <persName ref="#p-efddf677-e02e-4856-98c0-ca9b33218c34">Attendants</persName>
-          <persName ref="#p-d1e65b22-6735-4cc3-923b-e18c5560d9c8 #p-c80eb95b-c014-488c-9836-dc2ab267cad3 #p-a0ca4af6-9f29-43c4-98b8-7315cc306d42">Conspirators</persName>
-          <persName ref="#p-727f8f0f-d4f1-4a11-a41f-391ab01a4c31 #p-49fc8bc4-e87c-46b7-ba34-3bb53e20d477 #p-67287fe1-3313-4d3c-8548-9f7d8e709140">Volscian Lords</persName>
           <persName ref="#p-56c00753-f694-4283-bc41-f1d91c5d654c">Coriolanus</persName>
+          <persName ref="#p-d1e65b22-6735-4cc3-923b-e18c5560d9c8">First Conspirator</persName>
+          <persName ref="#p-c80eb95b-c014-488c-9836-dc2ab267cad3">Second Conspirator</persName>
+          <persName ref="#p-a0ca4af6-9f29-43c4-98b8-7315cc306d42">Third Conspirator</persName>
+          <persName ref="#p-727f8f0f-d4f1-4a11-a41f-391ab01a4c31">First Volscian Lord</persName>
+          <persName ref="#p-49fc8bc4-e87c-46b7-ba34-3bb53e20d477">Second Volscian Lord</persName>
+          <persName ref="#p-67287fe1-3313-4d3c-8548-9f7d8e709140">Third Volscian Lord</persName>
+          <persName ref="#p-efddf677-e02e-4856-98c0-ca9b33218c34">Attendants</persName>
           <persName ref="#p-eded6c1c-01df-4639-b64c-6c2b0a8b4bfb">Commoners</persName>
-          <persName ref="#p-56c00753-f694-4283-bc41-f1d91c5d654c">Martius</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -783,7 +805,7 @@
         </castItem>
         <castItem corresp="#p-45b9c7cd-9611-40a8-93fa-fe35549bde01">
           <role gender="male">Junius Brutus</role>
-          <roleDesc>Junius Brutus is an old bearded man named as one of tribunes of the Roman people after the latter’s riots force the establishment of that office.</roleDesc>
+          <roleDesc>Junius Brutus is an old bearded man named as one of the tribunes of the Roman people after the latter’s riots force the establishment of that office.</roleDesc>
         </castItem>
         <castItem corresp="#p-1123588b-c644-4d78-a45a-fdea6df3fc6b">
           <role gender="male">Titus Lartius</role>
@@ -879,7 +901,7 @@
         </castItem>
         <castItem corresp="#p-c78e3982-e85d-4a18-857f-55cc0fe40e80">
           <role gender="male">Volscian Soldier</role>
-          <roleDesc>A Volscian Soldier urges Aufidius to leave the field of battle and evade capture.</roleDesc>
+          <roleDesc>A Volscian Soldier tells Aufidius that the captured town will be delivered back on good conditions, and is sent to the city for news.</roleDesc>
         </castItem>
         <castItem corresp="#p-9ec3d981-05a0-47fa-84b1-d2ade3b63229">
           <role gender="male">Volscian Soldiers</role>
@@ -1005,9 +1027,6 @@
         </castItem>
         <castItem corresp="#p-7a2f8087-41b5-4c93-be27-66506e822489">
           <role gender="male">Gentry</role>
-        </castItem>
-        <castItem corresp="#p-8d11b347-fe67-4391-ae16-13a03032e91c">
-          <role gender="male">Guards</role>
         </castItem>
         <castItem corresp="#p-efddf677-e02e-4856-98c0-ca9b33218c34">
           <role gender="male">Attendants</role>
@@ -1415,7 +1434,7 @@
             <l n="182" xml:id="l194">I am glad on’t, then we shall ha’ means to vent</l>
             <l n="183" xml:id="l195">Our musty superfluity. See, our best elders.</l>
           </sp>
-          <stage type="entrance" who="#p-d7843742-fc73-4601-ab20-7cf1399f2b51 #p-45b9c7cd-9611-40a8-93fa-fe35549bde01 #p-4b7e9517-88a9-4cc2-912b-80209f3b4fde #p-1123588b-c644-4d78-a45a-fdea6df3fc6b #p-ee8fdbbe-0232-413d-8e3d-3b9f703b5f7c" n="183.01" ana="#action-enter" xml:id="sd195.01">Enter Sicinius Velutus, Junius Brutus, Cominius, Titus Lartius, with other Senators.</stage>
+          <stage type="entrance" who="#p-d7843742-fc73-4601-ab20-7cf1399f2b51 #p-45b9c7cd-9611-40a8-93fa-fe35549bde01 #p-4b7e9517-88a9-4cc2-912b-80209f3b4fde #p-1123588b-c644-4d78-a45a-fdea6df3fc6b #p-ee8fdbbe-0232-413d-8e3d-3b9f703b5f7c #p-2d744d7e-da0e-492b-b3ee-62e36be59b1d" n="183.01" ana="#action-enter" xml:id="sd195.01">Enter Sicinius Velutus, Junius Brutus, Cominius, Titus Lartius, with other Senators.</stage>
           <sp who="#p-ee8fdbbe-0232-413d-8e3d-3b9f703b5f7c">
             <speaker>1. ROM. SEN.</speaker>
             <l n="184" xml:id="l196">Martius, ’tis true that you have lately told us,</l>
@@ -1495,7 +1514,7 @@
             <l n="207" xml:id="l228">To gnaw their garners. Worshipful mutiners,</l>
             <l n="208" xml:id="l229">Your valor puts well forth; pray follow.</l>
           </sp>
-          <stage type="exit" who="#p-4b7e9517-88a9-4cc2-912b-80209f3b4fde #p-1123588b-c644-4d78-a45a-fdea6df3fc6b #p-c2620194-79bc-4f5e-8e62-a9fa08000bc0 #p-56c00753-f694-4283-bc41-f1d91c5d654c #p-ee8fdbbe-0232-413d-8e3d-3b9f703b5f7c #p-6a61ee12-e99b-4213-8a9f-2cce9121b015 #p-0f5da06a-0534-4cfc-98b6-2d325fe6e78e #p-0889f125-a7fa-41ee-8722-72e574166cfa #p-a9f9e077-dabe-4c5f-b2da-804c8e207bec #p-d6186ef6-77a3-410e-93ca-0cf8f7b79698 #p-f5011354-010d-437b-b31e-8db82321c296 #p-d47afa58-ff73-477b-8350-705c5cdc7b87 #p-69d7e990-c7e3-4210-8cb7-8bd74736f2af" n="208.01" ana="#action-exit" xml:id="sd229.01">Exeunt. Roman Citizens steal away. Manent Sicinius and Brutus.</stage>
+          <stage type="exit" who="#p-4b7e9517-88a9-4cc2-912b-80209f3b4fde #p-1123588b-c644-4d78-a45a-fdea6df3fc6b #p-c2620194-79bc-4f5e-8e62-a9fa08000bc0 #p-56c00753-f694-4283-bc41-f1d91c5d654c #p-ee8fdbbe-0232-413d-8e3d-3b9f703b5f7c #p-2d744d7e-da0e-492b-b3ee-62e36be59b1d #p-6a61ee12-e99b-4213-8a9f-2cce9121b015 #p-0f5da06a-0534-4cfc-98b6-2d325fe6e78e #p-0889f125-a7fa-41ee-8722-72e574166cfa #p-a9f9e077-dabe-4c5f-b2da-804c8e207bec #p-d6186ef6-77a3-410e-93ca-0cf8f7b79698 #p-f5011354-010d-437b-b31e-8db82321c296 #p-d47afa58-ff73-477b-8350-705c5cdc7b87 #p-69d7e990-c7e3-4210-8cb7-8bd74736f2af" n="208.01" ana="#action-exit" xml:id="sd229.01">Exeunt. Roman Citizens steal away. Manent Sicinius and Brutus.</stage>
           <sp who="#p-d7843742-fc73-4601-ab20-7cf1399f2b51">
             <speaker>SIC.</speaker>
             <l n="209" xml:id="l230">Was ever man so proud as is this Martius?</l>
@@ -1871,7 +1890,7 @@
         <div type="scene" n="1.4" xml:id="scene-1.4">
           <head>Scene 4</head>
           <stage type="setting">Before Corioli.</stage>
-          <stage type="entrance" who="#p-56c00753-f694-4283-bc41-f1d91c5d654c #p-1123588b-c644-4d78-a45a-fdea6df3fc6b #p-7d5c538f-0949-40f0-8ca1-1f9763bc9e6a #p-d92caac9-4554-4423-9e24-8b50046eb793" n="0.01" ana="#action-enter" xml:id="sd367.02">Enter Martius, Titus Lartius, with Drum and Colors, with Captains and Roman Soldiers, as before the city Corioli; to them a Messenger.</stage>
+          <stage type="entrance" who="#p-56c00753-f694-4283-bc41-f1d91c5d654c #p-1123588b-c644-4d78-a45a-fdea6df3fc6b #p-7d5c538f-0949-40f0-8ca1-1f9763bc9e6a #p-d92caac9-4554-4423-9e24-8b50046eb793 #p-68236ba5-d83f-4533-8f3d-173b1eaaec7e #p-f418f665-77d8-40fa-ba4f-d25ec12dbb90 #p-9ff67665-4f22-450f-9e67-da4d2059ac65" n="0.01" ana="#action-enter" xml:id="sd367.02">Enter Martius, Titus Lartius, with Drum and Colors, with Captains and Roman Soldiers, as before the city Corioli; to them a Messenger.</stage>
           <sp who="#p-56c00753-f694-4283-bc41-f1d91c5d654c">
             <speaker>MAR.</speaker>
             <l n="1" xml:id="l368">Yonder comes news: a wager they have met.</l>
@@ -1930,13 +1949,13 @@
             <speaker>1. VOL. SEN.</speaker>
             <l n="14" xml:id="l385">No, nor a man that fears you less than he,</l>
             <l n="15" xml:id="l386">That’s lesser than a little.</l>
-            <stage type="sound" n="15.01" ana="#action-sound" xml:id="sd386.01">Drum afar off.</stage>
+            <stage type="sound" n="15.01" ana="#action-sound #offstage" xml:id="sd386.01">Drum afar off.</stage>
             <l n="15" rend="indent(5)" xml:id="l387">Hark, our drums</l>
             <l n="16" xml:id="l388">Are bringing forth our youth. We’ll break our walls</l>
             <l n="17" xml:id="l389">Rather than they shall pound us up; our gates,</l>
             <l n="18" xml:id="l390">Which yet seem shut, we have but pinn’d with rushes,</l>
             <l n="19" xml:id="l391">They’ll open of themselves.</l>
-            <stage type="sound" n="19.01" ana="#action-sound" xml:id="sd391.01">Alarum far off.</stage>
+            <stage type="sound" n="19.01" ana="#action-sound #offstage" xml:id="sd391.01">Alarum far off.</stage>
             <l n="19" rend="indent(6)" xml:id="l392">Hark you, far off!</l>
             <l n="20" xml:id="l393">There is Aufidius. List what work he makes</l>
             <l n="21" xml:id="l394">Amongst your cloven army.</l>
@@ -1960,8 +1979,8 @@
             <l n="28" xml:id="l402">He that retires, I’ll take him for a Volsce,</l>
             <l n="29" xml:id="l403">And he shall feel mine edge.</l>
           </sp>
-          <stage type="sound business" n="29.01" ana="#action-sound #action-fight" xml:id="sd403.01">Alarum. The Romans are beat back to their trenches.</stage>
-          <stage type="entrance" who="#p-56c00753-f694-4283-bc41-f1d91c5d654c" n="29.02" ana="#action-enter" xml:id="sd403.02">Enter Martius cursing.</stage>
+          <stage type="sound business exit" who="#p-68236ba5-d83f-4533-8f3d-173b1eaaec7e #p-f418f665-77d8-40fa-ba4f-d25ec12dbb90 #p-9ff67665-4f22-450f-9e67-da4d2059ac65 #p-1123588b-c644-4d78-a45a-fdea6df3fc6b" n="29.01" ana="#action-sound #action-fight #action-exit" xml:id="sd403.01">Alarum. The Romans are beat back to their trenches.</stage>
+          <stage type="delivery" who="#p-56c00753-f694-4283-bc41-f1d91c5d654c" n="29.02" ana="#action-speak" xml:id="sd403.02">Martius cursing.</stage>
           <sp who="#p-56c00753-f694-4283-bc41-f1d91c5d654c">
             <speaker>MAR.</speaker>
             <l n="30" xml:id="l404">All the contagion of the south light on you,</l>
@@ -1982,7 +2001,7 @@
             <l n="44" xml:id="l418">’Tis for the followers fortune widens them,</l>
             <l n="45" xml:id="l419">Not for the fliers. Mark me, and do the like.</l>
           </sp>
-          <stage type="entrance" who="#p-9ff67665-4f22-450f-9e67-da4d2059ac65" n="45.01" ana="#action-enter" xml:id="sd419.01">Enter the gates.</stage>
+          <stage type="business" who="#p-56c00753-f694-4283-bc41-f1d91c5d654c" n="45.01" ana="#action-action" xml:id="sd419.01">Enter the gates.</stage>
           <sp who="#p-68236ba5-d83f-4533-8f3d-173b1eaaec7e">
             <speaker>1. ROM. SOLD.</speaker>
             <l n="46" xml:id="l420">Foolhardiness, not I.</l>
@@ -1997,7 +2016,7 @@
             <l n="47" xml:id="l422">See, they have shut him in.</l>
           </sp>
           <stage type="sound" n="47.01" ana="#action-sound" xml:id="sd422.01">Alarum continues.</stage>
-          <sp who="#p-9ff67665-4f22-450f-9e67-da4d2059ac65">
+          <sp who="#p-68236ba5-d83f-4533-8f3d-173b1eaaec7e #p-f418f665-77d8-40fa-ba4f-d25ec12dbb90 #p-9ff67665-4f22-450f-9e67-da4d2059ac65">
             <speaker>ALL ROM. SOLD.</speaker>
             <l n="47" rend="indent(5)" xml:id="l423">To th’ pot, I warrant him.</l>
           </sp>
@@ -2006,7 +2025,7 @@
             <speaker>LART.</speaker>
             <l n="48" xml:id="l424">What is become of Martius?</l>
           </sp>
-          <sp who="#p-9ff67665-4f22-450f-9e67-da4d2059ac65">
+          <sp who="#p-68236ba5-d83f-4533-8f3d-173b1eaaec7e #p-f418f665-77d8-40fa-ba4f-d25ec12dbb90 #p-9ff67665-4f22-450f-9e67-da4d2059ac65">
             <speaker>ALL ROM. SOLD.</speaker>
             <l n="48" rend="indent(6)" xml:id="l425">Slain, sir, doubtless.</l>
           </sp>
@@ -2040,7 +2059,7 @@
             <l n="61" rend="indent(9)" xml:id="l441">O, ’tis Martius!</l>
             <l n="62" xml:id="l442">Let’s fetch him off, or make remain alike.</l>
           </sp>
-          <stage type="business" who="#p-56c00753-f694-4283-bc41-f1d91c5d654c #p-1123588b-c644-4d78-a45a-fdea6df3fc6b #p-7d5c538f-0949-40f0-8ca1-1f9763bc9e6a #p-32e01b80-fe4d-45b0-9884-33da85d671f7 #p-61dbba7a-6cf9-4549-b865-27084e2ea6dc #p-9ec3d981-05a0-47fa-84b1-d2ade3b63229 #p-9ff67665-4f22-450f-9e67-da4d2059ac65 #p-d92caac9-4554-4423-9e24-8b50046eb793" n="62.01" ana="#action-fight" xml:id="sd442.01">They fight, and all enter the city.</stage>
+          <stage type="business" who="#p-56c00753-f694-4283-bc41-f1d91c5d654c #p-1123588b-c644-4d78-a45a-fdea6df3fc6b #p-7d5c538f-0949-40f0-8ca1-1f9763bc9e6a #p-32e01b80-fe4d-45b0-9884-33da85d671f7 #p-61dbba7a-6cf9-4549-b865-27084e2ea6dc #p-9ec3d981-05a0-47fa-84b1-d2ade3b63229 #p-68236ba5-d83f-4533-8f3d-173b1eaaec7e #p-f418f665-77d8-40fa-ba4f-d25ec12dbb90 #p-9ff67665-4f22-450f-9e67-da4d2059ac65 #p-d92caac9-4554-4423-9e24-8b50046eb793" n="62.01" ana="#action-fight" xml:id="sd442.01">They fight, and all enter the city.</stage>
         </div>
         <div type="scene" n="1.5" xml:id="scene-1.5">
           <head>Scene 5</head>
@@ -2279,7 +2298,7 @@
             <l n="73" xml:id="l563">Let him alone, or so many so minded,</l>
             <l n="74" xml:id="l564">Wave thus to express his disposition,</l>
             <l n="75" xml:id="l565">And follow Martius.</l>
-            <stage type="business" who="#p-9ff67665-4f22-450f-9e67-da4d2059ac65 #p-56c00753-f694-4283-bc41-f1d91c5d654c" n="75.01" ana="#action-fight" xml:id="sd565.01">They all shout and wave their swords, take him up in their arms, and cast up their caps.</stage>
+            <stage type="business" who="#p-9ff67665-4f22-450f-9e67-da4d2059ac65 #p-56c00753-f694-4283-bc41-f1d91c5d654c" n="75.01" ana="#action-action" xml:id="sd565.01">They all shout and wave their swords, take him up in their arms, and cast up their caps.</stage>
             <l n="76" xml:id="l566">O, me alone! Make you a sword of me?</l>
             <l n="77" xml:id="l567">If these shows be not outward, which of you</l>
             <l n="78" xml:id="l568">But is four Volsces? None of you but is</l>
@@ -2302,7 +2321,7 @@
         <div type="scene" n="1.7" xml:id="scene-1.7">
           <head>Scene 7</head>
           <stage type="setting">The gates of Corioli.</stage>
-          <stage type="entrance" who="#p-1123588b-c644-4d78-a45a-fdea6df3fc6b #p-4b7e9517-88a9-4cc2-912b-80209f3b4fde #p-56c00753-f694-4283-bc41-f1d91c5d654c #p-a7ff2e74-aec6-4758-8a7c-9285493bc338 #p-9ff67665-4f22-450f-9e67-da4d2059ac65 #p-3ecade68-3bfc-4d5f-8277-45e1d186eefc" n="0.01" ana="#action-enter" xml:id="sd578.02">Titus Lartius, having set a guard upon Corioli, going with Drum and Trumpet toward Cominius and Caius Martius, enters with a Lieutenant, other Roman Soldiers, and a Scout.</stage>
+          <stage type="entrance" who="#p-1123588b-c644-4d78-a45a-fdea6df3fc6b #p-a7ff2e74-aec6-4758-8a7c-9285493bc338 #p-9ff67665-4f22-450f-9e67-da4d2059ac65 #p-3ecade68-3bfc-4d5f-8277-45e1d186eefc" n="0.01" ana="#action-enter" xml:id="sd578.02">Titus Lartius, having set a guard upon Corioli, going with Drum and Trumpet toward Cominius and Caius Martius, enters with a Lieutenant, other Roman Soldiers, and a Scout.</stage>
           <sp who="#p-1123588b-c644-4d78-a45a-fdea6df3fc6b">
             <speaker>LART.</speaker>
             <l n="1" xml:id="l579">So, let the ports be guarded; keep your duties,</l>
@@ -2320,7 +2339,7 @@
             <l n="6" xml:id="l585">Hence; and shut your gates upon ’s.</l>
             <l n="7" xml:id="l586">Our guider, come, to th’ Roman camp conduct us.</l>
           </sp>
-          <stage type="exit" who="#p-1123588b-c644-4d78-a45a-fdea6df3fc6b #p-4b7e9517-88a9-4cc2-912b-80209f3b4fde #p-56c00753-f694-4283-bc41-f1d91c5d654c #p-a7ff2e74-aec6-4758-8a7c-9285493bc338 #p-9ff67665-4f22-450f-9e67-da4d2059ac65 #p-3ecade68-3bfc-4d5f-8277-45e1d186eefc" n="7.01" ana="#action-exit" xml:id="sd586.01">Exeunt.</stage>
+          <stage type="exit" who="#p-1123588b-c644-4d78-a45a-fdea6df3fc6b #p-a7ff2e74-aec6-4758-8a7c-9285493bc338 #p-9ff67665-4f22-450f-9e67-da4d2059ac65 #p-3ecade68-3bfc-4d5f-8277-45e1d186eefc" n="7.01" ana="#action-exit" xml:id="sd586.01">Exeunt.</stage>
         </div>
         <div type="scene" n="1.8" xml:id="scene-1.8">
           <head>Scene 8</head>
@@ -2541,7 +2560,7 @@
         <div type="scene" n="1.10" xml:id="scene-1.10">
           <head>Scene 10</head>
           <stage type="setting">The Volscian camp.</stage>
-          <stage type="sound entrance" who="#p-1a59a878-9525-4337-9726-75574e1c8b64 #p-c78e3982-e85d-4a18-857f-55cc0fe40e80" n="0.01" ana="#action-sound #action-enter" xml:id="sd711.02">A flourish. Cornets. Enter Tullus Aufidius bloody, with two or three Volscian Soldiers.</stage>
+          <stage type="sound entrance" who="#p-1a59a878-9525-4337-9726-75574e1c8b64 #p-c78e3982-e85d-4a18-857f-55cc0fe40e80 #p-9ec3d981-05a0-47fa-84b1-d2ade3b63229" n="0.01" ana="#action-sound #action-enter" xml:id="sd711.02">A flourish. Cornets. Enter Tullus Aufidius bloody, with two or three Volscian Soldiers.</stage>
           <sp who="#p-1a59a878-9525-4337-9726-75574e1c8b64">
             <speaker>AUF.</speaker>
             <l n="1" xml:id="l712">The town is ta’en!</l>
@@ -2602,7 +2621,7 @@
             <speaker>VOL. SOLD.</speaker>
             <l n="33" rend="indent(5)" xml:id="l747">I shall, sir.</l>
           </sp>
-          <stage type="exit" who="#p-1a59a878-9525-4337-9726-75574e1c8b64 #p-c78e3982-e85d-4a18-857f-55cc0fe40e80" n="33.01" ana="#action-exit" xml:id="sd747.01">Exeunt.</stage>
+          <stage type="exit" who="#p-1a59a878-9525-4337-9726-75574e1c8b64 #p-c78e3982-e85d-4a18-857f-55cc0fe40e80 #p-9ec3d981-05a0-47fa-84b1-d2ade3b63229" n="33.01" ana="#action-exit" xml:id="sd747.01">Exeunt.</stage>
         </div>
       </div>
       <div type="act" n="2" xml:id="act-2">
@@ -2726,7 +2745,7 @@
           <sp who="#p-c2620194-79bc-4f5e-8e62-a9fa08000bc0">
             <speaker>MEN.</speaker>
             <p n="29" xml:id="l776">Our very priests must become mockers if they shall encounter such ridiculous subjects as you are. When you speak best unto the purpose, it is not worth the wagging of your beards, and your beards deserve not so honorable a grave as to stuff a botcher’s cushion, or to be entomb’d in an ass’s pack-saddle. Yet you must be saying Martius is proud; who, in a cheap estimation, is worth all your predecessors since Deucalion, though peradventure some of the best of ’em were hereditary hangmen. God-den to your worships; more of your conversation would infect my brain, being the herdsmen of the beastly plebeians. I will be bold to take my leave of you.</p>
-            <stage type="business" n="29.01" ana="#action-action" xml:id="sd776.01">Brutus and Sicinius go aside.</stage>
+            <stage type="business" who="#p-45b9c7cd-9611-40a8-93fa-fe35549bde01 #p-d7843742-fc73-4601-ab20-7cf1399f2b51" n="29.01" ana="#action-action" xml:id="sd776.01">Brutus and Sicinius go aside.</stage>
             <stage type="entrance" who="#p-3f87ac86-0813-47a7-855b-8fb230762b79 #p-f39393b4-3a53-4cb9-b674-78427863d57a #p-e51b8c15-2830-476a-ac80-50a3b802350b" n="29.02" ana="#action-enter" xml:id="sd776.02">Enter Volumnia, Virgilia, and Valeria.</stage>
             <p n="30" xml:id="l777">How now, my as fair as noble ladies—and the moon, were she earthly, no nobler—whither do you follow your eyes so fast?</p>
           </sp>
@@ -2899,7 +2918,7 @@
           <sp who="#p-56c00753-f694-4283-bc41-f1d91c5d654c">
             <speaker>COR.</speaker>
             <l n="81" xml:id="l833">And live you yet?</l>
-            <stage type="delivery" who="#p-56c00753-f694-4283-bc41-f1d91c5d654c #p-e51b8c15-2830-476a-ac80-50a3b802350b" n="81.01" ana="#action-speak" xml:id="sd833.01">To Valeria.</stage>
+            <stage type="delivery" who="#p-56c00753-f694-4283-bc41-f1d91c5d654c" toWhom="#p-e51b8c15-2830-476a-ac80-50a3b802350b" n="81.01" ana="#action-speak" xml:id="sd833.01">To Valeria.</stage>
             <l n="81" rend="indent(4)" xml:id="l834">O my sweet lady, pardon.</l>
           </sp>
           <sp who="#p-3f87ac86-0813-47a7-855b-8fb230762b79">
@@ -3128,7 +3147,7 @@
             <speaker>1. OFF.</speaker>
             <p n="7" xml:id="l948">No more of him, he’s a worthy man. Make way, they are coming.</p>
           </sp>
-          <stage type="sound entrance" who="#p-45b9c7cd-9611-40a8-93fa-fe35549bde01 #p-d7843742-fc73-4601-ab20-7cf1399f2b51 #p-56c00753-f694-4283-bc41-f1d91c5d654c #p-c2620194-79bc-4f5e-8e62-a9fa08000bc0 #p-4b7e9517-88a9-4cc2-912b-80209f3b4fde #p-ee8fdbbe-0232-413d-8e3d-3b9f703b5f7c #p-2d744d7e-da0e-492b-b3ee-62e36be59b1d" n="7.01" ana="#action-sound #action-enter" xml:id="sd948.01">A sennet. Enter the Patricians and the Tribunes of the people (Sicinius and Brutus), Lictors before them; Coriolanus, Menenius, Cominius the Consul.</stage>
+          <stage type="sound entrance" who="#p-45b9c7cd-9611-40a8-93fa-fe35549bde01 #p-d7843742-fc73-4601-ab20-7cf1399f2b51 #p-56c00753-f694-4283-bc41-f1d91c5d654c #p-c2620194-79bc-4f5e-8e62-a9fa08000bc0 #p-4b7e9517-88a9-4cc2-912b-80209f3b4fde #p-74ca851c-56ca-4502-a26c-ff0c7a9833a0 #p-ee8fdbbe-0232-413d-8e3d-3b9f703b5f7c #p-2d744d7e-da0e-492b-b3ee-62e36be59b1d" n="7.01" ana="#action-sound #action-enter" xml:id="sd948.01">A sennet. Enter the Patricians and the Tribunes of the people (Sicinius and Brutus), Lictors before them; Coriolanus, Menenius, Cominius the Consul.</stage>
           <stage type="business" who="#p-45b9c7cd-9611-40a8-93fa-fe35549bde01 #p-d7843742-fc73-4601-ab20-7cf1399f2b51 #p-56c00753-f694-4283-bc41-f1d91c5d654c" n="7.02" ana="#action-action" xml:id="sd948.02">Sicinius and Brutus take their places by themselves. Coriolanus stands.</stage>
           <sp who="#p-c2620194-79bc-4f5e-8e62-a9fa08000bc0">
             <speaker>MEN.</speaker>
@@ -3374,7 +3393,7 @@
             <speaker>SENATORS.</speaker>
             <l n="125" xml:id="l1091">To Coriolanus come all joy and honor!</l>
           </sp>
-          <stage type="sound exit" who="#p-c7f273d3-4fde-4dc1-9336-03e1c564fdfb #p-6c0cc140-540e-4139-b793-b8b0b9031431 #p-56c00753-f694-4283-bc41-f1d91c5d654c #p-c2620194-79bc-4f5e-8e62-a9fa08000bc0 #p-4b7e9517-88a9-4cc2-912b-80209f3b4fde #p-ee8fdbbe-0232-413d-8e3d-3b9f703b5f7c #p-2d744d7e-da0e-492b-b3ee-62e36be59b1d" n="125.01" ana="#action-sound #action-exit" xml:id="sd1091.01">Flourish cornets. Then exeunt. Manent Sicinius and Brutus.</stage>
+          <stage type="sound exit" who="#p-c7f273d3-4fde-4dc1-9336-03e1c564fdfb #p-6c0cc140-540e-4139-b793-b8b0b9031431 #p-56c00753-f694-4283-bc41-f1d91c5d654c #p-c2620194-79bc-4f5e-8e62-a9fa08000bc0 #p-4b7e9517-88a9-4cc2-912b-80209f3b4fde #p-ee8fdbbe-0232-413d-8e3d-3b9f703b5f7c #p-2d744d7e-da0e-492b-b3ee-62e36be59b1d #p-74ca851c-56ca-4502-a26c-ff0c7a9833a0" n="125.01" ana="#action-sound #action-exit" xml:id="sd1091.01">Flourish cornets. Then exeunt. Manent Sicinius and Brutus.</stage>
           <sp who="#p-45b9c7cd-9611-40a8-93fa-fe35549bde01">
             <speaker>BRU.</speaker>
             <l n="126" xml:id="l1092">You see how he intends to use the people.</l>
@@ -3544,7 +3563,7 @@
             <speaker>2. ROM. CIT.</speaker>
             <p n="42" xml:id="l1145">And ’twere to give again—but ’tis no matter.</p>
           </sp>
-          <stage type="exit" who="#p-6a61ee12-e99b-4213-8a9f-2cce9121b015 #p-0f5da06a-0534-4cfc-98b6-2d325fe6e78e #p-0889f125-a7fa-41ee-8722-72e574166cfa #p-a9f9e077-dabe-4c5f-b2da-804c8e207bec #p-d6186ef6-77a3-410e-93ca-0cf8f7b79698 #p-f5011354-010d-437b-b31e-8db82321c296 #p-d47afa58-ff73-477b-8350-705c5cdc7b87" n="42.01" ana="#action-exit" xml:id="sd1145.01">Exeunt Citizens.</stage>
+          <stage type="exit" who="#p-6a61ee12-e99b-4213-8a9f-2cce9121b015 #p-0f5da06a-0534-4cfc-98b6-2d325fe6e78e #p-0889f125-a7fa-41ee-8722-72e574166cfa" n="42.01" ana="#action-exit" xml:id="sd1145.01">Exeunt Citizens.</stage>
           <stage type="entrance" who="#p-a9f9e077-dabe-4c5f-b2da-804c8e207bec #p-d6186ef6-77a3-410e-93ca-0cf8f7b79698" n="42.02" ana="#action-enter" xml:id="sd1145.02">Enter Fourth and Fifth Citizens.</stage>
           <sp who="#p-56c00753-f694-4283-bc41-f1d91c5d654c">
             <speaker>COR.</speaker>
@@ -3619,7 +3638,7 @@
             <speaker>ALL ROM. CIT.</speaker>
             <p n="74" xml:id="l1177">Amen, amen. God save thee, noble consul!</p>
           </sp>
-          <stage type="exit" who="#p-6a61ee12-e99b-4213-8a9f-2cce9121b015 #p-0f5da06a-0534-4cfc-98b6-2d325fe6e78e #p-0889f125-a7fa-41ee-8722-72e574166cfa #p-a9f9e077-dabe-4c5f-b2da-804c8e207bec #p-d6186ef6-77a3-410e-93ca-0cf8f7b79698 #p-f5011354-010d-437b-b31e-8db82321c296 #p-d47afa58-ff73-477b-8350-705c5cdc7b87" n="74.01" ana="#action-exit" xml:id="sd1177.01">Exeunt Citizens.</stage>
+          <stage type="exit" who="#p-d6186ef6-77a3-410e-93ca-0cf8f7b79698 #p-f5011354-010d-437b-b31e-8db82321c296 #p-d47afa58-ff73-477b-8350-705c5cdc7b87" n="74.01" ana="#action-exit" xml:id="sd1177.01">Exeunt Citizens.</stage>
           <sp who="#p-56c00753-f694-4283-bc41-f1d91c5d654c">
             <speaker>COR.</speaker>
             <p n="75" xml:id="l1178">Worthy voices!</p>
@@ -4506,7 +4525,7 @@
             <speaker>ALL PLEBEIANS.</speaker>
             <l n="228" xml:id="l1602">Down with him, down with him!</l>
           </sp>
-          <stage type="exit" who="#p-d7843742-fc73-4601-ab20-7cf1399f2b51 #p-45b9c7cd-9611-40a8-93fa-fe35549bde01 #p-d996d735-b807-40be-af89-0e22a6df7246 #p-abb76c13-a535-4afa-a27a-90d3e21d02b3" n="228.01" ana="#action-exit" xml:id="sd1602.01">In this mutiny the Tribunes, the Aediles, and the People are beat in and exeunt.</stage>
+          <stage type="exit" who="#p-d7843742-fc73-4601-ab20-7cf1399f2b51 #p-45b9c7cd-9611-40a8-93fa-fe35549bde01 #p-d996d735-b807-40be-af89-0e22a6df7246 #p-abb76c13-a535-4afa-a27a-90d3e21d02b3 #p-6bc977bc-bb36-4200-a20a-d7654dc65768" n="228.01" ana="#action-exit" xml:id="sd1602.01">In this mutiny the Tribunes, the Aediles, and the People are beat in and exeunt.</stage>
           <sp who="#p-c2620194-79bc-4f5e-8e62-a9fa08000bc0">
             <speaker>MEN.</speaker>
             <stage type="delivery" who="#p-c2620194-79bc-4f5e-8e62-a9fa08000bc0" toWhom="#p-56c00753-f694-4283-bc41-f1d91c5d654c" n="228.02" ana="#action-speak" xml:id="sd1602.02">To Coriolanus.</stage>
@@ -4583,7 +4602,7 @@
             <speaker>COM.</speaker>
             <l n="252" rend="indent(5)" xml:id="l1635">Nay, come away.</l>
           </sp>
-          <stage type="exit" who="#p-56c00753-f694-4283-bc41-f1d91c5d654c #p-4b7e9517-88a9-4cc2-912b-80209f3b4fde #p-6bc977bc-bb36-4200-a20a-d7654dc65768" n="252.01" ana="#action-exit" xml:id="sd1635.01">Exeunt Coriolanus and Cominius with others.</stage>
+          <stage type="exit" who="#p-56c00753-f694-4283-bc41-f1d91c5d654c #p-4b7e9517-88a9-4cc2-912b-80209f3b4fde" n="252.01" ana="#action-exit" xml:id="sd1635.01">Exeunt Coriolanus and Cominius with others.</stage>
           <sp who="#p-9f343980-84b3-4ada-a150-09ff9132d542">
             <speaker>PATRICIAN</speaker>
             <l n="253" xml:id="l1636">This man has marr’d his fortune.</l>
@@ -5198,7 +5217,7 @@
             <l n="29" xml:id="l1948">What’s in his heart, and that is there which looks</l>
             <l n="30" xml:id="l1949">With us to break his neck.</l>
           </sp>
-          <stage type="entrance" who="#p-56c00753-f694-4283-bc41-f1d91c5d654c #p-c2620194-79bc-4f5e-8e62-a9fa08000bc0 #p-4b7e9517-88a9-4cc2-912b-80209f3b4fde #p-ee8fdbbe-0232-413d-8e3d-3b9f703b5f7c #p-2d744d7e-da0e-492b-b3ee-62e36be59b1d #p-9f343980-84b3-4ada-a150-09ff9132d542 #p-54842f37-af21-44ff-9ca6-07d7998a98e3" n="30.01" ana="#action-enter" xml:id="sd1949.01">Enter Coriolanus, Menenius, and Cominius, with others, Senators and Patricians.</stage>
+          <stage type="entrance" who="#p-56c00753-f694-4283-bc41-f1d91c5d654c #p-c2620194-79bc-4f5e-8e62-a9fa08000bc0 #p-4b7e9517-88a9-4cc2-912b-80209f3b4fde #p-ee8fdbbe-0232-413d-8e3d-3b9f703b5f7c #p-2d744d7e-da0e-492b-b3ee-62e36be59b1d #p-54842f37-af21-44ff-9ca6-07d7998a98e3" n="30.01" ana="#action-enter" xml:id="sd1949.01">Enter Coriolanus, Menenius, and Cominius, with others, Senators and Patricians.</stage>
           <sp who="#p-d7843742-fc73-4601-ab20-7cf1399f2b51">
             <speaker>SIC.</speaker>
             <l n="30" rend="indent(5)" xml:id="l1950">Well, here he comes.</l>
@@ -5450,7 +5469,7 @@
             <l n="134" xml:id="l2072">For you, the city, thus I turn my back;</l>
             <l n="135" xml:id="l2073">There is a world elsewhere.</l>
           </sp>
-          <stage type="exit" who="#p-56c00753-f694-4283-bc41-f1d91c5d654c #p-4b7e9517-88a9-4cc2-912b-80209f3b4fde #p-c2620194-79bc-4f5e-8e62-a9fa08000bc0 #p-ee8fdbbe-0232-413d-8e3d-3b9f703b5f7c #p-2d744d7e-da0e-492b-b3ee-62e36be59b1d #p-9f343980-84b3-4ada-a150-09ff9132d542 #p-54842f37-af21-44ff-9ca6-07d7998a98e3" n="135.01" ana="#action-exit" xml:id="sd2073.01">Exeunt Coriolanus, Cominius, <foreign xml:lang="la">cum aliis</foreign> (Menenius, Senators, and Patricians).</stage>
+          <stage type="exit" who="#p-56c00753-f694-4283-bc41-f1d91c5d654c #p-4b7e9517-88a9-4cc2-912b-80209f3b4fde #p-c2620194-79bc-4f5e-8e62-a9fa08000bc0 #p-ee8fdbbe-0232-413d-8e3d-3b9f703b5f7c #p-2d744d7e-da0e-492b-b3ee-62e36be59b1d #p-54842f37-af21-44ff-9ca6-07d7998a98e3" n="135.01" ana="#action-exit" xml:id="sd2073.01">Exeunt Coriolanus, Cominius, <foreign xml:lang="la">cum aliis</foreign> (Menenius, Senators, and Patricians).</stage>
           <sp who="#p-d996d735-b807-40be-af89-0e22a6df7246">
             <speaker>1. AED.</speaker>
             <l n="136" xml:id="l2074">The people’s enemy is gone, is gone!</l>
@@ -5459,7 +5478,7 @@
             <speaker>ALL PLEBEIANS.</speaker>
             <l n="137" xml:id="l2075">Our enemy is banish’d, he is gone! Hoo! Hoo!</l>
           </sp>
-          <stage type="business" n="137.01" ana="#action-action" xml:id="sd2075.01">They all shout and throw up their caps.</stage>
+          <stage type="business" who="#p-6bc977bc-bb36-4200-a20a-d7654dc65768" n="137.01" ana="#action-action" xml:id="sd2075.01">They all shout and throw up their caps.</stage>
           <sp who="#p-d7843742-fc73-4601-ab20-7cf1399f2b51">
             <speaker>SIC.</speaker>
             <l n="138" xml:id="l2076">Go see him out at gates, and follow him,</l>
@@ -5901,7 +5920,7 @@
         <div type="scene" n="4.5" xml:id="scene-4.5">
           <head>Scene 5</head>
           <stage type="setting">Antium. A hall in Aufidius’ house.</stage>
-          <stage type="delivery" n="0.01" ana="#action-song" xml:id="sd2265.02">Music plays.</stage>
+          <stage type="sound" n="0.01" ana="#action-sound" xml:id="sd2265.02">Music plays.</stage>
           <stage type="entrance" who="#p-1bf2284a-201d-4992-917b-630b058a46a1" n="0.02" ana="#action-enter" xml:id="sd2265.03">Enter a Servingman.</stage>
           <sp who="#p-1bf2284a-201d-4992-917b-630b058a46a1">
             <speaker>1. SERV.</speaker>
@@ -7166,7 +7185,7 @@
             <speaker>AUF.</speaker>
             <p n="53" xml:id="l2834">You keep a constant temper.</p>
           </sp>
-          <stage type="exit" who="#p-56c00753-f694-4283-bc41-f1d91c5d654c #p-1a59a878-9525-4337-9726-75574e1c8b64" n="53.01" ana="#action-exit" xml:id="sd2834.01">Exeunt. Manent the Guard and Menenius.</stage>
+          <stage type="exit" who="#p-56c00753-f694-4283-bc41-f1d91c5d654c #p-1a59a878-9525-4337-9726-75574e1c8b64" n="53.01" ana="#action-exit" xml:id="sd2834.01">Exeunt. Manent the Watch and Menenius.</stage>
           <sp who="#p-cf16a9f2-eed5-4635-8105-3b22d23cf97d">
             <speaker>1. WATCH.</speaker>
             <p n="54" xml:id="l2835">Now, sir, is your name Menenius?</p>
@@ -7235,7 +7254,7 @@
             <l n="19" rend="indent(4)" xml:id="l2863">Ha? What shout is this?</l>
             <l n="20" xml:id="l2864">Shall I be tempted to infringe my vow</l>
             <l n="21" xml:id="l2865">In the same time ’tis made? I will not.</l>
-            <stage type="entrance" who="#p-f39393b4-3a53-4cb9-b674-78427863d57a #p-3f87ac86-0813-47a7-855b-8fb230762b79 #p-e51b8c15-2830-476a-ac80-50a3b802350b #p-8c124dee-23a4-439d-b6e0-314c0061ac72" n="21.01" ana="#action-enter" xml:id="sd2865.01">Enter in mourning habits Virgilia, Volumnia, Valeria, young Martius, with Attendants.</stage>
+            <stage type="entrance" who="#p-f39393b4-3a53-4cb9-b674-78427863d57a #p-3f87ac86-0813-47a7-855b-8fb230762b79 #p-e51b8c15-2830-476a-ac80-50a3b802350b #p-8c124dee-23a4-439d-b6e0-314c0061ac72 #p-efddf677-e02e-4856-98c0-ca9b33218c34" n="21.01" ana="#action-enter" xml:id="sd2865.01">Enter in mourning habits Virgilia, Volumnia, Valeria, young Martius, with Attendants.</stage>
             <l n="22" xml:id="l2866">My wife comes foremost; then the honor’d mold</l>
             <l n="23" xml:id="l2867">Wherein this trunk was fram’d, and in her hand</l>
             <l n="24" xml:id="l2868">The grandchild to her blood. But out, affection,</l>
@@ -7517,7 +7536,7 @@
           </sp>
           <sp who="#p-56c00753-f694-4283-bc41-f1d91c5d654c">
             <speaker>COR.</speaker>
-            <stage type="delivery" who="#p-56c00753-f694-4283-bc41-f1d91c5d654c" toWhom="#p-3f87ac86-0813-47a7-855b-8fb230762b79 #p-f39393b4-3a53-4cb9-b674-78427863d57a #p-e51b8c15-2830-476a-ac80-50a3b802350b #p-1a59a878-9525-4337-9726-75574e1c8b64 #p-8c124dee-23a4-439d-b6e0-314c0061ac72" n="203.01" ana="#action-speak" xml:id="sd3061.01">To Volumnia, Virgilia, etc.</stage>
+            <stage type="delivery" who="#p-56c00753-f694-4283-bc41-f1d91c5d654c" toWhom="#p-3f87ac86-0813-47a7-855b-8fb230762b79 #p-f39393b4-3a53-4cb9-b674-78427863d57a #p-e51b8c15-2830-476a-ac80-50a3b802350b #p-8c124dee-23a4-439d-b6e0-314c0061ac72" n="203.01" ana="#action-speak" xml:id="sd3061.01">To Volumnia, Virgilia, etc.</stage>
             <l n="203" rend="indent(5)" xml:id="l3062">Ay, by and by;</l>
             <l n="204" xml:id="l3063">But we will drink together; and you shall bear</l>
             <l n="205" xml:id="l3064">A better witness back than words, which we,</l>
@@ -7527,7 +7546,7 @@
             <l n="209" xml:id="l3068">In Italy, and her confederate arms,</l>
             <l n="210" xml:id="l3069">Could not have made this peace.</l>
           </sp>
-          <stage type="exit" who="#p-56c00753-f694-4283-bc41-f1d91c5d654c #p-1a59a878-9525-4337-9726-75574e1c8b64 #p-f39393b4-3a53-4cb9-b674-78427863d57a #p-3f87ac86-0813-47a7-855b-8fb230762b79 #p-e51b8c15-2830-476a-ac80-50a3b802350b #p-8c124dee-23a4-439d-b6e0-314c0061ac72" n="210.01" ana="#action-exit" xml:id="sd3069.01">Exeunt.</stage>
+          <stage type="exit" who="#p-56c00753-f694-4283-bc41-f1d91c5d654c #p-1a59a878-9525-4337-9726-75574e1c8b64 #p-f39393b4-3a53-4cb9-b674-78427863d57a #p-3f87ac86-0813-47a7-855b-8fb230762b79 #p-e51b8c15-2830-476a-ac80-50a3b802350b #p-8c124dee-23a4-439d-b6e0-314c0061ac72 #p-efddf677-e02e-4856-98c0-ca9b33218c34" n="210.01" ana="#action-exit" xml:id="sd3069.01">Exeunt.</stage>
         </div>
         <div type="scene" n="5.4" xml:id="scene-5.4">
           <head>Scene 4</head>
@@ -7654,7 +7673,7 @@
         <div type="scene" n="5.5" xml:id="scene-5.5">
           <head>Scene 5</head>
           <stage type="setting">Rome. A street near the city gate.</stage>
-          <stage type="entrance" who="#p-ee8fdbbe-0232-413d-8e3d-3b9f703b5f7c #p-2d744d7e-da0e-492b-b3ee-62e36be59b1d #p-3f87ac86-0813-47a7-855b-8fb230762b79 #p-f39393b4-3a53-4cb9-b674-78427863d57a #p-e51b8c15-2830-476a-ac80-50a3b802350b" n="0.01" ana="#action-enter" xml:id="sd3114.02">Enter two Senators with Ladies (Volumnia, Virgilia, Valeria), passing over the stage, with other Lords.</stage>
+          <stage type="entrance" who="#p-ee8fdbbe-0232-413d-8e3d-3b9f703b5f7c #p-2d744d7e-da0e-492b-b3ee-62e36be59b1d #p-3f87ac86-0813-47a7-855b-8fb230762b79 #p-f39393b4-3a53-4cb9-b674-78427863d57a #p-e51b8c15-2830-476a-ac80-50a3b802350b #p-40cb8792-aea9-4393-8266-fec6786ea59f" n="0.01" ana="#action-enter" xml:id="sd3114.02">Enter two Senators with Ladies (Volumnia, Virgilia, Valeria), passing over the stage, with other Lords.</stage>
           <sp who="#p-2d744d7e-da0e-492b-b3ee-62e36be59b1d">
             <speaker>2. ROM. SEN.</speaker>
             <l n="1" xml:id="l3115">Behold our patroness, the life of Rome!</l>
@@ -7669,12 +7688,12 @@
             <l n="6" rend="indent(7)" xml:id="l3121">Welcome, ladies,</l>
             <l n="7" xml:id="l3122">Welcome!</l>
           </sp>
-          <stage type="sound exit" who="#p-ee8fdbbe-0232-413d-8e3d-3b9f703b5f7c #p-2d744d7e-da0e-492b-b3ee-62e36be59b1d #p-3f87ac86-0813-47a7-855b-8fb230762b79 #p-f39393b4-3a53-4cb9-b674-78427863d57a #p-e51b8c15-2830-476a-ac80-50a3b802350b" n="7.01" ana="#action-sound #action-exit" xml:id="sd3122.01">A flourish with drums and trumpets. Exeunt.</stage>
+          <stage type="sound exit" who="#p-ee8fdbbe-0232-413d-8e3d-3b9f703b5f7c #p-2d744d7e-da0e-492b-b3ee-62e36be59b1d #p-3f87ac86-0813-47a7-855b-8fb230762b79 #p-f39393b4-3a53-4cb9-b674-78427863d57a #p-e51b8c15-2830-476a-ac80-50a3b802350b #p-40cb8792-aea9-4393-8266-fec6786ea59f" n="7.01" ana="#action-sound #action-exit" xml:id="sd3122.01">A flourish with drums and trumpets. Exeunt.</stage>
         </div>
         <div type="scene" n="5.6" xml:id="scene-5.6">
           <head>Scene 6</head>
           <stage type="setting">Antium. A public place.</stage>
-          <stage type="entrance" who="#p-1a59a878-9525-4337-9726-75574e1c8b64" n="0.01" ana="#action-enter" xml:id="sd3122.02">Enter Tullus Aufidius with Attendants.</stage>
+          <stage type="entrance" who="#p-1a59a878-9525-4337-9726-75574e1c8b64 #p-efddf677-e02e-4856-98c0-ca9b33218c34" n="0.01" ana="#action-enter" xml:id="sd3122.02">Enter Tullus Aufidius with Attendants.</stage>
           <sp who="#p-1a59a878-9525-4337-9726-75574e1c8b64">
             <speaker>AUF.</speaker>
             <l n="1" xml:id="l3123">Go tell the lords a’ th’ city I am here.</l>
@@ -7685,7 +7704,7 @@
             <l n="6" xml:id="l3128">The city ports by this hath enter’d, and</l>
             <l n="7" xml:id="l3129">Intends t’ appear before the people, hoping</l>
             <l n="8" xml:id="l3130">To purge himself with words. Dispatch.</l>
-            <stage type="exit" n="8.01" ana="#action-exit" xml:id="sd3130.01">Exeunt Attendants.</stage>
+            <stage type="exit" who="#p-efddf677-e02e-4856-98c0-ca9b33218c34" n="8.01" ana="#action-exit" xml:id="sd3130.01">Exeunt Attendants.</stage>
             <stage type="entrance" who="#p-d1e65b22-6735-4cc3-923b-e18c5560d9c8 #p-c80eb95b-c014-488c-9836-dc2ab267cad3 #p-a0ca4af6-9f29-43c4-98b8-7315cc306d42" n="8.02" ana="#action-enter" xml:id="sd3130.02">Enter three or four Conspirators of Aufidius’ faction.</stage>
             <l n="8" rend="indent(8)" xml:id="l3131">Most welcome!</l>
           </sp>
@@ -7822,7 +7841,7 @@
             <speaker>AUF.</speaker>
             <l n="69" xml:id="l3205">He approaches, you shall hear him.</l>
           </sp>
-          <stage type="entrance" who="#p-56c00753-f694-4283-bc41-f1d91c5d654c" n="69.01" ana="#action-enter" xml:id="sd3205.01">Enter Coriolanus marching with Drum and Colors, the Commoners being with him.</stage>
+          <stage type="entrance" who="#p-56c00753-f694-4283-bc41-f1d91c5d654c #p-eded6c1c-01df-4639-b64c-6c2b0a8b4bfb" n="69.01" ana="#action-enter" xml:id="sd3205.01">Enter Coriolanus marching with Drum and Colors, the Commoners being with him.</stage>
           <sp who="#p-56c00753-f694-4283-bc41-f1d91c5d654c">
             <speaker>COR.</speaker>
             <l n="70" xml:id="l3206">Hail, lords! I am return’d your soldier;</l>
@@ -8008,7 +8027,7 @@
             <l n="151" ana="#rhyme" xml:id="l3301">Yet he shall have a noble memory.</l>
             <l n="152" xml:id="l3302">Assist.</l>
           </sp>
-          <stage type="exit" who="#p-1a59a878-9525-4337-9726-75574e1c8b64 #p-d1e65b22-6735-4cc3-923b-e18c5560d9c8 #p-c80eb95b-c014-488c-9836-dc2ab267cad3 #p-a0ca4af6-9f29-43c4-98b8-7315cc306d42 #p-727f8f0f-d4f1-4a11-a41f-391ab01a4c31 #p-49fc8bc4-e87c-46b7-ba34-3bb53e20d477 #p-67287fe1-3313-4d3c-8548-9f7d8e709140" toWhom="#p-56c00753-f694-4283-bc41-f1d91c5d654c" n="152.01" ana="#action-exit" xml:id="sd3302.01">Exeunt, bearing the body of Martius. A dead march sounded.</stage>
+          <stage type="exit" who="#p-1a59a878-9525-4337-9726-75574e1c8b64 #p-d1e65b22-6735-4cc3-923b-e18c5560d9c8 #p-c80eb95b-c014-488c-9836-dc2ab267cad3 #p-a0ca4af6-9f29-43c4-98b8-7315cc306d42 #p-727f8f0f-d4f1-4a11-a41f-391ab01a4c31 #p-49fc8bc4-e87c-46b7-ba34-3bb53e20d477 #p-67287fe1-3313-4d3c-8548-9f7d8e709140 #p-eded6c1c-01df-4639-b64c-6c2b0a8b4bfb" toWhom="#p-56c00753-f694-4283-bc41-f1d91c5d654c" n="152.01" ana="#action-exit" xml:id="sd3302.01">Exeunt, bearing the body of Martius. A dead march sounded.</stage>
         </div>
       </div>
     </body>

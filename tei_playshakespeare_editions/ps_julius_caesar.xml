@@ -33,14 +33,14 @@
         </respStmt>
       </titleStmt>
       <editionStmt>
-        <edition n="6.0">PlayShakespeare.com edition</edition>
+        <edition n="6.2">PlayShakespeare.com edition</edition>
       </editionStmt>
       <publicationStmt>
         <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
         <address>
           <addrLine><email>william at playshakespeare.com</email></addrLine>
         </address>
-        <date from="2005" to="2026">2005-2026</date>
+        <date from="2005" to="2027">2005-2027</date>
         <availability status="free">
           <licence>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</licence>
         </availability>
@@ -88,6 +88,9 @@
           </category>
           <category xml:id="action-speak">
             <catDesc>action-speak</catDesc>
+          </category>
+          <category xml:id="offstage">
+            <catDesc>offstage</catDesc>
           </category>
           <category xml:id="rhyme">
             <catDesc>rhyme</catDesc>
@@ -154,8 +157,8 @@
             <persName type="speechPrefix">LUCIL.</persName>
           </person>
           <person gender="male" xml:id="p-38676f06-b498-4367-9eef-97989ea43ccd">
-            <persName type="full">Flavius</persName>
-            <persName type="speechPrefix">FLAV.</persName>
+            <persName type="full">Flavius the Tribune</persName>
+            <persName type="speechPrefix">FLAV. TRI.</persName>
           </person>
           <person gender="male" xml:id="p-a4b44846-0bbb-44de-9cd2-4a1390ed6543">
             <persName type="full">Soothsayer</persName>
@@ -316,6 +319,10 @@
             <persName type="full">Carpenter</persName>
             <persName type="speechPrefix">CAR.</persName>
           </person>
+          <person gender="male" xml:id="p-b8681693-7937-4035-af3c-ccaa3b8c1b98">
+            <persName type="full">Flavius</persName>
+            <persName type="speechPrefix">FLAV.</persName>
+          </person>
           <person gender="male" xml:id="p-98d404f0-7379-4399-bbc9-0cba5795356c">
             <persName type="full">Citizens</persName>
             <persName type="speechPrefix">CITIZENS.</persName>
@@ -332,7 +339,7 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-1.1" xml:id="meta-scene-1.1">
         <note type="sceneMetadata">
-          <persName ref="#p-38676f06-b498-4367-9eef-97989ea43ccd">Flavius</persName>
+          <persName ref="#p-38676f06-b498-4367-9eef-97989ea43ccd">Flavius the Tribune</persName>
           <persName ref="#p-86bc585f-fda3-4d62-bde4-8bed907908a7">Murellus</persName>
           <persName ref="#p-ef6c46dc-5af7-4809-abb6-26cf66097ce0">Cobbler</persName>
           <persName ref="#p-a9077ad0-3796-4855-954c-a8e759c41674">Carpenter</persName>
@@ -344,27 +351,27 @@
         <note type="sceneMetadata">
           <persName ref="#p-5aa2fd9c-9ae8-43d9-8aca-3e0c7341bf71">Caesar</persName>
           <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Antony</persName>
+          <persName ref="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1">Brutus</persName>
+          <persName ref="#p-df3becea-b361-47f9-9ba8-e982c9ec450e">Cassius</persName>
           <persName ref="#p-6931e7fa-e909-4efe-bc1f-826390cc1d35">Calphurnia</persName>
           <persName ref="#p-6d3176ba-24fc-44f1-ab92-4d0764ef1fb2">Portia</persName>
           <persName ref="#p-852d2bc6-78e5-4f87-924a-3f93356b6736">Decius</persName>
-          <persName ref="#p-4cdb3f8a-83e2-4f02-8320-8eb8c7448880">Cicero</persName>
-          <persName ref="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1">Brutus</persName>
-          <persName ref="#p-df3becea-b361-47f9-9ba8-e982c9ec450e">Cassius</persName>
           <persName ref="#p-5360b997-82ed-470e-876d-263b1e4b2d1a">Casca</persName>
-          <persName ref="#p-98d404f0-7379-4399-bbc9-0cba5795356c">Citizens</persName>
           <persName ref="#p-a4b44846-0bbb-44de-9cd2-4a1390ed6543">Soothsayer</persName>
           <persName ref="#p-86bc585f-fda3-4d62-bde4-8bed907908a7">Murellus</persName>
-          <persName ref="#p-38676f06-b498-4367-9eef-97989ea43ccd">Flavius</persName>
+          <persName ref="#p-38676f06-b498-4367-9eef-97989ea43ccd">Flavius the Tribune</persName>
+          <persName ref="#p-4cdb3f8a-83e2-4f02-8320-8eb8c7448880">Cicero</persName>
+          <persName ref="#p-98d404f0-7379-4399-bbc9-0cba5795356c">Citizens</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-1.3" xml:id="meta-scene-1.3">
         <note type="sceneMetadata">
-          <persName ref="#p-5360b997-82ed-470e-876d-263b1e4b2d1a">Casca</persName>
-          <persName ref="#p-4cdb3f8a-83e2-4f02-8320-8eb8c7448880">Cicero</persName>
           <persName ref="#p-df3becea-b361-47f9-9ba8-e982c9ec450e">Cassius</persName>
+          <persName ref="#p-5360b997-82ed-470e-876d-263b1e4b2d1a">Casca</persName>
           <persName ref="#p-d0c2e562-201a-467b-a630-32bcceef0d44">Cinna</persName>
+          <persName ref="#p-4cdb3f8a-83e2-4f02-8320-8eb8c7448880">Cicero</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -372,8 +379,8 @@
       <annotation target="#scene-2.1" xml:id="meta-scene-2.1">
         <note type="sceneMetadata">
           <persName ref="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1">Brutus</persName>
-          <persName ref="#p-4828cc16-64d5-42c1-acbd-b494bae822c0">Lucius</persName>
           <persName ref="#p-df3becea-b361-47f9-9ba8-e982c9ec450e">Cassius</persName>
+          <persName ref="#p-4828cc16-64d5-42c1-acbd-b494bae822c0">Lucius</persName>
           <persName ref="#p-5360b997-82ed-470e-876d-263b1e4b2d1a">Casca</persName>
           <persName ref="#p-852d2bc6-78e5-4f87-924a-3f93356b6736">Decius</persName>
           <persName ref="#p-d0c2e562-201a-467b-a630-32bcceef0d44">Cinna</persName>
@@ -388,17 +395,17 @@
       <annotation target="#scene-2.2" xml:id="meta-scene-2.2">
         <note type="sceneMetadata">
           <persName ref="#p-5aa2fd9c-9ae8-43d9-8aca-3e0c7341bf71">Julius Caesar</persName>
-          <persName ref="#p-2940b3f8-440d-48f7-b778-f2d9488bc754">Caesar’s Servant</persName>
+          <persName ref="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1">Brutus</persName>
+          <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Mark Antony</persName>
           <persName ref="#p-6931e7fa-e909-4efe-bc1f-826390cc1d35">Calphurnia</persName>
           <persName ref="#p-852d2bc6-78e5-4f87-924a-3f93356b6736">Decius</persName>
-          <persName ref="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1">Brutus</persName>
           <persName ref="#p-9a05e6ed-d510-4c97-8444-4d735338bee3">Ligarius</persName>
           <persName ref="#p-fa2db3d1-ec5f-482e-9687-ae2cee8b2536">Metellus</persName>
           <persName ref="#p-5360b997-82ed-470e-876d-263b1e4b2d1a">Casca</persName>
           <persName ref="#p-6f3ea8f0-f4f0-4a6b-a77a-0473e2e70e85">Trebonius</persName>
           <persName ref="#p-d0c2e562-201a-467b-a630-32bcceef0d44">Cinna</persName>
+          <persName ref="#p-2940b3f8-440d-48f7-b778-f2d9488bc754">Caesar’s Servant</persName>
           <persName ref="#p-75ac732b-7edb-4f61-b7b4-db14125d7c82">Publius</persName>
-          <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Mark Antony</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -424,17 +431,17 @@
           <persName ref="#p-5aa2fd9c-9ae8-43d9-8aca-3e0c7341bf71">Caesar</persName>
           <persName ref="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1">Brutus</persName>
           <persName ref="#p-df3becea-b361-47f9-9ba8-e982c9ec450e">Cassius</persName>
+          <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Antony</persName>
           <persName ref="#p-5360b997-82ed-470e-876d-263b1e4b2d1a">Casca</persName>
           <persName ref="#p-852d2bc6-78e5-4f87-924a-3f93356b6736">Decius</persName>
           <persName ref="#p-fa2db3d1-ec5f-482e-9687-ae2cee8b2536">Metellus</persName>
           <persName ref="#p-6f3ea8f0-f4f0-4a6b-a77a-0473e2e70e85">Trebonius</persName>
           <persName ref="#p-d0c2e562-201a-467b-a630-32bcceef0d44">Cinna</persName>
-          <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Antony</persName>
-          <persName ref="#p-555ce7ca-50c2-44ee-ac5f-84763e64fde8">Lepidus</persName>
           <persName ref="#p-61dfad1a-1029-4412-bac6-c9fc44fb3567">Artemidorus</persName>
+          <persName ref="#p-a4b44846-0bbb-44de-9cd2-4a1390ed6543">Soothsayer</persName>
+          <persName ref="#p-555ce7ca-50c2-44ee-ac5f-84763e64fde8">Lepidus</persName>
           <persName ref="#p-75ac732b-7edb-4f61-b7b4-db14125d7c82">Publius</persName>
           <persName ref="#p-d00ad035-adf6-4c89-bdc1-78bfecc6083c">Popilius</persName>
-          <persName ref="#p-a4b44846-0bbb-44de-9cd2-4a1390ed6543">Soothsayer</persName>
           <persName ref="#p-c1124e47-aa3d-4d1b-8275-ea77a1dc777c">Antony’s Messenger</persName>
           <persName ref="#p-119529a2-a977-4efe-b622-1c058f831829">Octavius’s Attendant</persName>
         </note>
@@ -445,15 +452,15 @@
         <note type="sceneMetadata">
           <persName ref="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1">Brutus</persName>
           <persName ref="#p-df3becea-b361-47f9-9ba8-e982c9ec450e">Cassius</persName>
+          <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Mark Antony</persName>
+          <persName ref="#p-5aa2fd9c-9ae8-43d9-8aca-3e0c7341bf71">Caesar</persName>
           <persName ref="#p-d6ba47b0-25af-4f16-b915-513609dfed29">First Plebeian</persName>
           <persName ref="#p-f1bae141-58e3-48e5-8d2c-6060e6e8cc56">Second Plebeian</persName>
           <persName ref="#p-b893e7a1-97e9-419c-8503-5c5235bc370b">Third Plebeian</persName>
           <persName ref="#p-ff3d5184-eb24-4b26-a8e8-ceb62973f25d">Fourth Plebeian</persName>
           <persName ref="#p-15644336-4eff-4223-939e-057fdf426917">Fifth Plebeian</persName>
-          <persName ref="#p-6360e15a-4805-4b5d-a002-2275f8aced7e">Plebeians</persName>
-          <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Mark Antony</persName>
-          <persName ref="#p-5aa2fd9c-9ae8-43d9-8aca-3e0c7341bf71">Caesar</persName>
           <persName ref="#p-119529a2-a977-4efe-b622-1c058f831829">Octavius’s Attendant</persName>
+          <persName ref="#p-6360e15a-4805-4b5d-a002-2275f8aced7e">Plebeians</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -461,7 +468,11 @@
       <annotation target="#scene-3.3" xml:id="meta-scene-3.3">
         <note type="sceneMetadata">
           <persName ref="#p-a75a518b-8339-44bc-ada5-8b2c4e9db524">Cinna, a Poet</persName>
-          <persName ref="#p-d6ba47b0-25af-4f16-b915-513609dfed29 #p-f1bae141-58e3-48e5-8d2c-6060e6e8cc56 #p-b893e7a1-97e9-419c-8503-5c5235bc370b #p-ff3d5184-eb24-4b26-a8e8-ceb62973f25d #p-15644336-4eff-4223-939e-057fdf426917">Plebeians</persName>
+          <persName ref="#p-d6ba47b0-25af-4f16-b915-513609dfed29">First Plebeian</persName>
+          <persName ref="#p-f1bae141-58e3-48e5-8d2c-6060e6e8cc56">Second Plebeian</persName>
+          <persName ref="#p-b893e7a1-97e9-419c-8503-5c5235bc370b">Third Plebeian</persName>
+          <persName ref="#p-ff3d5184-eb24-4b26-a8e8-ceb62973f25d">Fourth Plebeian</persName>
+          <persName ref="#p-15644336-4eff-4223-939e-057fdf426917">Fifth Plebeian</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -478,11 +489,11 @@
       <annotation target="#scene-4.2" xml:id="meta-scene-4.2">
         <note type="sceneMetadata">
           <persName ref="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1">Brutus</persName>
+          <persName ref="#p-df3becea-b361-47f9-9ba8-e982c9ec450e">Cassius</persName>
           <persName ref="#p-f7022d20-8c73-4972-a78c-94d1ab93f439">Lucilius</persName>
           <persName ref="#p-4828cc16-64d5-42c1-acbd-b494bae822c0">Lucius</persName>
           <persName ref="#p-1f7dd888-a952-4433-b0fa-acdb66df1be2">Titinius</persName>
           <persName ref="#p-b5ec815e-cff7-47a9-8b65-42e5a1201876">Pindarus</persName>
-          <persName ref="#p-df3becea-b361-47f9-9ba8-e982c9ec450e">Cassius</persName>
           <persName ref="#p-dca5f14c-797c-4927-b21d-e7ab3afc2c81">First Soldier</persName>
           <persName ref="#p-9856b3ca-9351-410d-8388-4c8acf7596ad">Second Soldier</persName>
           <persName ref="#p-9b0a5fce-f983-42b8-b596-9ca9401b5dc0">Third Soldier</persName>
@@ -494,28 +505,28 @@
         <note type="sceneMetadata">
           <persName ref="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1">Brutus</persName>
           <persName ref="#p-df3becea-b361-47f9-9ba8-e982c9ec450e">Cassius</persName>
-          <persName ref="#p-f54f8185-c322-472b-822b-8b31c5ff0c7d">Poet</persName>
+          <persName ref="#p-5aa2fd9c-9ae8-43d9-8aca-3e0c7341bf71">Ghost of Caesar</persName>
           <persName ref="#p-f7022d20-8c73-4972-a78c-94d1ab93f439">Lucilius</persName>
           <persName ref="#p-1f7dd888-a952-4433-b0fa-acdb66df1be2">Titinius</persName>
           <persName ref="#p-4828cc16-64d5-42c1-acbd-b494bae822c0">Lucius</persName>
           <persName ref="#p-e457da42-f75b-49f2-8a4b-885031c8ae19">Messala</persName>
+          <persName ref="#p-f54f8185-c322-472b-822b-8b31c5ff0c7d">Poet</persName>
           <persName ref="#p-1427885b-f018-487e-8d62-41fb599a0790">Varrus</persName>
           <persName ref="#p-6910ca56-e6e9-4e57-bfcf-cc97edaa375c">Claudio</persName>
-          <persName ref="#p-5aa2fd9c-9ae8-43d9-8aca-3e0c7341bf71">Ghost of Caesar</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-5.1" xml:id="meta-scene-5.1">
         <note type="sceneMetadata">
-          <persName ref="#p-999727b9-7560-4262-bc6c-0d83e6010871">Octavius</persName>
           <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Antony</persName>
-          <persName ref="#p-7c1eaee2-7758-413e-b696-4180195ffc3f">Messenger</persName>
           <persName ref="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1">Brutus</persName>
           <persName ref="#p-df3becea-b361-47f9-9ba8-e982c9ec450e">Cassius</persName>
+          <persName ref="#p-999727b9-7560-4262-bc6c-0d83e6010871">Octavius</persName>
           <persName ref="#p-f7022d20-8c73-4972-a78c-94d1ab93f439">Lucilius</persName>
           <persName ref="#p-1f7dd888-a952-4433-b0fa-acdb66df1be2">Titinius</persName>
           <persName ref="#p-e457da42-f75b-49f2-8a4b-885031c8ae19">Messala</persName>
+          <persName ref="#p-7c1eaee2-7758-413e-b696-4180195ffc3f">Messenger</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -531,14 +542,14 @@
       <annotation target="#scene-5.3" xml:id="meta-scene-5.3">
         <note type="sceneMetadata">
           <persName ref="#p-df3becea-b361-47f9-9ba8-e982c9ec450e">Cassius</persName>
+          <persName ref="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1">Brutus</persName>
           <persName ref="#p-1f7dd888-a952-4433-b0fa-acdb66df1be2">Titinius</persName>
           <persName ref="#p-b5ec815e-cff7-47a9-8b65-42e5a1201876">Pindarus</persName>
           <persName ref="#p-e457da42-f75b-49f2-8a4b-885031c8ae19">Messala</persName>
-          <persName ref="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1">Brutus</persName>
+          <persName ref="#p-f7022d20-8c73-4972-a78c-94d1ab93f439">Lucilius</persName>
           <persName ref="#p-1059c927-3ccd-4713-9986-c966659060a8">Cato</persName>
           <persName ref="#p-06875c52-620c-4e01-9af2-3b0bc3db29c5">Strato</persName>
           <persName ref="#p-ebb84d84-7e03-4a9d-9191-d64fb4130240">Volumnius</persName>
-          <persName ref="#p-f7022d20-8c73-4972-a78c-94d1ab93f439">Lucilius</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -546,13 +557,13 @@
       <annotation target="#scene-5.4" xml:id="meta-scene-5.4">
         <note type="sceneMetadata">
           <persName ref="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1">Brutus</persName>
+          <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Antony</persName>
           <persName ref="#p-e457da42-f75b-49f2-8a4b-885031c8ae19">Messala</persName>
-          <persName ref="#p-1059c927-3ccd-4713-9986-c966659060a8">Cato</persName>
           <persName ref="#p-f7022d20-8c73-4972-a78c-94d1ab93f439">Lucilius</persName>
-          <persName ref="#p-38676f06-b498-4367-9eef-97989ea43ccd">Flavius</persName>
+          <persName ref="#p-1059c927-3ccd-4713-9986-c966659060a8">Cato</persName>
           <persName ref="#p-b65b1c3c-f91d-4f38-9bfa-3e48905227c2">First Soldier of Antony’s</persName>
           <persName ref="#p-8168d759-6abc-430b-8350-8739cceebd4b">Second Soldier of Antony’s</persName>
-          <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Antony</persName>
+          <persName ref="#p-b8681693-7937-4035-af3c-ccaa3b8c1b98">Flavius</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -560,14 +571,14 @@
       <annotation target="#scene-5.5" xml:id="meta-scene-5.5">
         <note type="sceneMetadata">
           <persName ref="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1">Brutus</persName>
-          <persName ref="#p-977659b3-af3f-4513-855a-34e911e8bd29">Dardanius</persName>
-          <persName ref="#p-59c88222-8732-476e-ace5-cdb5757f4f2e">Clitus</persName>
-          <persName ref="#p-06875c52-620c-4e01-9af2-3b0bc3db29c5">Strato</persName>
-          <persName ref="#p-ebb84d84-7e03-4a9d-9191-d64fb4130240">Volumnius</persName>
           <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Antony</persName>
           <persName ref="#p-999727b9-7560-4262-bc6c-0d83e6010871">Octavius</persName>
           <persName ref="#p-e457da42-f75b-49f2-8a4b-885031c8ae19">Messala</persName>
           <persName ref="#p-f7022d20-8c73-4972-a78c-94d1ab93f439">Lucilius</persName>
+          <persName ref="#p-977659b3-af3f-4513-855a-34e911e8bd29">Dardanius</persName>
+          <persName ref="#p-59c88222-8732-476e-ace5-cdb5757f4f2e">Clitus</persName>
+          <persName ref="#p-06875c52-620c-4e01-9af2-3b0bc3db29c5">Strato</persName>
+          <persName ref="#p-ebb84d84-7e03-4a9d-9191-d64fb4130240">Volumnius</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -598,7 +609,7 @@
         </castItem>
         <castItem corresp="#p-999727b9-7560-4262-bc6c-0d83e6010871">
           <role gender="male">Octavius Caesar</role>
-          <roleDesc>Octavius is Caesar’s nephew.</roleDesc>
+          <roleDesc>Octavius is Caesar’s great-nephew and adopted heir.</roleDesc>
         </castItem>
         <castItem corresp="#p-852d2bc6-78e5-4f87-924a-3f93356b6736">
           <role gender="male">Decius Brutus</role>
@@ -625,7 +636,7 @@
           <roleDesc>Lucilius is an officer in Brutus’s army.</roleDesc>
         </castItem>
         <castItem corresp="#p-38676f06-b498-4367-9eef-97989ea43ccd">
-          <role gender="male">Flavius</role>
+          <role gender="male">Flavius the Tribune</role>
           <roleDesc>Flavius is one of the Tribunes of the People of Rome.</roleDesc>
         </castItem>
         <castItem corresp="#p-a4b44846-0bbb-44de-9cd2-4a1390ed6543">
@@ -706,7 +717,7 @@
         </castItem>
         <castItem corresp="#p-d00ad035-adf6-4c89-bdc1-78bfecc6083c">
           <role gender="male">Popilius Lena</role>
-          <roleDesc>Popillius is a Senator of Rome.</roleDesc>
+          <roleDesc>Popilius is a Senator of Rome.</roleDesc>
         </castItem>
         <castItem corresp="#p-75ac732b-7edb-4f61-b7b4-db14125d7c82">
           <role gender="male">Publius</role>
@@ -780,6 +791,10 @@
           <role gender="male">Carpenter</role>
           <roleDesc>A Carpenter leaves his shop to go see Caesar’s triumph, dressed in his best clothes.</roleDesc>
         </castItem>
+        <castItem corresp="#p-b8681693-7937-4035-af3c-ccaa3b8c1b98">
+          <role gender="male">Flavius</role>
+          <roleDesc>Flavius is an officer in Brutus’s army at Philippi.</roleDesc>
+        </castItem>
         <castItem corresp="#p-98d404f0-7379-4399-bbc9-0cba5795356c">
           <role gender="male">Citizens</role>
         </castItem>
@@ -796,7 +811,7 @@
           <stage type="setting">Rome. A street.</stage>
           <stage type="entrance" who="#p-38676f06-b498-4367-9eef-97989ea43ccd #p-86bc585f-fda3-4d62-bde4-8bed907908a7 #p-ef6c46dc-5af7-4809-abb6-26cf66097ce0 #p-a9077ad0-3796-4855-954c-a8e759c41674" n="0.01" ana="#action-enter" xml:id="sd0.01">Enter Flavius, Murellus, and certain Commoners over the stage.</stage>
           <sp who="#p-38676f06-b498-4367-9eef-97989ea43ccd">
-            <speaker>FLAV.</speaker>
+            <speaker>FLAV. TRI.</speaker>
             <l n="1" xml:id="l1">Hence! Home, you idle creatures, get you home!</l>
             <l n="2" xml:id="l2">Is this a holiday? What, know you not,</l>
             <l n="3" xml:id="l3">Being mechanical, you ought not walk</l>
@@ -826,7 +841,7 @@
             <p n="12" xml:id="l12">A trade, sir, that I hope I may use with a safe conscience, which is indeed, sir, a mender of bad soles.</p>
           </sp>
           <sp who="#p-38676f06-b498-4367-9eef-97989ea43ccd">
-            <speaker>FLAV.</speaker>
+            <speaker>FLAV. TRI.</speaker>
             <p n="13" xml:id="l13">What trade, thou knave? Thou naughty knave, what trade?</p>
           </sp>
           <sp who="#p-ef6c46dc-5af7-4809-abb6-26cf66097ce0">
@@ -842,7 +857,7 @@
             <p n="16" xml:id="l16">Why, sir, cobble you.</p>
           </sp>
           <sp who="#p-38676f06-b498-4367-9eef-97989ea43ccd">
-            <speaker>FLAV.</speaker>
+            <speaker>FLAV. TRI.</speaker>
             <p n="17" xml:id="l17">Thou art a cobbler, art thou?</p>
           </sp>
           <sp who="#p-ef6c46dc-5af7-4809-abb6-26cf66097ce0">
@@ -850,7 +865,7 @@
             <p n="18" xml:id="l18">Truly, sir, all that I live by is with the awl: I meddle with no tradesman’s matters, nor women’s matters; but withal I am indeed, sir, a surgeon to old shoes; when they are in great danger, I recover them. As proper men as ever trod upon neat’s-leather have gone upon my handiwork.</p>
           </sp>
           <sp who="#p-38676f06-b498-4367-9eef-97989ea43ccd">
-            <speaker>FLAV.</speaker>
+            <speaker>FLAV. TRI.</speaker>
             <l n="19" xml:id="l19">But wherefore art not in thy shop today?</l>
             <l n="20" xml:id="l20">Why dost thou lead these men about the streets?</l>
           </sp>
@@ -886,7 +901,7 @@
             <l n="45" xml:id="l45">That needs must light on this ingratitude.</l>
           </sp>
           <sp who="#p-38676f06-b498-4367-9eef-97989ea43ccd">
-            <speaker>FLAV.</speaker>
+            <speaker>FLAV. TRI.</speaker>
             <l n="46" xml:id="l46">Go, go, good countrymen, and for this fault</l>
             <l n="47" xml:id="l47">Assemble all the poor men of your sort;</l>
             <l n="48" xml:id="l48">Draw them to Tiber banks, and weep your tears</l>
@@ -905,7 +920,7 @@
             <l n="57" xml:id="l57">You know it is the feast of <date type="holiday" subtype="Roman" when="--02-15">Lupercal</date>.</l>
           </sp>
           <sp who="#p-38676f06-b498-4367-9eef-97989ea43ccd">
-            <speaker>FLAV.</speaker>
+            <speaker>FLAV. TRI.</speaker>
             <l n="58" xml:id="l58">It is no matter, let no images</l>
             <l n="59" xml:id="l59">Be hung with Caesar’s trophies, I’ll about,</l>
             <l n="60" xml:id="l60">And drive away the vulgar from the streets;</l>
@@ -920,7 +935,7 @@
         <div type="scene" n="1.2" xml:id="scene-1.2">
           <head>Scene 2</head>
           <stage type="setting">Rome. A public place.</stage>
-          <stage type="entrance" who="#p-5aa2fd9c-9ae8-43d9-8aca-3e0c7341bf71 #p-0ad6bb94-5924-498c-8296-2af6e928eb6d #p-6931e7fa-e909-4efe-bc1f-826390cc1d35 #p-6d3176ba-24fc-44f1-ab92-4d0764ef1fb2 #p-852d2bc6-78e5-4f87-924a-3f93356b6736 #p-4cdb3f8a-83e2-4f02-8320-8eb8c7448880 #p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1 #p-df3becea-b361-47f9-9ba8-e982c9ec450e #p-5360b997-82ed-470e-876d-263b1e4b2d1a #p-a4b44846-0bbb-44de-9cd2-4a1390ed6543 #p-86bc585f-fda3-4d62-bde4-8bed907908a7 #p-38676f06-b498-4367-9eef-97989ea43ccd" n="0.01" ana="#action-enter" xml:id="sd65.02">Enter Caesar, Antony for the course, Calphurnia, Portia, Decius, Cicero, Brutus, Cassius, Casca, Citizens, and a Soothsayer; after them Murellus and Flavius.</stage>
+          <stage type="entrance" who="#p-5aa2fd9c-9ae8-43d9-8aca-3e0c7341bf71 #p-0ad6bb94-5924-498c-8296-2af6e928eb6d #p-6931e7fa-e909-4efe-bc1f-826390cc1d35 #p-6d3176ba-24fc-44f1-ab92-4d0764ef1fb2 #p-852d2bc6-78e5-4f87-924a-3f93356b6736 #p-4cdb3f8a-83e2-4f02-8320-8eb8c7448880 #p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1 #p-df3becea-b361-47f9-9ba8-e982c9ec450e #p-5360b997-82ed-470e-876d-263b1e4b2d1a #p-98d404f0-7379-4399-bbc9-0cba5795356c #p-a4b44846-0bbb-44de-9cd2-4a1390ed6543 #p-86bc585f-fda3-4d62-bde4-8bed907908a7 #p-38676f06-b498-4367-9eef-97989ea43ccd" n="0.01" ana="#action-enter" xml:id="sd65.02">Enter Caesar, Antony for the course, Calphurnia, Portia, Decius, Cicero, Brutus, Cassius, Casca, Citizens, and a Soothsayer; after them Murellus and Flavius.</stage>
           <sp who="#p-5aa2fd9c-9ae8-43d9-8aca-3e0c7341bf71">
             <speaker>CAES.</speaker>
             <l n="1" xml:id="l66">Calphurnia!</l>
@@ -962,7 +977,7 @@
             <speaker>CAES.</speaker>
             <l n="11" xml:id="l79">Set on, and leave no ceremony out.</l>
           </sp>
-          <stage type="business" n="11.01" ana="#action-action" xml:id="sd79.01">Flourish.</stage>
+          <stage type="sound" n="11.01" ana="#action-sound" xml:id="sd79.01">Flourish.</stage>
           <sp who="#p-a4b44846-0bbb-44de-9cd2-4a1390ed6543">
             <speaker>SOOTH.</speaker>
             <l n="12" xml:id="l80">Caesar!</l>
@@ -1014,7 +1029,7 @@
             <l n="24" xml:id="l93">He is a dreamer, let us leave him. Pass.</l>
           </sp>
           <stage type="sound" n="24.01" ana="#action-sound" xml:id="sd93.01">Sennet.</stage>
-          <stage type="exit" who="#p-5aa2fd9c-9ae8-43d9-8aca-3e0c7341bf71 #p-0ad6bb94-5924-498c-8296-2af6e928eb6d #p-6931e7fa-e909-4efe-bc1f-826390cc1d35 #p-6d3176ba-24fc-44f1-ab92-4d0764ef1fb2 #p-852d2bc6-78e5-4f87-924a-3f93356b6736 #p-4cdb3f8a-83e2-4f02-8320-8eb8c7448880 #p-5360b997-82ed-470e-876d-263b1e4b2d1a #p-a4b44846-0bbb-44de-9cd2-4a1390ed6543 #p-86bc585f-fda3-4d62-bde4-8bed907908a7 #p-38676f06-b498-4367-9eef-97989ea43ccd" n="24.02" ana="#action-exit" xml:id="sd93.02">Exeunt. Manent Brutus and Cassius.</stage>
+          <stage type="exit" who="#p-5aa2fd9c-9ae8-43d9-8aca-3e0c7341bf71 #p-0ad6bb94-5924-498c-8296-2af6e928eb6d #p-6931e7fa-e909-4efe-bc1f-826390cc1d35 #p-6d3176ba-24fc-44f1-ab92-4d0764ef1fb2 #p-852d2bc6-78e5-4f87-924a-3f93356b6736 #p-4cdb3f8a-83e2-4f02-8320-8eb8c7448880 #p-5360b997-82ed-470e-876d-263b1e4b2d1a #p-98d404f0-7379-4399-bbc9-0cba5795356c #p-a4b44846-0bbb-44de-9cd2-4a1390ed6543 #p-86bc585f-fda3-4d62-bde4-8bed907908a7 #p-38676f06-b498-4367-9eef-97989ea43ccd" n="24.02" ana="#action-exit" xml:id="sd93.02">Exeunt. Manent Brutus and Cassius.</stage>
           <sp who="#p-df3becea-b361-47f9-9ba8-e982c9ec450e">
             <speaker>CAS.</speaker>
             <l n="25" xml:id="l94">Will you go see the order of the course?</l>
@@ -1103,7 +1118,7 @@
             <l n="77" xml:id="l147">That I profess myself in banqueting</l>
             <l n="78" xml:id="l148">To all the rout, then hold me dangerous.</l>
           </sp>
-          <stage type="business" n="78.01" ana="#action-action" xml:id="sd148.01">Flourish and shout.</stage>
+          <stage type="sound" n="78.01" ana="#action-sound" xml:id="sd148.01">Flourish and shout.</stage>
           <sp who="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1">
             <speaker>BRU.</speaker>
             <l n="79" xml:id="l149">What means this shouting? I do fear the people</l>
@@ -1229,7 +1244,7 @@
             <l n="176" xml:id="l247">I am glad that my weak words</l>
             <l n="177" xml:id="l248">Have struck but thus much show of fire from Brutus.</l>
           </sp>
-          <stage type="entrance" who="#p-5aa2fd9c-9ae8-43d9-8aca-3e0c7341bf71 #p-0ad6bb94-5924-498c-8296-2af6e928eb6d #p-6931e7fa-e909-4efe-bc1f-826390cc1d35 #p-6d3176ba-24fc-44f1-ab92-4d0764ef1fb2 #p-852d2bc6-78e5-4f87-924a-3f93356b6736 #p-4cdb3f8a-83e2-4f02-8320-8eb8c7448880 #p-5360b997-82ed-470e-876d-263b1e4b2d1a #p-a4b44846-0bbb-44de-9cd2-4a1390ed6543 #p-86bc585f-fda3-4d62-bde4-8bed907908a7 #p-38676f06-b498-4367-9eef-97989ea43ccd" n="177.01" ana="#action-enter" xml:id="sd248.01">Enter Caesar and his Train.</stage>
+          <stage type="entrance" who="#p-5aa2fd9c-9ae8-43d9-8aca-3e0c7341bf71 #p-0ad6bb94-5924-498c-8296-2af6e928eb6d #p-6931e7fa-e909-4efe-bc1f-826390cc1d35 #p-6d3176ba-24fc-44f1-ab92-4d0764ef1fb2 #p-852d2bc6-78e5-4f87-924a-3f93356b6736 #p-4cdb3f8a-83e2-4f02-8320-8eb8c7448880 #p-5360b997-82ed-470e-876d-263b1e4b2d1a #p-98d404f0-7379-4399-bbc9-0cba5795356c #p-a4b44846-0bbb-44de-9cd2-4a1390ed6543 #p-86bc585f-fda3-4d62-bde4-8bed907908a7 #p-38676f06-b498-4367-9eef-97989ea43ccd" n="177.01" ana="#action-enter" xml:id="sd248.01">Enter Caesar and his Train.</stage>
           <sp who="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1">
             <speaker>BRU.</speaker>
             <l n="178" xml:id="l249">The games are done, and Caesar is returning.</l>
@@ -1294,7 +1309,7 @@
             <l n="213" xml:id="l284">Come on my right hand, for this ear is deaf,</l>
             <l n="214" xml:id="l285">And tell me truly what thou think’st of him.</l>
           </sp>
-          <stage type="sound exit" who="#p-5aa2fd9c-9ae8-43d9-8aca-3e0c7341bf71 #p-0ad6bb94-5924-498c-8296-2af6e928eb6d #p-6931e7fa-e909-4efe-bc1f-826390cc1d35 #p-6d3176ba-24fc-44f1-ab92-4d0764ef1fb2 #p-852d2bc6-78e5-4f87-924a-3f93356b6736 #p-4cdb3f8a-83e2-4f02-8320-8eb8c7448880 #p-a4b44846-0bbb-44de-9cd2-4a1390ed6543 #p-86bc585f-fda3-4d62-bde4-8bed907908a7 #p-38676f06-b498-4367-9eef-97989ea43ccd" n="214.01" ana="#action-sound #action-exit" xml:id="sd285.01">Sennet. Exeunt Caesar and his Train. Casca stays.</stage>
+          <stage type="sound exit" who="#p-5aa2fd9c-9ae8-43d9-8aca-3e0c7341bf71 #p-0ad6bb94-5924-498c-8296-2af6e928eb6d #p-6931e7fa-e909-4efe-bc1f-826390cc1d35 #p-6d3176ba-24fc-44f1-ab92-4d0764ef1fb2 #p-852d2bc6-78e5-4f87-924a-3f93356b6736 #p-4cdb3f8a-83e2-4f02-8320-8eb8c7448880 #p-98d404f0-7379-4399-bbc9-0cba5795356c #p-a4b44846-0bbb-44de-9cd2-4a1390ed6543 #p-86bc585f-fda3-4d62-bde4-8bed907908a7 #p-38676f06-b498-4367-9eef-97989ea43ccd" n="214.01" ana="#action-sound #action-exit" xml:id="sd285.01">Sennet. Exeunt Caesar and his Train. Casca stays.</stage>
           <sp who="#p-5360b997-82ed-470e-876d-263b1e4b2d1a">
             <speaker>CASCA.</speaker>
             <l n="215" xml:id="l286">You pull’d me by the cloak, would you speak with me?</l>
@@ -1885,7 +1900,7 @@
             <speaker>LUC.</speaker>
             <l n="59" xml:id="l578">Sir, March is wasted fifteen days.</l>
           </sp>
-          <stage type="business" who="#p-df3becea-b361-47f9-9ba8-e982c9ec450e" n="59.01" ana="#action-action" xml:id="sd578.01">Knock within.</stage>
+          <stage type="sound" who="#p-df3becea-b361-47f9-9ba8-e982c9ec450e" n="59.01" ana="#action-sound #offstage" xml:id="sd578.01">Knock within.</stage>
           <sp who="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1">
             <speaker>BRU.</speaker>
             <l n="60" xml:id="l579">’Tis good. Go to the gate, somebody knocks.</l>
@@ -2330,7 +2345,7 @@
             <speaker>BRU.</speaker>
             <l n="302" rend="indent(7)" xml:id="l834">O ye gods!</l>
             <l n="303" xml:id="l835">Render me worthy of this noble wife!</l>
-            <stage type="business" who="#p-4828cc16-64d5-42c1-acbd-b494bae822c0 #p-9a05e6ed-d510-4c97-8444-4d735338bee3" n="303.01" ana="#action-action" xml:id="sd835.01">Knock.</stage>
+            <stage type="sound" who="#p-9a05e6ed-d510-4c97-8444-4d735338bee3" n="303.01" ana="#action-sound #offstage" xml:id="sd835.01">Knock.</stage>
             <l n="304" xml:id="l836">Hark, hark, one knocks! Portia, go in a while,</l>
             <l n="305" xml:id="l837">And by and by thy bosom shall partake</l>
             <l n="306" xml:id="l838">The secrets of my heart.</l>
@@ -2664,7 +2679,7 @@
         <div type="scene" n="2.3" xml:id="scene-2.3">
           <head>Scene 3</head>
           <stage type="setting">Rome. A street near the capitol.</stage>
-          <stage type="entrance" who="#p-61dfad1a-1029-4412-bac6-c9fc44fb3567" n="0.01" ana="#action-enter" xml:id="sd1007.02">Enter Artemidorus reading a paper.</stage>
+          <stage type="entrance delivery" who="#p-61dfad1a-1029-4412-bac6-c9fc44fb3567" n="0.01" ana="#action-enter #action-read" xml:id="sd1007.02">Enter Artemidorus reading a paper.</stage>
           <sp who="#p-61dfad1a-1029-4412-bac6-c9fc44fb3567">
             <speaker>ART.</speaker>
             <p n="1" xml:id="l1008">
@@ -2993,7 +3008,7 @@
             <speaker>CASCA.</speaker>
             <l n="76" xml:id="l1147">Speak hands for me!</l>
           </sp>
-          <stage type="business" who="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1 #p-df3becea-b361-47f9-9ba8-e982c9ec450e #p-5360b997-82ed-470e-876d-263b1e4b2d1a #p-852d2bc6-78e5-4f87-924a-3f93356b6736 #p-d0c2e562-201a-467b-a630-32bcceef0d44 #p-fa2db3d1-ec5f-482e-9687-ae2cee8b2536" n="76.01" ana="#action-fight" xml:id="sd1147.01">They stab Caesar.</stage>
+          <stage type="business" who="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1 #p-df3becea-b361-47f9-9ba8-e982c9ec450e #p-5360b997-82ed-470e-876d-263b1e4b2d1a #p-852d2bc6-78e5-4f87-924a-3f93356b6736 #p-d0c2e562-201a-467b-a630-32bcceef0d44 #p-fa2db3d1-ec5f-482e-9687-ae2cee8b2536" toWhom="#p-5aa2fd9c-9ae8-43d9-8aca-3e0c7341bf71" n="76.01" ana="#action-fight" xml:id="sd1147.01">They stab Caesar.</stage>
           <sp who="#p-5aa2fd9c-9ae8-43d9-8aca-3e0c7341bf71">
             <speaker>CAES.</speaker>
             <l n="77" xml:id="l1148">
@@ -3405,7 +3420,7 @@
         <div type="scene" n="3.2" xml:id="scene-3.2">
           <head>Scene 2</head>
           <stage type="setting">The Forum.</stage>
-          <stage type="entrance" who="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1 #p-df3becea-b361-47f9-9ba8-e982c9ec450e #p-d6ba47b0-25af-4f16-b915-513609dfed29 #p-f1bae141-58e3-48e5-8d2c-6060e6e8cc56 #p-b893e7a1-97e9-419c-8503-5c5235bc370b #p-ff3d5184-eb24-4b26-a8e8-ceb62973f25d #p-15644336-4eff-4223-939e-057fdf426917" n="0.01" ana="#action-enter" xml:id="sd1380.02">Enter Brutus and Cassius with the Plebeians.</stage>
+          <stage type="entrance" who="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1 #p-df3becea-b361-47f9-9ba8-e982c9ec450e #p-d6ba47b0-25af-4f16-b915-513609dfed29 #p-f1bae141-58e3-48e5-8d2c-6060e6e8cc56 #p-b893e7a1-97e9-419c-8503-5c5235bc370b #p-ff3d5184-eb24-4b26-a8e8-ceb62973f25d #p-15644336-4eff-4223-939e-057fdf426917 #p-6360e15a-4805-4b5d-a002-2275f8aced7e" n="0.01" ana="#action-enter" xml:id="sd1380.02">Enter Brutus and Cassius with the Plebeians.</stage>
           <sp who="#p-d6ba47b0-25af-4f16-b915-513609dfed29 #p-f1bae141-58e3-48e5-8d2c-6060e6e8cc56 #p-b893e7a1-97e9-419c-8503-5c5235bc370b #p-ff3d5184-eb24-4b26-a8e8-ceb62973f25d #p-15644336-4eff-4223-939e-057fdf426917">
             <speaker>ALL PLEBEIANS.</speaker>
             <l n="1" xml:id="l1381">We will be satisfied! Let us be satisfied!</l>
@@ -3429,7 +3444,7 @@
             <l n="9" xml:id="l1390">I will hear Cassius, and compare their reasons,</l>
             <l n="10" xml:id="l1391">When severally we hear them rendered.</l>
           </sp>
-          <stage type="exit" who="#p-df3becea-b361-47f9-9ba8-e982c9ec450e #p-f1bae141-58e3-48e5-8d2c-6060e6e8cc56" n="10.01" ana="#action-exit" xml:id="sd1391.01">Exit Cassius with Second Plebeian and some of the Plebeians.</stage>
+          <stage type="exit" who="#p-df3becea-b361-47f9-9ba8-e982c9ec450e #p-f1bae141-58e3-48e5-8d2c-6060e6e8cc56 #p-6360e15a-4805-4b5d-a002-2275f8aced7e" n="10.01" ana="#action-exit" xml:id="sd1391.01">Exit Cassius with Second Plebeian and some of the Plebeians.</stage>
           <stage type="business" who="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1" n="10.02" ana="#action-action" xml:id="sd1391.02">Brutus goes into the pulpit.</stage>
           <sp who="#p-b893e7a1-97e9-419c-8503-5c5235bc370b">
             <speaker>3. PLEB.</speaker>
@@ -3447,7 +3462,7 @@
           <sp who="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1">
             <speaker>BRU.</speaker>
             <p n="15" xml:id="l1396">Then none have I offended. I have done no more to Caesar than you shall do to Brutus. The question of his death is enroll’d in the Capitol: his glory not extenuated, wherein he was worthy; nor his offenses enforc’d, for which he suffer’d death.</p>
-            <stage type="entrance" who="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d #p-5aa2fd9c-9ae8-43d9-8aca-3e0c7341bf71" n="15.01" ana="#action-enter" xml:id="sd1396.01">Enter Mark Antony and others with Caesar’s body.</stage>
+            <stage type="entrance" who="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d" toWhom="#p-5aa2fd9c-9ae8-43d9-8aca-3e0c7341bf71" n="15.01" ana="#action-enter" xml:id="sd1396.01">Enter Mark Antony and others with Caesar’s body.</stage>
             <p n="16" xml:id="l1397">Here comes his body, mourn’d by Mark Antony, who, though he had no hand in his death, shall receive the benefit of his dying, a place in the commonwealth, as which of you shall not? With this I depart, that, as I slew my best lover for the good of Rome, I have the same dagger for myself, when it shall please my country to need my death.</p>
           </sp>
           <sp who="#p-d6ba47b0-25af-4f16-b915-513609dfed29 #p-f1bae141-58e3-48e5-8d2c-6060e6e8cc56 #p-b893e7a1-97e9-419c-8503-5c5235bc370b #p-ff3d5184-eb24-4b26-a8e8-ceb62973f25d #p-15644336-4eff-4223-939e-057fdf426917">
@@ -4987,7 +5002,7 @@
             <l n="264" xml:id="l2066">It was well done, and thou shalt sleep again;</l>
             <l n="265" xml:id="l2067">I will not hold thee long. If I do live,</l>
             <l n="266" xml:id="l2068">I will be good to thee.</l>
-            <stage type="delivery" n="266.01" ana="#action-song" xml:id="sd2068.01">Music, and a song.</stage>
+            <stage type="delivery" who="#p-4828cc16-64d5-42c1-acbd-b494bae822c0" n="266.01" ana="#action-song" xml:id="sd2068.01">Music, and a song.</stage>
             <l n="267" xml:id="l2069">This is a sleepy tune. O murd’rous slumber!</l>
             <l n="268" xml:id="l2070">Layest thou thy leaden mace upon my boy,</l>
             <l n="269" xml:id="l2071">That plays thee music? Gentle knave, good night;</l>
@@ -5159,7 +5174,7 @@
             <speaker>OCT.</speaker>
             <l n="20" xml:id="l2135">I do not cross you; but I will do so.</l>
           </sp>
-          <stage type="business" n="20.01" ana="#action-action" xml:id="sd2135.01">March.</stage>
+          <stage type="sound" n="20.01" ana="#action-sound" xml:id="sd2135.01">March.</stage>
           <stage type="entrance" who="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1 #p-df3becea-b361-47f9-9ba8-e982c9ec450e #p-f7022d20-8c73-4972-a78c-94d1ab93f439 #p-1f7dd888-a952-4433-b0fa-acdb66df1be2 #p-e457da42-f75b-49f2-8a4b-885031c8ae19" n="20.02" ana="#action-enter" xml:id="sd2135.02">Drum. Enter Brutus, Cassius, and their army; Lucilius, Titinius, Messala, and others.</stage>
           <sp who="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1">
             <speaker>BRU.</speaker>
@@ -5274,7 +5289,7 @@
             <l n="65" xml:id="l2184">If you dare fight today, come to the field;</l>
             <l n="66" xml:id="l2185">If not, when you have stomachs.</l>
           </sp>
-          <stage type="exit" who="#p-999727b9-7560-4262-bc6c-0d83e6010871 #p-0ad6bb94-5924-498c-8296-2af6e928eb6d" n="66.01" ana="#action-exit" xml:id="sd2185.01">Exeunt Octavius, Antony, and army.</stage>
+          <stage type="exit" who="#p-999727b9-7560-4262-bc6c-0d83e6010871 #p-0ad6bb94-5924-498c-8296-2af6e928eb6d #p-7c1eaee2-7758-413e-b696-4180195ffc3f" n="66.01" ana="#action-exit" xml:id="sd2185.01">Exeunt Octavius, Antony, and army.</stage>
           <sp who="#p-df3becea-b361-47f9-9ba8-e982c9ec450e">
             <speaker>CAS.</speaker>
             <l n="67" xml:id="l2186">Why now blow wind, swell billow, and swim bark!</l>
@@ -5387,7 +5402,7 @@
             <l n="125" xml:id="l2249">But it sufficeth that the day will end,</l>
             <l n="126" xml:id="l2250">And then the end is known. Come ho, away!</l>
           </sp>
-          <stage type="exit" who="#p-7c1eaee2-7758-413e-b696-4180195ffc3f #p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1 #p-df3becea-b361-47f9-9ba8-e982c9ec450e #p-f7022d20-8c73-4972-a78c-94d1ab93f439 #p-1f7dd888-a952-4433-b0fa-acdb66df1be2 #p-e457da42-f75b-49f2-8a4b-885031c8ae19" n="126.01" ana="#action-exit" xml:id="sd2250.01">Exeunt.</stage>
+          <stage type="exit" who="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1 #p-df3becea-b361-47f9-9ba8-e982c9ec450e #p-f7022d20-8c73-4972-a78c-94d1ab93f439 #p-1f7dd888-a952-4433-b0fa-acdb66df1be2 #p-e457da42-f75b-49f2-8a4b-885031c8ae19" n="126.01" ana="#action-exit" xml:id="sd2250.01">Exeunt.</stage>
         </div>
         <div type="scene" n="5.2" xml:id="scene-5.2">
           <head>Scene 2</head>
@@ -5642,12 +5657,12 @@
         <div type="scene" n="5.4" xml:id="scene-5.4">
           <head>Scene 4</head>
           <stage type="setting">The plains of Philippi. Another part of the battlefield.</stage>
-          <stage type="entrance" who="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1 #p-e457da42-f75b-49f2-8a4b-885031c8ae19 #p-1059c927-3ccd-4713-9986-c966659060a8 #p-f7022d20-8c73-4972-a78c-94d1ab93f439 #p-38676f06-b498-4367-9eef-97989ea43ccd" n="0.01" ana="#action-enter" xml:id="sd2374.02">Alarum. Enter Brutus, Messala, young Cato, Lucilius, and Flavius.</stage>
+          <stage type="entrance" who="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1 #p-e457da42-f75b-49f2-8a4b-885031c8ae19 #p-1059c927-3ccd-4713-9986-c966659060a8 #p-f7022d20-8c73-4972-a78c-94d1ab93f439 #p-b8681693-7937-4035-af3c-ccaa3b8c1b98" n="0.01" ana="#action-enter" xml:id="sd2374.02">Alarum. Enter Brutus, Messala, young Cato, Lucilius, and Flavius.</stage>
           <sp who="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1">
             <speaker>BRU.</speaker>
             <l n="1" xml:id="l2375">Yet, countrymen! O yet, hold up your heads!</l>
           </sp>
-          <stage type="exit" who="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1" n="1.01" ana="#action-exit" xml:id="sd2375.01">Exit.</stage>
+          <stage type="exit" who="#p-de1f8ed0-c006-4c0c-b28a-9e5fbcea05b1 #p-e457da42-f75b-49f2-8a4b-885031c8ae19 #p-b8681693-7937-4035-af3c-ccaa3b8c1b98" n="1.01" ana="#action-exit" xml:id="sd2375.01">Exit.</stage>
           <sp who="#p-1059c927-3ccd-4713-9986-c966659060a8">
             <speaker>CATO.</speaker>
             <l n="2" xml:id="l2376">What bastard doth not? Who will go with me?</l>
@@ -5656,12 +5671,12 @@
             <l n="5" xml:id="l2379">A foe to tyrants, and my country’s friend.</l>
             <l n="6" xml:id="l2380">I am the son of Marcus Cato, ho!</l>
           </sp>
-          <stage type="entrance" who="#p-b65b1c3c-f91d-4f38-9bfa-3e48905227c2 #p-8168d759-6abc-430b-8350-8739cceebd4b" n="6.01" ana="#action-enter" xml:id="sd2380.01">Enter Antony’s Soldiers and fight.</stage>
+          <stage type="entrance business" who="#p-b65b1c3c-f91d-4f38-9bfa-3e48905227c2 #p-8168d759-6abc-430b-8350-8739cceebd4b" toWhom="#p-1059c927-3ccd-4713-9986-c966659060a8 #p-f7022d20-8c73-4972-a78c-94d1ab93f439" n="6.01" ana="#action-enter #action-fight" xml:id="sd2380.01">Enter Antony’s Soldiers and fight.</stage>
           <sp who="#p-f7022d20-8c73-4972-a78c-94d1ab93f439">
             <speaker>LUCIL.</speaker>
             <l n="7" xml:id="l2381">And I am Brutus, Marcus Brutus, I,</l>
             <l n="8" xml:id="l2382">Brutus, my country’s friend; know me for Brutus!</l>
-            <stage type="business" who="#p-1059c927-3ccd-4713-9986-c966659060a8" n="8.01" ana="#action-death" xml:id="sd2382.01">Young Cato is slain.</stage>
+            <stage type="business" who="#p-b65b1c3c-f91d-4f38-9bfa-3e48905227c2 #p-8168d759-6abc-430b-8350-8739cceebd4b #p-1059c927-3ccd-4713-9986-c966659060a8" toWhom="#p-1059c927-3ccd-4713-9986-c966659060a8" n="8.01" ana="#action-fight #action-death" xml:id="sd2382.01">Young Cato is slain.</stage>
             <l n="9" xml:id="l2383">O young and noble Cato, art thou down?</l>
             <l n="10" xml:id="l2384">Why, now thou diest as bravely as Titinius,</l>
             <l n="11" xml:id="l2385">And mayst be honor’d, being Cato’s son.</l>
@@ -5713,7 +5728,7 @@
             <l n="31" xml:id="l2406">And bring us word unto Octavius’ tent</l>
             <l n="32" xml:id="l2407">How every thing is chanc’d.</l>
           </sp>
-          <stage type="exit" who="#p-e457da42-f75b-49f2-8a4b-885031c8ae19 #p-f7022d20-8c73-4972-a78c-94d1ab93f439 #p-38676f06-b498-4367-9eef-97989ea43ccd #p-b65b1c3c-f91d-4f38-9bfa-3e48905227c2 #p-8168d759-6abc-430b-8350-8739cceebd4b #p-0ad6bb94-5924-498c-8296-2af6e928eb6d" n="32.01" ana="#action-exit" xml:id="sd2407.01">Exeunt.</stage>
+          <stage type="exit" who="#p-f7022d20-8c73-4972-a78c-94d1ab93f439 #p-b65b1c3c-f91d-4f38-9bfa-3e48905227c2 #p-8168d759-6abc-430b-8350-8739cceebd4b #p-0ad6bb94-5924-498c-8296-2af6e928eb6d" n="32.01" ana="#action-exit" xml:id="sd2407.01">Exeunt.</stage>
         </div>
         <div type="scene" n="5.5" xml:id="scene-5.5">
           <head>Scene 5</head>
@@ -5832,7 +5847,7 @@
             <l n="41" xml:id="l2452">Night hangs upon mine eyes, my bones would rest,</l>
             <l n="42" xml:id="l2453">That have but labor’d to attain this hour.</l>
           </sp>
-          <stage type="sound" n="42.01" ana="#action-sound" xml:id="sd2453.01">Alarum. Cry within, “Fly, fly, fly!”</stage>
+          <stage type="sound delivery" n="42.01" ana="#action-sound #action-speak #offstage" xml:id="sd2453.01">Alarum. Cry within, “Fly, fly, fly!”</stage>
           <sp who="#p-59c88222-8732-476e-ace5-cdb5757f4f2e">
             <speaker>CLI.</speaker>
             <l n="43" xml:id="l2454">Fly, my lord, fly.</l>

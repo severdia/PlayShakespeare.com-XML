@@ -9,20 +9,20 @@
         <title type="abbr">STM</title>
         <title type="translated" xml:lang="ar">سير توماس مور</title>
         <title type="translated" xml:lang="zh">托马斯·莫尔爵士</title>
-        <title type="translated" xml:lang="cs">Pan Tomas More</title>
+        <title type="translated" xml:lang="cs">Pan Tomáš More</title>
         <title type="translated" xml:lang="da">Sir Thomas More</title>
         <title type="translated" xml:lang="nl">Sir Thomas More</title>
         <title type="translated" xml:lang="fr">Sir Thomas More</title>
         <title type="translated" xml:lang="de">Sir Thomas More</title>
         <title type="translated" xml:lang="el">Τόμας Μορ</title>
         <title type="translated" xml:lang="hi">सर थॉमस मोर</title>
-        <title type="translated" xml:lang="hu">サー・トマス・モア</title>
+        <title type="translated" xml:lang="hu">Morus Tamás</title>
         <title type="translated" xml:lang="it">Sir Tommaso Moro</title>
         <title type="translated" xml:lang="ja">サー・トマス・モア</title>
         <title type="translated" xml:lang="lv">Sers Tomass Mors</title>
         <title type="translated" xml:lang="pt">Sir Thomas More</title>
-        <title type="translated" xml:lang="sr">Ser Tomas Mur</title>
-        <title type="translated" xml:lang="sk">Pan Tomas More</title>
+        <title type="translated" xml:lang="sr">Ser Tomas Mor</title>
+        <title type="translated" xml:lang="sk">Pán Tomáš More</title>
         <title type="translated" xml:lang="sw">Bwana Thomas More</title>
         <title type="translated" xml:lang="es">Tomás Moro</title>
         <title type="translated" xml:lang="uk">Сер Томас Мор</title>
@@ -37,14 +37,14 @@
         </respStmt>
       </titleStmt>
       <editionStmt>
-        <edition n="6.0">PlayShakespeare.com edition</edition>
+        <edition n="6.2">PlayShakespeare.com edition</edition>
       </editionStmt>
       <publicationStmt>
         <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
         <address>
           <addrLine><email>william at playshakespeare.com</email></addrLine>
         </address>
-        <date from="2005" to="2026">2005-2026</date>
+        <date from="2005" to="2027">2005-2027</date>
         <availability status="free">
           <licence>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</licence>
         </availability>
@@ -93,6 +93,9 @@
           <category xml:id="lyric">
             <catDesc>lyric</catDesc>
           </category>
+          <category xml:id="offstage">
+            <catDesc>offstage</catDesc>
+          </category>
           <category xml:id="rhyme">
             <catDesc>rhyme</catDesc>
           </category>
@@ -122,7 +125,6 @@
           <person gender="male" xml:id="p-714a580e-c7f1-4781-881c-c9aa52d3a5f9">
             <persName type="full">Justice Suresby</persName>
             <persName type="speechPrefix">SURESBY.</persName>
-            <persName type="alias">Suresby and Justices</persName>
           </person>
           <person gender="male" xml:id="p-9f5b502c-8a37-472f-b9ed-18ff7b51bb97">
             <persName type="full">John Lincoln</persName>
@@ -379,13 +381,13 @@
             <persName type="full">Gentleman Porter of the Tower</persName>
             <persName type="speechPrefix">GENTLEMAN PORTER.</persName>
           </person>
-          <person gender="male" xml:id="p-03e18147-e975-4507-a34c-3dcfa5951c30">
-            <persName type="full">Smart</persName>
-            <persName type="speechPrefix">SMART.</persName>
-          </person>
           <person gender="male" xml:id="p-809b5cc0-3107-4365-9323-2b0a600a44c1">
             <persName type="full">Justices</persName>
             <persName type="speechPrefix">JUSTICES.</persName>
+          </person>
+          <person gender="male" xml:id="p-03e18147-e975-4507-a34c-3dcfa5951c30">
+            <persName type="full">Smart</persName>
+            <persName type="speechPrefix">SMART.</persName>
           </person>
           <person gender="male" xml:id="p-5a589518-3c00-4cc2-975f-f22c72975081">
             <persName type="full">Attendants</persName>
@@ -422,10 +424,10 @@
           <persName ref="#p-9f5b502c-8a37-472f-b9ed-18ff7b51bb97">John Lincoln</persName>
           <persName ref="#p-8cce27ce-332b-4057-9476-7ce2e427fd85">George Betts</persName>
           <persName ref="#p-e16cdbb5-d3f2-414c-9aa4-8bdee1d14830">Clown Betts</persName>
-          <persName ref="#p-92dea6bd-924f-45fb-8ecb-65c063a4ab37">Francis de Barde</persName>
           <persName ref="#p-212f9c95-b078-45d1-be76-daf4da0e1a77">Doll</persName>
-          <persName ref="#p-172c30c7-3cec-4a89-b0d2-a42d8338f2ea">Caveler</persName>
           <persName ref="#p-774691d9-4f4f-4938-99a8-7f99153aa750">Williamson</persName>
+          <persName ref="#p-92dea6bd-924f-45fb-8ecb-65c063a4ab37">Francis de Barde</persName>
+          <persName ref="#p-172c30c7-3cec-4a89-b0d2-a42d8338f2ea">Caveler</persName>
           <persName ref="#p-80a461d4-6f88-48da-92f9-7c8a2ed539be">Sherwin</persName>
         </note>
       </annotation>
@@ -433,15 +435,16 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-1.2" xml:id="meta-scene-1.2">
         <note type="sceneMetadata">
+          <persName ref="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae">Sheriff More</persName>
           <persName ref="#p-83a3c4d7-fc33-447c-b806-cc57ee2e7391">Lord Mayor</persName>
           <persName ref="#p-714a580e-c7f1-4781-881c-c9aa52d3a5f9">Justice Suresby</persName>
-          <persName ref="#p-714a580e-c7f1-4781-881c-c9aa52d3a5f9 #p-809b5cc0-3107-4365-9323-2b0a600a44c1">Justices</persName>
-          <persName ref="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae">Sheriff More</persName>
-          <persName ref="#p-af0dadab-8467-4039-8d68-c3296d2ab125">First Sheriff</persName>
-          <persName ref="#p-03e18147-e975-4507-a34c-3dcfa5951c30">Smart</persName>
           <persName ref="#p-83e6f795-7926-4269-99d5-a5d22e19ef13">Lifter</persName>
+          <persName ref="#p-809b5cc0-3107-4365-9323-2b0a600a44c1">Justices</persName>
+          <persName ref="#p-af0dadab-8467-4039-8d68-c3296d2ab125">First Sheriff</persName>
           <persName ref="#p-43e055ce-eabb-4014-8288-6b8a421705ca">Recorder</persName>
-          <persName ref="#p-d346b035-fbc8-4e54-93f3-fa9af9734744 #p-9613aace-3c5a-4262-88a6-240494accb89">Officers</persName>
+          <persName ref="#p-d346b035-fbc8-4e54-93f3-fa9af9734744">First Officer</persName>
+          <persName ref="#p-9613aace-3c5a-4262-88a6-240494accb89">Second Officer</persName>
+          <persName ref="#p-03e18147-e975-4507-a34c-3dcfa5951c30">Smart</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -472,8 +475,8 @@
           <persName ref="#p-8cce27ce-332b-4057-9476-7ce2e427fd85">George Betts</persName>
           <persName ref="#p-e16cdbb5-d3f2-414c-9aa4-8bdee1d14830">Clown Betts</persName>
           <persName ref="#p-774691d9-4f4f-4938-99a8-7f99153aa750">Williamson</persName>
-          <persName ref="#p-80a461d4-6f88-48da-92f9-7c8a2ed539be">Sherwin</persName>
           <persName ref="#p-212f9c95-b078-45d1-be76-daf4da0e1a77">Doll</persName>
+          <persName ref="#p-80a461d4-6f88-48da-92f9-7c8a2ed539be">Sherwin</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -482,11 +485,11 @@
         <note type="sceneMetadata">
           <persName ref="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae">Sir Thomas More</persName>
           <persName ref="#p-83a3c4d7-fc33-447c-b806-cc57ee2e7391">Lord Mayor</persName>
-          <persName ref="#p-a566ff03-14e3-47c6-bdfd-bfdadb4aea3e">Sir John Munday</persName>
-          <persName ref="#p-93047cfe-0778-4dd5-8e16-ff7bb852e2a9">Second Messenger</persName>
           <persName ref="#p-cdb45540-75e5-4487-8436-f94a98a47be4">Shrewsbury</persName>
           <persName ref="#p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69">Surrey</persName>
           <persName ref="#p-32b25dc0-c980-4623-8e54-58f4c4eed577">Palmer</persName>
+          <persName ref="#p-a566ff03-14e3-47c6-bdfd-bfdadb4aea3e">Sir John Munday</persName>
+          <persName ref="#p-93047cfe-0778-4dd5-8e16-ff7bb852e2a9">Second Messenger</persName>
           <persName ref="#p-8d93a98a-9eb2-48a2-bb9b-2e8a2091ec7b">Cholmley</persName>
         </note>
       </annotation>
@@ -494,33 +497,34 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-2.4" xml:id="meta-scene-2.4">
         <note type="sceneMetadata">
+          <persName ref="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae">More</persName>
           <persName ref="#p-9f5b502c-8a37-472f-b9ed-18ff7b51bb97">Lincoln</persName>
           <persName ref="#p-212f9c95-b078-45d1-be76-daf4da0e1a77">Doll</persName>
           <persName ref="#p-e16cdbb5-d3f2-414c-9aa4-8bdee1d14830">Clown</persName>
           <persName ref="#p-8cce27ce-332b-4057-9476-7ce2e427fd85">George Betts</persName>
           <persName ref="#p-774691d9-4f4f-4938-99a8-7f99153aa750">Williamson</persName>
-          <persName ref="#p-2eac2ff2-926f-420a-a146-c664abcd74c5">Sergeant at Arms</persName>
           <persName ref="#p-83a3c4d7-fc33-447c-b806-cc57ee2e7391">Lord Mayor</persName>
           <persName ref="#p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69">Surrey</persName>
           <persName ref="#p-cdb45540-75e5-4487-8436-f94a98a47be4">Shrewsbury</persName>
-          <persName ref="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae">More</persName>
-          <persName ref="#p-091fd056-ed27-4a1b-b261-682c7131b887">Crofts</persName>
           <persName ref="#p-32b25dc0-c980-4623-8e54-58f4c4eed577">Sir Thomas Palmer</persName>
+          <persName ref="#p-2eac2ff2-926f-420a-a146-c664abcd74c5">Sergeant at Arms</persName>
+          <persName ref="#p-091fd056-ed27-4a1b-b261-682c7131b887">Crofts</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-2.5" xml:id="meta-scene-2.5">
         <note type="sceneMetadata">
-          <persName ref="#p-af0dadab-8467-4039-8d68-c3296d2ab125">First Sheriff</persName>
-          <persName ref="#p-de9cc599-14ce-4ba2-a80f-dcbfb4547e71">Third Messenger</persName>
-          <persName ref="#p-d346b035-fbc8-4e54-93f3-fa9af9734744 #p-9613aace-3c5a-4262-88a6-240494accb89">Officers</persName>
           <persName ref="#p-9f5b502c-8a37-472f-b9ed-18ff7b51bb97">Lincoln</persName>
           <persName ref="#p-212f9c95-b078-45d1-be76-daf4da0e1a77">Doll</persName>
           <persName ref="#p-e16cdbb5-d3f2-414c-9aa4-8bdee1d14830">Clown</persName>
           <persName ref="#p-774691d9-4f4f-4938-99a8-7f99153aa750">Williamson</persName>
           <persName ref="#p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69">Earl of Surrey</persName>
           <persName ref="#p-8cce27ce-332b-4057-9476-7ce2e427fd85">George Betts</persName>
+          <persName ref="#p-af0dadab-8467-4039-8d68-c3296d2ab125">First Sheriff</persName>
+          <persName ref="#p-de9cc599-14ce-4ba2-a80f-dcbfb4547e71">Third Messenger</persName>
+          <persName ref="#p-d346b035-fbc8-4e54-93f3-fa9af9734744">First Officer</persName>
+          <persName ref="#p-9613aace-3c5a-4262-88a6-240494accb89">Second Officer</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -528,14 +532,15 @@
       <annotation target="#scene-3.1" xml:id="meta-scene-3.1">
         <note type="sceneMetadata">
           <persName ref="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae">Sir Thomas More</persName>
-          <persName ref="#p-a88a8254-87d1-4cf5-b2aa-f85e78511742">Randall</persName>
-          <persName ref="#p-af0dadab-8467-4039-8d68-c3296d2ab125">First Sheriff</persName>
           <persName ref="#p-c1fae197-d1e3-4392-94af-f2398696e18e">Faulkner</persName>
-          <persName ref="#p-d346b035-fbc8-4e54-93f3-fa9af9734744 #p-9613aace-3c5a-4262-88a6-240494accb89">Officers</persName>
           <persName ref="#p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69">Surrey</persName>
           <persName ref="#p-220071d3-9e8d-41ca-a316-42e336ca020b">Erasmus</persName>
-          <persName ref="#p-5a589518-3c00-4cc2-975f-f22c72975081">Attendants</persName>
+          <persName ref="#p-a88a8254-87d1-4cf5-b2aa-f85e78511742">Randall</persName>
+          <persName ref="#p-af0dadab-8467-4039-8d68-c3296d2ab125">First Sheriff</persName>
+          <persName ref="#p-d346b035-fbc8-4e54-93f3-fa9af9734744">First Officer</persName>
+          <persName ref="#p-9613aace-3c5a-4262-88a6-240494accb89">Second Officer</persName>
           <persName ref="#p-929ed89d-fe75-45ed-a167-a4cbeb616bbe">Master Morris</persName>
+          <persName ref="#p-5a589518-3c00-4cc2-975f-f22c72975081">Attendants</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -552,20 +557,20 @@
         <note type="sceneMetadata">
           <persName ref="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae">Sir Thomas More</persName>
           <persName ref="#p-85708d81-ebd6-45d4-ab4f-f3ddd32b329c">Master Roper</persName>
-          <persName ref="#p-36813ddd-e82e-4f50-b520-284b4343563f">Servingmen</persName>
           <persName ref="#p-155351e4-422c-48da-9f85-3c91c04bb0d6">Lady More</persName>
-          <persName ref="#p-326bf9a6-e49c-4c0f-ab07-8c06c433a500 #p-fc199d55-b098-4891-8d90-41265cba4af1 #p-09a89d52-25e8-480e-8528-87cae28d7817 #p-ffbcb471-a68c-4505-8138-7b8235928bc6 #p-bb00badc-0fb4-45c1-9f0a-99ee431bc7d6">Players</persName>
           <persName ref="#p-83a3c4d7-fc33-447c-b806-cc57ee2e7391">Lord Mayor</persName>
-          <persName ref="#p-7ae7f022-ea99-4ca0-afb4-e09b04b994bc">Aldermen</persName>
-          <persName ref="#p-4cb6ec46-9a24-4583-8a56-7eec384763c7">Lady Mayoress</persName>
-          <persName ref="#p-7cd07fe2-ca62-4f7b-b562-fc9d92941ac5">Ladies</persName>
-          <persName ref="#p-ce4763f1-f937-4e1d-8648-2472fb6390e8 #p-7189135c-6885-4821-9e29-0be643474056">Sir Thomas More’s Daughters</persName>
-          <persName ref="#p-2e30f468-a32a-40c8-86f7-f81aad9d3f1e">Servants</persName>
+          <persName ref="#p-ce4763f1-f937-4e1d-8648-2472fb6390e8">Roper’s Wife</persName>
           <persName ref="#p-326bf9a6-e49c-4c0f-ab07-8c06c433a500">Inclination</persName>
+          <persName ref="#p-36813ddd-e82e-4f50-b520-284b4343563f">Servingmen</persName>
+          <persName ref="#p-4cb6ec46-9a24-4583-8a56-7eec384763c7">Lady Mayoress</persName>
+          <persName ref="#p-7189135c-6885-4821-9e29-0be643474056">Daughter to More</persName>
+          <persName ref="#p-2e30f468-a32a-40c8-86f7-f81aad9d3f1e">Servants</persName>
           <persName ref="#p-fc199d55-b098-4891-8d90-41265cba4af1">Prologue</persName>
           <persName ref="#p-09a89d52-25e8-480e-8528-87cae28d7817">Wit</persName>
           <persName ref="#p-ffbcb471-a68c-4505-8138-7b8235928bc6">Lady Vanity</persName>
           <persName ref="#p-bb00badc-0fb4-45c1-9f0a-99ee431bc7d6">Luggins</persName>
+          <persName ref="#p-7ae7f022-ea99-4ca0-afb4-e09b04b994bc">Aldermen</persName>
+          <persName ref="#p-7cd07fe2-ca62-4f7b-b562-fc9d92941ac5">Ladies</persName>
           <persName ref="#p-5a589518-3c00-4cc2-975f-f22c72975081">Attendants</persName>
         </note>
       </annotation>
@@ -573,23 +578,24 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-4.1" xml:id="meta-scene-4.1">
         <note type="sceneMetadata">
+          <persName ref="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae">Sir Thomas More</persName>
           <persName ref="#p-cdb45540-75e5-4487-8436-f94a98a47be4">Earl of Shrewsbury</persName>
           <persName ref="#p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69">Earl of Surrey</persName>
           <persName ref="#p-618bd85a-2be5-4243-b7c8-22ab7f0958b7">Bishop of Rochester</persName>
-          <persName ref="#p-dba55835-f9eb-4233-8e34-1238799706dd">Lords</persName>
-          <persName ref="#p-a2e3bdcb-8848-4c9e-899d-e8c815ef33f0">Clerk of the Council</persName>
-          <persName ref="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae">Sir Thomas More</persName>
           <persName ref="#p-32b25dc0-c980-4623-8e54-58f4c4eed577">Sir Thomas Palmer</persName>
+          <persName ref="#p-a2e3bdcb-8848-4c9e-899d-e8c815ef33f0">Clerk of the Council</persName>
+          <persName ref="#p-dba55835-f9eb-4233-8e34-1238799706dd">Lords</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-4.2" xml:id="meta-scene-4.2">
         <note type="sceneMetadata">
-          <persName ref="#p-155351e4-422c-48da-9f85-3c91c04bb0d6">Lady More</persName>
-          <persName ref="#p-ce4763f1-f937-4e1d-8648-2472fb6390e8 #p-7189135c-6885-4821-9e29-0be643474056">Two Daughters (one is Roper’s Wife)</persName>
-          <persName ref="#p-85708d81-ebd6-45d4-ab4f-f3ddd32b329c">Master Roper</persName>
           <persName ref="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae">Sir Thomas More</persName>
+          <persName ref="#p-155351e4-422c-48da-9f85-3c91c04bb0d6">Lady More</persName>
+          <persName ref="#p-ce4763f1-f937-4e1d-8648-2472fb6390e8">Roper’s Wife</persName>
+          <persName ref="#p-85708d81-ebd6-45d4-ab4f-f3ddd32b329c">Master Roper</persName>
+          <persName ref="#p-7189135c-6885-4821-9e29-0be643474056">Daughter to More</persName>
           <persName ref="#p-2e30f468-a32a-40c8-86f7-f81aad9d3f1e">Servants</persName>
         </note>
       </annotation>
@@ -612,32 +618,32 @@
         <note type="sceneMetadata">
           <persName ref="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae">Sir Thomas More</persName>
           <persName ref="#p-155351e4-422c-48da-9f85-3c91c04bb0d6">Lady More</persName>
-          <persName ref="#p-ce4763f1-f937-4e1d-8648-2472fb6390e8 #p-7189135c-6885-4821-9e29-0be643474056">Daughters</persName>
+          <persName ref="#p-ce4763f1-f937-4e1d-8648-2472fb6390e8">Roper’s Wife</persName>
           <persName ref="#p-85708d81-ebd6-45d4-ab4f-f3ddd32b329c">Master Roper</persName>
-          <persName ref="#p-a10f7867-1a79-47a2-ac21-49e739db2ff2">Gentlemen</persName>
-          <persName ref="#p-2e30f468-a32a-40c8-86f7-f81aad9d3f1e">Servants</persName>
           <persName ref="#p-cdb45540-75e5-4487-8436-f94a98a47be4">Earl of Shrewsbury</persName>
           <persName ref="#p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69">Earl of Surrey</persName>
-          <persName ref="#p-5a589518-3c00-4cc2-975f-f22c72975081">Attendants</persName>
+          <persName ref="#p-7189135c-6885-4821-9e29-0be643474056">Daughter to More</persName>
+          <persName ref="#p-2e30f468-a32a-40c8-86f7-f81aad9d3f1e">Servants</persName>
           <persName ref="#p-e94712d1-daff-409f-a7c7-323a4bd3e034">Catesby</persName>
           <persName ref="#p-32c521c2-08cf-4125-ba80-ab04734b5d81">Downes</persName>
+          <persName ref="#p-a10f7867-1a79-47a2-ac21-49e739db2ff2">Gentlemen</persName>
+          <persName ref="#p-5a589518-3c00-4cc2-975f-f22c72975081">Attendants</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-5.1" xml:id="meta-scene-5.1">
         <note type="sceneMetadata">
+          <persName ref="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae">Sir Thomas More</persName>
+          <persName ref="#p-39a2a21b-724b-4e6d-9903-a027f64af2b3">Lieutenant</persName>
+          <persName ref="#p-cdb45540-75e5-4487-8436-f94a98a47be4">Shrewsbury</persName>
+          <persName ref="#p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69">Surrey</persName>
+          <persName ref="#p-fdf47550-14fa-48f0-8471-d35dead37b48">Gentleman Porter</persName>
           <persName ref="#p-43ec1ce9-8ab0-48b2-85ec-a1121e8663a6">First Warder of the Tower</persName>
           <persName ref="#p-86c43897-017b-47d8-8642-6a6d748e52af">Second Warder of the Tower</persName>
           <persName ref="#p-7a9a8225-44d2-4616-ad3c-e5583aa46085">Third Warder of the Tower</persName>
           <persName ref="#p-bc92bf4c-ab35-42c4-99e5-fa235519dc81">Poor Woman</persName>
-          <persName ref="#p-dba55835-f9eb-4233-8e34-1238799706dd">Lords</persName>
-          <persName ref="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae">Sir Thomas More</persName>
           <persName ref="#p-5a589518-3c00-4cc2-975f-f22c72975081">Attendants</persName>
-          <persName ref="#p-39a2a21b-724b-4e6d-9903-a027f64af2b3">Lieutenant</persName>
-          <persName ref="#p-fdf47550-14fa-48f0-8471-d35dead37b48">Gentleman Porter</persName>
-          <persName ref="#p-cdb45540-75e5-4487-8436-f94a98a47be4">Shrewsbury</persName>
-          <persName ref="#p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69">Surrey</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -658,28 +664,30 @@
         <note type="sceneMetadata">
           <persName ref="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae">Sir Thomas More</persName>
           <persName ref="#p-39a2a21b-724b-4e6d-9903-a027f64af2b3">Lieutenant</persName>
-          <persName ref="#p-2e30f468-a32a-40c8-86f7-f81aad9d3f1e">Servant</persName>
           <persName ref="#p-155351e4-422c-48da-9f85-3c91c04bb0d6">Lady More</persName>
-          <persName ref="#p-ce4763f1-f937-4e1d-8648-2472fb6390e8 #p-7189135c-6885-4821-9e29-0be643474056">Daughters</persName>
+          <persName ref="#p-ce4763f1-f937-4e1d-8648-2472fb6390e8">Roper’s Wife</persName>
           <persName ref="#p-85708d81-ebd6-45d4-ab4f-f3ddd32b329c">Master Roper</persName>
+          <persName ref="#p-2e30f468-a32a-40c8-86f7-f81aad9d3f1e">Servant</persName>
+          <persName ref="#p-7189135c-6885-4821-9e29-0be643474056">Daughter to More</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-5.4" xml:id="meta-scene-5.4">
         <note type="sceneMetadata">
+          <persName ref="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae">Sir Thomas More</persName>
+          <persName ref="#p-39a2a21b-724b-4e6d-9903-a027f64af2b3">Lieutenant</persName>
+          <persName ref="#p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69">Earl of Surrey</persName>
+          <persName ref="#p-cdb45540-75e5-4487-8436-f94a98a47be4">Earl of Shrewsbury</persName>
           <persName ref="#p-af0dadab-8467-4039-8d68-c3296d2ab125">First Sheriff</persName>
           <persName ref="#p-c02845ef-ca8d-4119-a290-7c91e69e4c51">Second Sheriff</persName>
-          <persName ref="#p-d346b035-fbc8-4e54-93f3-fa9af9734744 #p-9613aace-3c5a-4262-88a6-240494accb89">Officers</persName>
+          <persName ref="#p-d346b035-fbc8-4e54-93f3-fa9af9734744">First Officer</persName>
+          <persName ref="#p-9613aace-3c5a-4262-88a6-240494accb89">Second Officer</persName>
           <persName ref="#p-43ec1ce9-8ab0-48b2-85ec-a1121e8663a6">First Warder of the Tower</persName>
           <persName ref="#p-86c43897-017b-47d8-8642-6a6d748e52af">Second Warder of the Tower</persName>
           <persName ref="#p-7a9a8225-44d2-4616-ad3c-e5583aa46085">Third Warder of the Tower</persName>
-          <persName ref="#p-39a2a21b-724b-4e6d-9903-a027f64af2b3">Lieutenant</persName>
-          <persName ref="#p-29e0352e-a0aa-4254-baf0-0c5448769dec">Guard</persName>
-          <persName ref="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae">Sir Thomas More</persName>
-          <persName ref="#p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69">Earl of Surrey</persName>
-          <persName ref="#p-cdb45540-75e5-4487-8436-f94a98a47be4">Earl of Shrewsbury</persName>
           <persName ref="#p-345df5bd-ebfc-4aba-9c6c-baf3102eb99c">Hangman</persName>
+          <persName ref="#p-29e0352e-a0aa-4254-baf0-0c5448769dec">Guard</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -806,7 +814,7 @@
         </castItem>
         <castItem corresp="#p-92dea6bd-924f-45fb-8ecb-65c063a4ab37">
           <role gender="male">Francis de Barde</role>
-          <roleDesc>Francis de Barde is a French immigrant who has the Ambassador’s ear.</roleDesc>
+          <roleDesc>Francis de Barde is a Lombard immigrant who has the Ambassador’s ear.</roleDesc>
         </castItem>
         <castItem corresp="#p-091fd056-ed27-4a1b-b261-682c7131b887">
           <role gender="male">Crofts</role>
@@ -932,12 +940,13 @@
           <role gender="male">Gentleman Porter of the Tower</role>
           <roleDesc>The Gentleman Porter guards the gate of the Tower of London; as part of the perks of his job, he is allowed to take the prisoners’ rich coats from them for his own use.</roleDesc>
         </castItem>
+        <castItem corresp="#p-809b5cc0-3107-4365-9323-2b0a600a44c1">
+          <role gender="male">Justices</role>
+          <roleDesc>The Justices sit with the Lord Mayor and Justice Suresby to try the pickpocket Lifter, and agree to walk in the garden while Sheriff More is left alone with the prisoner.</roleDesc>
+        </castItem>
         <castItem corresp="#p-03e18147-e975-4507-a34c-3dcfa5951c30">
           <role gender="male">Smart</role>
           <roleDesc>Smart is a rich man who has had his purse, which contained a great deal of money, stolen from him by Lifter.</roleDesc>
-        </castItem>
-        <castItem corresp="#p-809b5cc0-3107-4365-9323-2b0a600a44c1">
-          <role gender="male">Justices</role>
         </castItem>
         <castItem corresp="#p-5a589518-3c00-4cc2-975f-f22c72975081">
           <role gender="male">Attendants</role>
@@ -1158,7 +1167,7 @@
         <div type="scene" n="1.2" xml:id="scene-1.2">
           <head>Scene 2</head>
           <stage type="setting">London. The Sessions House.</stage>
-          <stage type="entrance" who="#p-83a3c4d7-fc33-447c-b806-cc57ee2e7391 #p-714a580e-c7f1-4781-881c-c9aa52d3a5f9 #p-7896fcf4-f442-4f47-9dc7-66500bc24eae #p-af0dadab-8467-4039-8d68-c3296d2ab125 #p-03e18147-e975-4507-a34c-3dcfa5951c30 #p-83e6f795-7926-4269-99d5-a5d22e19ef13 #p-43e055ce-eabb-4014-8288-6b8a421705ca #p-d346b035-fbc8-4e54-93f3-fa9af9734744 #p-9613aace-3c5a-4262-88a6-240494accb89" n="0.01" ana="#action-enter" xml:id="sd46.02">An arras is drawn, and behind it as in sessions sit the Lord Mayor, Justice Suresby, and other Justices; Sheriff More and the other Sheriff sitting by. Smart is the plaintiff, Lifter the prisoner at the bar. Recorder, Officers.</stage>
+          <stage type="entrance" who="#p-83a3c4d7-fc33-447c-b806-cc57ee2e7391 #p-714a580e-c7f1-4781-881c-c9aa52d3a5f9 #p-809b5cc0-3107-4365-9323-2b0a600a44c1 #p-7896fcf4-f442-4f47-9dc7-66500bc24eae #p-af0dadab-8467-4039-8d68-c3296d2ab125 #p-03e18147-e975-4507-a34c-3dcfa5951c30 #p-83e6f795-7926-4269-99d5-a5d22e19ef13 #p-43e055ce-eabb-4014-8288-6b8a421705ca #p-d346b035-fbc8-4e54-93f3-fa9af9734744 #p-9613aace-3c5a-4262-88a6-240494accb89" n="0.01" ana="#action-enter" xml:id="sd46.02">An arras is drawn, and behind it as in sessions sit the Lord Mayor, Justice Suresby, and other Justices; Sheriff More and the other Sheriff sitting by. Smart is the plaintiff, Lifter the prisoner at the bar. Recorder, Officers.</stage>
           <sp who="#p-83a3c4d7-fc33-447c-b806-cc57ee2e7391">
             <speaker>LORD MAYOR.</speaker>
             <l n="1" xml:id="l47">Having dispatched our weightier businesses,</l>
@@ -1252,11 +1261,11 @@
             <l n="44" xml:id="l92">And, till the jury can return their verdict,</l>
             <l n="45" xml:id="l93">Walk in the garden. How say ye, Justices?</l>
           </sp>
-          <sp who="#p-714a580e-c7f1-4781-881c-c9aa52d3a5f9 #p-809b5cc0-3107-4365-9323-2b0a600a44c1">
+          <sp who="#p-809b5cc0-3107-4365-9323-2b0a600a44c1">
             <speaker>JUSTICES.</speaker>
             <l n="46" xml:id="l94">We like it well, my lord; we’ll follow ye.</l>
           </sp>
-          <stage type="exit" who="#p-83a3c4d7-fc33-447c-b806-cc57ee2e7391 #p-714a580e-c7f1-4781-881c-c9aa52d3a5f9" n="46.01" ana="#action-exit" xml:id="sd94.01">Exeunt Lord Mayor and Justices.</stage>
+          <stage type="exit" who="#p-83a3c4d7-fc33-447c-b806-cc57ee2e7391 #p-714a580e-c7f1-4781-881c-c9aa52d3a5f9 #p-809b5cc0-3107-4365-9323-2b0a600a44c1" n="46.01" ana="#action-exit" xml:id="sd94.01">Exeunt Lord Mayor and Justices.</stage>
           <sp who="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae">
             <speaker>MORE.</speaker>
             <l n="47" xml:id="l95">Nay, plaintiff, go you too;—and officers,</l>
@@ -1882,7 +1891,7 @@
             <l n="43" rend="indent(2)" ana="#rhyme" xml:id="l403">So it be a wench,</l>
             <l n="44" rend="indent(2)" ana="#rhyme" xml:id="l404">I’ll upon her.</l>
           </sp>
-          <stage type="exit" who="#p-80a461d4-6f88-48da-92f9-7c8a2ed539be #p-8cce27ce-332b-4057-9476-7ce2e427fd85" n="44.01" ana="#action-exit" xml:id="sd404.01">Exeunt some and Sherwin.</stage>
+          <stage type="exit" who="#p-80a461d4-6f88-48da-92f9-7c8a2ed539be #p-e16cdbb5-d3f2-414c-9aa4-8bdee1d14830" n="44.01" ana="#action-exit" xml:id="sd404.01">Exeunt some and Sherwin.</stage>
           <sp who="#p-774691d9-4f4f-4938-99a8-7f99153aa750">
             <speaker>WILLIAMSON.</speaker>
             <l n="45" xml:id="l405">Now, lads, sure shall we labor in our safety.</l>
@@ -1894,14 +1903,14 @@
           </sp>
           <sp who="#p-212f9c95-b078-45d1-be76-daf4da0e1a77">
             <speaker>DOLL.</speaker>
-            <p n="51" xml:id="l411">And what of that? If thou beest afraid, husband, go home again, and hide they head; for, by the Lord, I’ll have a little sport, now we are at it.</p>
+            <p n="51" xml:id="l411">And what of that? If thou be’est afraid, husband, go home again, and hide thy head; for, by the Lord, I’ll have a little sport, now we are at it.</p>
           </sp>
           <sp who="#p-8cce27ce-332b-4057-9476-7ce2e427fd85">
             <speaker>GEORGE.</speaker>
             <l n="52" xml:id="l412">Let’s stand upon our swords, and if they come,</l>
             <l n="53" xml:id="l413">Receive them as they were our enemies.</l>
           </sp>
-          <stage type="entrance" who="#p-80a461d4-6f88-48da-92f9-7c8a2ed539be #p-8cce27ce-332b-4057-9476-7ce2e427fd85" n="53.01" ana="#action-enter" xml:id="sd413.01">Enter Sherwin and the rest.</stage>
+          <stage type="entrance" who="#p-80a461d4-6f88-48da-92f9-7c8a2ed539be #p-e16cdbb5-d3f2-414c-9aa4-8bdee1d14830" n="53.01" ana="#action-enter" xml:id="sd413.01">Enter Sherwin and the rest.</stage>
           <sp who="#p-e16cdbb5-d3f2-414c-9aa4-8bdee1d14830">
             <speaker>CLOWN.</speaker>
             <p n="54" xml:id="l414">A purchase, a purchase! We have found, we ha found⁠—</p>
@@ -2031,7 +2040,7 @@
         <div type="scene" n="2.4" xml:id="scene-2.4">
           <head>Scene 4</head>
           <stage type="setting">St. Martin’s Gate.</stage>
-          <stage type="entrance" who="#p-9f5b502c-8a37-472f-b9ed-18ff7b51bb97 #p-212f9c95-b078-45d1-be76-daf4da0e1a77 #p-e16cdbb5-d3f2-414c-9aa4-8bdee1d14830 #p-8cce27ce-332b-4057-9476-7ce2e427fd85 #p-774691d9-4f4f-4938-99a8-7f99153aa750 #p-2eac2ff2-926f-420a-a146-c664abcd74c5 #p-32b25dc0-c980-4623-8e54-58f4c4eed577" n="0.01" ana="#action-enter" xml:id="sd474.02">Enter Lincoln, Doll, Clown, George Betts, Williamson, others; and a Sergeant at Arms.</stage>
+          <stage type="entrance" who="#p-9f5b502c-8a37-472f-b9ed-18ff7b51bb97 #p-212f9c95-b078-45d1-be76-daf4da0e1a77 #p-e16cdbb5-d3f2-414c-9aa4-8bdee1d14830 #p-8cce27ce-332b-4057-9476-7ce2e427fd85 #p-774691d9-4f4f-4938-99a8-7f99153aa750 #p-2eac2ff2-926f-420a-a146-c664abcd74c5" n="0.01" ana="#action-enter" xml:id="sd474.02">Enter Lincoln, Doll, Clown, George Betts, Williamson, others; and a Sergeant at Arms.</stage>
           <sp who="#p-9f5b502c-8a37-472f-b9ed-18ff7b51bb97">
             <speaker>LINCOLN.</speaker>
             <p n="1" xml:id="l475">Peace, hear me. He that will not see a red herring at a Harry groat, butter at eleven pence a pound, meal at nine shillings a bushel, and beef at four nobles a stone, list to me.</p>
@@ -2086,7 +2095,7 @@
             <speaker>ALL. RIOT.</speaker>
             <p n="15" xml:id="l489">Prentices simple! Prentices simple!</p>
           </sp>
-          <stage type="entrance" who="#p-83a3c4d7-fc33-447c-b806-cc57ee2e7391 #p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69 #p-cdb45540-75e5-4487-8436-f94a98a47be4 #p-7896fcf4-f442-4f47-9dc7-66500bc24eae" n="15.01" ana="#action-enter" xml:id="sd489.01">Enter the Lord Mayor, Surrey, Shrewsbury, More.</stage>
+          <stage type="entrance" who="#p-83a3c4d7-fc33-447c-b806-cc57ee2e7391 #p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69 #p-cdb45540-75e5-4487-8436-f94a98a47be4 #p-7896fcf4-f442-4f47-9dc7-66500bc24eae #p-32b25dc0-c980-4623-8e54-58f4c4eed577" n="15.01" ana="#action-enter" xml:id="sd489.01">Enter the Lord Mayor, Surrey, Shrewsbury, Palmer, and More.</stage>
           <sp who="#p-83a3c4d7-fc33-447c-b806-cc57ee2e7391">
             <speaker>LORD MAYOR.</speaker>
             <l n="16" xml:id="l490">Hold! In the king’s name, hold!</l>
@@ -2729,7 +2738,7 @@
             <l n="127" xml:id="l827">And when that I am dead, for me yet say,</l>
             <l n="128" xml:id="l828">I died in scorn to be a stranger’s prey.</l>
           </sp>
-          <stage type="sound" n="128.01" ana="#action-sound" xml:id="sd828.01">A great shout and noise, cry within “Pardon, pardon, pardon, pardon! Room for the Earl of Surrey, room there, room!”</stage>
+          <stage type="sound delivery" n="128.01" ana="#action-sound #action-speak #offstage" xml:id="sd828.01">A great shout and noise, cry within “Pardon, pardon, pardon, pardon! Room for the Earl of Surrey, room there, room!”</stage>
           <stage type="entrance" who="#p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69" n="128.02" ana="#action-enter" xml:id="sd828.02">Enter Surrey.</stage>
           <sp who="#p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69">
             <speaker>SURREY.</speaker>
@@ -2802,7 +2811,7 @@
             <l n="170" xml:id="l870">God save the king! God save the king!</l>
             <l n="171" xml:id="l871">My good Lord Chancellor, and the Earl of Surrey!</l>
           </sp>
-          <stage type="exit" who="#p-af0dadab-8467-4039-8d68-c3296d2ab125 #p-d346b035-fbc8-4e54-93f3-fa9af9734744 #p-9613aace-3c5a-4262-88a6-240494accb89 #p-212f9c95-b078-45d1-be76-daf4da0e1a77 #p-e16cdbb5-d3f2-414c-9aa4-8bdee1d14830 #p-774691d9-4f4f-4938-99a8-7f99153aa750 #p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69 #p-8cce27ce-332b-4057-9476-7ce2e427fd85" n="171.01" ana="#action-exit" xml:id="sd871.01">Exeunt.</stage>
+          <stage type="exit" who="#p-af0dadab-8467-4039-8d68-c3296d2ab125 #p-9613aace-3c5a-4262-88a6-240494accb89 #p-d346b035-fbc8-4e54-93f3-fa9af9734744 #p-212f9c95-b078-45d1-be76-daf4da0e1a77 #p-e16cdbb5-d3f2-414c-9aa4-8bdee1d14830 #p-774691d9-4f4f-4938-99a8-7f99153aa750 #p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69 #p-8cce27ce-332b-4057-9476-7ce2e427fd85" n="171.01" ana="#action-exit" xml:id="sd871.01">Exeunt.</stage>
         </div>
       </div>
       <div type="act" n="3" xml:id="act-3">
@@ -3043,7 +3052,7 @@
             <l n="98" xml:id="l970">Away with him.</l>
           </sp>
           <stage type="exit" who="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae #p-af0dadab-8467-4039-8d68-c3296d2ab125 #p-c1fae197-d1e3-4392-94af-f2398696e18e #p-d346b035-fbc8-4e54-93f3-fa9af9734744 #p-9613aace-3c5a-4262-88a6-240494accb89" n="98.01" ana="#action-exit" xml:id="sd970.01">Exeunt all except Randall.</stage>
-          <stage type="entrance" who="#p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69 #p-220071d3-9e8d-41ca-a316-42e336ca020b" n="98.02" ana="#action-enter" xml:id="sd970.02">Enter Surrey, Erasmus, and Attendants.</stage>
+          <stage type="entrance" who="#p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69 #p-220071d3-9e8d-41ca-a316-42e336ca020b #p-5a589518-3c00-4cc2-975f-f22c72975081" n="98.02" ana="#action-enter" xml:id="sd970.02">Enter Surrey, Erasmus, and Attendants.</stage>
           <sp who="#p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69">
             <speaker>SURREY.</speaker>
             <l n="99" xml:id="l971">Now, great Erasmus, you approach the presence</l>
@@ -3195,7 +3204,7 @@
             <l n="177" xml:id="l1055">The Muses music here shall cheer our sprites;</l>
             <l n="178" xml:id="l1056">The cates must be but mean where scholars sit,</l>
             <l n="179" xml:id="l1057">For they’re made all with courses of neat wit.</l>
-            <stage type="exit" who="#p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69 #p-220071d3-9e8d-41ca-a316-42e336ca020b" n="179.01" ana="#action-exit" xml:id="sd1057.01">Exeunt Surrey, Erasmus, and Attendants.</stage>
+            <stage type="exit" who="#p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69 #p-220071d3-9e8d-41ca-a316-42e336ca020b #p-5a589518-3c00-4cc2-975f-f22c72975081" n="179.01" ana="#action-exit" xml:id="sd1057.01">Exeunt Surrey, Erasmus, and Attendants.</stage>
             <l n="180" xml:id="l1058">How now, Master Morris?</l>
           </sp>
           <sp who="#p-929ed89d-fe75-45ed-a167-a4cbeb616bbe">
@@ -3529,7 +3538,7 @@
             <l n="68" rend="indent(5)" xml:id="l1195">My lord, I like it well.</l>
             <l n="69" xml:id="l1196">See, they are coming.</l>
           </sp>
-          <stage type="entrance" who="#p-83a3c4d7-fc33-447c-b806-cc57ee2e7391 #p-4cb6ec46-9a24-4583-8a56-7eec384763c7 #p-ce4763f1-f937-4e1d-8648-2472fb6390e8 #p-7189135c-6885-4821-9e29-0be643474056" n="69.01" ana="#action-enter" xml:id="sd1196.01">The waits plays; enter Lord Mayor, so many Aldermen as may, the Lady Mayoress in scarlet, with other Ladies and Sir Thomas More’s Daughters; Servants carrying lighted torches by them.</stage>
+          <stage type="entrance" who="#p-83a3c4d7-fc33-447c-b806-cc57ee2e7391 #p-7ae7f022-ea99-4ca0-afb4-e09b04b994bc #p-4cb6ec46-9a24-4583-8a56-7eec384763c7 #p-7cd07fe2-ca62-4f7b-b562-fc9d92941ac5 #p-ce4763f1-f937-4e1d-8648-2472fb6390e8 #p-7189135c-6885-4821-9e29-0be643474056" n="69.01" ana="#action-enter" xml:id="sd1196.01">The waits plays; enter Lord Mayor, so many Aldermen as may, the Lady Mayoress in scarlet, with other Ladies and Sir Thomas More’s Daughters; Servants carrying lighted torches by them.</stage>
           <sp who="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae">
             <speaker>MORE.</speaker>
             <l n="70" xml:id="l1197">Once again, welcome, welcome, my good Lord Mayor,</l>
@@ -3876,7 +3885,7 @@
             <l n="238" ana="#rhyme" xml:id="l1367">Prepare against we come. Lights there, I say!⁠—</l>
             <l n="239" ana="#rhyme" xml:id="l1368">Thus fools oft times do help to mar the play.</l>
           </sp>
-          <stage type="exit" who="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae #p-155351e4-422c-48da-9f85-3c91c04bb0d6 #p-83a3c4d7-fc33-447c-b806-cc57ee2e7391 #p-4cb6ec46-9a24-4583-8a56-7eec384763c7 #p-ce4763f1-f937-4e1d-8648-2472fb6390e8 #p-7189135c-6885-4821-9e29-0be643474056 #p-2e30f468-a32a-40c8-86f7-f81aad9d3f1e #p-85708d81-ebd6-45d4-ab4f-f3ddd32b329c" n="239.01" ana="#action-exit" xml:id="sd1368.01">Exeunt all but players.</stage>
+          <stage type="exit" who="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae #p-155351e4-422c-48da-9f85-3c91c04bb0d6 #p-83a3c4d7-fc33-447c-b806-cc57ee2e7391 #p-7ae7f022-ea99-4ca0-afb4-e09b04b994bc #p-4cb6ec46-9a24-4583-8a56-7eec384763c7 #p-7cd07fe2-ca62-4f7b-b562-fc9d92941ac5 #p-ce4763f1-f937-4e1d-8648-2472fb6390e8 #p-7189135c-6885-4821-9e29-0be643474056 #p-2e30f468-a32a-40c8-86f7-f81aad9d3f1e #p-85708d81-ebd6-45d4-ab4f-f3ddd32b329c" n="239.01" ana="#action-exit" xml:id="sd1368.01">Exeunt all but players.</stage>
           <sp who="#p-09a89d52-25e8-480e-8528-87cae28d7817">
             <speaker>WIT.</speaker>
             <p n="240" xml:id="l1369">Fie, fellow Luggins, you serve us handsomely; do ye not, think ye?</p>
@@ -3932,7 +3941,7 @@
             <speaker>WIT.</speaker>
             <p n="259" xml:id="l1389">Twenty to one, ’tis so. I have a trick. My lord comes; stand aside.</p>
           </sp>
-          <stage type="entrance" who="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae" n="259.01" ana="#action-enter" xml:id="sd1389.01">Enter More, with Attendants with purse and mace.</stage>
+          <stage type="entrance" who="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae #p-5a589518-3c00-4cc2-975f-f22c72975081" n="259.01" ana="#action-enter" xml:id="sd1389.01">Enter More, with Attendants with purse and mace.</stage>
           <sp who="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae">
             <speaker>MORE.</speaker>
             <l n="260" xml:id="l1390">In haste to counsel! What’s the business now,</l>
@@ -3969,7 +3978,7 @@
             <l n="278" xml:id="l1409">Wit, let thy fellows thank thee. ’Twas well done;</l>
             <l n="279" xml:id="l1410">Thou now deservest to match with Lady Wisdom.</l>
           </sp>
-          <stage type="exit" who="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae" n="279.01" ana="#action-exit" xml:id="sd1410.01">Exit More with Attendants.</stage>
+          <stage type="exit" who="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae #p-5a589518-3c00-4cc2-975f-f22c72975081" n="279.01" ana="#action-exit" xml:id="sd1410.01">Exit More with Attendants.</stage>
           <sp who="#p-326bf9a6-e49c-4c0f-ab07-8c06c433a500">
             <speaker>INCLINATION.</speaker>
             <p n="280" xml:id="l1411">God a mercy, Wit!—Sir, you had a master Sir Thomas More more; but now we shall have more.</p>
@@ -3998,7 +4007,7 @@
         <div type="scene" n="4.1" xml:id="scene-4.1">
           <head>Scene 1</head>
           <stage type="setting">Whitehall. The council chamber.</stage>
-          <stage type="entrance" who="#p-cdb45540-75e5-4487-8436-f94a98a47be4 #p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69 #p-618bd85a-2be5-4243-b7c8-22ab7f0958b7" n="0.01" ana="#action-enter" xml:id="sd1415.02">Enter the Earls of Shrewsbury, Surrey, Bishop of Rochester, and other Lords; severally, doing courtesy to each other.</stage>
+          <stage type="entrance" who="#p-cdb45540-75e5-4487-8436-f94a98a47be4 #p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69 #p-618bd85a-2be5-4243-b7c8-22ab7f0958b7 #p-dba55835-f9eb-4233-8e34-1238799706dd" n="0.01" ana="#action-enter" xml:id="sd1415.02">Enter the Earls of Shrewsbury, Surrey, Bishop of Rochester, and other Lords; severally, doing courtesy to each other.</stage>
           <stage type="entrance" who="#p-a2e3bdcb-8848-4c9e-899d-e8c815ef33f0" n="0.02" ana="#action-enter" xml:id="sd1415.03">Clerk of the Council waiting bareheaded.</stage>
           <sp who="#p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69">
             <speaker>SURREY.</speaker>
@@ -4042,7 +4051,7 @@
             <speaker>MORE.</speaker>
             <l n="13" xml:id="l1429">Good morrow to this fair assembly.</l>
             <l n="14" xml:id="l1430">Come, my good lords, let’s sit. Oh serious square!</l>
-            <stage type="business" who="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae #p-cdb45540-75e5-4487-8436-f94a98a47be4 #p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69 #p-618bd85a-2be5-4243-b7c8-22ab7f0958b7" n="14.01" ana="#action-action" xml:id="sd1430.01">They sit.</stage>
+            <stage type="business" who="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae #p-cdb45540-75e5-4487-8436-f94a98a47be4 #p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69 #p-618bd85a-2be5-4243-b7c8-22ab7f0958b7 #p-dba55835-f9eb-4233-8e34-1238799706dd" n="14.01" ana="#action-action" xml:id="sd1430.01">They sit.</stage>
             <l n="15" xml:id="l1431">Upon this little board is daily scanned</l>
             <l n="16" xml:id="l1432">The health and preservation of the land;</l>
             <l n="17" xml:id="l1433">We the physicians that effect this good,</l>
@@ -4198,7 +4207,7 @@
             <l n="99" rend="indent(5)" xml:id="l1522">Instantly, good Sir Thomas,</l>
             <l n="100" xml:id="l1523">We’ll bring the writing unto our sovereign.</l>
           </sp>
-          <stage type="business" who="#p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69 #p-32b25dc0-c980-4623-8e54-58f4c4eed577" n="100.01" ana="#action-action" xml:id="sd1523.01">They write.</stage>
+          <stage type="business" who="#p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69 #p-cdb45540-75e5-4487-8436-f94a98a47be4 #p-dba55835-f9eb-4233-8e34-1238799706dd" n="100.01" ana="#action-action" xml:id="sd1523.01">They write.</stage>
           <sp who="#p-32b25dc0-c980-4623-8e54-58f4c4eed577">
             <speaker>PALMER.</speaker>
             <l n="101" xml:id="l1524">My Lord of Rochester,</l>
@@ -4223,7 +4232,7 @@
             <l n="110" ana="#rhyme" xml:id="l1533">His mind will alter, and the bishop’s too:</l>
             <l n="111" ana="#rhyme" xml:id="l1534">Error in learned heads hath much to do.</l>
           </sp>
-          <stage type="exit" who="#p-cdb45540-75e5-4487-8436-f94a98a47be4 #p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69 #p-a2e3bdcb-8848-4c9e-899d-e8c815ef33f0" n="111.01" ana="#action-exit" xml:id="sd1534.01">Exeunt.</stage>
+          <stage type="exit" who="#p-cdb45540-75e5-4487-8436-f94a98a47be4 #p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69 #p-dba55835-f9eb-4233-8e34-1238799706dd #p-a2e3bdcb-8848-4c9e-899d-e8c815ef33f0" n="111.01" ana="#action-exit" xml:id="sd1534.01">Exeunt.</stage>
         </div>
         <div type="scene" n="4.2" xml:id="scene-4.2">
           <head>Scene 2</head>
@@ -4485,7 +4494,7 @@
         <div type="scene" n="4.4" xml:id="scene-4.4">
           <head>Scene 4</head>
           <stage type="setting">Chelsea. A room in More’s house.</stage>
-          <stage type="entrance" who="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae #p-155351e4-422c-48da-9f85-3c91c04bb0d6 #p-ce4763f1-f937-4e1d-8648-2472fb6390e8 #p-7189135c-6885-4821-9e29-0be643474056 #p-85708d81-ebd6-45d4-ab4f-f3ddd32b329c #p-e94712d1-daff-409f-a7c7-323a4bd3e034" n="0.01" ana="#action-enter" xml:id="sd1659.02">Enter Sir Thomas More, his Lady, Daughters, Master Roper, Gentlemen, and Servants, as in his house at Chelsea.</stage>
+          <stage type="entrance" who="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae #p-155351e4-422c-48da-9f85-3c91c04bb0d6 #p-ce4763f1-f937-4e1d-8648-2472fb6390e8 #p-7189135c-6885-4821-9e29-0be643474056 #p-85708d81-ebd6-45d4-ab4f-f3ddd32b329c #p-e94712d1-daff-409f-a7c7-323a4bd3e034 #p-a10f7867-1a79-47a2-ac21-49e739db2ff2" n="0.01" ana="#action-enter" xml:id="sd1659.02">Enter Sir Thomas More, his Lady, Daughters, Master Roper, Gentlemen, and Servants, as in his house at Chelsea.</stage>
           <sp who="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae">
             <speaker>MORE.</speaker>
             <l n="1" xml:id="l1660">Good morrow, good son Roper.</l>
@@ -4681,12 +4690,12 @@
             <l n="109" ana="#rhyme" xml:id="l1775">Here let me live estranged from great men’s looks;</l>
             <l n="110" ana="#rhyme" xml:id="l1776">They are like golden flies on leaden hooks.</l>
           </sp>
-          <stage type="entrance" who="#p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69 #p-cdb45540-75e5-4487-8436-f94a98a47be4 #p-32c521c2-08cf-4125-ba80-ab04734b5d81" n="110.01" ana="#action-enter" xml:id="sd1776.01">Enter the Earls, Downes with his mace, and Attendants.</stage>
+          <stage type="entrance" who="#p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69 #p-cdb45540-75e5-4487-8436-f94a98a47be4 #p-32c521c2-08cf-4125-ba80-ab04734b5d81 #p-5a589518-3c00-4cc2-975f-f22c72975081" n="110.01" ana="#action-enter" xml:id="sd1776.01">Enter the Earls, Downes with his mace, and Attendants.</stage>
           <sp who="#p-cdb45540-75e5-4487-8436-f94a98a47be4">
             <speaker>SHREWSBURY.</speaker>
             <l n="111" xml:id="l1777">Good morrow, good Sir Thomas.</l>
           </sp>
-          <stage type="business" who="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae #p-155351e4-422c-48da-9f85-3c91c04bb0d6 #p-ce4763f1-f937-4e1d-8648-2472fb6390e8 #p-7189135c-6885-4821-9e29-0be643474056 #p-85708d81-ebd6-45d4-ab4f-f3ddd32b329c #p-e94712d1-daff-409f-a7c7-323a4bd3e034 #p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69 #p-cdb45540-75e5-4487-8436-f94a98a47be4 #p-32c521c2-08cf-4125-ba80-ab04734b5d81" n="111.01" ana="#action-action" xml:id="sd1777.01">Kind salutations.</stage>
+          <stage type="business" who="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae #p-155351e4-422c-48da-9f85-3c91c04bb0d6 #p-ce4763f1-f937-4e1d-8648-2472fb6390e8 #p-7189135c-6885-4821-9e29-0be643474056 #p-85708d81-ebd6-45d4-ab4f-f3ddd32b329c #p-e94712d1-daff-409f-a7c7-323a4bd3e034 #p-a10f7867-1a79-47a2-ac21-49e739db2ff2 #p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69 #p-cdb45540-75e5-4487-8436-f94a98a47be4 #p-32c521c2-08cf-4125-ba80-ab04734b5d81 #p-5a589518-3c00-4cc2-975f-f22c72975081" n="111.01" ana="#action-action" xml:id="sd1777.01">Kind salutations.</stage>
           <sp who="#p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69">
             <speaker>SURREY.</speaker>
             <l n="112" xml:id="l1778">Good day, good madame.</l>
@@ -4829,7 +4838,7 @@
             <l n="173" ana="#rhyme" xml:id="l1847">You that way in; mind you my course in prayer:</l>
             <l n="174" ana="#rhyme" xml:id="l1848">By water I to prison, to heaven through air.</l>
           </sp>
-          <stage type="exit" who="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae #p-155351e4-422c-48da-9f85-3c91c04bb0d6 #p-ce4763f1-f937-4e1d-8648-2472fb6390e8 #p-7189135c-6885-4821-9e29-0be643474056 #p-85708d81-ebd6-45d4-ab4f-f3ddd32b329c #p-e94712d1-daff-409f-a7c7-323a4bd3e034 #p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69 #p-cdb45540-75e5-4487-8436-f94a98a47be4 #p-32c521c2-08cf-4125-ba80-ab04734b5d81" n="174.01" ana="#action-exit" xml:id="sd1848.01">Exeunt.</stage>
+          <stage type="exit" who="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae #p-155351e4-422c-48da-9f85-3c91c04bb0d6 #p-ce4763f1-f937-4e1d-8648-2472fb6390e8 #p-7189135c-6885-4821-9e29-0be643474056 #p-85708d81-ebd6-45d4-ab4f-f3ddd32b329c #p-e94712d1-daff-409f-a7c7-323a4bd3e034 #p-a10f7867-1a79-47a2-ac21-49e739db2ff2 #p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69 #p-cdb45540-75e5-4487-8436-f94a98a47be4 #p-32c521c2-08cf-4125-ba80-ab04734b5d81 #p-5a589518-3c00-4cc2-975f-f22c72975081" n="174.01" ana="#action-exit" xml:id="sd1848.01">Exeunt.</stage>
         </div>
       </div>
       <div type="act" n="5" xml:id="act-5">
@@ -4914,7 +4923,7 @@
             <speaker>2. WARDER.</speaker>
             <l n="27" xml:id="l1875">Faith, and I fear thoult hardly come by am now;</l>
             <l n="28" xml:id="l1876">I am sorry for thee, even with all my heart.</l>
-            <stage type="entrance" who="#p-cdb45540-75e5-4487-8436-f94a98a47be4 #p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69 #p-7896fcf4-f442-4f47-9dc7-66500bc24eae #p-39a2a21b-724b-4e6d-9903-a027f64af2b3 #p-fdf47550-14fa-48f0-8471-d35dead37b48" n="28.01" ana="#action-enter" xml:id="sd1876.01">Enter the Lords of Shrewsbury and Surrey with Sir Thomas More, and Attendants, and enter Lieutenant and Gentleman Porter.</stage>
+            <stage type="entrance" who="#p-cdb45540-75e5-4487-8436-f94a98a47be4 #p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69 #p-7896fcf4-f442-4f47-9dc7-66500bc24eae #p-5a589518-3c00-4cc2-975f-f22c72975081 #p-39a2a21b-724b-4e6d-9903-a027f64af2b3 #p-fdf47550-14fa-48f0-8471-d35dead37b48" n="28.01" ana="#action-enter" xml:id="sd1876.01">Enter the Lords of Shrewsbury and Surrey with Sir Thomas More, and Attendants, and enter Lieutenant and Gentleman Porter.</stage>
             <l n="29" xml:id="l1877">Woman, stand back, you must avoid this place;</l>
             <l n="30" xml:id="l1878">The lords must pass this way into the Tower.</l>
           </sp>
@@ -4953,7 +4962,7 @@
             <speaker>MORE.</speaker>
             <l n="46" xml:id="l1894">Sir, you shall have it; there it is.</l>
           </sp>
-          <stage type="business" who="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae" n="46.01" ana="#action-action" xml:id="sd1894.01">He gives him his cap.</stage>
+          <stage type="business" who="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae" toWhom="#p-fdf47550-14fa-48f0-8471-d35dead37b48" n="46.01" ana="#action-action" xml:id="sd1894.01">He gives him his cap.</stage>
           <sp who="#p-fdf47550-14fa-48f0-8471-d35dead37b48">
             <speaker>GENTLEMAN PORTER.</speaker>
             <l n="47" xml:id="l1895">The upmost on your back, sir; you mistake me.</l>
@@ -5003,7 +5012,7 @@
             <l n="68" ana="#rhyme" xml:id="l1916">On, then, i’God’s name, to our close abode!</l>
             <l n="69" ana="#rhyme" xml:id="l1917">God is as strong here as he is abroad.</l>
           </sp>
-          <stage type="exit" who="#p-43ec1ce9-8ab0-48b2-85ec-a1121e8663a6 #p-86c43897-017b-47d8-8642-6a6d748e52af #p-7a9a8225-44d2-4616-ad3c-e5583aa46085 #p-7896fcf4-f442-4f47-9dc7-66500bc24eae #p-39a2a21b-724b-4e6d-9903-a027f64af2b3 #p-fdf47550-14fa-48f0-8471-d35dead37b48" n="69.01" ana="#action-exit" xml:id="sd1917.01">Exeunt.</stage>
+          <stage type="exit" who="#p-43ec1ce9-8ab0-48b2-85ec-a1121e8663a6 #p-86c43897-017b-47d8-8642-6a6d748e52af #p-7a9a8225-44d2-4616-ad3c-e5583aa46085 #p-7896fcf4-f442-4f47-9dc7-66500bc24eae #p-5a589518-3c00-4cc2-975f-f22c72975081 #p-39a2a21b-724b-4e6d-9903-a027f64af2b3 #p-fdf47550-14fa-48f0-8471-d35dead37b48" n="69.01" ana="#action-exit" xml:id="sd1917.01">Exeunt.</stage>
         </div>
         <div type="scene" n="5.2" xml:id="scene-5.2">
           <head>Scene 2</head>
@@ -5396,7 +5405,7 @@
             <l n="8" xml:id="l2098">Go bid the officers make clear the way,</l>
             <l n="9" xml:id="l2099">There may be passage for the prisoner.</l>
           </sp>
-          <stage type="entrance" who="#p-39a2a21b-724b-4e6d-9903-a027f64af2b3 #p-7896fcf4-f442-4f47-9dc7-66500bc24eae" n="9.01" ana="#action-enter" xml:id="sd2099.01">Enter Lieutenant and his Guard, with More.</stage>
+          <stage type="entrance" who="#p-39a2a21b-724b-4e6d-9903-a027f64af2b3 #p-29e0352e-a0aa-4254-baf0-0c5448769dec #p-7896fcf4-f442-4f47-9dc7-66500bc24eae" n="9.01" ana="#action-enter" xml:id="sd2099.01">Enter Lieutenant and his Guard, with More.</stage>
           <sp who="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae">
             <speaker>MORE.</speaker>
             <l n="10" xml:id="l2100">Yet, God be thanked, here’s a fair day toward,</l>
@@ -5473,7 +5482,7 @@
             <speaker>2. SHERIFF.</speaker>
             <l n="47" xml:id="l2137">I was about to say so, good Sir Thomas...</l>
           </sp>
-          <stage type="business entrance" who="#p-af0dadab-8467-4039-8d68-c3296d2ab125 #p-c02845ef-ca8d-4119-a290-7c91e69e4c51 #p-d346b035-fbc8-4e54-93f3-fa9af9734744 #p-9613aace-3c5a-4262-88a6-240494accb89 #p-43ec1ce9-8ab0-48b2-85ec-a1121e8663a6 #p-86c43897-017b-47d8-8642-6a6d748e52af #p-7a9a8225-44d2-4616-ad3c-e5583aa46085 #p-39a2a21b-724b-4e6d-9903-a027f64af2b3 #p-7896fcf4-f442-4f47-9dc7-66500bc24eae #p-345df5bd-ebfc-4aba-9c6c-baf3102eb99c" n="47.01" ana="#action-action #action-enter" xml:id="sd2137.01">They pass over the stage. Enter the Hangman.</stage>
+          <stage type="business entrance" who="#p-af0dadab-8467-4039-8d68-c3296d2ab125 #p-c02845ef-ca8d-4119-a290-7c91e69e4c51 #p-d346b035-fbc8-4e54-93f3-fa9af9734744 #p-9613aace-3c5a-4262-88a6-240494accb89 #p-43ec1ce9-8ab0-48b2-85ec-a1121e8663a6 #p-86c43897-017b-47d8-8642-6a6d748e52af #p-7a9a8225-44d2-4616-ad3c-e5583aa46085 #p-39a2a21b-724b-4e6d-9903-a027f64af2b3 #p-29e0352e-a0aa-4254-baf0-0c5448769dec #p-7896fcf4-f442-4f47-9dc7-66500bc24eae #p-345df5bd-ebfc-4aba-9c6c-baf3102eb99c" n="47.01" ana="#action-action #action-enter" xml:id="sd2137.01">They pass over the stage. Enter the Hangman.</stage>
           <sp who="#p-7896fcf4-f442-4f47-9dc7-66500bc24eae">
             <speaker>MORE.</speaker>
             <l n="48" xml:id="l2138">Oh, is this the place?</l>
@@ -5573,7 +5582,7 @@
             <l n="91" ana="#rhyme" xml:id="l2182">Let’s sadly hence to perfect unknown fates,</l>
             <l n="92" ana="#rhyme" xml:id="l2183">Whilst he tends prograce to the state of states.</l>
           </sp>
-          <stage type="exit" who="#p-af0dadab-8467-4039-8d68-c3296d2ab125 #p-c02845ef-ca8d-4119-a290-7c91e69e4c51 #p-d346b035-fbc8-4e54-93f3-fa9af9734744 #p-9613aace-3c5a-4262-88a6-240494accb89 #p-43ec1ce9-8ab0-48b2-85ec-a1121e8663a6 #p-86c43897-017b-47d8-8642-6a6d748e52af #p-7a9a8225-44d2-4616-ad3c-e5583aa46085 #p-39a2a21b-724b-4e6d-9903-a027f64af2b3 #p-cdb45540-75e5-4487-8436-f94a98a47be4 #p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69" n="92.01" ana="#action-exit" xml:id="sd2183.01">Exit.</stage>
+          <stage type="exit" who="#p-af0dadab-8467-4039-8d68-c3296d2ab125 #p-c02845ef-ca8d-4119-a290-7c91e69e4c51 #p-d346b035-fbc8-4e54-93f3-fa9af9734744 #p-9613aace-3c5a-4262-88a6-240494accb89 #p-43ec1ce9-8ab0-48b2-85ec-a1121e8663a6 #p-86c43897-017b-47d8-8642-6a6d748e52af #p-7a9a8225-44d2-4616-ad3c-e5583aa46085 #p-39a2a21b-724b-4e6d-9903-a027f64af2b3 #p-29e0352e-a0aa-4254-baf0-0c5448769dec #p-cdb45540-75e5-4487-8436-f94a98a47be4 #p-0541eda8-f95b-4c45-ad6c-c8e2d3092b69" n="92.01" ana="#action-exit" xml:id="sd2183.01">Exit.</stage>
         </div>
       </div>
     </body>

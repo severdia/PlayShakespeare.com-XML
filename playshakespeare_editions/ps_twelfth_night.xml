@@ -33,13 +33,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="Twelfth Night">
@@ -139,17 +139,17 @@
       <scenepersonae>
         <scenepersona short="DUKE.">Duke of Illyria</scenepersona>
         <scenepersona short="CUR.">Curio</scenepersona>
+        <scenepersona short="VAL.">Valentine</scenepersona>
         <scenepersona short="LORDS.">Lords</scenepersona>
         <scenepersona short="MUSICIANS.">Musicians</scenepersona>
-        <scenepersona short="VAL.">Valentine</scenepersona>
       </scenepersonae>
       <stage sgn="0.01" sn="0.01">
         <dir>Enter Orsino, Duke of Illyria, Curio, and other Lords; Musicians attending.</dir>
         <action type="enter">
           <actor>DUKE.</actor>
           <actor>CUR.</actor>
-          <actor>Lords</actor>
-          <actor>Musicians</actor>
+          <actor>LORDS.</actor>
+          <actor>MUSICIANS.</actor>
         </action>
       </stage>
       <sp>
@@ -227,8 +227,8 @@
         <action type="exit">
           <actor>DUKE.</actor>
           <actor>CUR.</actor>
-          <actor>Lords</actor>
-          <actor>Musicians</actor>
+          <actor>LORDS.</actor>
+          <actor>MUSICIANS.</actor>
           <actor>VAL.</actor>
         </action>
       </stage>
@@ -246,7 +246,7 @@
         <action type="enter">
           <actor>VIO.</actor>
           <actor>CAP.</actor>
-          <actor>Sailors</actor>
+          <actor>SAILORS.</actor>
         </action>
       </stage>
       <sp>
@@ -382,7 +382,7 @@
         <action type="exit">
           <actor>VIO.</actor>
           <actor>CAP.</actor>
-          <actor>Sailors</actor>
+          <actor>SAILORS.</actor>
         </action>
       </stage>
     </scene>
@@ -691,9 +691,9 @@
       <scenetitle>Scene 4</scenetitle>
       <scenelocation>Illyria. A room in Duke Orsino&#8217;s palace.</scenelocation>
       <scenepersonae>
-        <scenepersona short="VAL.">Valentine</scenepersona>
         <scenepersona short="VIO." alias="CES.">Viola</scenepersona>
         <scenepersona short="DUKE.">Duke</scenepersona>
+        <scenepersona short="VAL.">Valentine</scenepersona>
         <scenepersona short="CUR.">Curio</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
@@ -721,7 +721,7 @@
         <action type="enter">
           <actor>DUKE.</actor>
           <actor>CUR.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -808,7 +808,7 @@
           <actor alias="CES.">VIO.</actor>
           <actor>DUKE.</actor>
           <actor>CUR.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
     </scene>
@@ -816,13 +816,13 @@
       <scenetitle>Scene 5</scenetitle>
       <scenelocation>A room in Olivia&#8217;s house.</scenelocation>
       <scenepersonae>
+        <scenepersona short="OLI.">Lady Olivia</scenepersona>
+        <scenepersona short="VIO." alias="CES.">Viola</scenepersona>
         <scenepersona short="MAR.">Maria</scenepersona>
         <scenepersona short="CLO.">Clown Feste</scenepersona>
-        <scenepersona short="OLI.">Lady Olivia</scenepersona>
         <scenepersona short="MAL.">Malvolio</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
         <scenepersona short="SIR TO.">Sir Toby</scenepersona>
-        <scenepersona short="VIO." alias="CES.">Viola</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="216.02" sn="0.01">
         <dir>Enter Maria and Clown Feste.</dir>
@@ -902,7 +902,7 @@
         <action type="enter">
           <actor>OLI.</actor>
           <actor>MAL.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -1272,7 +1272,7 @@
           <dir>Exeunt Maria and Attendants.</dir>
           <action type="exit">
             <actor>MAR.</actor>
-            <actor>Attendants</actor>
+            <actor>ATTENDANTS.</actor>
           </action>
         </stage>
         <l gn="311" n="95" form="prose">Now, sir, what is your text?</l>
@@ -1801,7 +1801,10 @@
       <stage sgn="481.01" sn="41.01">
         <dir>Catch sung.</dir>
         <action type="song">
-	</action>
+          <actor>SIR TO.</actor>
+          <actor>SIR AND.</actor>
+          <actor>CLO.</actor>
+        </action>
       </stage>
       <stage sgn="481.02" sn="41.02">
         <dir>Enter Maria.</dir>
@@ -2132,8 +2135,8 @@
       <scenepersonae>
         <scenepersona short="DUKE.">Duke</scenepersona>
         <scenepersona short="VIO." alias="CES.">Viola</scenepersona>
-        <scenepersona short="CUR.">Curio</scenepersona>
         <scenepersona short="CLO.">Clown</scenepersona>
+        <scenepersona short="CUR.">Curio</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="538.02" sn="0.01">
@@ -2142,7 +2145,7 @@
           <actor>DUKE.</actor>
           <actor alias="CES.">VIO.</actor>
           <actor>CUR.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -2178,7 +2181,7 @@
         </stage>
         <stage sgn="549.02" sn="11.02">
           <dir>Music plays.</dir>
-          <action type="song">
+          <action type="sound">
 	</action>
         </stage>
         <l gn="550" n="12" form="verse">Come hither, boy. If ever thou shalt love,</l>
@@ -2428,7 +2431,7 @@
         <action type="exit">
           <actor>DUKE.</actor>
           <actor alias="CES.">VIO.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
           <actor>CUR.</actor>
         </action>
       </stage>
@@ -2922,10 +2925,10 @@
       <scenelocation>Olivia&#8217;s garden.</scenelocation>
       <scenepersonae>
         <scenepersona short="VIO." alias="CES.">Viola</scenepersona>
+        <scenepersona short="OLI.">Olivia</scenepersona>
         <scenepersona short="CLO.">Clown</scenepersona>
         <scenepersona short="SIR TO.">Sir Toby</scenepersona>
         <scenepersona short="SIR AND.">Andrew</scenepersona>
-        <scenepersona short="OLI.">Olivia</scenepersona>
         <scenepersona short="MAR.">Gentlewoman</scenepersona>
       </scenepersonae>
       <stage sgn="760.02" sn="0.01">
@@ -3592,14 +3595,14 @@
       <scenelocation>Olivia&#8217;s garden.</scenelocation>
       <scenepersonae>
         <scenepersona short="OLI.">Olivia</scenepersona>
+        <scenepersona short="VIO." alias="CES.">Viola</scenepersona>
         <scenepersona short="MAR.">Maria</scenepersona>
         <scenepersona short="MAL.">Malvolio</scenepersona>
-        <scenepersona short="SERV.">Servant</scenepersona>
         <scenepersona short="SIR TO.">Toby</scenepersona>
         <scenepersona short="FAB.">Fabian</scenepersona>
         <scenepersona short="SIR AND.">Sir Andrew</scenepersona>
-        <scenepersona short="VIO." alias="CES.">Viola</scenepersona>
         <scenepersona short="ANT.">Antonio</scenepersona>
+        <scenepersona short="SERV.">Servant</scenepersona>
         <scenepersona short="1. OFF.">First Officer</scenepersona>
         <scenepersona short="2. OFF.">Second Officer</scenepersona>
       </scenepersonae>
@@ -4314,7 +4317,7 @@
         <dir>They draw.</dir>
         <action type="fight">
           <actor alias="CES.">VIO.</actor>
-          <actor>ANT.</actor>
+          <actor>SIR AND.</actor>
         </action>
       </stage>
       <sp>
@@ -4339,7 +4342,7 @@
       <stage sgn="1121.01" sn="152.01">
         <dir>They draw.</dir>
         <action type="fight">
-          <actor alias="CES.">VIO.</actor>
+          <actor>SIR TO.</actor>
           <actor>ANT.</actor>
         </action>
       </stage>
@@ -4571,12 +4574,12 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Illyria. A street adjoining Olivia&#8217;s house.</scenelocation>
       <scenepersonae>
+        <scenepersona short="OLI.">Olivia</scenepersona>
         <scenepersona short="SEB.">Sebastian</scenepersona>
         <scenepersona short="CLO.">Clown</scenepersona>
         <scenepersona short="SIR AND.">Andrew</scenepersona>
         <scenepersona short="SIR TO.">Toby</scenepersona>
         <scenepersona short="FAB.">Fabian</scenepersona>
-        <scenepersona short="OLI.">Olivia</scenepersona>
       </scenepersonae>
       <stage sgn="1194.02" sn="0.01">
         <dir>Enter Sebastian and Clown.</dir>
@@ -5083,8 +5086,8 @@
       <scenetitle>Scene 3</scenetitle>
       <scenelocation>Olivia&#8217;s garden.</scenelocation>
       <scenepersonae>
-        <scenepersona short="SEB.">Sebastian</scenepersona>
         <scenepersona short="OLI.">Olivia</scenepersona>
+        <scenepersona short="SEB.">Sebastian</scenepersona>
         <scenepersona short="PRIEST.">Priest</scenepersona>
       </scenepersonae>
       <stage sgn="1310.02" sn="0.01">
@@ -5163,22 +5166,22 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>A street before Olivia&#8217;s house.</scenelocation>
       <scenepersonae>
-        <scenepersona short="CLO.">Clown</scenepersona>
-        <scenepersona short="FAB.">Fabian</scenepersona>
         <scenepersona short="DUKE.">Duke</scenepersona>
         <scenepersona short="VIO." alias="CES.">Viola</scenepersona>
-        <scenepersona short="CUR.">Curio</scenepersona>
-        <scenepersona short="LORDS.">Lords</scenepersona>
-        <scenepersona short="ANT.">Antonio</scenepersona>
-        <scenepersona short="1. OFF.">First Officer</scenepersona>
-        <scenepersona short="2. OFF.">Second Officer</scenepersona>
         <scenepersona short="OLI.">Olivia</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
-        <scenepersona short="PRIEST.">Priest</scenepersona>
+        <scenepersona short="CLO.">Clown</scenepersona>
+        <scenepersona short="FAB.">Fabian</scenepersona>
+        <scenepersona short="ANT.">Antonio</scenepersona>
         <scenepersona short="SIR AND.">Sir Andrew</scenepersona>
         <scenepersona short="SIR TO.">Sir Toby</scenepersona>
         <scenepersona short="MAL.">Malvolio</scenepersona>
         <scenepersona short="SEB.">Sebastian</scenepersona>
+        <scenepersona short="CUR.">Curio</scenepersona>
+        <scenepersona short="1. OFF.">First Officer</scenepersona>
+        <scenepersona short="2. OFF.">Second Officer</scenepersona>
+        <scenepersona short="PRIEST.">Priest</scenepersona>
+        <scenepersona short="LORDS.">Lords</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="1345.02" sn="0.01">
         <dir>Enter Clown and Fabian.</dir>
@@ -5213,7 +5216,7 @@
           <actor>DUKE.</actor>
           <actor alias="CES.">VIO.</actor>
           <actor>CUR.</actor>
-          <actor>Lords</actor>
+          <actor>LORDS.</actor>
         </action>
       </stage>
       <sp>
@@ -5383,7 +5386,7 @@
         <dir>Enter Olivia and Attendants.</dir>
         <action type="enter">
           <actor>OLI.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -6052,8 +6055,8 @@
           <actor>PRIEST.</actor>
           <actor>1. OFF.</actor>
           <actor>2. OFF.</actor>
-          <actor>Lords</actor>
-          <actor>Attendants</actor>
+          <actor>LORDS.</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>

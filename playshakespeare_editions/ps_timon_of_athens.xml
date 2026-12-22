@@ -20,7 +20,7 @@
     <title type="translated" xml:lang="lv">Atēnietis Timons</title>
     <title type="translated" xml:lang="pt">Timão de Atenas</title>
     <title type="translated" xml:lang="sr">Timon Atinjanin</title>
-    <title type="translated" xml:lang="sk">Timon Athénský</title>
+    <title type="translated" xml:lang="sk">Timon Aténsky</title>
     <title type="translated" xml:lang="sw">Timon wa Athens</title>
     <title type="translated" xml:lang="es">Timón de Atenas</title>
     <title type="translated" xml:lang="uk">Тимон Афінський</title>
@@ -34,13 +34,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="Timon of Athens">
@@ -170,17 +170,17 @@
       <role short="PHI.">Philotus</role>
       <roleDesc>Philotus is the servant of one of Timon&#8217;s creditors, sent to recover the debt, though he has little hope of doing so.</roleDesc>
     </castItem>
-    <castItem gender="male" id="04b30248-0e8d-4396-8285-bdb3b3bb0a5a">
+    <castItem gender="female" id="04b30248-0e8d-4396-8285-bdb3b3bb0a5a">
       <role short="PHRY.">Phrynia</role>
       <persaliases>
-        <role short="BOTH PHRY. AND TIMAN.">Both Phrynia and Timan</role>
+        <role short="BOTH PHRY. AND TIMAN.">Both Phrynia and Timandra</role>
       </persaliases>
       <roleDesc>Phrynia is one of Alcibiades&#8217;s mistresses, accompanying him and his army as he marches on Athens.</roleDesc>
     </castItem>
     <castItem gender="female" id="c2d575e8-b337-4f87-ba5c-e4f8444c1137">
       <role short="TIMAN.">Timandra</role>
       <persaliases>
-        <role short="BOTH PHRY. AND TIMAN.">Both Phrynia and Timan</role>
+        <role short="BOTH PHRY. AND TIMAN.">Both Phrynia and Timandra</role>
       </persaliases>
       <roleDesc>Timandra is one of Alcibiades&#8217;s mistresses, accompanying him and his army as he marches on Athens.</roleDesc>
     </castItem>
@@ -312,8 +312,8 @@
       <roleDesc>A Messenger from Ventidius comes to beg Timon to pay off the debt when Ventidius is arrested for non-repayment of five talents, a huge sum.</roleDesc>
     </castItem>
     <castItem gender="male" id="21be3ffa-36f6-4848-9375-cda12a9c44cc">
-      <role short="TIM. PAGE.">Timon&#8217;s Page</role>
-      <roleDesc>Timon&#8217;s Page is sent to bring two letters, one to Timon and one to Alcibiades.</roleDesc>
+      <role short="PAGE.">Page</role>
+      <roleDesc>A Page is sent to bring two letters, one to Timon and one to Alcibiades.</roleDesc>
     </castItem>
     <castItem gender="male" id="5ec4318e-5d84-44db-a985-48e0094892a9">
       <role short="SENATORS.">Senators</role>
@@ -334,20 +334,21 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Athens. A hall in Timon&#8217;s house.</scenelocation>
       <scenepersonae>
+        <scenepersona short="TIM.">Lord Timon</scenepersona>
         <scenepersona short="POET.">Poet</scenepersona>
         <scenepersona short="PAIN.">Painter</scenepersona>
-        <scenepersona short="JEW.">Jeweler</scenepersona>
-        <scenepersona short="MER.">Merchant</scenepersona>
-        <scenepersona short="SENATORS.">Senators</scenepersona>
-        <scenepersona short="TIM.">Lord Timon</scenepersona>
-        <scenepersona short="MESS.">Messenger</scenepersona>
-        <scenepersona short="LUCIL.">Lucilius</scenepersona>
-        <scenepersona short="SERVANTS.">Servants</scenepersona>
         <scenepersona short="OLD ATH.">Old Athenian</scenepersona>
         <scenepersona short="APEM.">Apemantus</scenepersona>
-        <scenepersona short="MESS. VENT.">Messenger from Ventidius</scenepersona>
         <scenepersona short="ALCIB.">Alcibiades</scenepersona>
-        <scenepersona short="BOTH 1. LORD. AND 2. LORD.">Lords</scenepersona>
+        <scenepersona short="JEW.">Jeweler</scenepersona>
+        <scenepersona short="MER.">Merchant</scenepersona>
+        <scenepersona short="MESS.">Messenger</scenepersona>
+        <scenepersona short="LUCIL.">Lucilius</scenepersona>
+        <scenepersona short="MESS. VENT.">Messenger from Ventidius</scenepersona>
+        <scenepersona short="1. LORD.">First Lord</scenepersona>
+        <scenepersona short="2. LORD.">Second Lord</scenepersona>
+        <scenepersona short="SENATORS.">Senators</scenepersona>
+        <scenepersona short="SERVANTS.">Servants</scenepersona>
       </scenepersonae>
       <stage sgn="0.01" sn="0.01">
         <dir>Enter Poet, Painter, Jeweler, Merchant, at several doors.</dir>
@@ -495,7 +496,7 @@
       <stage sgn="47.01" sn="39.01">
         <dir>Enter certain Senators and pass over.</dir>
         <action type="enter">
-          <actor>Senators</actor>
+          <actor>SENATORS.</actor>
         </action>
       </stage>
       <sp>
@@ -606,7 +607,7 @@
           <actor>TIM.</actor>
           <actor>MESS. VENT.</actor>
           <actor>LUCIL.</actor>
-          <actor>Servants</actor>
+          <actor>SERVANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -1091,7 +1092,7 @@
         <stage sgn="260.01" sn="233.01">
           <dir>Exeunt some Attendants.</dir>
           <action type="exit">
-            <actor>Servants</actor>
+            <actor>SERVANTS.</actor>
           </action>
         </stage>
         <l gn="261" n="234" form="verse">You must needs dine with me; go not you hence</l>
@@ -1134,7 +1135,7 @@
           <actor>TIM.</actor>
           <actor>MESS.</actor>
           <actor>ALCIB.</actor>
-          <actor>Senators</actor>
+          <actor>SENATORS.</actor>
         </action>
       </stage>
       <stage sgn="274.02" sn="245.02">
@@ -1245,22 +1246,21 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>A banqueting-room in Timon&#8217;s house.</scenelocation>
       <scenepersonae>
-        <scenepersona short="FLAV.">Flavius</scenepersona>
         <scenepersona short="TIM.">Lord Timon</scenepersona>
-        <scenepersona short="STATES.">States</scenepersona>
+        <scenepersona short="FLAV.">Flavius</scenepersona>
+        <scenepersona short="ALCIB.">Alcibiades</scenepersona>
+        <scenepersona short="VEN.">Ventidius</scenepersona>
+        <scenepersona short="APEM.">Apemantus</scenepersona>
+        <scenepersona short="FLAM.">Flaminius</scenepersona>
+        <scenepersona short="SER.">Servilius</scenepersona>
         <scenepersona short="1. LORD.">First Lord</scenepersona>
         <scenepersona short="2. LORD.">Second Lord</scenepersona>
         <scenepersona short="3. LORD.">Third Lord</scenepersona>
         <scenepersona short="4. LORD.">Fourth Lord</scenepersona>
-        <scenepersona short="ALCIB.">Alcibiades</scenepersona>
-        <scenepersona short="VEN.">Ventidius</scenepersona>
-        <scenepersona short="APEM.">Apemantus</scenepersona>
-        <scenepersona short="SERVANTS.">Servants</scenepersona>
         <scenepersona short="CUP.">Cupid</scenepersona>
-        <scenepersona short="FLAM.">Flaminius</scenepersona>
-        <scenepersona short="SER.">Servilius</scenepersona>
         <scenepersona short="1. LADY MASK.">First Lady Amazon Masker</scenepersona>
         <scenepersona short="ALL LADY MASK.">Ladies</scenepersona>
+        <scenepersona short="STATES.">States</scenepersona>
       </scenepersonae>
       <stage sgn="300.02" sn="0.01">
         <dir>Hoboys playing loud music. A great banquet serv&#8217;d in, Flavius and others attending.</dir>
@@ -1274,7 +1274,7 @@
         <dir>Then enter Lord Timon, the States, the Athenian Lords, Alcibiades, and Ventidius, which Timon redeem&#8217;d from prison.</dir>
         <action type="enter">
           <actor>TIM.</actor>
-          <actor>States</actor>
+          <actor>STATES.</actor>
           <actor>1. LORD.</actor>
           <actor>2. LORD.</actor>
           <actor>3. LORD.</actor>
@@ -1327,7 +1327,7 @@
         <dir>They sit.</dir>
         <action type="action">
           <actor>TIM.</actor>
-          <actor>States</actor>
+          <actor>STATES.</actor>
           <actor>1. LORD.</actor>
           <actor>2. LORD.</actor>
           <actor>3. LORD.</actor>
@@ -1563,7 +1563,7 @@
       </sp>
       <stage sgn="391.01" sn="87.01">
         <dir>Music.</dir>
-        <action type="song">
+        <action type="sound">
 	</action>
       </stage>
       <stage sgn="391.02" sn="87.02">
@@ -1594,11 +1594,13 @@
       </sp>
       <stage sgn="406.01" sn="102.01">
         <dir>The Lords rise from table, with much adoring of Timon, and to show their loves, each single out an Amazon, and all dance, men with women, a lofty strain or two to the hoboys, and cease.</dir>
-        <action type="action">
+        <action type="dance">
           <actor>1. LORD.</actor>
           <actor>2. LORD.</actor>
           <actor>3. LORD.</actor>
           <actor>4. LORD.</actor>
+          <actor>1. LADY MASK.</actor>
+          <actor>ALL LADY MASK.</actor>
         </action>
       </stage>
       <sp>
@@ -1916,7 +1918,7 @@
           <actor>4. LORD.</actor>
           <actor>ALCIB.</actor>
           <actor>VEN.</actor>
-          <actor>States</actor>
+          <actor>STATES.</actor>
         </action>
       </stage>
       <sp>
@@ -2053,18 +2055,18 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>Athens. A hall in Timon&#8217;s house.</scenelocation>
       <scenepersonae>
+        <scenepersona short="TIM.">Timon</scenepersona>
         <scenepersona short="FLAV.">Steward Flavius</scenepersona>
+        <scenepersona short="ALCIB.">Alcibiades</scenepersona>
+        <scenepersona short="APEM.">Apemantus</scenepersona>
+        <scenepersona short="FOOL.">Fool</scenepersona>
+        <scenepersona short="FLAM.">Flaminius</scenepersona>
+        <scenepersona short="SER.">Servilius</scenepersona>
         <scenepersona short="CAPH.">Caphis</scenepersona>
         <scenepersona short="ISID. SERV.">Servant of Isidore</scenepersona>
         <scenepersona short="1. VAR. SERV.">Varro&#8217;s First Servant</scenepersona>
         <scenepersona short="2. VAR. SERV.">Varro&#8217;s Second Servant</scenepersona>
-        <scenepersona short="TIM.">Timon</scenepersona>
-        <scenepersona short="ALCIB.">Alcibiades</scenepersona>
-        <scenepersona short="APEM.">Apemantus</scenepersona>
-        <scenepersona short="FOOL.">Fool</scenepersona>
-        <scenepersona short="TIM. PAGE.">Timon&#8217;s Page</scenepersona>
-        <scenepersona short="FLAM.">Flaminius</scenepersona>
-        <scenepersona short="SER.">Servilius</scenepersona>
+        <scenepersona short="PAGE.">Page</scenepersona>
         <scenepersona short="TIM. SERV.">Timon&#8217;s Servant</scenepersona>
       </scenepersonae>
       <stage sgn="551.02" sn="0.01">
@@ -2348,9 +2350,9 @@
         <l gn="628" n="66" form="prose">Good, gramercy.</l>
       </sp>
       <stage sgn="628.01" sn="66.01">
-        <dir>Enter Timon&#8217;s Page.</dir>
+        <dir>Enter a Page.</dir>
         <action type="enter">
-          <actor>TIM. PAGE.</actor>
+          <actor>PAGE.</actor>
         </action>
       </stage>
       <sp>
@@ -2358,11 +2360,11 @@
         <l gn="629" n="67" form="prose">Look you, here comes my master&#8217;s page.</l>
       </sp>
       <sp>
-        <speaker long="Timon&#8217;s Page">TIM. PAGE.</speaker>
+        <speaker long="Page">PAGE.</speaker>
         <stage sgn="629.01" sn="67.01">
           <dir>To the Fool.</dir>
           <action type="speak">
-            <actor>TIM. PAGE.</actor>
+            <actor>PAGE.</actor>
             <recipient>FOOL.</recipient>
           </action>
         </stage>
@@ -2373,7 +2375,7 @@
         <l gn="631" n="69" form="prose">Would I had a rod in my mouth, that I might answer thee profitably.</l>
       </sp>
       <sp>
-        <speaker long="Timon&#8217;s Page">TIM. PAGE.</speaker>
+        <speaker long="Page">PAGE.</speaker>
         <l gn="632" n="70" form="prose">Prithee, Apemantus, read me the superscription of these letters, I know not which is which.</l>
       </sp>
       <sp>
@@ -2381,7 +2383,7 @@
         <l gn="633" n="71" form="prose">Canst not read?</l>
       </sp>
       <sp>
-        <speaker long="Timon&#8217;s Page">TIM. PAGE.</speaker>
+        <speaker long="Page">PAGE.</speaker>
         <l gn="634" n="72" form="prose">No.</l>
       </sp>
       <sp>
@@ -2389,13 +2391,13 @@
         <l gn="635" n="73" form="prose">There will little learning die then that day thou art hang&#8217;d. This is to Lord Timon, this to Alcibiades. Go, thou wast born a bastard, and thou&#8217;t die a bawd.</l>
       </sp>
       <sp>
-        <speaker long="Timon&#8217;s Page">TIM. PAGE.</speaker>
+        <speaker long="Page">PAGE.</speaker>
         <l gn="636" n="74" form="prose">Thou wast whelp&#8217;d a dog, and thou shalt famish a dog&#8217;s death. Answer not, I am gone.</l>
       </sp>
       <stage sgn="636.01" sn="74.01">
         <dir>Exit.</dir>
         <action type="exit">
-          <actor>TIM. PAGE.</actor>
+          <actor>PAGE.</actor>
         </action>
       </stage>
       <sp>
@@ -2869,10 +2871,10 @@
       <scenelocation>Athens. A public place.</scenelocation>
       <scenepersonae>
         <scenepersona short="LUC.">Lucius</scenepersona>
+        <scenepersona short="SER.">Servilius</scenepersona>
         <scenepersona short="1. STRAN.">First Stranger</scenepersona>
         <scenepersona short="2. STRAN.">Second Stranger</scenepersona>
         <scenepersona short="3. STRAN.">Third Stranger</scenepersona>
-        <scenepersona short="SER.">Servilius</scenepersona>
       </scenepersonae>
       <stage sgn="802.02" sn="0.01">
         <dir>Enter Lucius with three Strangers.</dir>
@@ -3043,8 +3045,8 @@
       <scenetitle>Scene 3</scenetitle>
       <scenelocation>Athens. A room in Sempronius&#8217;s house.</scenelocation>
       <scenepersonae>
-        <scenepersona short="TIM. SERV.">Timon&#8217;s Servant</scenepersona>
         <scenepersona short="SEM.">Sempronius</scenepersona>
+        <scenepersona short="TIM. SERV.">Timon&#8217;s Servant</scenepersona>
       </scenepersonae>
       <stage sgn="853.02" sn="0.01">
         <dir>Enter Timon&#8217;s Servant with Sempronius, another of Timon&#8217;s friends.</dir>
@@ -3118,15 +3120,16 @@
       <scenetitle>Scene 4</scenetitle>
       <scenelocation>Athens. A hall in Timon&#8217;s house.</scenelocation>
       <scenepersonae>
-        <scenepersona short="BOTH 1. VAR. SERV. AND 2. VAR. SERV.">Varro&#8217;s two Servants</scenepersona>
+        <scenepersona short="TIM.">Timon</scenepersona>
         <scenepersona short="TIT.">Titus</scenepersona>
-        <scenepersona short="LUC. SERV.">Lucius&#8217; Servant</scenepersona>
-        <scenepersona short="HOR.">Hortensius</scenepersona>
-        <scenepersona short="PHI.">Philotus</scenepersona>
         <scenepersona short="FLAM.">Flaminius</scenepersona>
         <scenepersona short="FLAV.">Steward Flavius</scenepersona>
         <scenepersona short="SER.">Servilius</scenepersona>
-        <scenepersona short="TIM.">Timon</scenepersona>
+        <scenepersona short="1. VAR. SERV.">Varro&#8217;s First Servant</scenepersona>
+        <scenepersona short="2. VAR. SERV.">Varro&#8217;s Second Servant</scenepersona>
+        <scenepersona short="LUC. SERV.">Lucius&#8217; Servant</scenepersona>
+        <scenepersona short="HOR.">Hortensius</scenepersona>
+        <scenepersona short="PHI.">Philotus</scenepersona>
       </scenepersonae>
       <stage sgn="889.02" sn="0.01">
         <dir>Enter Varro&#8217;s two Servants, meeting Titus and others, all servants of Timon&#8217;s creditors, to wait for his coming out. Then enter Lucius&#8217; Servant and Hortensius.</dir>
@@ -3559,7 +3562,7 @@
       <scenelocation>Athens. The Senate House.</scenelocation>
       <scenepersonae>
         <scenepersona short="1. SEN.">First Senator</scenepersona>
-        <scenepersona short="2. SEN.">First Senator</scenepersona>
+        <scenepersona short="2. SEN.">Second Senator</scenepersona>
         <scenepersona short="3. SEN.">Third Senator</scenepersona>
         <scenepersona short="ALCIB.">Alcibiades</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
@@ -3571,7 +3574,7 @@
           <actor>2. SEN.</actor>
           <actor>3. SEN.</actor>
           <actor>ALCIB.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -3764,7 +3767,7 @@
           <actor>1. SEN.</actor>
           <actor>2. SEN.</actor>
           <actor>3. SEN.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -3795,25 +3798,25 @@
       <scenetitle>Scene 6</scenetitle>
       <scenelocation>Athens. A banqueting-room in Timon&#8217;s house.</scenelocation>
       <scenepersonae>
-        <scenepersona short="SERVANTS.">Servants</scenepersona>
+        <scenepersona short="TIM.">Timon</scenepersona>
         <scenepersona short="1. SEN.">First Senator</scenepersona>
-        <scenepersona short="2. SEN.">First Senator</scenepersona>
+        <scenepersona short="2. SEN.">Second Senator</scenepersona>
         <scenepersona short="3. SEN.">Third Senator</scenepersona>
         <scenepersona short="4. SEN.">Fourth Senator</scenepersona>
-        <scenepersona short="TIM.">Timon</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
         <scenepersona short="1. LORD.">First Lord</scenepersona>
         <scenepersona short="2. LORD.">Second Lord</scenepersona>
         <scenepersona short="3. LORD.">Third Lord</scenepersona>
         <scenepersona short="4. LORD.">Fourth Lord</scenepersona>
+        <scenepersona short="SERVANTS.">Servants</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="1129.02" sn="0.01">
         <dir>Music. Tables set out: Servants attending.</dir>
         <action type="enter">
-          <actor>Servants</actor>
+          <actor>SERVANTS.</actor>
         </action>
         <action type="action">
-          <actor>Servants</actor>
+          <actor>SERVANTS.</actor>
         </action>
       </stage>
       <stage sgn="1129.03" sn="0.02">
@@ -3881,7 +3884,7 @@
         <dir>Enter Timon and Attendants.</dir>
         <action type="enter">
           <actor>TIM.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -3925,7 +3928,7 @@
       <stage sgn="1149.01" sn="20.01">
         <dir>The banquet brought in.</dir>
         <action type="action">
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -4069,8 +4072,8 @@
           <actor>2. LORD.</actor>
           <actor>3. LORD.</actor>
           <actor>4. LORD.</actor>
-          <actor>Attendants</actor>
-          <actor>Servants</actor>
+          <actor>ATTENDANTS.</actor>
+          <actor>SERVANTS.</actor>
         </action>
       </stage>
       <stage sgn="1192.02" sn="63.02">
@@ -4347,11 +4350,13 @@
       <scenepersonae>
         <scenepersona short="TIM.">Timon</scenepersona>
         <scenepersona short="ALCIB.">Alcibiades</scenepersona>
+        <scenepersona short="APEM.">Apemantus</scenepersona>
+        <scenepersona short="FLAV.">Steward Flavius</scenepersona>
         <scenepersona short="PHRY.">Phrynia</scenepersona>
         <scenepersona short="TIMAN.">Timandra</scenepersona>
-        <scenepersona short="APEM.">Apemantus</scenepersona>
-        <scenepersona short="ALL BAN.">Bandits</scenepersona>
-        <scenepersona short="FLAV.">Steward Flavius</scenepersona>
+        <scenepersona short="1. BAN.">First Bandit</scenepersona>
+        <scenepersona short="2. BAN.">Second Bandit</scenepersona>
+        <scenepersona short="3. BAN.">Third Bandit</scenepersona>
       </scenepersonae>
       <stage sgn="1298.02" sn="0.01">
         <dir>Enter Timon in the woods.</dir>
@@ -4640,7 +4645,7 @@
         <l gn="1439" n="130" form="verse">Dost thou, or dost thou not, heaven&#8217;s curse upon thee!</l>
       </sp>
       <sp>
-        <speaker long="Both Phrynia and Timan">BOTH PHRY. AND TIMAN.</speaker>
+        <speaker long="Both Phrynia and Timandra">BOTH PHRY. AND TIMAN.</speaker>
         <l gn="1440" n="131" form="verse">Give us some gold, good Timon; hast thou more?</l>
       </sp>
       <sp>
@@ -4663,7 +4668,7 @@
         <l gn="1456" n="147" form="verse">A pox of wrinkles!</l>
       </sp>
       <sp>
-        <speaker long="Both Phrynia and Timan">BOTH PHRY. AND TIMAN.</speaker>
+        <speaker long="Both Phrynia and Timandra">BOTH PHRY. AND TIMAN.</speaker>
         <l gn="1457" n="147" form="verse" rend="indent(4)">Well, more gold&#8212;what then?</l>
         <l gn="1458" n="148" form="verse">Believe&#8217;t that we&#8217;ll do any thing for gold.</l>
       </sp>
@@ -4687,7 +4692,7 @@
         <l gn="1474" n="164" form="verse">And ditches grave you all!</l>
       </sp>
       <sp>
-        <speaker long="Both Phrynia and Timan">BOTH PHRY. AND TIMAN.</speaker>
+        <speaker long="Both Phrynia and Timandra">BOTH PHRY. AND TIMAN.</speaker>
         <l gn="1475" n="165" form="verse">More counsel with more money, bounteous Timon.</l>
       </sp>
       <sp>
@@ -5471,12 +5476,12 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>The woods. Before Timon&#8217;s cave.</scenelocation>
       <scenepersonae>
+        <scenepersona short="TIM.">Timon</scenepersona>
         <scenepersona short="POET.">Poet</scenepersona>
         <scenepersona short="PAIN.">Painter</scenepersona>
-        <scenepersona short="TIM.">Timon</scenepersona>
         <scenepersona short="FLAV.">Steward Flavius</scenepersona>
         <scenepersona short="1. SEN.">First Senator</scenepersona>
-        <scenepersona short="2. SEN.">First Senator</scenepersona>
+        <scenepersona short="2. SEN.">Second Senator</scenepersona>
       </scenepersonae>
       <stage sgn="1815.02" sn="0.01">
         <dir>Enter Poet and Painter; Timon watching them from his cave.</dir>
@@ -5552,7 +5557,7 @@
       </sp>
       <stage sgn="1850.01" sn="30.01">
         <dir>Enter Timon from his cave.</dir>
-        <action type="enter">
+        <action type="action">
           <actor>TIM.</actor>
         </action>
       </stage>
@@ -6069,7 +6074,7 @@
       <scenelocation>Before the walls of Athens.</scenelocation>
       <scenepersonae>
         <scenepersona short="1. SEN.">First Senator</scenepersona>
-        <scenepersona short="2. SEN.">First Senator</scenepersona>
+        <scenepersona short="2. SEN.">Second Senator</scenepersona>
         <scenepersona short="3. SEN.">Third Senator</scenepersona>
         <scenepersona short="4. SEN.">Fourth Senator</scenepersona>
         <scenepersona short="MESS.">Messenger</scenepersona>
@@ -6158,7 +6163,7 @@
           <action type="read">
             <actor>SOLD.</actor>
           </action>
-          <action type="death">
+          <action type="death" offstage="true">
             <actor>TIM.</actor>
           </action>
         </stage>
@@ -6188,7 +6193,7 @@
       <scenepersonae>
         <scenepersona short="ALCIB.">Alcibiades</scenepersona>
         <scenepersona short="1. SEN.">First Senator</scenepersona>
-        <scenepersona short="2. SEN.">First Senator</scenepersona>
+        <scenepersona short="2. SEN.">Second Senator</scenepersona>
         <scenepersona short="SOLD.">Soldier</scenepersona>
       </scenepersonae>
       <stage sgn="2104.02" sn="0.01">

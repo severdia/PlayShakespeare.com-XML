@@ -33,14 +33,14 @@
         </respStmt>
       </titleStmt>
       <editionStmt>
-        <edition n="6.0">PlayShakespeare.com edition</edition>
+        <edition n="6.2">PlayShakespeare.com edition</edition>
       </editionStmt>
       <publicationStmt>
         <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
         <address>
           <addrLine><email>william at playshakespeare.com</email></addrLine>
         </address>
-        <date from="2005" to="2026">2005-2026</date>
+        <date from="2005" to="2027">2005-2027</date>
         <availability status="free">
           <licence>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</licence>
         </availability>
@@ -61,6 +61,9 @@
         <taxonomy xml:id="ps-categories">
           <category xml:id="action-action">
             <catDesc>action-action</catDesc>
+          </category>
+          <category xml:id="action-dance">
+            <catDesc>action-dance</catDesc>
           </category>
           <category xml:id="action-death">
             <catDesc>action-death</catDesc>
@@ -171,22 +174,22 @@
             <persName type="full">Hermia</persName>
             <persName type="speechPrefix">HER.</persName>
           </person>
-          <person gender="female" xml:id="p-186faff6-79fe-4b12-99ba-0e98ee6e09ae">
+          <person gender="male" xml:id="p-186faff6-79fe-4b12-99ba-0e98ee6e09ae">
             <persName type="full">Mustardseed</persName>
             <persName type="speechPrefix">MUS.</persName>
             <persName type="alias">All Fairies</persName>
           </person>
-          <person gender="female" xml:id="p-2d1b4743-addf-4dda-83f8-3cc61f356324">
+          <person gender="male" xml:id="p-2d1b4743-addf-4dda-83f8-3cc61f356324">
             <persName type="full">Peaseblossom</persName>
             <persName type="speechPrefix">PEAS.</persName>
             <persName type="alias">All Fairies</persName>
           </person>
-          <person gender="female" xml:id="p-32b561d4-7bed-4043-942c-ed62b930c874">
+          <person gender="male" xml:id="p-32b561d4-7bed-4043-942c-ed62b930c874">
             <persName type="full">Cobweb</persName>
             <persName type="speechPrefix">COB.</persName>
             <persName type="alias">All Fairies</persName>
           </person>
-          <person gender="female" xml:id="p-6082bf6d-4e7f-4c41-8796-9ed36fa80f8a">
+          <person gender="male" xml:id="p-6082bf6d-4e7f-4c41-8796-9ed36fa80f8a">
             <persName type="full">Moth</persName>
             <persName type="speechPrefix">MOTH.</persName>
             <persName type="alias">All Fairies</persName>
@@ -227,22 +230,22 @@
       <annotation target="#scene-1.1" xml:id="meta-scene-1.1">
         <note type="sceneMetadata">
           <persName ref="#p-a07c1703-f577-4d99-9bcf-d2b2367d1abe">Theseus</persName>
-          <persName ref="#p-0e890108-ed69-4efa-843f-3c0a8351b342">Hippolyta</persName>
-          <persName ref="#p-01078bae-50e9-4664-aa0a-980af3d2518c">Philostrate</persName>
-          <persName ref="#p-56822bd3-6791-4c90-a337-8f6e8d33edfe">Egeus</persName>
           <persName ref="#p-232548c4-587a-4d77-8b48-baf884ef1fe4">Hermia</persName>
           <persName ref="#p-975b30d7-87ee-4470-95b4-4e39cec8c383">Lysander</persName>
           <persName ref="#p-3078e08d-9aa7-4b98-a9d3-b0cfe59f3cac">Demetrius</persName>
           <persName ref="#p-455d8d71-3831-4672-9fa1-692968d48fad">Helena</persName>
+          <persName ref="#p-0e890108-ed69-4efa-843f-3c0a8351b342">Hippolyta</persName>
+          <persName ref="#p-01078bae-50e9-4664-aa0a-980af3d2518c">Philostrate</persName>
+          <persName ref="#p-56822bd3-6791-4c90-a337-8f6e8d33edfe">Egeus</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-1.2" xml:id="meta-scene-1.2">
         <note type="sceneMetadata">
+          <persName ref="#p-c885f455-b724-4524-848b-cd77ce482240">Bottom</persName>
           <persName ref="#p-b464786b-377b-45c5-ba57-fa4bea332cba">Quince</persName>
           <persName ref="#p-ac3ba4e1-a87b-4f71-8c42-7831ee5c6eac">Snug</persName>
-          <persName ref="#p-c885f455-b724-4524-848b-cd77ce482240">Bottom</persName>
           <persName ref="#p-2cf4a348-6bfb-499b-84a7-f006751a8f8c">Flute</persName>
           <persName ref="#p-459d5b8b-93d7-4b4a-9854-46aff748f67b">Snout</persName>
           <persName ref="#p-50fe2d96-9f22-4345-8fb8-0813c5de403b">Starveling</persName>
@@ -252,12 +255,12 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-2.1" xml:id="meta-scene-2.1">
         <note type="sceneMetadata">
-          <persName ref="#p-d5a05cd0-b128-4dc7-a27a-3752491c9dd9">Fairy</persName>
           <persName ref="#p-2c790c0a-d54b-4453-9f6d-517be399537e">Puck</persName>
           <persName ref="#p-01db7440-d53e-435c-88d6-7033ed3a2c3b">King Oberon</persName>
           <persName ref="#p-64467513-60d3-476e-a5d4-4a9f8f7f709d">Queen Titania</persName>
           <persName ref="#p-3078e08d-9aa7-4b98-a9d3-b0cfe59f3cac">Demetrius</persName>
           <persName ref="#p-455d8d71-3831-4672-9fa1-692968d48fad">Helena</persName>
+          <persName ref="#p-d5a05cd0-b128-4dc7-a27a-3752491c9dd9">Fairy</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -265,32 +268,37 @@
       <annotation target="#scene-2.2" xml:id="meta-scene-2.2">
         <note type="sceneMetadata">
           <persName ref="#p-64467513-60d3-476e-a5d4-4a9f8f7f709d">Titania</persName>
-          <persName ref="#p-186faff6-79fe-4b12-99ba-0e98ee6e09ae #p-2d1b4743-addf-4dda-83f8-3cc61f356324 #p-32b561d4-7bed-4043-942c-ed62b930c874 #p-6082bf6d-4e7f-4c41-8796-9ed36fa80f8a">Fairies</persName>
           <persName ref="#p-01db7440-d53e-435c-88d6-7033ed3a2c3b">Oberon</persName>
           <persName ref="#p-975b30d7-87ee-4470-95b4-4e39cec8c383">Lysander</persName>
           <persName ref="#p-232548c4-587a-4d77-8b48-baf884ef1fe4">Hermia</persName>
           <persName ref="#p-2c790c0a-d54b-4453-9f6d-517be399537e">Puck</persName>
           <persName ref="#p-3078e08d-9aa7-4b98-a9d3-b0cfe59f3cac">Demetrius</persName>
           <persName ref="#p-455d8d71-3831-4672-9fa1-692968d48fad">Helena</persName>
-          <persName ref="#p-d5a05cd0-b128-4dc7-a27a-3752491c9dd9 #p-8174dd89-6bcb-44e6-9614-02079e18cfeb #p-2494bc01-6f38-4695-b6a7-9afc69c5d5dc">Fairy Chorus</persName>
+          <persName ref="#p-186faff6-79fe-4b12-99ba-0e98ee6e09ae">Mustardseed</persName>
+          <persName ref="#p-2d1b4743-addf-4dda-83f8-3cc61f356324">Peaseblossom</persName>
+          <persName ref="#p-32b561d4-7bed-4043-942c-ed62b930c874">Cobweb</persName>
+          <persName ref="#p-6082bf6d-4e7f-4c41-8796-9ed36fa80f8a">Moth</persName>
+          <persName ref="#p-d5a05cd0-b128-4dc7-a27a-3752491c9dd9">A Fairy</persName>
+          <persName ref="#p-8174dd89-6bcb-44e6-9614-02079e18cfeb">First Fairy</persName>
+          <persName ref="#p-2494bc01-6f38-4695-b6a7-9afc69c5d5dc">Second Fairy</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-3.1" xml:id="meta-scene-3.1">
         <note type="sceneMetadata">
+          <persName ref="#p-c885f455-b724-4524-848b-cd77ce482240">Bottom</persName>
+          <persName ref="#p-2c790c0a-d54b-4453-9f6d-517be399537e">Puck</persName>
+          <persName ref="#p-64467513-60d3-476e-a5d4-4a9f8f7f709d">Titania</persName>
           <persName ref="#p-b464786b-377b-45c5-ba57-fa4bea332cba">Quince</persName>
           <persName ref="#p-ac3ba4e1-a87b-4f71-8c42-7831ee5c6eac">Snug</persName>
-          <persName ref="#p-c885f455-b724-4524-848b-cd77ce482240">Bottom</persName>
           <persName ref="#p-2cf4a348-6bfb-499b-84a7-f006751a8f8c">Flute</persName>
           <persName ref="#p-459d5b8b-93d7-4b4a-9854-46aff748f67b">Snout</persName>
           <persName ref="#p-50fe2d96-9f22-4345-8fb8-0813c5de403b">Starveling</persName>
-          <persName ref="#p-2c790c0a-d54b-4453-9f6d-517be399537e">Puck</persName>
           <persName ref="#p-2d1b4743-addf-4dda-83f8-3cc61f356324">Peaseblossom</persName>
           <persName ref="#p-32b561d4-7bed-4043-942c-ed62b930c874">Cobweb</persName>
           <persName ref="#p-6082bf6d-4e7f-4c41-8796-9ed36fa80f8a">Moth</persName>
           <persName ref="#p-186faff6-79fe-4b12-99ba-0e98ee6e09ae">Mustardseed</persName>
-          <persName ref="#p-64467513-60d3-476e-a5d4-4a9f8f7f709d">Titania</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -311,19 +319,19 @@
         <note type="sceneMetadata">
           <persName ref="#p-64467513-60d3-476e-a5d4-4a9f8f7f709d">Titania</persName>
           <persName ref="#p-c885f455-b724-4524-848b-cd77ce482240">Bottom</persName>
-          <persName ref="#p-2d1b4743-addf-4dda-83f8-3cc61f356324">Peaseblossom</persName>
-          <persName ref="#p-32b561d4-7bed-4043-942c-ed62b930c874">Cobweb</persName>
-          <persName ref="#p-6082bf6d-4e7f-4c41-8796-9ed36fa80f8a">Moth</persName>
-          <persName ref="#p-186faff6-79fe-4b12-99ba-0e98ee6e09ae">Mustardseed</persName>
           <persName ref="#p-01db7440-d53e-435c-88d6-7033ed3a2c3b">Oberon</persName>
           <persName ref="#p-2c790c0a-d54b-4453-9f6d-517be399537e">Puck</persName>
           <persName ref="#p-a07c1703-f577-4d99-9bcf-d2b2367d1abe">Theseus</persName>
-          <persName ref="#p-0e890108-ed69-4efa-843f-3c0a8351b342">Hippolyta</persName>
-          <persName ref="#p-56822bd3-6791-4c90-a337-8f6e8d33edfe">Egeus</persName>
           <persName ref="#p-232548c4-587a-4d77-8b48-baf884ef1fe4">Hermia</persName>
           <persName ref="#p-975b30d7-87ee-4470-95b4-4e39cec8c383">Lysander</persName>
           <persName ref="#p-3078e08d-9aa7-4b98-a9d3-b0cfe59f3cac">Demetrius</persName>
           <persName ref="#p-455d8d71-3831-4672-9fa1-692968d48fad">Helena</persName>
+          <persName ref="#p-0e890108-ed69-4efa-843f-3c0a8351b342">Hippolyta</persName>
+          <persName ref="#p-56822bd3-6791-4c90-a337-8f6e8d33edfe">Egeus</persName>
+          <persName ref="#p-2d1b4743-addf-4dda-83f8-3cc61f356324">Peaseblossom</persName>
+          <persName ref="#p-32b561d4-7bed-4043-942c-ed62b930c874">Cobweb</persName>
+          <persName ref="#p-6082bf6d-4e7f-4c41-8796-9ed36fa80f8a">Moth</persName>
+          <persName ref="#p-186faff6-79fe-4b12-99ba-0e98ee6e09ae">Mustardseed</persName>
           <persName ref="#p-023f11e3-efa9-4df1-9d42-62af88ac516c">Attendants</persName>
         </note>
       </annotation>
@@ -331,12 +339,12 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-4.2" xml:id="meta-scene-4.2">
         <note type="sceneMetadata">
+          <persName ref="#p-c885f455-b724-4524-848b-cd77ce482240">Bottom</persName>
           <persName ref="#p-b464786b-377b-45c5-ba57-fa4bea332cba">Quince</persName>
           <persName ref="#p-2cf4a348-6bfb-499b-84a7-f006751a8f8c">Flute</persName>
           <persName ref="#p-459d5b8b-93d7-4b4a-9854-46aff748f67b">Snout</persName>
           <persName ref="#p-50fe2d96-9f22-4345-8fb8-0813c5de403b">Starveling</persName>
           <persName ref="#p-ac3ba4e1-a87b-4f71-8c42-7831ee5c6eac">Snug</persName>
-          <persName ref="#p-c885f455-b724-4524-848b-cd77ce482240">Bottom</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -344,23 +352,23 @@
       <annotation target="#scene-5.1" xml:id="meta-scene-5.1">
         <note type="sceneMetadata">
           <persName ref="#p-a07c1703-f577-4d99-9bcf-d2b2367d1abe">Theseus</persName>
-          <persName ref="#p-0e890108-ed69-4efa-843f-3c0a8351b342">Hippolyta</persName>
-          <persName ref="#p-01078bae-50e9-4664-aa0a-980af3d2518c">Philostrate</persName>
-          <persName ref="#p-002fc701-c65d-4cbc-b62d-1c49ade4d188">Lords</persName>
-          <persName ref="#p-023f11e3-efa9-4df1-9d42-62af88ac516c">Attendants</persName>
           <persName ref="#p-975b30d7-87ee-4470-95b4-4e39cec8c383">Lysander</persName>
           <persName ref="#p-3078e08d-9aa7-4b98-a9d3-b0cfe59f3cac">Demetrius</persName>
           <persName ref="#p-232548c4-587a-4d77-8b48-baf884ef1fe4">Hermia</persName>
           <persName ref="#p-455d8d71-3831-4672-9fa1-692968d48fad">Helena</persName>
-          <persName ref="#p-b464786b-377b-45c5-ba57-fa4bea332cba">Quince</persName>
           <persName ref="#p-c885f455-b724-4524-848b-cd77ce482240">Bottom</persName>
+          <persName ref="#p-2c790c0a-d54b-4453-9f6d-517be399537e">Puck</persName>
+          <persName ref="#p-01db7440-d53e-435c-88d6-7033ed3a2c3b">Oberon</persName>
+          <persName ref="#p-64467513-60d3-476e-a5d4-4a9f8f7f709d">Titania</persName>
+          <persName ref="#p-0e890108-ed69-4efa-843f-3c0a8351b342">Hippolyta</persName>
+          <persName ref="#p-01078bae-50e9-4664-aa0a-980af3d2518c">Philostrate</persName>
+          <persName ref="#p-b464786b-377b-45c5-ba57-fa4bea332cba">Quince</persName>
           <persName ref="#p-2cf4a348-6bfb-499b-84a7-f006751a8f8c">Flute</persName>
           <persName ref="#p-459d5b8b-93d7-4b4a-9854-46aff748f67b">Snout</persName>
           <persName ref="#p-ac3ba4e1-a87b-4f71-8c42-7831ee5c6eac">Snug</persName>
           <persName ref="#p-50fe2d96-9f22-4345-8fb8-0813c5de403b">Starveling</persName>
-          <persName ref="#p-2c790c0a-d54b-4453-9f6d-517be399537e">Puck</persName>
-          <persName ref="#p-01db7440-d53e-435c-88d6-7033ed3a2c3b">Oberon</persName>
-          <persName ref="#p-64467513-60d3-476e-a5d4-4a9f8f7f709d">Titania</persName>
+          <persName ref="#p-002fc701-c65d-4cbc-b62d-1c49ade4d188">Lords</persName>
+          <persName ref="#p-023f11e3-efa9-4df1-9d42-62af88ac516c">Attendants</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -434,19 +442,19 @@
           <roleDesc>Hermia is Egeus’s daughter.</roleDesc>
         </castItem>
         <castItem corresp="#p-186faff6-79fe-4b12-99ba-0e98ee6e09ae">
-          <role gender="female">Mustardseed</role>
+          <role gender="male">Mustardseed</role>
           <roleDesc>Mustardseed is a fairy of Titania’s court.</roleDesc>
         </castItem>
         <castItem corresp="#p-2d1b4743-addf-4dda-83f8-3cc61f356324">
-          <role gender="female">Peaseblossom</role>
+          <role gender="male">Peaseblossom</role>
           <roleDesc>Peaseblossom is a fairy of Titania’s court.</roleDesc>
         </castItem>
         <castItem corresp="#p-32b561d4-7bed-4043-942c-ed62b930c874">
-          <role gender="female">Cobweb</role>
+          <role gender="male">Cobweb</role>
           <roleDesc>Cobweb is a fairy of Titania’s court.</roleDesc>
         </castItem>
         <castItem corresp="#p-6082bf6d-4e7f-4c41-8796-9ed36fa80f8a">
-          <role gender="female">Moth</role>
+          <role gender="male">Moth</role>
           <roleDesc>Moth is a fairy of Titania’s court.</roleDesc>
         </castItem>
         <castItem corresp="#p-d5a05cd0-b128-4dc7-a27a-3752491c9dd9">
@@ -1294,7 +1302,7 @@
             <l n="144" xml:id="l451">Not for thy fairy kingdom. Fairies, away!</l>
             <l n="145" xml:id="l452">We shall chide downright, if I longer stay.</l>
           </sp>
-          <stage type="exit" who="#p-64467513-60d3-476e-a5d4-4a9f8f7f709d" n="145.01" ana="#action-exit" xml:id="sd452.01">Exeunt Titania and her Train.</stage>
+          <stage type="exit" who="#p-64467513-60d3-476e-a5d4-4a9f8f7f709d #p-d5a05cd0-b128-4dc7-a27a-3752491c9dd9" n="145.01" ana="#action-exit" xml:id="sd452.01">Exeunt Titania and her Train.</stage>
           <sp who="#p-01db7440-d53e-435c-88d6-7033ed3a2c3b">
             <speaker>OBE.</speaker>
             <l n="146" xml:id="l453">Well; go thy way. Thou shalt not from this grove</l>
@@ -1489,12 +1497,12 @@
             <speaker>PUCK.</speaker>
             <l n="268" ana="#rhyme" xml:id="l578">Fear not, my lord! Your servant shall do so.</l>
           </sp>
-          <stage type="exit" who="#p-d5a05cd0-b128-4dc7-a27a-3752491c9dd9 #p-01db7440-d53e-435c-88d6-7033ed3a2c3b #p-2c790c0a-d54b-4453-9f6d-517be399537e" n="268.01" ana="#action-exit" xml:id="sd578.01">Exeunt.</stage>
+          <stage type="exit" who="#p-01db7440-d53e-435c-88d6-7033ed3a2c3b #p-2c790c0a-d54b-4453-9f6d-517be399537e" n="268.01" ana="#action-exit" xml:id="sd578.01">Exeunt.</stage>
         </div>
         <div type="scene" n="2.2" xml:id="scene-2.2">
           <head>Scene 2</head>
           <stage type="setting">Another part of the woods near Athens.</stage>
-          <stage type="entrance" who="#p-64467513-60d3-476e-a5d4-4a9f8f7f709d #p-186faff6-79fe-4b12-99ba-0e98ee6e09ae #p-2d1b4743-addf-4dda-83f8-3cc61f356324 #p-32b561d4-7bed-4043-942c-ed62b930c874 #p-6082bf6d-4e7f-4c41-8796-9ed36fa80f8a" n="0.01" ana="#action-enter" xml:id="sd578.02">Enter Titania, Queen of Fairies, with her Train.</stage>
+          <stage type="entrance" who="#p-64467513-60d3-476e-a5d4-4a9f8f7f709d #p-186faff6-79fe-4b12-99ba-0e98ee6e09ae #p-2d1b4743-addf-4dda-83f8-3cc61f356324 #p-32b561d4-7bed-4043-942c-ed62b930c874 #p-6082bf6d-4e7f-4c41-8796-9ed36fa80f8a #p-d5a05cd0-b128-4dc7-a27a-3752491c9dd9 #p-8174dd89-6bcb-44e6-9614-02079e18cfeb #p-2494bc01-6f38-4695-b6a7-9afc69c5d5dc" n="0.01" ana="#action-enter" xml:id="sd578.02">Enter Titania, Queen of Fairies, with her Train.</stage>
           <sp who="#p-64467513-60d3-476e-a5d4-4a9f8f7f709d">
             <speaker>TITA.</speaker>
             <l n="1" xml:id="l579">Come, now a roundel and a fairy song;</l>
@@ -1540,7 +1548,7 @@
             <l n="25" rend="indent(1)" ana="#lyric" xml:id="l603">Hence, away! Now all is well.</l>
             <l n="26" rend="indent(1)" ana="#lyric" xml:id="l604">One aloof stand sentinel.</l>
           </sp>
-          <stage type="exit business" who="#p-186faff6-79fe-4b12-99ba-0e98ee6e09ae #p-2d1b4743-addf-4dda-83f8-3cc61f356324 #p-32b561d4-7bed-4043-942c-ed62b930c874 #p-6082bf6d-4e7f-4c41-8796-9ed36fa80f8a #p-64467513-60d3-476e-a5d4-4a9f8f7f709d" n="26.01" ana="#action-exit #action-action" xml:id="sd604.01">Exeunt Fairies. Titania sleeps.</stage>
+          <stage type="exit business" who="#p-186faff6-79fe-4b12-99ba-0e98ee6e09ae #p-2d1b4743-addf-4dda-83f8-3cc61f356324 #p-32b561d4-7bed-4043-942c-ed62b930c874 #p-6082bf6d-4e7f-4c41-8796-9ed36fa80f8a #p-d5a05cd0-b128-4dc7-a27a-3752491c9dd9 #p-8174dd89-6bcb-44e6-9614-02079e18cfeb #p-2494bc01-6f38-4695-b6a7-9afc69c5d5dc #p-64467513-60d3-476e-a5d4-4a9f8f7f709d" n="26.01" ana="#action-exit #action-action" xml:id="sd604.01">Exeunt Fairies. Titania sleeps.</stage>
           <stage type="entrance" who="#p-01db7440-d53e-435c-88d6-7033ed3a2c3b" n="26.02" ana="#action-enter" xml:id="sd604.02">Enter Oberon and squeezes the flower on Titania’s eyelids.</stage>
           <sp who="#p-01db7440-d53e-435c-88d6-7033ed3a2c3b">
             <speaker>OBE.</speaker>
@@ -3005,7 +3013,7 @@
             <speaker>BOT.</speaker>
             <p n="15" xml:id="l1351">I have a reasonable good ear in music. Let’s have the tongs and the bones.</p>
           </sp>
-          <stage type="delivery" n="15.01" ana="#action-song" xml:id="sd1351.01">Music. Tongs. Rural music.</stage>
+          <stage type="sound" n="15.01" ana="#action-sound" xml:id="sd1351.01">Music. Tongs. Rural music.</stage>
           <sp who="#p-64467513-60d3-476e-a5d4-4a9f8f7f709d">
             <speaker>TITA.</speaker>
             <l n="16" xml:id="l1352">Or say, sweet love, what thou desirest to eat.</l>
@@ -3094,7 +3102,7 @@
             <speaker>TITA.</speaker>
             <l n="64" xml:id="l1401">Music, ho, music, such as charmeth sleep!</l>
           </sp>
-          <stage type="delivery" n="64.01" ana="#action-song" xml:id="sd1401.01">Music, still.</stage>
+          <stage type="sound" n="64.01" ana="#action-sound" xml:id="sd1401.01">Music, still.</stage>
           <sp who="#p-2c790c0a-d54b-4453-9f6d-517be399537e">
             <speaker>PUCK.</speaker>
             <l n="65" xml:id="l1402">Now, when thou wak’st, with thine own fool’s eyes peep.</l>
@@ -3102,7 +3110,7 @@
           <sp who="#p-01db7440-d53e-435c-88d6-7033ed3a2c3b">
             <speaker>OBE.</speaker>
             <l n="66" xml:id="l1403">Sound, music!</l>
-            <stage type="delivery" n="66.01" ana="#action-song" xml:id="sd1403.01">Louder music.</stage>
+            <stage type="sound" n="66.01" ana="#action-sound" xml:id="sd1403.01">Louder music.</stage>
             <l n="66" rend="indent(3)" ana="#rhyme" xml:id="l1404">Come, my queen, take hands with me,</l>
             <l n="67" ana="#rhyme" xml:id="l1405">And rock the ground whereon these sleepers be.</l>
             <l n="68" ana="#rhyme" xml:id="l1406">Now thou and I are new in amity,</l>
@@ -3132,7 +3140,7 @@
             <l n="83" rend="indent(1)" ana="#lyric" xml:id="l1421">With these mortals on the ground.</l>
           </sp>
           <stage type="exit sound" who="#p-01db7440-d53e-435c-88d6-7033ed3a2c3b #p-64467513-60d3-476e-a5d4-4a9f8f7f709d #p-2c790c0a-d54b-4453-9f6d-517be399537e" n="83.01" ana="#action-exit #action-sound" xml:id="sd1421.01">Exeunt. Wind horn within.</stage>
-          <stage type="entrance" who="#p-a07c1703-f577-4d99-9bcf-d2b2367d1abe #p-0e890108-ed69-4efa-843f-3c0a8351b342 #p-56822bd3-6791-4c90-a337-8f6e8d33edfe" n="83.02" ana="#action-enter" xml:id="sd1421.02">Enter Theseus, Hippolyta, Egeus, and all his Train.</stage>
+          <stage type="entrance" who="#p-a07c1703-f577-4d99-9bcf-d2b2367d1abe #p-0e890108-ed69-4efa-843f-3c0a8351b342 #p-56822bd3-6791-4c90-a337-8f6e8d33edfe #p-023f11e3-efa9-4df1-9d42-62af88ac516c" n="83.02" ana="#action-enter" xml:id="sd1421.02">Enter Theseus, Hippolyta, Egeus, and all his Train.</stage>
           <sp who="#p-a07c1703-f577-4d99-9bcf-d2b2367d1abe">
             <speaker>THE.</speaker>
             <l n="84" xml:id="l1422">Go, one of you, find out the forester,</l>
@@ -3141,7 +3149,7 @@
             <l n="87" xml:id="l1425">My love shall hear the music of my hounds.</l>
             <l n="88" xml:id="l1426">Uncouple in the western valley, let them go.</l>
             <l n="89" xml:id="l1427">Dispatch, I say, and find the forester.</l>
-            <stage type="exit" n="89.01" ana="#action-exit" xml:id="sd1427.01">Exit an Attendant.</stage>
+            <stage type="exit" who="#p-023f11e3-efa9-4df1-9d42-62af88ac516c" n="89.01" ana="#action-exit" xml:id="sd1427.01">Exit an Attendant.</stage>
             <l n="90" xml:id="l1428">We will, fair queen, up to the mountain’s top,</l>
             <l n="91" xml:id="l1429">And mark the musical confusion</l>
             <l n="92" xml:id="l1430">Of hounds and echo in conjunction.</l>
@@ -3190,7 +3198,7 @@
           <sp who="#p-a07c1703-f577-4d99-9bcf-d2b2367d1abe">
             <speaker>THE.</speaker>
             <l n="119" xml:id="l1457">Go, bid the huntsmen wake them with their horns.</l>
-            <stage type="exit sound business" who="#p-975b30d7-87ee-4470-95b4-4e39cec8c383 #p-232548c4-587a-4d77-8b48-baf884ef1fe4 #p-455d8d71-3831-4672-9fa1-692968d48fad #p-3078e08d-9aa7-4b98-a9d3-b0cfe59f3cac" n="119.01" ana="#action-exit #action-sound #action-action" xml:id="sd1457.01">Exit an Attendant. Shout within. Wind horns. They all start up.</stage>
+            <stage type="exit sound business" who="#p-023f11e3-efa9-4df1-9d42-62af88ac516c #p-975b30d7-87ee-4470-95b4-4e39cec8c383 #p-232548c4-587a-4d77-8b48-baf884ef1fe4 #p-455d8d71-3831-4672-9fa1-692968d48fad #p-3078e08d-9aa7-4b98-a9d3-b0cfe59f3cac" n="119.01" ana="#action-exit #action-sound #action-action" xml:id="sd1457.01">Exit an Attendant. Shout within. Wind horns. They all start up.</stage>
             <l n="120" xml:id="l1458">Good morrow, friends. Saint Valentine is past;</l>
             <l n="121" xml:id="l1459">Begin these wood-birds but to couple now?</l>
           </sp>
@@ -3260,7 +3268,7 @@
             <l n="166" xml:id="l1505">We’ll hold a feast in great solemnity.</l>
             <l n="167" xml:id="l1506">Come, Hippolyta.</l>
           </sp>
-          <stage type="exit" who="#p-a07c1703-f577-4d99-9bcf-d2b2367d1abe #p-0e890108-ed69-4efa-843f-3c0a8351b342 #p-56822bd3-6791-4c90-a337-8f6e8d33edfe" n="167.01" ana="#action-exit" xml:id="sd1506.01">Exeunt Theseus, Hippolyta, Egeus, and Train.</stage>
+          <stage type="exit" who="#p-a07c1703-f577-4d99-9bcf-d2b2367d1abe #p-0e890108-ed69-4efa-843f-3c0a8351b342 #p-56822bd3-6791-4c90-a337-8f6e8d33edfe #p-023f11e3-efa9-4df1-9d42-62af88ac516c" n="167.01" ana="#action-exit" xml:id="sd1506.01">Exeunt Theseus, Hippolyta, Egeus, and Train.</stage>
           <sp who="#p-3078e08d-9aa7-4b98-a9d3-b0cfe59f3cac">
             <speaker>DEM.</speaker>
             <l n="168" xml:id="l1507">These things seem small and undistinguishable,</l>
@@ -3379,7 +3387,7 @@
         <div type="scene" n="5.1" xml:id="scene-5.1">
           <head>Scene 1</head>
           <stage type="setting">Athens. A room in the palace of Theseus.</stage>
-          <stage type="entrance" who="#p-a07c1703-f577-4d99-9bcf-d2b2367d1abe #p-0e890108-ed69-4efa-843f-3c0a8351b342 #p-01078bae-50e9-4664-aa0a-980af3d2518c" n="0.01" ana="#action-enter" xml:id="sd1537.02">Enter Theseus, Hippolyta, and Philostrate, Lords, and Attendants.</stage>
+          <stage type="entrance" who="#p-a07c1703-f577-4d99-9bcf-d2b2367d1abe #p-0e890108-ed69-4efa-843f-3c0a8351b342 #p-01078bae-50e9-4664-aa0a-980af3d2518c #p-002fc701-c65d-4cbc-b62d-1c49ade4d188 #p-023f11e3-efa9-4df1-9d42-62af88ac516c" n="0.01" ana="#action-enter" xml:id="sd1537.02">Enter Theseus, Hippolyta, and Philostrate, Lords, and Attendants.</stage>
           <sp who="#p-0e890108-ed69-4efa-843f-3c0a8351b342">
             <speaker>HIP.</speaker>
             <l n="1" xml:id="l1538">’Tis strange, my Theseus, that these lovers speak of.</l>
@@ -4125,7 +4133,7 @@
           <sp who="#p-a07c1703-f577-4d99-9bcf-d2b2367d1abe">
             <speaker>THE.</speaker>
             <p n="304" xml:id="l1846">No epilogue, I pray you; for your play needs no excuse. Never excuse; for when the players are all dead, there need none to be blam’d. Marry, if he that writ it had play’d Pyramus, and hang’d himself in Thisbe’s garter, it would have been a fine tragedy; and so it is, truly, and very notably discharg’d. But come, your Bergomask; let your epilogue alone.</p>
-            <stage type="delivery" n="304.01" ana="#action-song" xml:id="sd1846.01">A dance.</stage>
+            <stage type="business" who="#p-c885f455-b724-4524-848b-cd77ce482240 #p-2cf4a348-6bfb-499b-84a7-f006751a8f8c" n="304.01" ana="#action-dance" xml:id="sd1846.01">A dance.</stage>
             <l n="305" xml:id="l1847">The iron tongue of midnight hath told twelve.</l>
             <l n="306" xml:id="l1848">Lovers, to bed, ’tis almost fairy time.</l>
             <l n="307" xml:id="l1849">I fear we shall outsleep the coming morn</l>
@@ -4135,7 +4143,7 @@
             <l n="311" ana="#rhyme" xml:id="l1853">A fortnight hold we this solemnity,</l>
             <l n="312" ana="#rhyme" xml:id="l1854">In nightly revels and new jollity.</l>
           </sp>
-          <stage type="exit" who="#p-2cf4a348-6bfb-499b-84a7-f006751a8f8c #p-c885f455-b724-4524-848b-cd77ce482240 #p-a07c1703-f577-4d99-9bcf-d2b2367d1abe #p-0e890108-ed69-4efa-843f-3c0a8351b342 #p-01078bae-50e9-4664-aa0a-980af3d2518c #p-975b30d7-87ee-4470-95b4-4e39cec8c383 #p-3078e08d-9aa7-4b98-a9d3-b0cfe59f3cac #p-232548c4-587a-4d77-8b48-baf884ef1fe4 #p-455d8d71-3831-4672-9fa1-692968d48fad" n="312.01" ana="#action-exit" xml:id="sd1854.01">Exeunt.</stage>
+          <stage type="exit" who="#p-2cf4a348-6bfb-499b-84a7-f006751a8f8c #p-c885f455-b724-4524-848b-cd77ce482240 #p-a07c1703-f577-4d99-9bcf-d2b2367d1abe #p-0e890108-ed69-4efa-843f-3c0a8351b342 #p-01078bae-50e9-4664-aa0a-980af3d2518c #p-002fc701-c65d-4cbc-b62d-1c49ade4d188 #p-023f11e3-efa9-4df1-9d42-62af88ac516c #p-975b30d7-87ee-4470-95b4-4e39cec8c383 #p-3078e08d-9aa7-4b98-a9d3-b0cfe59f3cac #p-232548c4-587a-4d77-8b48-baf884ef1fe4 #p-455d8d71-3831-4672-9fa1-692968d48fad" n="312.01" ana="#action-exit" xml:id="sd1854.01">Exeunt.</stage>
           <stage type="entrance" who="#p-2c790c0a-d54b-4453-9f6d-517be399537e" n="312.02" ana="#action-enter" xml:id="sd1854.02">Enter Puck.</stage>
           <sp who="#p-2c790c0a-d54b-4453-9f6d-517be399537e">
             <speaker>PUCK.</speaker>
@@ -4177,7 +4185,7 @@
             <l n="341" ana="#rhyme" xml:id="l1883">Hand in hand, with fairy grace,</l>
             <l n="342" ana="#rhyme" xml:id="l1884">Will we sing, and bless this place.</l>
           </sp>
-          <stage type="delivery" n="342.01" ana="#action-song" xml:id="sd1884.01">Song and dance.</stage>
+          <stage type="delivery business" who="#p-01db7440-d53e-435c-88d6-7033ed3a2c3b #p-64467513-60d3-476e-a5d4-4a9f8f7f709d" n="342.01" ana="#action-song #action-dance" xml:id="sd1884.01">Song and dance.</stage>
           <sp who="#p-01db7440-d53e-435c-88d6-7033ed3a2c3b">
             <speaker>OBE.</speaker>
             <l n="343" rend="indent(1)" ana="#lyric" xml:id="l1885">Now, until the break of day,</l>

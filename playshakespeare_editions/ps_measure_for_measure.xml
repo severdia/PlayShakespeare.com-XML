@@ -34,13 +34,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="Measure for Measure">
@@ -151,7 +151,7 @@
     </castItem>
     <castItem gender="male" id="1d2deedc-2327-40fb-a7bc-42bd5809c798">
       <role short="ATT.">Attendant</role>
-      <roleDesc>An Attendant goes to fetch Angelo to come before the Duke. The Attendant later fetches Isabel at the request of Escalus.</roleDesc>
+      <roleDesc>An Attendant goes to fetch Angelo to come before the Duke.</roleDesc>
     </castItem>
     <castItem gender="male" id="1d1cdb1c-0ba9-4609-a7ae-91c5a84dab1a">
       <role short="LORDS.">Lords</role>
@@ -167,6 +167,7 @@
     </castItem>
     <castItem gender="male" id="469b12bb-0ff0-4d74-a66c-4e3799da9764">
       <role short="ATTENDANT.">Attendant</role>
+      <roleDesc>An Attendant fetches Isabella at the request of Escalus.</roleDesc>
     </castItem>
   </castList>
   <act num="1">
@@ -176,17 +177,17 @@
       <scenelocation>Vienna. An apartment in the Duke&#8217;s palace.</scenelocation>
       <scenepersonae>
         <scenepersona short="DUKE.">Duke</scenepersona>
-        <scenepersona short="ESCAL.">Escalus</scenepersona>
-        <scenepersona short="LORDS.">Lords</scenepersona>
-        <scenepersona short="ATT.">Attendants</scenepersona>
         <scenepersona short="ANG.">Angelo</scenepersona>
+        <scenepersona short="ESCAL.">Escalus</scenepersona>
+        <scenepersona short="ATT.">Attendants</scenepersona>
+        <scenepersona short="LORDS.">Lords</scenepersona>
       </scenepersonae>
       <stage sgn="0.01" sn="0.01">
         <dir>Enter Duke, Escalus, Lords, and Attendants.</dir>
         <action type="enter">
           <actor>DUKE.</actor>
           <actor>ESCAL.</actor>
-          <actor>Lords</actor>
+          <actor>LORDS.</actor>
           <actor>ATT.</actor>
         </action>
       </stage>
@@ -352,7 +353,7 @@
         <dir>Exeunt.</dir>
         <action type="exit">
           <actor>ESCAL.</actor>
-          <actor>Lords</actor>
+          <actor>LORDS.</actor>
           <actor>ANG.</actor>
         </action>
       </stage>
@@ -362,13 +363,13 @@
       <scenelocation>Vienna. A street.</scenelocation>
       <scenepersonae>
         <scenepersona short="LUCIO.">Lucio</scenepersona>
-        <scenepersona short="1. GENT.">First Gentleman</scenepersona>
-        <scenepersona short="2. GENT.">Second Gentleman</scenepersona>
         <scenepersona short="MIS. OV.">Mistress Overdone</scenepersona>
         <scenepersona short="POM.">Pompey</scenepersona>
         <scenepersona short="PROV.">Provost</scenepersona>
         <scenepersona short="CLAUD.">Claudio</scenepersona>
         <scenepersona short="JUL.">Juliet</scenepersona>
+        <scenepersona short="1. GENT.">First Gentleman</scenepersona>
+        <scenepersona short="2. GENT.">Second Gentleman</scenepersona>
         <scenepersona short="OFFICERS.">Officers</scenepersona>
       </scenepersonae>
       <stage sgn="89.02" sn="0.01">
@@ -650,7 +651,7 @@
           <actor>PROV.</actor>
           <actor>CLAUD.</actor>
           <actor>JUL.</actor>
-          <actor>Officers</actor>
+          <actor>OFFICERS.</actor>
         </action>
       </stage>
       <sp>
@@ -806,7 +807,7 @@
           <actor>PROV.</actor>
           <actor>CLAUD.</actor>
           <actor>JUL.</actor>
-          <actor>Officers</actor>
+          <actor>OFFICERS.</actor>
           <actor>LUCIO.</actor>
           <actor>1. GENT.</actor>
           <actor>2. GENT.</actor>
@@ -918,8 +919,8 @@
       <scenelocation>Vienna. A nunnery.</scenelocation>
       <scenepersonae>
         <scenepersona short="ISAB.">Isabella</scenepersona>
-        <scenepersona short="FRAN.">Francisca</scenepersona>
         <scenepersona short="LUCIO.">Lucio</scenepersona>
+        <scenepersona short="FRAN.">Francisca</scenepersona>
       </scenepersonae>
       <stage sgn="277.02" sn="0.01">
         <dir>Enter Isabel and Francisca, a nun.</dir>
@@ -1161,12 +1162,12 @@
       <scenepersonae>
         <scenepersona short="ANG.">Angelo</scenepersona>
         <scenepersona short="ESCAL.">Escalus</scenepersona>
-        <scenepersona short="SERVANTS.">Servants</scenepersona>
-        <scenepersona short="JUST.">Justice</scenepersona>
         <scenepersona short="PROV.">Provost</scenepersona>
         <scenepersona short="ELB.">Elbow</scenepersona>
-        <scenepersona short="FROTH.">Froth</scenepersona>
         <scenepersona short="POM.">Pompey</scenepersona>
+        <scenepersona short="JUST.">Justice</scenepersona>
+        <scenepersona short="FROTH.">Froth</scenepersona>
+        <scenepersona short="SERVANTS.">Servants</scenepersona>
         <scenepersona short="OFFICERS.">Officers</scenepersona>
       </scenepersonae>
       <stage sgn="376.02" sn="0.01">
@@ -1174,7 +1175,7 @@
         <action type="enter">
           <actor>ANG.</actor>
           <actor>ESCAL.</actor>
-          <actor>Servants</actor>
+          <actor>SERVANTS.</actor>
           <actor>JUST.</actor>
         </action>
       </stage>
@@ -1263,7 +1264,7 @@
           <actor>ELB.</actor>
           <actor>FROTH.</actor>
           <actor>POM.</actor>
-          <actor>Officers</actor>
+          <actor>OFFICERS.</actor>
         </action>
       </stage>
       <sp>
@@ -1720,7 +1721,7 @@
           <dir>Exit Elbow.</dir>
           <action type="exit">
             <actor>ELB.</actor>
-            <actor>Officers</actor>
+            <actor>OFFICERS.</actor>
           </action>
         </stage>
         <l gn="531" n="152" form="prose">What&#8217;s o&#8217;clock, think you?</l>
@@ -1758,7 +1759,7 @@
         <dir>Exeunt.</dir>
         <action type="exit">
           <actor>ESCAL.</actor>
-          <actor>Servants</actor>
+          <actor>SERVANTS.</actor>
           <actor>JUST.</actor>
         </action>
       </stage>
@@ -1767,11 +1768,11 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>Another room in Angelo&#8217;s house.</scenelocation>
       <scenepersonae>
-        <scenepersona short="PROV.">Provost</scenepersona>
-        <scenepersona short="SERV.">Servant</scenepersona>
         <scenepersona short="ANG.">Angelo</scenepersona>
-        <scenepersona short="LUCIO.">Lucio</scenepersona>
         <scenepersona short="ISAB.">Isabella</scenepersona>
+        <scenepersona short="PROV.">Provost</scenepersona>
+        <scenepersona short="LUCIO.">Lucio</scenepersona>
+        <scenepersona short="SERV.">Servant</scenepersona>
       </scenepersonae>
       <stage sgn="542.02" sn="0.01">
         <dir>Enter Provost, Servant.</dir>
@@ -2518,8 +2519,8 @@
       <scenelocation>A room in Angelo&#8217;s house.</scenelocation>
       <scenepersonae>
         <scenepersona short="ANG.">Angelo</scenepersona>
-        <scenepersona short="SERV.">Servant</scenepersona>
         <scenepersona short="ISAB.">Isabella</scenepersona>
+        <scenepersona short="SERV.">Servant</scenepersona>
       </scenepersonae>
       <stage sgn="807.02" sn="0.01">
         <dir>Enter Angelo.</dir>
@@ -2909,9 +2910,9 @@
       <scenelocation>A room in the prison.</scenelocation>
       <scenepersonae>
         <scenepersona short="DUKE." alias="FRI.">Duke</scenepersona>
+        <scenepersona short="ISAB.">Isabella</scenepersona>
         <scenepersona short="CLAUD.">Claudio</scenepersona>
         <scenepersona short="PROV.">Provost</scenepersona>
-        <scenepersona short="ISAB.">Isabella</scenepersona>
       </scenepersonae>
       <stage sgn="1006.02" sn="0.01">
         <dir>Enter Duke disguised as a friar, Claudio, and Provost.</dir>
@@ -3022,7 +3023,7 @@
         <l gn="1058" n="51" form="verse">As many as you please.</l>
       </sp>
       <sp>
-        <speaker long="Vincentio, the Duke">DUKE.</speaker>
+        <speaker long="Vincentio, the Duke (as Friar)" alias="FRI.">DUKE.</speaker>
         <l gn="1059" n="52" form="verse">Bring me to hear them speak, where I may be conceal&#8217;d.</l>
       </sp>
       <stage sgn="1059.01" sn="52.01">
@@ -3253,11 +3254,11 @@
       <stage sgn="1172.01" sn="149.01">
         <dir>Enter Duke disguised as a friar.</dir>
         <action type="enter">
-          <actor>DUKE.</actor>
+          <actor alias="FRI.">DUKE.</actor>
         </action>
       </stage>
       <sp>
-        <speaker long="Vincentio, the Duke">DUKE.</speaker>
+        <speaker long="Vincentio, the Duke (as Friar)" alias="FRI.">DUKE.</speaker>
         <l gn="1173" n="150" form="prose">Vouchsafe a word, young sister, but one word.</l>
       </sp>
       <sp>
@@ -3265,7 +3266,7 @@
         <l gn="1174" n="151" form="prose">What is your will?</l>
       </sp>
       <sp>
-        <speaker long="Vincentio, the Duke">DUKE.</speaker>
+        <speaker long="Vincentio, the Duke (as Friar)" alias="FRI.">DUKE.</speaker>
         <l gn="1175" n="152" form="prose">Might you dispense with your leisure, I would by and by have some speech with you. The satisfaction I would require is likewise your own benefit.</l>
       </sp>
       <sp>
@@ -3279,7 +3280,7 @@
         </action>
       </stage>
       <sp>
-        <speaker long="Vincentio, the Duke">DUKE.</speaker>
+        <speaker long="Vincentio, the Duke (as Friar)" alias="FRI.">DUKE.</speaker>
         <l gn="1177" n="154" form="prose">Son, I have overheard what hath pass&#8217;d between you and your sister. Angelo had never the purpose to corrupt her; only he hath made an assay of her virtue to practice his judgment with the disposition of natures. She (having the truth of honor in her) hath made him that gracious denial which he is most glad to receive. I am confessor to Angelo, and I know this to be true; therefore prepare yourself to death. Do not satisfy your resolution with hopes that are fallible, tomorrow you must die; go to your knees, and make ready.</l>
       </sp>
       <sp>
@@ -3287,7 +3288,7 @@
         <l gn="1178" n="155" form="prose">Let me ask my sister pardon. I am so out of love with life that I will sue to be rid of it.</l>
       </sp>
       <sp>
-        <speaker long="Vincentio, the Duke">DUKE.</speaker>
+        <speaker long="Vincentio, the Duke (as Friar)" alias="FRI.">DUKE.</speaker>
         <l gn="1179" n="156" form="prose">Hold you there! Farewell.</l>
         <stage sgn="1179.01" sn="156.01">
           <dir>Exit Claudio.</dir>
@@ -3308,7 +3309,7 @@
         <l gn="1181" n="158" form="prose">What&#8217;s your will, father?</l>
       </sp>
       <sp>
-        <speaker long="Vincentio, the Duke">DUKE.</speaker>
+        <speaker long="Vincentio, the Duke (as Friar)" alias="FRI.">DUKE.</speaker>
         <l gn="1182" n="159" form="prose">That now you are come, you will be gone. Leave me a while with the maid. My mind promises with my habit, no loss shall touch her by my company.</l>
       </sp>
       <sp>
@@ -3322,11 +3323,11 @@
         </action>
       </stage>
       <sp>
-        <speaker long="Vincentio, the Duke">DUKE.</speaker>
+        <speaker long="Vincentio, the Duke (as Friar)" alias="FRI.">DUKE.</speaker>
         <stage sgn="1183.02" sn="160.02">
           <dir>Turning to Isabella.</dir>
           <action type="action">
-            <actor>DUKE.</actor>
+            <actor alias="FRI.">DUKE.</actor>
           </action>
         </stage>
         <l gn="1184" n="161" form="prose">The hand that hath made you fair hath made you good; the goodness that is cheap in beauty makes beauty brief in goodness; but grace, being the soul of your complexion, shall keep the body of it ever fair. The assault that Angelo hath made to you, fortune hath convey&#8217;d to my understanding; and but that frailty hath examples for his falling, I should wonder at Angelo. How will you do to content this substitute, and to save your brother?</l>
@@ -3336,7 +3337,7 @@
         <l gn="1185" n="162" form="prose">I am now going to resolve him. I had rather my brother die by the law than my son should be unlawfully born. But O, how much is the good Duke deceiv&#8217;d in Angelo! If ever he return, and I can speak to him, I will open my lips in vain, or discover his government.</l>
       </sp>
       <sp>
-        <speaker long="Vincentio, the Duke">DUKE.</speaker>
+        <speaker long="Vincentio, the Duke (as Friar)" alias="FRI.">DUKE.</speaker>
         <l gn="1186" n="163" form="prose">That shall not be much amiss; yet, as the matter now stands, he will avoid your accusation: he made trial of you only. Therefore fasten your ear on my advisings: to the love I have in doing good a remedy presents itself. I do make myself believe that you may most uprighteously do a poor wrong&#8217;d lady a merited benefit; redeem your brother from the angry law; do no stain to your own gracious person; and much please the absent Duke, if peradventure he shall ever return to have hearing of this business.</l>
       </sp>
       <sp>
@@ -3344,7 +3345,7 @@
         <l gn="1187" n="164" form="prose">Let me hear you speak farther. I have spirit to do any thing that appears not foul in the truth of my spirit.</l>
       </sp>
       <sp>
-        <speaker long="Vincentio, the Duke">DUKE.</speaker>
+        <speaker long="Vincentio, the Duke (as Friar)" alias="FRI.">DUKE.</speaker>
         <l gn="1188" n="165" form="prose">Virtue is bold, and goodness never fearful. Have you not heard speak of Mariana, the sister of Frederick, the great soldier who miscarried at sea?</l>
       </sp>
       <sp>
@@ -3352,7 +3353,7 @@
         <l gn="1189" n="166" form="prose">I have heard of the lady, and good words went with her name.</l>
       </sp>
       <sp>
-        <speaker long="Vincentio, the Duke">DUKE.</speaker>
+        <speaker long="Vincentio, the Duke (as Friar)" alias="FRI.">DUKE.</speaker>
         <l gn="1190" n="167" form="prose">She should this Angelo have married; was affianc&#8217;d to her by oath, and the nuptial appointed; between which time of the contract and limit of the solemnity, her brother Frederick was wrack&#8217;d at sea, having in that perish&#8217;d vessel the dowry of his sister. But mark how heavily this befell to the poor gentlewoman: there she lost a noble and renown&#8217;d brother, in his love toward her ever most kind and natural; with him, the portion and sinew of her fortune, her marriage-dowry; with both, her combinate-husband, this well-seeming Angelo.</l>
       </sp>
       <sp>
@@ -3360,7 +3361,7 @@
         <l gn="1191" n="168" form="prose">Can this be so? Did Angelo so leave her?</l>
       </sp>
       <sp>
-        <speaker long="Vincentio, the Duke">DUKE.</speaker>
+        <speaker long="Vincentio, the Duke (as Friar)" alias="FRI.">DUKE.</speaker>
         <l gn="1192" n="169" form="prose">Left her in her tears, and dried not one of them with his comfort; swallow&#8217;d his vows whole, pretending in her discoveries of dishonor; in few, bestow&#8217;d her on her own lamentation, which she yet wears for his sake; and he, a marble to her tears, is wash&#8217;d with them, but relents not.</l>
       </sp>
       <sp>
@@ -3368,7 +3369,7 @@
         <l gn="1193" n="170" form="prose">What a merit were it in death to take this poor maid from the world! What corruption in this life, that it will let this man live! But how out of this can she avail?</l>
       </sp>
       <sp>
-        <speaker long="Vincentio, the Duke">DUKE.</speaker>
+        <speaker long="Vincentio, the Duke (as Friar)" alias="FRI.">DUKE.</speaker>
         <l gn="1194" n="171" form="prose">It is a rupture that you may easily heal; and the cure of it not only saves your brother, but keeps you from dishonor in doing it.</l>
       </sp>
       <sp>
@@ -3376,7 +3377,7 @@
         <l gn="1195" n="172" form="prose">Show me how, good father.</l>
       </sp>
       <sp>
-        <speaker long="Vincentio, the Duke">DUKE.</speaker>
+        <speaker long="Vincentio, the Duke (as Friar)" alias="FRI.">DUKE.</speaker>
         <l gn="1196" n="173" form="prose">This forenam&#8217;d maid hath yet in her the continuance of her first affection; his unjust unkindness (that in all reason should have quench&#8217;d her love) hath (like an impediment in the current) made it more violent and unruly. Go you to Angelo, answer his requiring with a plausible obedience, agree with his demands to the point; only refer yourself to this advantage: first, that your stay with him may not be long; that the time may have all shadow and silence in it; and the place answer to convenience. This being granted in course&#8212;and now follows all&#8212;we shall advise this wrong&#8217;d maid to stead up your appointment, go in your place. If the encounter acknowledge itself hereafter, it may compel him to her recompense; and here, by this is your brother sav&#8217;d, your honor untainted, the poor Mariana advantag&#8217;d, and the corrupt deputy scal&#8217;d. The maid will I frame, and make fit for his attempt. If you think well to carry this as you may, the doubleness of the benefit defends the deceit from reproof. What think you of it?</l>
       </sp>
       <sp>
@@ -3384,7 +3385,7 @@
         <l gn="1197" n="174" form="prose">The image of it gives me content already, and I trust it will grow to a most prosperous perfection.</l>
       </sp>
       <sp>
-        <speaker long="Vincentio, the Duke">DUKE.</speaker>
+        <speaker long="Vincentio, the Duke (as Friar)" alias="FRI.">DUKE.</speaker>
         <l gn="1198" n="175" form="prose">It lies much in your holding up. Haste you speedily to Angelo; if for this night he entreat you to his bed, give him promise of satisfaction. I will presently to Saint Luke&#8217;s; there, at the moated grange, resides this dejected Mariana. At that place call upon me, and dispatch with Angelo, that it may be quickly.</l>
       </sp>
       <sp>
@@ -3405,11 +3406,11 @@
         <scenepersona short="DUKE." alias="FRI.">Duke</scenepersona>
         <scenepersona short="ELB.">Elbow</scenepersona>
         <scenepersona short="POM.">Pompey</scenepersona>
-        <scenepersona short="OFFICERS.">Officers</scenepersona>
         <scenepersona short="LUCIO.">Lucio</scenepersona>
         <scenepersona short="ESCAL.">Escalus</scenepersona>
         <scenepersona short="PROV.">Provost</scenepersona>
         <scenepersona short="MIS. OV.">Mistress Overdone</scenepersona>
+        <scenepersona short="OFFICERS.">Officers</scenepersona>
       </scenepersonae>
       <stage sgn="1199.02" sn="0.01">
         <dir>Enter Elbow, Clown Pompey, and Officers to the Duke.</dir>
@@ -3419,7 +3420,7 @@
         <action type="enter">
           <actor>ELB.</actor>
           <actor>POM.</actor>
-          <actor>Officers</actor>
+          <actor>OFFICERS.</actor>
         </action>
       </stage>
       <sp>
@@ -3568,7 +3569,7 @@
           <action type="exit">
             <actor>ELB.</actor>
             <actor>POM.</actor>
-            <actor>Officers</actor>
+            <actor>OFFICERS.</actor>
           </action>
         </stage>
         <l gn="1243" n="44" form="prose">What news, friar, of the Duke?</l>
@@ -3728,7 +3729,7 @@
         <action type="enter">
           <actor>ESCAL.</actor>
           <actor>PROV.</actor>
-          <actor>Officers</actor>
+          <actor>OFFICERS.</actor>
           <actor>MIS. OV.</actor>
         </action>
       </stage>
@@ -3758,7 +3759,7 @@
         <stage sgn="1288.01" sn="89.01">
           <dir>Exeunt Officers with Mistress Overdone.</dir>
           <action type="exit">
-            <actor>Officers</actor>
+            <actor>OFFICERS.</actor>
             <actor>MIS. OV.</actor>
           </action>
         </stage>
@@ -3870,10 +3871,10 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>The moated grange at St. Luke&#8217;s.</scenelocation>
       <scenepersonae>
-        <scenepersona short="MAR.">Mariana</scenepersona>
-        <scenepersona short="BOY.">Boy</scenepersona>
         <scenepersona short="DUKE." alias="FRI.">Duke</scenepersona>
         <scenepersona short="ISAB.">Isabella</scenepersona>
+        <scenepersona short="MAR.">Mariana</scenepersona>
+        <scenepersona short="BOY.">Boy</scenepersona>
       </scenepersonae>
       <stage sgn="1329.02" sn="0.01">
         <dir>Enter Mariana, and Boy singing.</dir>
@@ -4093,11 +4094,11 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>A room in the prison.</scenelocation>
       <scenepersonae>
+        <scenepersona short="DUKE." alias="FRI.">Duke</scenepersona>
         <scenepersona short="PROV.">Provost</scenepersona>
         <scenepersona short="POM.">Pompey</scenepersona>
-        <scenepersona short="ABHOR.">Abhorson</scenepersona>
         <scenepersona short="CLAUD.">Claudio</scenepersona>
-        <scenepersona short="DUKE." alias="FRI.">Duke</scenepersona>
+        <scenepersona short="ABHOR.">Abhorson</scenepersona>
         <scenepersona short="MESS.">Messenger</scenepersona>
       </scenepersonae>
       <stage sgn="1405.02" sn="0.01">
@@ -4306,7 +4307,7 @@
         <l gn="1458" n="46" form="verse">But this being so, he&#8217;s just.</l>
         <stage sgn="1458.01" sn="46.01">
           <dir>Knocking within.</dir>
-          <action type="action">
+          <action type="sound">
 	</action>
         </stage>
         <l gn="1459" n="46" form="verse" rend="indent(5)">Now are they come.</l>
@@ -4320,7 +4321,7 @@
         <l gn="1461" n="48" form="rhyme">The steeled jailer is the friend of men.</l>
         <stage sgn="1461.01" sn="48.01">
           <dir>Knocking within.</dir>
-          <action type="action">
+          <action type="sound">
 	</action>
         </stage>
         <l gn="1462" n="49" form="verse">How now? What noise? That spirit&#8217;s possess&#8217;d with haste</l>
@@ -4533,13 +4534,13 @@
       <scenetitle>Scene 3</scenetitle>
       <scenelocation>Another room in the prison.</scenelocation>
       <scenepersonae>
+        <scenepersona short="DUKE." alias="FRI.">Duke</scenepersona>
+        <scenepersona short="ISAB.">Isabella</scenepersona>
         <scenepersona short="POM.">Pompey</scenepersona>
+        <scenepersona short="PROV.">Provost</scenepersona>
+        <scenepersona short="LUCIO.">Lucio</scenepersona>
         <scenepersona short="ABHOR.">Abhorson</scenepersona>
         <scenepersona short="BAR.">Barnardine</scenepersona>
-        <scenepersona short="DUKE." alias="FRI.">Duke</scenepersona>
-        <scenepersona short="PROV.">Provost</scenepersona>
-        <scenepersona short="ISAB.">Isabella</scenepersona>
-        <scenepersona short="LUCIO.">Lucio</scenepersona>
       </scenepersonae>
       <stage sgn="1515.02" sn="0.01">
         <dir>Enter Clown Pompey.</dir>
@@ -5175,36 +5176,36 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>At the city gate.</scenelocation>
       <scenepersonae>
-        <scenepersona short="DUKE.">Duke</scenepersona>
-        <scenepersona short="VARR.">Varrius</scenepersona>
-        <scenepersona short="LORDS.">Lords</scenepersona>
+        <scenepersona short="DUKE." alias="FRI.">Duke</scenepersona>
         <scenepersona short="ANG.">Angelo</scenepersona>
+        <scenepersona short="ISAB.">Isabella</scenepersona>
         <scenepersona short="ESCAL.">Escalus</scenepersona>
         <scenepersona short="LUCIO.">Lucio</scenepersona>
         <scenepersona short="PROV.">Provost</scenepersona>
-        <scenepersona short="OFFICERS.">Officers</scenepersona>
-        <scenepersona short="CITIZENS.">Citizens</scenepersona>
         <scenepersona short="FRI. PET.">Friar Peter</scenepersona>
-        <scenepersona short="ISAB.">Isabella</scenepersona>
         <scenepersona short="MAR.">Mariana</scenepersona>
-        <scenepersona short="ATTENDANT.">Attendant</scenepersona>
-        <scenepersona short="BAR.">Barnardine</scenepersona>
         <scenepersona short="CLAUD.">Claudio</scenepersona>
         <scenepersona short="JUL.">Julietta</scenepersona>
+        <scenepersona short="BAR.">Barnardine</scenepersona>
+        <scenepersona short="VARR.">Varrius</scenepersona>
+        <scenepersona short="LORDS.">Lords</scenepersona>
+        <scenepersona short="OFFICERS.">Officers</scenepersona>
+        <scenepersona short="CITIZENS.">Citizens</scenepersona>
+        <scenepersona short="ATTENDANT.">Attendant</scenepersona>
       </scenepersonae>
       <stage sgn="1698.02" sn="0.01">
         <dir>Flourish. Enter Duke, Varrius, Lords, Angelo, Escalus, Lucio, Provost, Officers, Citizens at several doors.</dir>
         <action type="enter">
           <actor>DUKE.</actor>
           <actor>VARR.</actor>
-          <actor>Lords</actor>
+          <actor>LORDS.</actor>
           <actor>ANG.</actor>
           <actor>ESCAL.</actor>
           <actor>LUCIO.</actor>
           <actor>PROV.</actor>
-          <actor>Officers</actor>
-          <actor>Citizens</actor>
-          <actor>Attendant</actor>
+          <actor>OFFICERS.</actor>
+          <actor>CITIZENS.</actor>
+          <actor>ATTENDANT.</actor>
         </action>
       </stage>
       <sp>
@@ -5560,7 +5561,7 @@
         <stage sgn="1879.01" sn="162.01">
           <dir>Isabella is carried off guarded.</dir>
           <action type="exit">
-            <actor>Officers</actor>
+            <actor>OFFICERS.</actor>
             <recipient>ISAB.</recipient>
           </action>
         </stage>
@@ -5814,7 +5815,7 @@
         <stage sgn="1986.01" sn="260.01">
           <dir>Exit an Attendant.</dir>
           <action type="exit">
-            <actor>Attendant</actor>
+            <actor>ATTENDANT.</actor>
           </action>
         </stage>
         <l gn="1987" n="261" form="prose">Pray you, my lord, give me leave to question, you shall see how I&#8217;ll handle her.</l>
@@ -5834,9 +5835,9 @@
       <stage sgn="1990.01" sn="264.01">
         <dir>Enter Duke in his friar&#8217;s habit, Provost, Officers with Isabella.</dir>
         <action type="enter">
-          <actor>DUKE.</actor>
+          <actor alias="FRI.">DUKE.</actor>
           <actor>PROV.</actor>
-          <actor>Officers</actor>
+          <actor>OFFICERS.</actor>
           <actor>ISAB.</actor>
         </action>
       </stage>
@@ -5869,7 +5870,7 @@
         <l gn="1997" n="271" form="prose">Come, sir, did you set these women on to slander Lord Angelo? They have confess&#8217;d you did.</l>
       </sp>
       <sp>
-        <speaker long="Vincentio, the Duke">DUKE.</speaker>
+        <speaker long="Vincentio, the Duke (as Friar)" alias="FRI.">DUKE.</speaker>
         <l gn="1998" n="272" form="prose">&#8217;Tis false.</l>
       </sp>
       <sp>
@@ -5877,7 +5878,7 @@
         <l gn="1999" n="273" form="prose">How! Know you where you are?</l>
       </sp>
       <sp>
-        <speaker long="Vincentio, the Duke">DUKE.</speaker>
+        <speaker long="Vincentio, the Duke (as Friar)" alias="FRI.">DUKE.</speaker>
         <l gn="2000" n="274" form="verse">Respect to your great place! And let the devil</l>
         <l gn="2001" n="275" form="verse">Be sometime honor&#8217;d for his burning throne!</l>
         <l gn="2002" n="276" form="verse">Where is the Duke? &#8217;Tis he should hear me speak.</l>
@@ -5888,7 +5889,7 @@
         <l gn="2004" n="278" form="verse">Look you speak justly.</l>
       </sp>
       <sp>
-        <speaker long="Vincentio, the Duke">DUKE.</speaker>
+        <speaker long="Vincentio, the Duke (as Friar)" alias="FRI.">DUKE.</speaker>
         <l gn="2005" n="279" form="verse">Boldly, at least. But O, poor souls,</l>
         <l gn="2006" n="280" form="verse">Come you to seek the lamb here of the fox,</l>
         <l gn="2007" n="281" form="verse">Good night to your redress! Is the Duke gone?</l>
@@ -5914,7 +5915,7 @@
         <l gn="2021" n="295" form="verse">What? &#8220;unjust&#8221;?</l>
       </sp>
       <sp>
-        <speaker long="Vincentio, the Duke">DUKE.</speaker>
+        <speaker long="Vincentio, the Duke (as Friar)" alias="FRI.">DUKE.</speaker>
         <l gn="2022" n="295" form="verse" rend="indent(3)">Be not so hot. The Duke</l>
         <l gn="2023" n="296" form="verse">Dare no more stretch this finger of mine than he</l>
         <l gn="2024" n="297" form="verse">Dare rack his own. His subject am I not,</l>
@@ -5943,7 +5944,7 @@
         <l gn="2038" n="308" form="verse">Come hither, goodman bald-pate, do you know me?</l>
       </sp>
       <sp>
-        <speaker long="Vincentio, the Duke">DUKE.</speaker>
+        <speaker long="Vincentio, the Duke (as Friar)" alias="FRI.">DUKE.</speaker>
         <l gn="2039" n="309" form="prose">I remember you, sir, by the sound of your voice; I met you at the prison, in the absence of the Duke.</l>
       </sp>
       <sp>
@@ -5951,7 +5952,7 @@
         <l gn="2040" n="310" form="prose">O, did you so? And do you remember what you said of the Duke?</l>
       </sp>
       <sp>
-        <speaker long="Vincentio, the Duke">DUKE.</speaker>
+        <speaker long="Vincentio, the Duke (as Friar)" alias="FRI.">DUKE.</speaker>
         <l gn="2041" n="311" form="prose">Most notedly, sir.</l>
       </sp>
       <sp>
@@ -5959,7 +5960,7 @@
         <l gn="2042" n="312" form="prose">Do you so, sir? And was the Duke a flesh-monger, a fool, and a coward, as you then reported him to be?</l>
       </sp>
       <sp>
-        <speaker long="Vincentio, the Duke">DUKE.</speaker>
+        <speaker long="Vincentio, the Duke (as Friar)" alias="FRI.">DUKE.</speaker>
         <l gn="2043" n="313" form="prose">You must, sir, change persons with me, ere you make that my report. You indeed spoke so of him, and much more, much worse.</l>
       </sp>
       <sp>
@@ -5967,7 +5968,7 @@
         <l gn="2044" n="314" form="prose">O thou damnable fellow! Did not I pluck thee by the nose for thy speeches?</l>
       </sp>
       <sp>
-        <speaker long="Vincentio, the Duke">DUKE.</speaker>
+        <speaker long="Vincentio, the Duke (as Friar)" alias="FRI.">DUKE.</speaker>
         <l gn="2045" n="315" form="prose">I protest I love the Duke as I love myself.</l>
       </sp>
       <sp>
@@ -5982,11 +5983,11 @@
         <dir>The Provost lays hands on the Duke.</dir>
         <action type="action">
           <actor>PROV.</actor>
-          <recipient>DUKE.</recipient>
+          <recipient alias="FRI.">DUKE.</recipient>
         </action>
       </stage>
       <sp>
-        <speaker long="Vincentio, the Duke">DUKE.</speaker>
+        <speaker long="Vincentio, the Duke (as Friar)" alias="FRI.">DUKE.</speaker>
         <l gn="2048" n="318" form="prose">Stay, sir, stay a while.</l>
       </sp>
       <sp>
@@ -6001,7 +6002,7 @@
         <dir>Pulls off the friar&#8217;s hood.</dir>
         <action type="action">
           <actor>LUCIO.</actor>
-          <recipient>DUKE.</recipient>
+          <recipient alias="FRI.">DUKE.</recipient>
         </action>
       </stage>
       <sp>
@@ -6421,7 +6422,7 @@
         <stage sgn="2231.01" sn="484.01">
           <dir>Exeunt Officers with Lucio.</dir>
           <action type="exit">
-            <actor>Officers</actor>
+            <actor>OFFICERS.</actor>
             <actor>LUCIO.</actor>
           </action>
         </stage>
@@ -6445,9 +6446,9 @@
         <dir>Exeunt.</dir>
         <action type="exit">
           <actor>VARR.</actor>
-          <actor>Lords</actor>
+          <actor>LORDS.</actor>
           <actor>ESCAL.</actor>
-          <actor>Citizens</actor>
+          <actor>CITIZENS.</actor>
           <actor>DUKE.</actor>
           <actor>ISAB.</actor>
           <actor>ANG.</actor>

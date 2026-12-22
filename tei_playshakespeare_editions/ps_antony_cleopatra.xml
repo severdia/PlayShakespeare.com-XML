@@ -5,7 +5,7 @@
       <titleStmt>
         <title type="common">Antony and Cleopatra</title>
         <title type="main">The Tragedy of Antony and Cleopatra</title>
-        <title type="short">Antony &amp;#38; Cleopatra</title>
+        <title type="short">Antony &amp; Cleopatra</title>
         <title type="abbr">AC</title>
         <title type="translated" xml:lang="ar">أنطونيو وكليوباترا</title>
         <title type="translated" xml:lang="zh">安东尼与克莉奥佩特拉</title>
@@ -33,14 +33,14 @@
         </respStmt>
       </titleStmt>
       <editionStmt>
-        <edition n="6.0">PlayShakespeare.com edition</edition>
+        <edition n="6.2">PlayShakespeare.com edition</edition>
       </editionStmt>
       <publicationStmt>
         <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
         <address>
           <addrLine><email>william at playshakespeare.com</email></addrLine>
         </address>
-        <date from="2005" to="2026">2005-2026</date>
+        <date from="2005" to="2027">2005-2027</date>
         <availability status="free">
           <licence>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</licence>
         </availability>
@@ -385,6 +385,10 @@
             <persName type="full">Second Messenger</persName>
             <persName type="speechPrefix">2. MESS.</persName>
           </person>
+          <person gender="male" xml:id="p-70e14560-384b-420a-9440-b450ebcf0174">
+            <persName type="full">Boy Singer</persName>
+            <persName type="speechPrefix">BOY.</persName>
+          </person>
           <person gender="male" xml:id="p-be12bdc5-516b-4a1b-b470-9295cd52bc40">
             <persName type="full">Rannius</persName>
             <persName type="speechPrefix">RANN.</persName>
@@ -436,13 +440,13 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-1.1" xml:id="meta-scene-1.1">
         <note type="sceneMetadata">
-          <persName ref="#p-87e3c670-7cca-4938-8143-ebc8ab5ec977">Demetrius</persName>
-          <persName ref="#p-cf5e5bb0-df0d-4736-983b-21af07c64517">Philo</persName>
           <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Antony</persName>
           <persName ref="#p-98a6928c-ca59-4d79-a7c6-7190a7f12823">Cleopatra</persName>
+          <persName ref="#p-87e3c670-7cca-4938-8143-ebc8ab5ec977">Demetrius</persName>
+          <persName ref="#p-cf5e5bb0-df0d-4736-983b-21af07c64517">Philo</persName>
+          <persName ref="#p-861078f4-0126-499b-ba22-82c935e3516b">First Roman Messenger</persName>
           <persName ref="#p-22c23607-711c-41fc-88c0-3c3c0ca69156">Cleopatra’s Ladies</persName>
           <persName ref="#p-2ddb13fc-2399-4809-aa05-2d71e30100ca">Cleopatra’s Eunuchs</persName>
-          <persName ref="#p-861078f4-0126-499b-ba22-82c935e3516b">First Roman Messenger</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -450,19 +454,19 @@
       <annotation target="#scene-1.2" xml:id="meta-scene-1.2">
         <note type="sceneMetadata">
           <persName ref="#p-c2a55ab1-027e-4a45-a87f-5c8d0de6a5bd">Enobarbus</persName>
-          <persName ref="#p-0b9cc837-70b1-4bc9-b121-ec5d9b7d3c81">Lamprius the Soothsayer</persName>
-          <persName ref="#p-be12bdc5-516b-4a1b-b470-9295cd52bc40">Rannius</persName>
-          <persName ref="#p-0cd64ebd-fc5c-4a40-93d8-bc2a407393fb">Lucillius</persName>
+          <persName ref="#p-98a6928c-ca59-4d79-a7c6-7190a7f12823">Cleopatra</persName>
+          <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Antony</persName>
           <persName ref="#p-b85b5843-8581-4976-ab2a-dabf91aa7055">Charmian</persName>
+          <persName ref="#p-0b9cc837-70b1-4bc9-b121-ec5d9b7d3c81">Lamprius the Soothsayer</persName>
           <persName ref="#p-2c0b9f42-e860-4fde-96c5-9e288148127f">Iras</persName>
           <persName ref="#p-17891279-b876-4cde-ace1-8177c37e503e">Mardian the Eunuch</persName>
           <persName ref="#p-29fbf07a-d78e-47a2-bcb2-87adfb1cef44">Alexas</persName>
-          <persName ref="#p-98a6928c-ca59-4d79-a7c6-7190a7f12823">Cleopatra</persName>
-          <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Antony</persName>
           <persName ref="#p-883e6105-d2f5-4fd9-9571-fab628a051d3">First Messenger</persName>
           <persName ref="#p-998f61f0-12e4-4b36-ae24-4247df3f80fd">Second Messenger</persName>
           <persName ref="#p-77b2634f-1cbc-4797-85ba-b5808f11c19c">Antony’s First Attendant</persName>
           <persName ref="#p-8f066a12-d697-4cbe-ad1d-b336c065bcb2">Antony’s Second Attendant</persName>
+          <persName ref="#p-be12bdc5-516b-4a1b-b470-9295cd52bc40">Rannius</persName>
+          <persName ref="#p-0cd64ebd-fc5c-4a40-93d8-bc2a407393fb">Lucillius</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -470,10 +474,10 @@
       <annotation target="#scene-1.3" xml:id="meta-scene-1.3">
         <note type="sceneMetadata">
           <persName ref="#p-98a6928c-ca59-4d79-a7c6-7190a7f12823">Cleopatra</persName>
+          <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Mark Antony</persName>
           <persName ref="#p-b85b5843-8581-4976-ab2a-dabf91aa7055">Charmian</persName>
           <persName ref="#p-29fbf07a-d78e-47a2-bcb2-87adfb1cef44">Alexas</persName>
           <persName ref="#p-2c0b9f42-e860-4fde-96c5-9e288148127f">Iras</persName>
-          <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Mark Antony</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -502,8 +506,8 @@
       <annotation target="#scene-2.1" xml:id="meta-scene-2.1">
         <note type="sceneMetadata">
           <persName ref="#p-fc427f95-a3a5-46d7-8d1e-4c2b8eebe3da">Pompey</persName>
-          <persName ref="#p-3e74a9a2-d7a8-4d7f-a406-efde1dfb69ff">Menecrates</persName>
           <persName ref="#p-78e47aa1-ffec-44d3-be2a-8c1647a560ad">Menas</persName>
+          <persName ref="#p-3e74a9a2-d7a8-4d7f-a406-efde1dfb69ff">Menecrates</persName>
           <persName ref="#p-25710cda-80f4-480c-98cc-641cbaea0141">Varrius</persName>
         </note>
       </annotation>
@@ -512,11 +516,11 @@
       <annotation target="#scene-2.2" xml:id="meta-scene-2.2">
         <note type="sceneMetadata">
           <persName ref="#p-c2a55ab1-027e-4a45-a87f-5c8d0de6a5bd">Enobarbus</persName>
-          <persName ref="#p-555ce7ca-50c2-44ee-ac5f-84763e64fde8">Lepidus</persName>
           <persName ref="#p-999727b9-7560-4262-bc6c-0d83e6010871">Caesar</persName>
+          <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Antony</persName>
+          <persName ref="#p-555ce7ca-50c2-44ee-ac5f-84763e64fde8">Lepidus</persName>
           <persName ref="#p-991b178d-b707-4f8e-bcfc-3c347840f244">Maecenas</persName>
           <persName ref="#p-5f09c386-511a-4360-8dd4-7ee6335635c2">Agrippa</persName>
-          <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Antony</persName>
           <persName ref="#p-c7b48140-89ee-4003-ba90-f4bf1da5876f">Ventidius</persName>
         </note>
       </annotation>
@@ -556,12 +560,12 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-2.6" xml:id="meta-scene-2.6">
         <note type="sceneMetadata">
-          <persName ref="#p-fc427f95-a3a5-46d7-8d1e-4c2b8eebe3da">Pompey</persName>
-          <persName ref="#p-78e47aa1-ffec-44d3-be2a-8c1647a560ad">Menas</persName>
           <persName ref="#p-999727b9-7560-4262-bc6c-0d83e6010871">Caesar</persName>
-          <persName ref="#p-555ce7ca-50c2-44ee-ac5f-84763e64fde8">Lepidus</persName>
           <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Antony</persName>
           <persName ref="#p-c2a55ab1-027e-4a45-a87f-5c8d0de6a5bd">Enobarbus</persName>
+          <persName ref="#p-fc427f95-a3a5-46d7-8d1e-4c2b8eebe3da">Pompey</persName>
+          <persName ref="#p-78e47aa1-ffec-44d3-be2a-8c1647a560ad">Menas</persName>
+          <persName ref="#p-555ce7ca-50c2-44ee-ac5f-84763e64fde8">Lepidus</persName>
           <persName ref="#p-991b178d-b707-4f8e-bcfc-3c347840f244">Maecenas</persName>
           <persName ref="#p-5f09c386-511a-4360-8dd4-7ee6335635c2">Agrippa</persName>
           <persName ref="#p-b7338476-2d2a-4916-a736-974cea3a7609">Soldiers</persName>
@@ -571,18 +575,19 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-2.7" xml:id="meta-scene-2.7">
         <note type="sceneMetadata">
-          <persName ref="#p-ad87e22c-a276-4b27-b11a-c0394555c838">Pompey’s First Servant</persName>
-          <persName ref="#p-c64342aa-802c-4a93-8e53-27af3bc4f220">Pompey’s Second Servant</persName>
           <persName ref="#p-999727b9-7560-4262-bc6c-0d83e6010871">Caesar</persName>
           <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Antony</persName>
+          <persName ref="#p-c2a55ab1-027e-4a45-a87f-5c8d0de6a5bd">Enobarbus</persName>
           <persName ref="#p-fc427f95-a3a5-46d7-8d1e-4c2b8eebe3da">Pompey</persName>
           <persName ref="#p-555ce7ca-50c2-44ee-ac5f-84763e64fde8">Lepidus</persName>
           <persName ref="#p-5f09c386-511a-4360-8dd4-7ee6335635c2">Agrippa</persName>
           <persName ref="#p-991b178d-b707-4f8e-bcfc-3c347840f244">Maecenas</persName>
-          <persName ref="#p-c2a55ab1-027e-4a45-a87f-5c8d0de6a5bd">Enobarbus</persName>
           <persName ref="#p-78e47aa1-ffec-44d3-be2a-8c1647a560ad">Menas</persName>
-          <persName ref="#p-67746ea9-9a22-431f-b986-e196b3cbedc3">Captains</persName>
           <persName ref="#p-77b2634f-1cbc-4797-85ba-b5808f11c19c">Antony’s First Attendant</persName>
+          <persName ref="#p-ad87e22c-a276-4b27-b11a-c0394555c838">Pompey’s First Servant</persName>
+          <persName ref="#p-c64342aa-802c-4a93-8e53-27af3bc4f220">Pompey’s Second Servant</persName>
+          <persName ref="#p-70e14560-384b-420a-9440-b450ebcf0174">Boy Singer</persName>
+          <persName ref="#p-67746ea9-9a22-431f-b986-e196b3cbedc3">Captains</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -601,10 +606,10 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-3.2" xml:id="meta-scene-3.2">
         <note type="sceneMetadata">
-          <persName ref="#p-5f09c386-511a-4360-8dd4-7ee6335635c2">Agrippa</persName>
           <persName ref="#p-c2a55ab1-027e-4a45-a87f-5c8d0de6a5bd">Enobarbus</persName>
           <persName ref="#p-999727b9-7560-4262-bc6c-0d83e6010871">Caesar</persName>
           <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Antony</persName>
+          <persName ref="#p-5f09c386-511a-4360-8dd4-7ee6335635c2">Agrippa</persName>
           <persName ref="#p-555ce7ca-50c2-44ee-ac5f-84763e64fde8">Lepidus</persName>
           <persName ref="#p-b20a6991-51c9-44b9-912a-73f278237546">Octavia</persName>
         </note>
@@ -640,9 +645,9 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-3.6" xml:id="meta-scene-3.6">
         <note type="sceneMetadata">
+          <persName ref="#p-999727b9-7560-4262-bc6c-0d83e6010871">Caesar</persName>
           <persName ref="#p-5f09c386-511a-4360-8dd4-7ee6335635c2">Agrippa</persName>
           <persName ref="#p-991b178d-b707-4f8e-bcfc-3c347840f244">Maecenas</persName>
-          <persName ref="#p-999727b9-7560-4262-bc6c-0d83e6010871">Caesar</persName>
           <persName ref="#p-b20a6991-51c9-44b9-912a-73f278237546">Octavia</persName>
         </note>
       </annotation>
@@ -653,9 +658,9 @@
           <persName ref="#p-98a6928c-ca59-4d79-a7c6-7190a7f12823">Cleopatra</persName>
           <persName ref="#p-c2a55ab1-027e-4a45-a87f-5c8d0de6a5bd">Enobarbus</persName>
           <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Antony</persName>
+          <persName ref="#p-5568006d-92e1-46ab-aebd-8d1636d1d203">Scarus</persName>
           <persName ref="#p-b1cda1a6-cbcd-4851-8262-8f690635a00f">Canidius</persName>
           <persName ref="#p-347ad957-e000-4060-80bc-0aa2ad6cd572">Second Roman Messenger</persName>
-          <persName ref="#p-5568006d-92e1-46ab-aebd-8d1636d1d203">Scarus</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -678,10 +683,10 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-3.10" xml:id="meta-scene-3.10">
         <note type="sceneMetadata">
-          <persName ref="#p-b1cda1a6-cbcd-4851-8262-8f690635a00f">Canidius</persName>
-          <persName ref="#p-d37511fd-6649-43ef-ad69-90e4a783d9da">Taurus</persName>
           <persName ref="#p-c2a55ab1-027e-4a45-a87f-5c8d0de6a5bd">Enobarbus</persName>
           <persName ref="#p-5568006d-92e1-46ab-aebd-8d1636d1d203">Scarus</persName>
+          <persName ref="#p-b1cda1a6-cbcd-4851-8262-8f690635a00f">Canidius</persName>
+          <persName ref="#p-d37511fd-6649-43ef-ad69-90e4a783d9da">Taurus</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -689,11 +694,11 @@
       <annotation target="#scene-3.11" xml:id="meta-scene-3.11">
         <note type="sceneMetadata">
           <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Antony</persName>
-          <persName ref="#p-77b2634f-1cbc-4797-85ba-b5808f11c19c">Antony’s First Attendant</persName>
-          <persName ref="#p-8f066a12-d697-4cbe-ad1d-b336c065bcb2">Antony’s Second Attendant</persName>
           <persName ref="#p-98a6928c-ca59-4d79-a7c6-7190a7f12823">Cleopatra</persName>
           <persName ref="#p-b85b5843-8581-4976-ab2a-dabf91aa7055">Charmian</persName>
           <persName ref="#p-6ec31768-d7bb-4217-8323-40575d62a62c">Eros</persName>
+          <persName ref="#p-77b2634f-1cbc-4797-85ba-b5808f11c19c">Antony’s First Attendant</persName>
+          <persName ref="#p-8f066a12-d697-4cbe-ad1d-b336c065bcb2">Antony’s Second Attendant</persName>
           <persName ref="#p-2c0b9f42-e860-4fde-96c5-9e288148127f">Iras</persName>
         </note>
       </annotation>
@@ -703,8 +708,8 @@
         <note type="sceneMetadata">
           <persName ref="#p-999727b9-7560-4262-bc6c-0d83e6010871">Caesar</persName>
           <persName ref="#p-5f09c386-511a-4360-8dd4-7ee6335635c2">Agrippa</persName>
-          <persName ref="#p-d48b2214-0032-42ca-beda-6453bdac2342">Thidias</persName>
           <persName ref="#p-ac2dfead-35fc-4df1-85a3-d3a1562af170">Dolabella</persName>
+          <persName ref="#p-d48b2214-0032-42ca-beda-6453bdac2342">Thidias</persName>
           <persName ref="#p-9845b996-b509-4f94-a4b3-41775c94ddcc">Schoolmaster</persName>
         </note>
       </annotation>
@@ -714,10 +719,10 @@
         <note type="sceneMetadata">
           <persName ref="#p-98a6928c-ca59-4d79-a7c6-7190a7f12823">Cleopatra</persName>
           <persName ref="#p-c2a55ab1-027e-4a45-a87f-5c8d0de6a5bd">Enobarbus</persName>
+          <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Antony</persName>
           <persName ref="#p-b85b5843-8581-4976-ab2a-dabf91aa7055">Charmian</persName>
           <persName ref="#p-2c0b9f42-e860-4fde-96c5-9e288148127f">Iras</persName>
           <persName ref="#p-9845b996-b509-4f94-a4b3-41775c94ddcc">Schoolmaster as Ambassador</persName>
-          <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Antony</persName>
           <persName ref="#p-7d4bf067-ce9f-4319-9438-c87da32ada73">First Egyptian Servant</persName>
           <persName ref="#p-65f08829-6cad-4ad4-9f88-0db3228ac96c">Second Egyptian Servant</persName>
           <persName ref="#p-d48b2214-0032-42ca-beda-6453bdac2342">Thidias</persName>
@@ -764,13 +769,12 @@
           <persName ref="#p-98a6928c-ca59-4d79-a7c6-7190a7f12823">Cleopatra</persName>
           <persName ref="#p-b85b5843-8581-4976-ab2a-dabf91aa7055">Charmian</persName>
           <persName ref="#p-5568006d-92e1-46ab-aebd-8d1636d1d203">Scarus</persName>
-          <persName ref="#p-b7338476-2d2a-4916-a736-974cea3a7609">Soldiers</persName>
+          <persName ref="#p-6ec31768-d7bb-4217-8323-40575d62a62c">Eros</persName>
           <persName ref="#p-dd9c04e5-a2fc-42b4-99c8-5ad7a35235f1">Antony’s First Soldier</persName>
           <persName ref="#p-12e5e663-43af-4894-9186-d8f31c47d64e">Antony’s Second Soldier</persName>
           <persName ref="#p-6560de69-c61a-4ef6-8cc7-b317e1d51629">Antony’s Third Soldier</persName>
           <persName ref="#p-a5c69f54-4064-4780-8933-208a121205e4">Antony’s Fourth Soldier</persName>
           <persName ref="#p-b6e1f2b9-2b6d-482e-8fac-aa11a65469f6">Captain of Antony’s Army</persName>
-          <persName ref="#p-6ec31768-d7bb-4217-8323-40575d62a62c">Eros</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -786,20 +790,20 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-4.6" xml:id="meta-scene-4.6">
         <note type="sceneMetadata">
-          <persName ref="#p-5f09c386-511a-4360-8dd4-7ee6335635c2">Agrippa</persName>
           <persName ref="#p-999727b9-7560-4262-bc6c-0d83e6010871">Caesar</persName>
           <persName ref="#p-c2a55ab1-027e-4a45-a87f-5c8d0de6a5bd">Enobarbus</persName>
+          <persName ref="#p-5f09c386-511a-4360-8dd4-7ee6335635c2">Agrippa</persName>
           <persName ref="#p-ac2dfead-35fc-4df1-85a3-d3a1562af170">Dolabella</persName>
-          <persName ref="#p-1e4c96ee-22b1-4ade-b9c1-d0b906de50ed">Caesar’s Third Messenger</persName>
           <persName ref="#p-34d3be46-5776-4fa1-a53b-7a80f04a86c9">Caesar’s First Soldier</persName>
+          <persName ref="#p-1e4c96ee-22b1-4ade-b9c1-d0b906de50ed">Caesar’s Third Messenger</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-4.7" xml:id="meta-scene-4.7">
         <note type="sceneMetadata">
-          <persName ref="#p-5f09c386-511a-4360-8dd4-7ee6335635c2">Agrippa</persName>
           <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Antony</persName>
+          <persName ref="#p-5f09c386-511a-4360-8dd4-7ee6335635c2">Agrippa</persName>
           <persName ref="#p-5568006d-92e1-46ab-aebd-8d1636d1d203">Scarus</persName>
           <persName ref="#p-6ec31768-d7bb-4217-8323-40575d62a62c">Eros</persName>
         </note>
@@ -809,18 +813,18 @@
       <annotation target="#scene-4.8" xml:id="meta-scene-4.8">
         <note type="sceneMetadata">
           <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Antony</persName>
-          <persName ref="#p-5568006d-92e1-46ab-aebd-8d1636d1d203">Scarus</persName>
           <persName ref="#p-98a6928c-ca59-4d79-a7c6-7190a7f12823">Cleopatra</persName>
+          <persName ref="#p-5568006d-92e1-46ab-aebd-8d1636d1d203">Scarus</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-4.9" xml:id="meta-scene-4.9">
         <note type="sceneMetadata">
+          <persName ref="#p-c2a55ab1-027e-4a45-a87f-5c8d0de6a5bd">Enobarbus</persName>
           <persName ref="#p-c3743e62-7ff7-4a68-a4f1-81307b90ca20">Caesar’s Sentry</persName>
           <persName ref="#p-0f1ea821-37e0-46a4-8c4d-c977d0e5cb10">Caesar’s First Watchman</persName>
           <persName ref="#p-24968b23-e1e7-4f5a-b962-d7c69e59b5a8">Caesar’s Second Watchman</persName>
-          <persName ref="#p-c2a55ab1-027e-4a45-a87f-5c8d0de6a5bd">Enobarbus</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -843,8 +847,8 @@
       <annotation target="#scene-4.12" xml:id="meta-scene-4.12">
         <note type="sceneMetadata">
           <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Antony</persName>
-          <persName ref="#p-5568006d-92e1-46ab-aebd-8d1636d1d203">Scarus</persName>
           <persName ref="#p-98a6928c-ca59-4d79-a7c6-7190a7f12823">Cleopatra</persName>
+          <persName ref="#p-5568006d-92e1-46ab-aebd-8d1636d1d203">Scarus</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -865,10 +869,10 @@
           <persName ref="#p-6ec31768-d7bb-4217-8323-40575d62a62c">Eros</persName>
           <persName ref="#p-17891279-b876-4cde-ace1-8177c37e503e">Mardian</persName>
           <persName ref="#p-95513a58-c9dc-4973-990f-b1540df34b3a">Decretas</persName>
+          <persName ref="#p-d5491e78-8d5a-45e0-8140-5203e82e1070">Diomedes</persName>
           <persName ref="#p-554f1d59-40e4-478e-a6a2-8b0112db736c">Antony’s First Guardsman</persName>
           <persName ref="#p-8f90de6e-3db6-4818-a834-e61f7895c700">Antony’s Second Guardsman</persName>
           <persName ref="#p-60ff8faa-0e6c-48bf-ae18-3ae906574a40">Antony’s Third Guardsman</persName>
-          <persName ref="#p-d5491e78-8d5a-45e0-8140-5203e82e1070">Diomedes</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -876,14 +880,14 @@
       <annotation target="#scene-4.15" xml:id="meta-scene-4.15">
         <note type="sceneMetadata">
           <persName ref="#p-98a6928c-ca59-4d79-a7c6-7190a7f12823">Cleopatra</persName>
-          <persName ref="#p-22c23607-711c-41fc-88c0-3c3c0ca69156">Cleopatra’s Ladies</persName>
+          <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Mark Antony</persName>
           <persName ref="#p-b85b5843-8581-4976-ab2a-dabf91aa7055">Charmian</persName>
           <persName ref="#p-2c0b9f42-e860-4fde-96c5-9e288148127f">Iras</persName>
           <persName ref="#p-d5491e78-8d5a-45e0-8140-5203e82e1070">Diomedes</persName>
           <persName ref="#p-554f1d59-40e4-478e-a6a2-8b0112db736c">Antony’s First Guardsman</persName>
           <persName ref="#p-8f90de6e-3db6-4818-a834-e61f7895c700">Antony’s Second Guardsman</persName>
           <persName ref="#p-60ff8faa-0e6c-48bf-ae18-3ae906574a40">Antony’s Third Guardsman</persName>
-          <persName ref="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">Mark Antony</persName>
+          <persName ref="#p-22c23607-711c-41fc-88c0-3c3c0ca69156">Cleopatra’s Ladies</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -894,8 +898,8 @@
           <persName ref="#p-5f09c386-511a-4360-8dd4-7ee6335635c2">Agrippa</persName>
           <persName ref="#p-ac2dfead-35fc-4df1-85a3-d3a1562af170">Dolabella</persName>
           <persName ref="#p-991b178d-b707-4f8e-bcfc-3c347840f244">Maecenas</persName>
-          <persName ref="#p-fa7f4540-7294-49b6-aca2-0a23ecd85b6a">Gallus</persName>
           <persName ref="#p-9116f202-bb69-4586-872b-115a2a51ad9b">Proculeius</persName>
+          <persName ref="#p-fa7f4540-7294-49b6-aca2-0a23ecd85b6a">Gallus</persName>
           <persName ref="#p-95513a58-c9dc-4973-990f-b1540df34b3a">Decretas</persName>
           <persName ref="#p-65f08829-6cad-4ad4-9f88-0db3228ac96c">Second Egyptian Servant</persName>
         </note>
@@ -905,20 +909,21 @@
       <annotation target="#scene-5.2" xml:id="meta-scene-5.2">
         <note type="sceneMetadata">
           <persName ref="#p-98a6928c-ca59-4d79-a7c6-7190a7f12823">Cleopatra</persName>
+          <persName ref="#p-999727b9-7560-4262-bc6c-0d83e6010871">Caesar</persName>
           <persName ref="#p-b85b5843-8581-4976-ab2a-dabf91aa7055">Charmian</persName>
-          <persName ref="#p-2c0b9f42-e860-4fde-96c5-9e288148127f">Iras</persName>
-          <persName ref="#p-17891279-b876-4cde-ace1-8177c37e503e">Mardian</persName>
           <persName ref="#p-9116f202-bb69-4586-872b-115a2a51ad9b">Proculeius</persName>
           <persName ref="#p-ac2dfead-35fc-4df1-85a3-d3a1562af170">Dolabella</persName>
-          <persName ref="#p-999727b9-7560-4262-bc6c-0d83e6010871">Caesar</persName>
-          <persName ref="#p-fa7f4540-7294-49b6-aca2-0a23ecd85b6a">Gallus</persName>
           <persName ref="#p-991b178d-b707-4f8e-bcfc-3c347840f244">Maecenas</persName>
+          <persName ref="#p-2c0b9f42-e860-4fde-96c5-9e288148127f">Iras</persName>
+          <persName ref="#p-17891279-b876-4cde-ace1-8177c37e503e">Mardian</persName>
+          <persName ref="#p-fa7f4540-7294-49b6-aca2-0a23ecd85b6a">Gallus</persName>
           <persName ref="#p-74c2de8d-faa8-4ee2-9c0a-6237dd28e988">Seleucus</persName>
+          <persName ref="#p-3caf960c-1f4a-4aaf-a518-a7aa80e75393">Clown</persName>
           <persName ref="#p-b504d956-66a8-410c-846c-68ff9e8cf901">First Roman Guard</persName>
           <persName ref="#p-a6c1576d-ee11-4b73-9fd3-669c81654d19">Second Roman Guard</persName>
-          <persName ref="#p-3caf960c-1f4a-4aaf-a518-a7aa80e75393">Clown</persName>
           <persName ref="#p-a894a1cb-ec0f-46e4-a7f8-02b01e3fcf85">First Roman Soldier</persName>
           <persName ref="#p-2062c11c-d4ce-4831-bf05-dd6fa5f7ef24">Second Roman Soldier</persName>
+          <persName ref="#p-82694254-db35-45ab-91ba-25f67655412d">Three Asps</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -1125,15 +1130,15 @@
         </castItem>
         <castItem corresp="#p-554f1d59-40e4-478e-a6a2-8b0112db736c">
           <role gender="male">Antony’s First Guardsman</role>
-          <roleDesc>Antony’s First Guardsman is crestfallen at his flawed suicide, but refuse to give him the final blow to end his suffering, not being willing to be the one who ended his life.</roleDesc>
+          <roleDesc>Antony’s First Guardsman is crestfallen at his flawed suicide, but refuses to give him the final blow to end his suffering, not being willing to be the one who ended his life.</roleDesc>
         </castItem>
         <castItem corresp="#p-8f90de6e-3db6-4818-a834-e61f7895c700">
           <role gender="male">Antony’s Second Guardsman</role>
-          <roleDesc>Antony’s Second Guardsman is crestfallen at his flawed suicide, but refuse to give him the final blow to end his suffering, not being willing to be the one who ended his life.</roleDesc>
+          <roleDesc>Antony’s Second Guardsman is crestfallen at his flawed suicide, but refuses to give him the final blow to end his suffering, not being willing to be the one who ended his life.</roleDesc>
         </castItem>
         <castItem corresp="#p-60ff8faa-0e6c-48bf-ae18-3ae906574a40">
           <role gender="male">Antony’s Third Guardsman</role>
-          <roleDesc>Antony’s Third Guardsman is crestfallen at his flawed suicide, but refuse to give him the final blow to end his suffering, not being willing to be the one who ended his life.</roleDesc>
+          <roleDesc>Antony’s Third Guardsman is crestfallen at his flawed suicide, but refuses to give him the final blow to end his suffering, not being willing to be the one who ended his life.</roleDesc>
         </castItem>
         <castItem corresp="#p-b504d956-66a8-410c-846c-68ff9e8cf901">
           <role gender="male">First Roman Guard</role>
@@ -1183,6 +1188,10 @@
           <role gender="male">Second Messenger</role>
           <roleDesc>The Second Messenger comes from Sicyon with the news that Fulvia is dead.</roleDesc>
         </castItem>
+        <castItem corresp="#p-70e14560-384b-420a-9440-b450ebcf0174">
+          <role gender="male">Boy Singer</role>
+          <roleDesc>A young boy sings at the peace celebration.</roleDesc>
+        </castItem>
         <castItem corresp="#p-be12bdc5-516b-4a1b-b470-9295cd52bc40">
           <role gender="male">Rannius</role>
           <roleDesc>Rannius, a Roman, attends a banquet with Enobarbus and others at the palace where they are amused by the soothsayer’s predictions.</roleDesc>
@@ -1193,7 +1202,7 @@
         </castItem>
         <castItem corresp="#p-82694254-db35-45ab-91ba-25f67655412d">
           <role>Three Asps</role>
-          <roleDesc>Cleopatra hides three asps in her clothing when she enters the final scene. They bite her and the poison kills her.</roleDesc>
+          <roleDesc>The Clown brings the asps to Cleopatra in a basket of figs in the final scene. She sets one to her breast and another to her arm, and the poison kills her.</roleDesc>
         </castItem>
         <castItem corresp="#p-22c23607-711c-41fc-88c0-3c3c0ca69156">
           <role gender="female">Cleopatra’s Ladies</role>
@@ -1238,7 +1247,7 @@
             <l n="8" xml:id="l8">The buckles on his breast, reneges all temper,</l>
             <l n="9" xml:id="l9">And is become the bellows and the fan</l>
             <l n="10" xml:id="l10">To cool a gypsy’s lust.</l>
-            <stage type="entrance" who="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d #p-98a6928c-ca59-4d79-a7c6-7190a7f12823" n="10.01" ana="#action-enter" xml:id="sd10.01">Flourish. Enter Antony, Cleopatra, her Ladies, the Train, with eunuchs fanning her.</stage>
+            <stage type="entrance" who="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d #p-98a6928c-ca59-4d79-a7c6-7190a7f12823 #p-22c23607-711c-41fc-88c0-3c3c0ca69156 #p-2ddb13fc-2399-4809-aa05-2d71e30100ca" n="10.01" ana="#action-enter" xml:id="sd10.01">Flourish. Enter Antony, Cleopatra, her Ladies, the Train, with eunuchs fanning her.</stage>
             <l n="10" rend="indent(5)" xml:id="l11">Look where they come!</l>
             <l n="11" xml:id="l12">Take but good note, and you shall see in him</l>
             <l n="12" xml:id="l13">The triple pillar of the world transform’d</l>
@@ -1338,7 +1347,7 @@
             <stage type="delivery" who="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d" toWhom="#p-861078f4-0126-499b-ba22-82c935e3516b" n="55.01" ana="#action-speak" xml:id="sd62.01">To the Messenger.</stage>
             <l n="55" rend="indent(6)" xml:id="l63">Speak not to us.</l>
           </sp>
-          <stage type="exit" who="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d #p-98a6928c-ca59-4d79-a7c6-7190a7f12823 #p-861078f4-0126-499b-ba22-82c935e3516b" n="55.02" ana="#action-exit" xml:id="sd63.01">Exeunt Antony and Cleopatra with the Train, followed by the Messenger.</stage>
+          <stage type="exit" who="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d #p-98a6928c-ca59-4d79-a7c6-7190a7f12823 #p-22c23607-711c-41fc-88c0-3c3c0ca69156 #p-2ddb13fc-2399-4809-aa05-2d71e30100ca #p-861078f4-0126-499b-ba22-82c935e3516b" n="55.02" ana="#action-exit" xml:id="sd63.01">Exeunt Antony and Cleopatra with the Train, followed by the Messenger.</stage>
           <sp who="#p-87e3c670-7cca-4938-8143-ebc8ab5ec977">
             <speaker>DEM.</speaker>
             <l n="56" xml:id="l64">Is Caesar with Antonius priz’d so slight?</l>
@@ -3205,7 +3214,7 @@
             <l n="2" xml:id="l933">Of us that trade in love.</l>
           </sp>
           <sp who="#p-29fbf07a-d78e-47a2-bcb2-87adfb1cef44 #p-b85b5843-8581-4976-ab2a-dabf91aa7055 #p-2c0b9f42-e860-4fde-96c5-9e288148127f">
-            <speaker>CHAR., IRAS, ALEX.</speaker>
+            <speaker>CHAR., IRAS., ALEX.</speaker>
             <l n="2" rend="indent(5)" xml:id="l934">The music, ho!</l>
           </sp>
           <stage type="entrance" who="#p-17891279-b876-4cde-ace1-8177c37e503e" n="2.01" ana="#action-enter" xml:id="sd934.01">Enter Mardian the Eunuch.</stage>
@@ -3529,7 +3538,7 @@
         <div type="scene" n="2.6" xml:id="scene-2.6">
           <head>Scene 6</head>
           <stage type="setting">Near Misenum.</stage>
-          <stage type="entrance" who="#p-fc427f95-a3a5-46d7-8d1e-4c2b8eebe3da #p-78e47aa1-ffec-44d3-be2a-8c1647a560ad #p-999727b9-7560-4262-bc6c-0d83e6010871 #p-555ce7ca-50c2-44ee-ac5f-84763e64fde8 #p-0ad6bb94-5924-498c-8296-2af6e928eb6d #p-c2a55ab1-027e-4a45-a87f-5c8d0de6a5bd #p-991b178d-b707-4f8e-bcfc-3c347840f244 #p-5f09c386-511a-4360-8dd4-7ee6335635c2" n="0.01" ana="#action-enter" xml:id="sd1077.02">Flourish. Enter Pompey, Menas at one door, with Drum and Trumpet: at another, Caesar, Lepidus, Antony, Enobarbus, Maecenas, Agrippa, with Soldiers marching.</stage>
+          <stage type="entrance" who="#p-fc427f95-a3a5-46d7-8d1e-4c2b8eebe3da #p-78e47aa1-ffec-44d3-be2a-8c1647a560ad #p-999727b9-7560-4262-bc6c-0d83e6010871 #p-555ce7ca-50c2-44ee-ac5f-84763e64fde8 #p-0ad6bb94-5924-498c-8296-2af6e928eb6d #p-c2a55ab1-027e-4a45-a87f-5c8d0de6a5bd #p-991b178d-b707-4f8e-bcfc-3c347840f244 #p-5f09c386-511a-4360-8dd4-7ee6335635c2 #p-b7338476-2d2a-4916-a736-974cea3a7609" n="0.01" ana="#action-enter" xml:id="sd1077.02">Flourish. Enter Pompey, Menas at one door, with Drum and Trumpet: at another, Caesar, Lepidus, Antony, Enobarbus, Maecenas, Agrippa, with Soldiers marching.</stage>
           <sp who="#p-fc427f95-a3a5-46d7-8d1e-4c2b8eebe3da">
             <speaker>POM.</speaker>
             <l n="1" xml:id="l1078">Your hostages I have, so have you mine;</l>
@@ -3751,7 +3760,7 @@
             <speaker>POM.</speaker>
             <l n="81" rend="indent(10)" xml:id="l1184">Come.</l>
           </sp>
-          <stage type="exit" who="#p-fc427f95-a3a5-46d7-8d1e-4c2b8eebe3da #p-999727b9-7560-4262-bc6c-0d83e6010871 #p-555ce7ca-50c2-44ee-ac5f-84763e64fde8 #p-0ad6bb94-5924-498c-8296-2af6e928eb6d #p-991b178d-b707-4f8e-bcfc-3c347840f244 #p-5f09c386-511a-4360-8dd4-7ee6335635c2" n="81.01" ana="#action-exit" xml:id="sd1184.01">Exeunt. Manent Enobarbus and Menas.</stage>
+          <stage type="exit" who="#p-fc427f95-a3a5-46d7-8d1e-4c2b8eebe3da #p-999727b9-7560-4262-bc6c-0d83e6010871 #p-555ce7ca-50c2-44ee-ac5f-84763e64fde8 #p-0ad6bb94-5924-498c-8296-2af6e928eb6d #p-991b178d-b707-4f8e-bcfc-3c347840f244 #p-5f09c386-511a-4360-8dd4-7ee6335635c2 #p-b7338476-2d2a-4916-a736-974cea3a7609" n="81.01" ana="#action-exit" xml:id="sd1184.01">Exeunt. Manent Enobarbus and Menas.</stage>
           <sp who="#p-78e47aa1-ffec-44d3-be2a-8c1647a560ad">
             <speaker>MENAS.</speaker>
             <stage type="delivery" who="#p-78e47aa1-ffec-44d3-be2a-8c1647a560ad" n="81.02" ana="#action-aside" xml:id="sd1184.02">Aside.</stage>
@@ -3882,7 +3891,7 @@
         <div type="scene" n="2.7" xml:id="scene-2.7">
           <head>Scene 7</head>
           <stage type="setting">On board Pompey’s galley, off Misenum.</stage>
-          <stage type="delivery" n="0.01" ana="#action-song" xml:id="sd1215.02">Music plays.</stage>
+          <stage type="sound" n="0.01" ana="#action-sound" xml:id="sd1215.02">Music plays.</stage>
           <stage type="entrance" who="#p-ad87e22c-a276-4b27-b11a-c0394555c838 #p-c64342aa-802c-4a93-8e53-27af3bc4f220" n="0.02" ana="#action-enter" xml:id="sd1215.03">Enter two or three Servants with a banquet.</stage>
           <sp who="#p-ad87e22c-a276-4b27-b11a-c0394555c838">
             <speaker>POM. 1. SERV.</speaker>
@@ -3912,7 +3921,7 @@
             <speaker>POM. 1. SERV.</speaker>
             <p n="7" xml:id="l1222">To be call’d into a huge sphere, and not to be seen to move in’t, are the holes where eyes should be, which pitifully disaster the cheeks.</p>
           </sp>
-          <stage type="sound entrance" who="#p-999727b9-7560-4262-bc6c-0d83e6010871 #p-0ad6bb94-5924-498c-8296-2af6e928eb6d #p-fc427f95-a3a5-46d7-8d1e-4c2b8eebe3da #p-555ce7ca-50c2-44ee-ac5f-84763e64fde8 #p-5f09c386-511a-4360-8dd4-7ee6335635c2 #p-991b178d-b707-4f8e-bcfc-3c347840f244 #p-c2a55ab1-027e-4a45-a87f-5c8d0de6a5bd #p-78e47aa1-ffec-44d3-be2a-8c1647a560ad #p-67746ea9-9a22-431f-b986-e196b3cbedc3 #p-77b2634f-1cbc-4797-85ba-b5808f11c19c" n="7.01" ana="#action-sound #action-enter" xml:id="sd1222.01">A sennet sounded. Enter Caesar, Antony, Pompey, Lepidus, Agrippa, Maecenas, Enobarbus, Menas, with other Captains.</stage>
+          <stage type="sound entrance" who="#p-999727b9-7560-4262-bc6c-0d83e6010871 #p-0ad6bb94-5924-498c-8296-2af6e928eb6d #p-fc427f95-a3a5-46d7-8d1e-4c2b8eebe3da #p-555ce7ca-50c2-44ee-ac5f-84763e64fde8 #p-5f09c386-511a-4360-8dd4-7ee6335635c2 #p-991b178d-b707-4f8e-bcfc-3c347840f244 #p-c2a55ab1-027e-4a45-a87f-5c8d0de6a5bd #p-78e47aa1-ffec-44d3-be2a-8c1647a560ad #p-67746ea9-9a22-431f-b986-e196b3cbedc3 #p-77b2634f-1cbc-4797-85ba-b5808f11c19c #p-70e14560-384b-420a-9440-b450ebcf0174" n="7.01" ana="#action-sound #action-enter" xml:id="sd1222.01">A sennet sounded. Enter Caesar, Antony, Pompey, Lepidus, Agrippa, Maecenas, Enobarbus, Menas, with other Captains.</stage>
           <sp who="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">
             <speaker>ANT.</speaker>
             <stage type="delivery" who="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d" toWhom="#p-999727b9-7560-4262-bc6c-0d83e6010871" n="7.02" ana="#action-speak" xml:id="sd1222.02">To Caesar.</stage>
@@ -4201,13 +4210,17 @@
             <l n="91" xml:id="l1322">The while I’ll place you, then the boy shall sing.</l>
             <l n="92" xml:id="l1323">The holding every man shall bear as loud</l>
             <l n="93" xml:id="l1324">As his strong sides can volley.</l>
-            <stage type="delivery" n="93.01" ana="#action-song" xml:id="sd1324.01">Music plays.</stage>
-            <stage type="business" who="#p-c2a55ab1-027e-4a45-a87f-5c8d0de6a5bd" n="93.02" ana="#action-action" xml:id="sd1324.02">Enobarbus places them hand in hand.</stage>
-            <stage type="delivery" who="#p-c2a55ab1-027e-4a45-a87f-5c8d0de6a5bd" n="93.03" ana="#action-song" xml:id="sd1324.03">The Song.</stage>
+          </sp>
+          <stage type="sound" n="93.01" ana="#action-sound" xml:id="sd1324.01">Music plays.</stage>
+          <stage type="business" who="#p-c2a55ab1-027e-4a45-a87f-5c8d0de6a5bd" n="93.02" ana="#action-action" xml:id="sd1324.02">Enobarbus places them hand in hand.</stage>
+          <stage type="delivery" who="#p-70e14560-384b-420a-9440-b450ebcf0174" n="93.03" ana="#action-song" xml:id="sd1324.03">The Song.</stage>
+          <sp who="#p-70e14560-384b-420a-9440-b450ebcf0174">
+            <speaker>BOY.</speaker>
             <l n="94" rend="indent(1)" ana="#lyric" xml:id="l1325">Come, thou monarch of the vine,</l>
             <l n="95" rend="indent(1)" ana="#lyric" xml:id="l1326">Plumpy Bacchus with pink eyne!</l>
             <l n="96" rend="indent(1)" ana="#lyric" xml:id="l1327">In thy fats our cares be drown’d;</l>
             <l n="97" rend="indent(1)" ana="#lyric" xml:id="l1328">With thy grapes our hairs be crown’d!</l>
+            <stage type="delivery" who="#p-999727b9-7560-4262-bc6c-0d83e6010871 #p-0ad6bb94-5924-498c-8296-2af6e928eb6d #p-fc427f95-a3a5-46d7-8d1e-4c2b8eebe3da #p-5f09c386-511a-4360-8dd4-7ee6335635c2 #p-991b178d-b707-4f8e-bcfc-3c347840f244 #p-c2a55ab1-027e-4a45-a87f-5c8d0de6a5bd #p-78e47aa1-ffec-44d3-be2a-8c1647a560ad #p-67746ea9-9a22-431f-b986-e196b3cbedc3" n="97.01" ana="#action-song" xml:id="sd1328.01">Others join.</stage>
             <l n="98" rend="indent(2)" ana="#lyric" xml:id="l1329">Cup us till the world go round!</l>
             <l n="99" rend="indent(2)" ana="#lyric" xml:id="l1330">Cup us till the world go round!</l>
           </sp>
@@ -4239,7 +4252,7 @@
           <sp who="#p-c2a55ab1-027e-4a45-a87f-5c8d0de6a5bd">
             <speaker>ENO.</speaker>
             <l n="110" rend="indent(5)" xml:id="l1344">Take heed you fall not.</l>
-            <stage type="exit" who="#p-999727b9-7560-4262-bc6c-0d83e6010871 #p-0ad6bb94-5924-498c-8296-2af6e928eb6d #p-fc427f95-a3a5-46d7-8d1e-4c2b8eebe3da #p-5f09c386-511a-4360-8dd4-7ee6335635c2 #p-991b178d-b707-4f8e-bcfc-3c347840f244 #p-67746ea9-9a22-431f-b986-e196b3cbedc3 #p-ad87e22c-a276-4b27-b11a-c0394555c838 #p-c64342aa-802c-4a93-8e53-27af3bc4f220" n="110.01" ana="#action-exit" xml:id="sd1344.01">Exeunt all but Enobarbus and Menas.</stage>
+            <stage type="exit" who="#p-999727b9-7560-4262-bc6c-0d83e6010871 #p-0ad6bb94-5924-498c-8296-2af6e928eb6d #p-fc427f95-a3a5-46d7-8d1e-4c2b8eebe3da #p-5f09c386-511a-4360-8dd4-7ee6335635c2 #p-991b178d-b707-4f8e-bcfc-3c347840f244 #p-67746ea9-9a22-431f-b986-e196b3cbedc3 #p-ad87e22c-a276-4b27-b11a-c0394555c838 #p-c64342aa-802c-4a93-8e53-27af3bc4f220 #p-70e14560-384b-420a-9440-b450ebcf0174" n="110.01" ana="#action-exit" xml:id="sd1344.01">Exeunt all but Enobarbus and Menas.</stage>
             <l n="111" xml:id="l1345">Menas, I’ll not on shore.</l>
           </sp>
           <sp who="#p-78e47aa1-ffec-44d3-be2a-8c1647a560ad">
@@ -4266,7 +4279,7 @@
         <div type="scene" n="3.1" xml:id="scene-3.1">
           <head>Scene 1</head>
           <stage type="setting">A plain in Syria.</stage>
-          <stage type="entrance" who="#p-c7b48140-89ee-4003-ba90-f4bf1da5876f #p-12e5cda4-9a02-4159-86b4-0d7840027d47" toWhom="#p-ad9159c2-8f68-4123-a771-fc64e2d3b01f" n="0.01" ana="#action-enter" xml:id="sd1351.02">Enter Ventidius as it were in triumph with Silius and other Romans, Officers, and Soldiers, the dead body of Pacorus borne before him.</stage>
+          <stage type="entrance" who="#p-c7b48140-89ee-4003-ba90-f4bf1da5876f #p-12e5cda4-9a02-4159-86b4-0d7840027d47 #p-31b60ba4-24c4-4e0e-ad7b-f3093624a4b4 #p-729fb90d-6725-49b6-b9f8-f9237df0a4a6 #p-b7338476-2d2a-4916-a736-974cea3a7609" toWhom="#p-ad9159c2-8f68-4123-a771-fc64e2d3b01f" n="0.01" ana="#action-enter" xml:id="sd1351.02">Enter Ventidius as it were in triumph with Silius and other Romans, Officers, and Soldiers, the dead body of Pacorus borne before him.</stage>
           <sp who="#p-c7b48140-89ee-4003-ba90-f4bf1da5876f">
             <speaker>VEN.</speaker>
             <l n="1" xml:id="l1352">Now, darting Parthia, art thou struck, and now</l>
@@ -4329,7 +4342,7 @@
             <l n="36" xml:id="l1391">The weight we must convey with ’s will permit,</l>
             <l n="37" xml:id="l1392">We shall appear before him. On, there, pass along!</l>
           </sp>
-          <stage type="exit" who="#p-c7b48140-89ee-4003-ba90-f4bf1da5876f #p-12e5cda4-9a02-4159-86b4-0d7840027d47" toWhom="#p-ad9159c2-8f68-4123-a771-fc64e2d3b01f" n="37.01" ana="#action-exit" xml:id="sd1392.01">Exeunt.</stage>
+          <stage type="exit" who="#p-c7b48140-89ee-4003-ba90-f4bf1da5876f #p-12e5cda4-9a02-4159-86b4-0d7840027d47 #p-31b60ba4-24c4-4e0e-ad7b-f3093624a4b4 #p-729fb90d-6725-49b6-b9f8-f9237df0a4a6 #p-b7338476-2d2a-4916-a736-974cea3a7609" toWhom="#p-ad9159c2-8f68-4123-a771-fc64e2d3b01f" n="37.01" ana="#action-exit" xml:id="sd1392.01">Exeunt.</stage>
         </div>
         <div type="scene" n="3.2" xml:id="scene-3.2">
           <head>Scene 2</head>
@@ -6483,7 +6496,7 @@
             <l n="23" xml:id="l2364">And at the port expect you.</l>
           </sp>
           <stage type="sound" n="23.01" ana="#action-sound" xml:id="sd2364.01">Shout. Trumpets flourish.</stage>
-          <stage type="entrance" who="#p-b6e1f2b9-2b6d-482e-8fac-aa11a65469f6" n="23.02" ana="#action-enter" xml:id="sd2364.02">Enter Captain of Antony’s Army, Captains and Soldiers.</stage>
+          <stage type="entrance" who="#p-b6e1f2b9-2b6d-482e-8fac-aa11a65469f6 #p-dd9c04e5-a2fc-42b4-99c8-5ad7a35235f1 #p-12e5e663-43af-4894-9186-d8f31c47d64e #p-6560de69-c61a-4ef6-8cc7-b317e1d51629 #p-a5c69f54-4064-4780-8933-208a121205e4" n="23.02" ana="#action-enter" xml:id="sd2364.02">Enter Captain of Antony’s Army, Captains and Soldiers.</stage>
           <sp who="#p-b6e1f2b9-2b6d-482e-8fac-aa11a65469f6">
             <speaker>CAPT. ANT. ARMY.</speaker>
             <l n="24" xml:id="l2365">The morn is fair. Good morrow, general.</l>
@@ -6505,7 +6518,7 @@
             <l n="33" xml:id="l2375">Now like a man of steel. You that will fight,</l>
             <l n="34" xml:id="l2376">Follow me close, I’ll bring you to’t. <foreign xml:lang="fr">Adieu</foreign>.</l>
           </sp>
-          <stage type="exit" who="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d #p-6ec31768-d7bb-4217-8323-40575d62a62c #p-5568006d-92e1-46ab-aebd-8d1636d1d203 #p-b6e1f2b9-2b6d-482e-8fac-aa11a65469f6" n="34.01" ana="#action-exit" xml:id="sd2376.01">Exeunt Antony, Eros, Scarus, Captains, and Soldiers.</stage>
+          <stage type="exit" who="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d #p-6ec31768-d7bb-4217-8323-40575d62a62c #p-5568006d-92e1-46ab-aebd-8d1636d1d203 #p-b6e1f2b9-2b6d-482e-8fac-aa11a65469f6 #p-dd9c04e5-a2fc-42b4-99c8-5ad7a35235f1 #p-12e5e663-43af-4894-9186-d8f31c47d64e #p-6560de69-c61a-4ef6-8cc7-b317e1d51629 #p-a5c69f54-4064-4780-8933-208a121205e4" n="34.01" ana="#action-exit" xml:id="sd2376.01">Exeunt Antony, Eros, Scarus, Captains, and Soldiers.</stage>
           <sp who="#p-b85b5843-8581-4976-ab2a-dabf91aa7055">
             <speaker>CHAR.</speaker>
             <l n="35" xml:id="l2377">Please you retire to your chamber?</l>
@@ -7275,7 +7288,7 @@
             <l n="103" xml:id="l2759">I learnt of thee. How, not dead? Not dead?</l>
             <l n="104" xml:id="l2760">The guard, ho! O, dispatch me!</l>
           </sp>
-          <stage type="entrance" who="#p-95513a58-c9dc-4973-990f-b1540df34b3a #p-554f1d59-40e4-478e-a6a2-8b0112db736c #p-8f90de6e-3db6-4818-a834-e61f7895c700 #p-60ff8faa-0e6c-48bf-ae18-3ae906574a40" n="104.01" ana="#action-enter" xml:id="sd2760.01">Enter Decretas and Antony’s First Guardsman.</stage>
+          <stage type="entrance" who="#p-95513a58-c9dc-4973-990f-b1540df34b3a #p-554f1d59-40e4-478e-a6a2-8b0112db736c #p-8f90de6e-3db6-4818-a834-e61f7895c700 #p-60ff8faa-0e6c-48bf-ae18-3ae906574a40" n="104.01" ana="#action-enter" xml:id="sd2760.01">Enter Decretas and Antony’s Guardsmen.</stage>
           <sp who="#p-554f1d59-40e4-478e-a6a2-8b0112db736c">
             <speaker>ANT. 1. GUARD.</speaker>
             <l n="104" rend="indent(7)" xml:id="l2761">What’s the noise?</l>
@@ -7313,7 +7326,7 @@
             <speaker>ANT. 3. GUARD.</speaker>
             <l n="110" xml:id="l2770">Nor any one.</l>
           </sp>
-          <stage type="exit" who="#p-60ff8faa-0e6c-48bf-ae18-3ae906574a40" n="110.01" ana="#action-exit" xml:id="sd2770.01">Exeunt Antony’s Third Guardsman.</stage>
+          <stage type="exit" who="#p-554f1d59-40e4-478e-a6a2-8b0112db736c #p-8f90de6e-3db6-4818-a834-e61f7895c700 #p-60ff8faa-0e6c-48bf-ae18-3ae906574a40" n="110.01" ana="#action-exit" xml:id="sd2770.01">Exeunt Antony’s Guardsmen.</stage>
           <sp who="#p-95513a58-c9dc-4973-990f-b1540df34b3a">
             <speaker>DEC.</speaker>
             <l n="111" xml:id="l2771">Thy death and fortunes bid thy followers fly.</l>
@@ -7377,7 +7390,7 @@
             <l n="129" xml:id="l2794">What ho! The Emperor’s guard! The guard, what ho!</l>
             <l n="130" xml:id="l2795">Come, your lord calls!</l>
           </sp>
-          <stage type="entrance" who="#p-60ff8faa-0e6c-48bf-ae18-3ae906574a40" n="130.01" ana="#action-enter" xml:id="sd2795.01">Enter four or five of the Guard of Antony.</stage>
+          <stage type="entrance" who="#p-554f1d59-40e4-478e-a6a2-8b0112db736c #p-8f90de6e-3db6-4818-a834-e61f7895c700 #p-60ff8faa-0e6c-48bf-ae18-3ae906574a40" n="130.01" ana="#action-enter" xml:id="sd2795.01">Enter four or five of the Guard of Antony.</stage>
           <sp who="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d">
             <speaker>ANT.</speaker>
             <l n="131" xml:id="l2796">Bear me, good friends, where Cleopatra bides,</l>
@@ -7406,7 +7419,7 @@
         <div type="scene" n="4.15" xml:id="scene-4.15">
           <head>Scene 15</head>
           <stage type="setting">Alexandria. Another room in a monument in Cleopatra’s palace.</stage>
-          <stage type="entrance" who="#p-98a6928c-ca59-4d79-a7c6-7190a7f12823 #p-b85b5843-8581-4976-ab2a-dabf91aa7055 #p-2c0b9f42-e860-4fde-96c5-9e288148127f" n="0.01" ana="#action-enter" xml:id="sd2806.02">Enter Cleopatra and her maids aloft, with Charmian and Iras.</stage>
+          <stage type="entrance" who="#p-98a6928c-ca59-4d79-a7c6-7190a7f12823 #p-22c23607-711c-41fc-88c0-3c3c0ca69156 #p-b85b5843-8581-4976-ab2a-dabf91aa7055 #p-2c0b9f42-e860-4fde-96c5-9e288148127f" n="0.01" ana="#action-enter" xml:id="sd2806.02">Enter Cleopatra and her maids aloft, with Charmian and Iras.</stage>
           <sp who="#p-98a6928c-ca59-4d79-a7c6-7190a7f12823">
             <speaker>CLEO.</speaker>
             <l n="1" xml:id="l2807">O Charmian, I will never go from hence.</l>
@@ -7601,7 +7614,7 @@
             <l n="90" ana="#rhyme" xml:id="l2910">Ah, women, women! Come, we have no friend</l>
             <l n="91" ana="#rhyme" xml:id="l2911">But resolution and the briefest end.</l>
           </sp>
-          <stage type="exit" who="#p-98a6928c-ca59-4d79-a7c6-7190a7f12823 #p-b85b5843-8581-4976-ab2a-dabf91aa7055 #p-2c0b9f42-e860-4fde-96c5-9e288148127f #p-d5491e78-8d5a-45e0-8140-5203e82e1070 #p-554f1d59-40e4-478e-a6a2-8b0112db736c #p-8f90de6e-3db6-4818-a834-e61f7895c700 #p-60ff8faa-0e6c-48bf-ae18-3ae906574a40" toWhom="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d" n="91.01" ana="#action-exit" xml:id="sd2911.01">Exeunt, those above bearing off Antony’s body.</stage>
+          <stage type="exit" who="#p-98a6928c-ca59-4d79-a7c6-7190a7f12823 #p-22c23607-711c-41fc-88c0-3c3c0ca69156 #p-b85b5843-8581-4976-ab2a-dabf91aa7055 #p-2c0b9f42-e860-4fde-96c5-9e288148127f #p-d5491e78-8d5a-45e0-8140-5203e82e1070 #p-554f1d59-40e4-478e-a6a2-8b0112db736c #p-8f90de6e-3db6-4818-a834-e61f7895c700 #p-60ff8faa-0e6c-48bf-ae18-3ae906574a40" toWhom="#p-0ad6bb94-5924-498c-8296-2af6e928eb6d" n="91.01" ana="#action-exit" xml:id="sd2911.01">Exeunt, those above bearing off Antony’s body.</stage>
         </div>
       </div>
       <div type="act" n="5" xml:id="act-5">
@@ -8045,7 +8058,7 @@
             <speaker>DOL.</speaker>
             <l n="110" xml:id="l3135">Madam, he will, I know’t.</l>
           </sp>
-          <stage type="business" n="110.01" ana="#action-action" xml:id="sd3135.01">Flourish.</stage>
+          <stage type="sound" n="110.01" ana="#action-sound" xml:id="sd3135.01">Flourish.</stage>
           <stage type="entrance" who="#p-9116f202-bb69-4586-872b-115a2a51ad9b #p-999727b9-7560-4262-bc6c-0d83e6010871 #p-fa7f4540-7294-49b6-aca2-0a23ecd85b6a #p-991b178d-b707-4f8e-bcfc-3c347840f244 #p-74c2de8d-faa8-4ee2-9c0a-6237dd28e988" n="110.02" ana="#action-enter" xml:id="sd3135.02">Enter Proculeius, Caesar, Gallus, Maecenas, and others of his Train, Seleucus following.</stage>
           <sp who="#p-991b178d-b707-4f8e-bcfc-3c347840f244 #p-9116f202-bb69-4586-872b-115a2a51ad9b #p-fa7f4540-7294-49b6-aca2-0a23ecd85b6a">
             <speaker>ALL CAES. TRAIN.</speaker>
@@ -8217,13 +8230,13 @@
             <speaker>CAES.</speaker>
             <l n="191" rend="indent(5)" xml:id="l3226">Not so. <foreign xml:lang="fr">Adieu</foreign>.</l>
           </sp>
-          <stage type="exit" who="#p-999727b9-7560-4262-bc6c-0d83e6010871 #p-991b178d-b707-4f8e-bcfc-3c347840f244 #p-9116f202-bb69-4586-872b-115a2a51ad9b #p-fa7f4540-7294-49b6-aca2-0a23ecd85b6a #p-ac2dfead-35fc-4df1-85a3-d3a1562af170" n="191.01" ana="#action-exit" xml:id="sd3226.01">Flourish. Exeunt Caesar and his Train.</stage>
+          <stage type="exit" who="#p-999727b9-7560-4262-bc6c-0d83e6010871 #p-9116f202-bb69-4586-872b-115a2a51ad9b #p-fa7f4540-7294-49b6-aca2-0a23ecd85b6a #p-991b178d-b707-4f8e-bcfc-3c347840f244 #p-ac2dfead-35fc-4df1-85a3-d3a1562af170" n="191.01" ana="#action-exit" xml:id="sd3226.01">Flourish. Exeunt Caesar and his Train.</stage>
           <sp who="#p-98a6928c-ca59-4d79-a7c6-7190a7f12823">
             <speaker>CLEO.</speaker>
             <l n="192" xml:id="l3227">He words me, girls, he words me, that I should not</l>
             <l n="193" xml:id="l3228">Be noble to myself. But hark thee, Charmian.</l>
           </sp>
-          <stage type="business" who="#p-98a6928c-ca59-4d79-a7c6-7190a7f12823" n="193.01" ana="#action-action" xml:id="sd3228.01">Whispers Charmian.</stage>
+          <stage type="delivery" who="#p-b85b5843-8581-4976-ab2a-dabf91aa7055" toWhom="#p-98a6928c-ca59-4d79-a7c6-7190a7f12823" n="193.01" ana="#action-speak" xml:id="sd3228.01">Whispers Charmian.</stage>
           <sp who="#p-2c0b9f42-e860-4fde-96c5-9e288148127f">
             <speaker>IRAS.</speaker>
             <l n="194" xml:id="l3229">Finish, good lady, the bright day is done,</l>
@@ -8350,7 +8363,7 @@
             <l n="241" xml:id="l3290">I am marble-constant; now the fleeting moon</l>
             <l n="242" xml:id="l3291">No planet is of mine.</l>
           </sp>
-          <stage type="entrance" who="#p-b504d956-66a8-410c-846c-68ff9e8cf901 #p-3caf960c-1f4a-4aaf-a518-a7aa80e75393" n="242.01" ana="#action-enter" xml:id="sd3291.01">Enter First Roman Guard and Clown with a basket.</stage>
+          <stage type="entrance" who="#p-b504d956-66a8-410c-846c-68ff9e8cf901 #p-3caf960c-1f4a-4aaf-a518-a7aa80e75393" toWhom="#p-82694254-db35-45ab-91ba-25f67655412d" n="242.01" ana="#action-enter" xml:id="sd3291.01">Enter First Roman Guard and Clown with a basket.</stage>
           <sp who="#p-b504d956-66a8-410c-846c-68ff9e8cf901">
             <speaker>1. ROM. GUARD.</speaker>
             <l n="242" rend="indent(5)" xml:id="l3292">This is the man.</l>
@@ -8460,7 +8473,7 @@
             <l n="282" xml:id="l3333">If she first meet the curled Antony,</l>
             <l n="283" xml:id="l3334">He’ll make demand of her, and spend that kiss</l>
             <l n="284" xml:id="l3335">Which is my heaven to have. Come, thou mortal wretch,</l>
-            <stage type="business" who="#p-98a6928c-ca59-4d79-a7c6-7190a7f12823" n="284.01" ana="#action-action" xml:id="sd3335.01">To an asp, which she applies to her breast.</stage>
+            <stage type="business" who="#p-98a6928c-ca59-4d79-a7c6-7190a7f12823" toWhom="#p-82694254-db35-45ab-91ba-25f67655412d" n="284.01" ana="#action-action" xml:id="sd3335.01">To an asp, which she applies to her breast.</stage>
             <l n="285" xml:id="l3336">With thy sharp teeth this knot intrinsicate</l>
             <l n="286" xml:id="l3337">Of life at once untie. Poor venomous fool,</l>
             <l n="287" xml:id="l3338">Be angry, and dispatch. O, couldst thou speak,</l>
@@ -8485,7 +8498,7 @@
             <speaker>CLEO.</speaker>
             <l n="292" xml:id="l3346">As sweet as balm, as soft as air, as gentle⁠—</l>
             <l n="293" xml:id="l3347">O Antony!—Nay, I will take thee too:</l>
-            <stage type="business" who="#p-98a6928c-ca59-4d79-a7c6-7190a7f12823" n="293.01" ana="#action-action" xml:id="sd3347.01">Applying another asp to her arm.</stage>
+            <stage type="business" who="#p-98a6928c-ca59-4d79-a7c6-7190a7f12823" toWhom="#p-82694254-db35-45ab-91ba-25f67655412d" n="293.01" ana="#action-action" xml:id="sd3347.01">Applying another asp to her arm.</stage>
             <l n="294" xml:id="l3348">What should I stay⁠—</l>
           </sp>
           <stage type="business" who="#p-98a6928c-ca59-4d79-a7c6-7190a7f12823" n="294.01" ana="#action-death" xml:id="sd3348.01">Dies.</stage>
@@ -8514,7 +8527,7 @@
           <sp who="#p-b85b5843-8581-4976-ab2a-dabf91aa7055">
             <speaker>CHAR.</speaker>
             <l n="302" rend="indent(4)" xml:id="l3358">Too slow a messenger.</l>
-            <stage type="business" who="#p-b85b5843-8581-4976-ab2a-dabf91aa7055" n="302.01" ana="#action-action" xml:id="sd3358.01">Applies an asp.</stage>
+            <stage type="business" who="#p-b85b5843-8581-4976-ab2a-dabf91aa7055" toWhom="#p-82694254-db35-45ab-91ba-25f67655412d" n="302.01" ana="#action-action" xml:id="sd3358.01">Applies an asp.</stage>
             <l n="303" xml:id="l3359">O, come apace, dispatch! I partly feel thee.</l>
           </sp>
           <sp who="#p-b504d956-66a8-410c-846c-68ff9e8cf901">
@@ -8552,7 +8565,7 @@
             <l n="312" xml:id="l3370">To see perform’d the dreaded act which thou</l>
             <l n="313" xml:id="l3371">So sought’st to hinder.</l>
           </sp>
-          <stage type="entrance" who="#p-999727b9-7560-4262-bc6c-0d83e6010871 #p-991b178d-b707-4f8e-bcfc-3c347840f244 #p-9116f202-bb69-4586-872b-115a2a51ad9b #p-fa7f4540-7294-49b6-aca2-0a23ecd85b6a" n="313.01" ana="#action-enter" xml:id="sd3371.01">Enter Caesar and all his Train, marching.</stage>
+          <stage type="entrance" who="#p-999727b9-7560-4262-bc6c-0d83e6010871 #p-9116f202-bb69-4586-872b-115a2a51ad9b #p-fa7f4540-7294-49b6-aca2-0a23ecd85b6a #p-991b178d-b707-4f8e-bcfc-3c347840f244" n="313.01" ana="#action-enter" xml:id="sd3371.01">Enter Caesar and all his Train, marching.</stage>
           <sp who="#p-991b178d-b707-4f8e-bcfc-3c347840f244 #p-9116f202-bb69-4586-872b-115a2a51ad9b #p-fa7f4540-7294-49b6-aca2-0a23ecd85b6a">
             <speaker>ALL CAES. TRAIN.</speaker>
             <l n="314" xml:id="l3372">A way there, a way for Caesar!</l>

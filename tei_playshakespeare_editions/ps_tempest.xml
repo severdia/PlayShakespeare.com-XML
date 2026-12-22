@@ -33,14 +33,14 @@
         </respStmt>
       </titleStmt>
       <editionStmt>
-        <edition n="6.0">PlayShakespeare.com edition</edition>
+        <edition n="6.2">PlayShakespeare.com edition</edition>
       </editionStmt>
       <publicationStmt>
         <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
         <address>
           <addrLine><email>william at playshakespeare.com</email></addrLine>
         </address>
-        <date from="2005" to="2026">2005-2026</date>
+        <date from="2005" to="2027">2005-2027</date>
         <availability status="free">
           <licence>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</licence>
         </availability>
@@ -64,6 +64,9 @@
           </category>
           <category xml:id="action-aside">
             <catDesc>action-aside</catDesc>
+          </category>
+          <category xml:id="action-dance">
+            <catDesc>action-dance</catDesc>
           </category>
           <category xml:id="action-enter">
             <catDesc>action-enter</catDesc>
@@ -185,13 +188,17 @@
             <persName type="full">Shapes</persName>
             <persName type="speechPrefix">SHAPES.</persName>
           </person>
-          <person gender="male" xml:id="p-bd7d55f8-f4dc-49ab-b39d-e5af903ad5e5">
+          <person gender="female" xml:id="p-bd7d55f8-f4dc-49ab-b39d-e5af903ad5e5">
             <persName type="full">Nymphs</persName>
             <persName type="speechPrefix">NYMPHS.</persName>
           </person>
           <person gender="male" xml:id="p-1e900c07-58ae-450b-8297-b2cf72430868">
             <persName type="full">Reapers</persName>
             <persName type="speechPrefix">REAPERS.</persName>
+          </person>
+          <person gender="male" xml:id="p-24da541a-02d6-4d08-9332-cacc8693f00e">
+            <persName type="full">Spirits</persName>
+            <persName type="speechPrefix">SPIRITS.</persName>
           </person>
         </listPerson>
       </particDesc>
@@ -201,14 +208,14 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-1.1" xml:id="meta-scene-1.1">
         <note type="sceneMetadata">
-          <persName ref="#p-e24e45c8-73cd-4429-b946-b531db701123">Ship-Master</persName>
           <persName ref="#p-2ffa06dc-8d8e-4cb4-999a-41a9c94cc0e8">Boatswain</persName>
-          <persName ref="#p-5a678060-cc07-406b-8971-226c80b792be">Mariners</persName>
           <persName ref="#p-264bcb37-1434-44cb-8d1d-e2b7ac2dfb89">Alonso</persName>
           <persName ref="#p-4abfca5a-34ec-42a8-aad5-327d1630b84a">Sebastian</persName>
           <persName ref="#p-85733ade-17e5-42c2-b80c-40464c866622">Antonio</persName>
           <persName ref="#p-4362222e-7ae0-414f-8619-456ba5bd0e70">Ferdinand</persName>
           <persName ref="#p-9e7f813c-619b-4713-909c-3c99f8ecce65">Gonzalo</persName>
+          <persName ref="#p-e24e45c8-73cd-4429-b946-b531db701123">Ship-Master</persName>
+          <persName ref="#p-5a678060-cc07-406b-8971-226c80b792be">Mariners</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -230,9 +237,9 @@
           <persName ref="#p-4abfca5a-34ec-42a8-aad5-327d1630b84a">Sebastian</persName>
           <persName ref="#p-85733ade-17e5-42c2-b80c-40464c866622">Antonio</persName>
           <persName ref="#p-9e7f813c-619b-4713-909c-3c99f8ecce65">Gonzalo</persName>
+          <persName ref="#p-b43a328e-6196-464b-9002-6f9ee6cb5ab5">Ariel</persName>
           <persName ref="#p-47cfe209-2c11-4811-b12a-6108316e43f6">Adrian</persName>
           <persName ref="#p-d1caa66a-3c3d-4186-af31-7a9a39f7b3d8">Francisco</persName>
-          <persName ref="#p-b43a328e-6196-464b-9002-6f9ee6cb5ab5">Ariel</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -248,9 +255,9 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-3.1" xml:id="meta-scene-3.1">
         <note type="sceneMetadata">
+          <persName ref="#p-643e8ded-2a78-42f4-a389-6834c9d1d72a">Prospero</persName>
           <persName ref="#p-4362222e-7ae0-414f-8619-456ba5bd0e70">Ferdinand</persName>
           <persName ref="#p-ebc90147-02ce-449d-acef-94f89aa36c24">Miranda</persName>
-          <persName ref="#p-643e8ded-2a78-42f4-a389-6834c9d1d72a">Prospero</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -267,15 +274,15 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-3.3" xml:id="meta-scene-3.3">
         <note type="sceneMetadata">
+          <persName ref="#p-643e8ded-2a78-42f4-a389-6834c9d1d72a">Prospero</persName>
           <persName ref="#p-264bcb37-1434-44cb-8d1d-e2b7ac2dfb89">Alonso</persName>
           <persName ref="#p-4abfca5a-34ec-42a8-aad5-327d1630b84a">Sebastian</persName>
           <persName ref="#p-85733ade-17e5-42c2-b80c-40464c866622">Antonio</persName>
           <persName ref="#p-9e7f813c-619b-4713-909c-3c99f8ecce65">Gonzalo</persName>
+          <persName ref="#p-b43a328e-6196-464b-9002-6f9ee6cb5ab5">Ariel</persName>
           <persName ref="#p-47cfe209-2c11-4811-b12a-6108316e43f6">Adrian</persName>
           <persName ref="#p-d1caa66a-3c3d-4186-af31-7a9a39f7b3d8">Francisco</persName>
-          <persName ref="#p-643e8ded-2a78-42f4-a389-6834c9d1d72a">Prospero</persName>
           <persName ref="#p-4c26534c-6733-4990-8c25-3a03f0fc1f61">Shapes</persName>
-          <persName ref="#p-b43a328e-6196-464b-9002-6f9ee6cb5ab5">Ariel</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -289,11 +296,12 @@
           <persName ref="#p-1df54765-894f-499a-9016-e8469e351b9c">Iris</persName>
           <persName ref="#p-7c0e5b29-f29a-4a53-b21f-7477ba8ca769">Juno</persName>
           <persName ref="#p-98c1c46d-0482-4c94-8bff-addaea6fcdbd">Ceres</persName>
-          <persName ref="#p-bd7d55f8-f4dc-49ab-b39d-e5af903ad5e5">Nymphs</persName>
-          <persName ref="#p-1e900c07-58ae-450b-8297-b2cf72430868">Reapers</persName>
           <persName ref="#p-cee716b4-f94d-4eb2-a55a-69cc51b26d87">Caliban</persName>
           <persName ref="#p-f10be947-b754-4c98-b396-376cf91ab9cf">Stephano</persName>
           <persName ref="#p-8d559d58-b719-4e94-9a42-9816f61c1bc2">Trinculo</persName>
+          <persName ref="#p-bd7d55f8-f4dc-49ab-b39d-e5af903ad5e5">Nymphs</persName>
+          <persName ref="#p-1e900c07-58ae-450b-8297-b2cf72430868">Reapers</persName>
+          <persName ref="#p-24da541a-02d6-4d08-9332-cacc8693f00e">Spirits</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -306,20 +314,20 @@
           <persName ref="#p-9e7f813c-619b-4713-909c-3c99f8ecce65">Gonzalo</persName>
           <persName ref="#p-4abfca5a-34ec-42a8-aad5-327d1630b84a">Sebastian</persName>
           <persName ref="#p-85733ade-17e5-42c2-b80c-40464c866622">Antonio</persName>
-          <persName ref="#p-47cfe209-2c11-4811-b12a-6108316e43f6">Adrian</persName>
-          <persName ref="#p-d1caa66a-3c3d-4186-af31-7a9a39f7b3d8">Francisco</persName>
           <persName ref="#p-4362222e-7ae0-414f-8619-456ba5bd0e70">Ferdinand</persName>
           <persName ref="#p-ebc90147-02ce-449d-acef-94f89aa36c24">Miranda</persName>
-          <persName ref="#p-e24e45c8-73cd-4429-b946-b531db701123">Master of a Ship</persName>
           <persName ref="#p-2ffa06dc-8d8e-4cb4-999a-41a9c94cc0e8">Boatswain</persName>
           <persName ref="#p-cee716b4-f94d-4eb2-a55a-69cc51b26d87">Caliban</persName>
           <persName ref="#p-f10be947-b754-4c98-b396-376cf91ab9cf">Stephano</persName>
           <persName ref="#p-8d559d58-b719-4e94-9a42-9816f61c1bc2">Trinculo</persName>
+          <persName ref="#p-47cfe209-2c11-4811-b12a-6108316e43f6">Adrian</persName>
+          <persName ref="#p-d1caa66a-3c3d-4186-af31-7a9a39f7b3d8">Francisco</persName>
+          <persName ref="#p-e24e45c8-73cd-4429-b946-b531db701123">Master of a Ship</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
-      <annotation target="#epilogue-2245" xml:id="meta-epilogue-2245">
+      <annotation target="#epilogue-2246" xml:id="meta-epilogue-2246">
         <note type="sceneMetadata">
           <persName ref="#p-643e8ded-2a78-42f4-a389-6834c9d1d72a">Prospero</persName>
         </note>
@@ -410,10 +418,14 @@
           <role gender="male">Shapes</role>
         </castItem>
         <castItem corresp="#p-bd7d55f8-f4dc-49ab-b39d-e5af903ad5e5">
-          <role gender="male">Nymphs</role>
+          <role gender="female">Nymphs</role>
         </castItem>
         <castItem corresp="#p-1e900c07-58ae-450b-8297-b2cf72430868">
           <role gender="male">Reapers</role>
+        </castItem>
+        <castItem corresp="#p-24da541a-02d6-4d08-9332-cacc8693f00e">
+          <role gender="male">Spirits</role>
+          <roleDesc>Spirits are Prospero’s servants, who take the shape of hunting dogs to chase Caliban, Stephano and Trinculo.</roleDesc>
         </castItem>
       </castList>
     </front>
@@ -564,7 +576,7 @@
         </div>
         <div type="scene" n="1.2" xml:id="scene-1.2">
           <head>Scene 2</head>
-          <stage type="setting">The island. Before Prospero’s cell.</stage>
+          <stage type="setting">Before Prospero’s cell.</stage>
           <stage type="entrance" who="#p-643e8ded-2a78-42f4-a389-6834c9d1d72a #p-ebc90147-02ce-449d-acef-94f89aa36c24" n="0.01" ana="#action-enter" xml:id="sd38.02">Enter Prospero and Miranda.</stage>
           <sp who="#p-ebc90147-02ce-449d-acef-94f89aa36c24">
             <speaker>MIR.</speaker>
@@ -1328,7 +1340,7 @@
             <l n="385" rend="indent(1)" ana="#lyric" xml:id="l487">Bow-wow.</l>
             <l n="386" rend="indent(1)" ana="#lyric" xml:id="l488">Hark, hark, I hear</l>
             <l n="387" rend="indent(1)" ana="#lyric" xml:id="l489">The strain of strutting chanticleer:</l>
-            <stage type="sound" n="387.01" ana="#action-sound" xml:id="sd489.01">Cry within.</stage>
+            <stage type="delivery" n="387.01" ana="#action-speak #offstage" xml:id="sd489.01">Cry within.</stage>
             <l n="388" rend="indent(1)" ana="#lyric" xml:id="l490">Cock-a-diddle-dow.</l>
           </sp>
           <sp who="#p-4362222e-7ae0-414f-8619-456ba5bd0e70">
@@ -2474,7 +2486,7 @@
             <stage type="sound" n="19.01" ana="#action-sound" xml:id="sd989.01">Thunder.</stage>
             <p n="20" xml:id="l990">Alas, the storm is come again! My best way is to creep under his gaberdine; there is no other shelter hereabout. Misery acquaints a man with strange bedfellows; I will here shroud till the dregs of the storm be past.</p>
           </sp>
-          <stage type="entrance" who="#p-f10be947-b754-4c98-b396-376cf91ab9cf" n="20.01" ana="#action-enter" xml:id="sd990.01">Enter Stephano, singing, a bottle in his hand.</stage>
+          <stage type="entrance delivery" who="#p-f10be947-b754-4c98-b396-376cf91ab9cf" n="20.01" ana="#action-enter #action-song" xml:id="sd990.01">Enter Stephano, singing, a bottle in his hand.</stage>
           <sp who="#p-f10be947-b754-4c98-b396-376cf91ab9cf">
             <speaker>STE.</speaker>
             <l n="21" rend="indent(1)" ana="#lyric" xml:id="l991">“I shall no more to sea, to sea,</l>
@@ -2677,7 +2689,7 @@
           </sp>
           <sp who="#p-cee716b4-f94d-4eb2-a55a-69cc51b26d87">
             <speaker>CAL.</speaker>
-            <stage type="business" who="#p-cee716b4-f94d-4eb2-a55a-69cc51b26d87" n="89.01" ana="#action-action" xml:id="sd1059.01">Sings drunkenly.</stage>
+            <stage type="delivery" who="#p-cee716b4-f94d-4eb2-a55a-69cc51b26d87" n="89.01" ana="#action-song" xml:id="sd1059.01">Sings drunkenly.</stage>
             <l n="90" rend="indent(1)" ana="#lyric" xml:id="l1060">Farewell, master; farewell, farewell!</l>
           </sp>
           <sp who="#p-8d559d58-b719-4e94-9a42-9816f61c1bc2">
@@ -3154,7 +3166,7 @@
             <speaker>CAL.</speaker>
             <p n="85" xml:id="l1272">That’s not the tune.</p>
           </sp>
-          <stage type="delivery" who="#p-b43a328e-6196-464b-9002-6f9ee6cb5ab5" n="85.01" ana="#action-song" xml:id="sd1272.01">Ariel plays the tune on a tabor and pipe.</stage>
+          <stage type="sound" who="#p-b43a328e-6196-464b-9002-6f9ee6cb5ab5" n="85.01" ana="#action-sound" xml:id="sd1272.01">Ariel plays the tune on a tabor and pipe.</stage>
           <sp who="#p-f10be947-b754-4c98-b396-376cf91ab9cf">
             <speaker>STE.</speaker>
             <p n="86" xml:id="l1273">What is this same?</p>
@@ -3268,7 +3280,7 @@
             <stage type="delivery" who="#p-4abfca5a-34ec-42a8-aad5-327d1630b84a" toWhom="#p-85733ade-17e5-42c2-b80c-40464c866622" n="17.01" ana="#action-aside" xml:id="sd1314.01">Aside to Antonio.</stage>
             <l n="17" rend="indent(5)" xml:id="l1315">I say tonight. No more.</l>
           </sp>
-          <stage type="delivery" n="17.02" ana="#action-song" xml:id="sd1315.01">Solemn and strange music.</stage>
+          <stage type="sound" n="17.02" ana="#action-sound" xml:id="sd1315.01">Solemn and strange music.</stage>
           <stage type="entrance" who="#p-643e8ded-2a78-42f4-a389-6834c9d1d72a" n="17.03" ana="#action-enter" xml:id="sd1315.02">Prospero on the top, invisible.</stage>
           <sp who="#p-264bcb37-1434-44cb-8d1d-e2b7ac2dfb89">
             <speaker>ALON.</speaker>
@@ -3278,7 +3290,7 @@
             <speaker>GON.</speaker>
             <l n="19" xml:id="l1317">Marvelous sweet music!</l>
           </sp>
-          <stage type="entrance business exit" n="19.01" ana="#action-enter #action-action #action-exit" xml:id="sd1317.01">Enter several strange Shapes, bringing in a banquet; and dance about it with gentle actions of salutations; and inviting the King, etc., to eat, they depart.</stage>
+          <stage type="entrance business exit" who="#p-4c26534c-6733-4990-8c25-3a03f0fc1f61" n="19.01" ana="#action-enter #action-action #action-exit" xml:id="sd1317.01">Enter several strange Shapes, bringing in a banquet; and dance about it with gentle actions of salutations; and inviting the King, etc., to eat, they depart.</stage>
           <sp who="#p-264bcb37-1434-44cb-8d1d-e2b7ac2dfb89">
             <speaker>ALON.</speaker>
             <l n="20" xml:id="l1318">Give us kind keepers, heavens! What were these?</l>
@@ -3395,7 +3407,7 @@
             <l n="81" xml:id="l1388">Upon your heads—is nothing but heart’s sorrow,</l>
             <l n="82" xml:id="l1389">And a clear life ensuing.</l>
           </sp>
-          <stage type="exit entrance" who="#p-b43a328e-6196-464b-9002-6f9ee6cb5ab5" n="82.01" ana="#action-exit #action-enter #action-exit" xml:id="sd1389.01">He vanishes in thunder; then, to soft music, enter the Shapes again, and dance, with mocks and mows, and carrying out the table.</stage>
+          <stage type="exit entrance" who="#p-b43a328e-6196-464b-9002-6f9ee6cb5ab5 #p-4c26534c-6733-4990-8c25-3a03f0fc1f61" n="82.01" ana="#action-exit #action-enter #action-exit" xml:id="sd1389.01">He vanishes in thunder; then, to soft music, enter the Shapes again, and dance, with mocks and mows, and carrying out the table.</stage>
           <sp who="#p-643e8ded-2a78-42f4-a389-6834c9d1d72a">
             <speaker>PROS.</speaker>
             <l n="83" xml:id="l1390">Bravely the figure of this harpy hast thou</l>
@@ -3573,7 +3585,7 @@
             <l n="58" xml:id="l1485">Rather than want a spirit. Appear, and pertly!</l>
             <l n="59" xml:id="l1486">No tongue! All eyes! Be silent.</l>
           </sp>
-          <stage type="delivery" n="59.01" ana="#action-song" xml:id="sd1486.01">Soft music.</stage>
+          <stage type="sound" n="59.01" ana="#action-sound" xml:id="sd1486.01">Soft music.</stage>
           <stage type="entrance" who="#p-1df54765-894f-499a-9016-e8469e351b9c" n="59.02" ana="#action-enter" xml:id="sd1486.02">Enter Iris.</stage>
           <sp who="#p-1df54765-894f-499a-9016-e8469e351b9c">
             <speaker>IRIS.</speaker>
@@ -3648,7 +3660,7 @@
             <l n="104" xml:id="l1534">To bless this twain, that they may prosperous be,</l>
             <l n="105" xml:id="l1535">And honor’d in their issue.</l>
           </sp>
-          <stage type="delivery" who="#p-1df54765-894f-499a-9016-e8469e351b9c #p-98c1c46d-0482-4c94-8bff-addaea6fcdbd #p-7c0e5b29-f29a-4a53-b21f-7477ba8ca769" n="105.01" ana="#action-song" xml:id="sd1535.01">They sing.</stage>
+          <stage type="delivery" who="#p-98c1c46d-0482-4c94-8bff-addaea6fcdbd #p-7c0e5b29-f29a-4a53-b21f-7477ba8ca769" n="105.01" ana="#action-song" xml:id="sd1535.01">They sing.</stage>
           <sp who="#p-7c0e5b29-f29a-4a53-b21f-7477ba8ca769">
             <speaker>JUNO.</speaker>
             <l n="106" rend="indent(1)" ana="#lyric" xml:id="l1536">Honor, riches, marriage-blessing,</l>
@@ -3685,7 +3697,7 @@
             <l n="123" xml:id="l1555">So rare a wond’red father and a wise</l>
             <l n="124" xml:id="l1556">Makes this place Paradise.</l>
           </sp>
-          <stage type="business exit" who="#p-98c1c46d-0482-4c94-8bff-addaea6fcdbd #p-7c0e5b29-f29a-4a53-b21f-7477ba8ca769" toWhom="#p-1df54765-894f-499a-9016-e8469e351b9c" n="124.01" ana="#action-action #action-exit" xml:id="sd1556.01">Juno and Ceres whisper, and send Iris on employment.</stage>
+          <stage type="delivery business" who="#p-98c1c46d-0482-4c94-8bff-addaea6fcdbd #p-7c0e5b29-f29a-4a53-b21f-7477ba8ca769" toWhom="#p-1df54765-894f-499a-9016-e8469e351b9c" n="124.01" ana="#action-speak #action-action" xml:id="sd1556.01">Juno and Ceres whisper, and send Iris on employment.</stage>
           <sp who="#p-643e8ded-2a78-42f4-a389-6834c9d1d72a">
             <speaker>PROS.</speaker>
             <l n="124" rend="indent(5)" xml:id="l1557">Sweet now, silence!</l>
@@ -3701,14 +3713,14 @@
             <l n="131" ana="#rhyme" xml:id="l1564">Answer your summons; Juno does command.</l>
             <l n="132" ana="#rhyme" xml:id="l1565">Come, temperate nymphs, and help to celebrate</l>
             <l n="133" ana="#rhyme" xml:id="l1566">A contract of true love; be not too late.</l>
-            <stage type="entrance" n="133.01" ana="#action-enter" xml:id="sd1566.01">Enter certain Nymphs.</stage>
+            <stage type="entrance" who="#p-bd7d55f8-f4dc-49ab-b39d-e5af903ad5e5" n="133.01" ana="#action-enter" xml:id="sd1566.01">Enter certain Nymphs.</stage>
             <l n="134" ana="#rhyme" xml:id="l1567">You sunburn’d sicklemen, of August weary,</l>
             <l n="135" ana="#rhyme" xml:id="l1568">Come hither from the furrow and be merry.</l>
             <l n="136" ana="#rhyme" xml:id="l1569">Make holiday; your rye-straw hats put on,</l>
             <l n="137" ana="#rhyme" xml:id="l1570">And these fresh nymphs encounter every one</l>
             <l n="138" ana="#rhyme" xml:id="l1571">In country footing.</l>
           </sp>
-          <stage type="entrance business exit" n="138.01" ana="#action-enter #action-action #action-exit" xml:id="sd1571.01">Enter certain Reapers, properly habited: they join with the Nymphs in a graceful dance, towards the end whereof Prospero starts suddenly, and speaks; after which, to a strange, hollow, and confused noise, they heavily vanish.</stage>
+          <stage type="entrance business exit" who="#p-1e900c07-58ae-450b-8297-b2cf72430868 #p-bd7d55f8-f4dc-49ab-b39d-e5af903ad5e5" n="138.01" ana="#action-enter #action-dance #action-exit" xml:id="sd1571.01">Enter certain Reapers, properly habited: they join with the Nymphs in a graceful dance, towards the end whereof Prospero starts suddenly, and speaks; after which, to a strange, hollow, and confused noise, they heavily vanish.</stage>
           <sp who="#p-643e8ded-2a78-42f4-a389-6834c9d1d72a">
             <speaker>PROS.</speaker>
             <stage type="delivery" who="#p-643e8ded-2a78-42f4-a389-6834c9d1d72a" n="138.02" ana="#action-aside" xml:id="sd1571.02">Aside.</stage>
@@ -3716,7 +3728,7 @@
             <l n="140" xml:id="l1573">Of the beast Caliban and his confederates</l>
             <l n="141" xml:id="l1574">Against my life. The minute of their plot</l>
             <l n="142" xml:id="l1575">Is almost come.</l>
-            <stage type="delivery exit" who="#p-643e8ded-2a78-42f4-a389-6834c9d1d72a" toWhom="#p-98c1c46d-0482-4c94-8bff-addaea6fcdbd #p-7c0e5b29-f29a-4a53-b21f-7477ba8ca769" n="142.01" ana="#action-speak #action-exit" xml:id="sd1575.01">To the Spirits.</stage>
+            <stage type="delivery exit" who="#p-643e8ded-2a78-42f4-a389-6834c9d1d72a #p-98c1c46d-0482-4c94-8bff-addaea6fcdbd #p-7c0e5b29-f29a-4a53-b21f-7477ba8ca769 #p-1df54765-894f-499a-9016-e8469e351b9c" toWhom="#p-98c1c46d-0482-4c94-8bff-addaea6fcdbd #p-7c0e5b29-f29a-4a53-b21f-7477ba8ca769 #p-1df54765-894f-499a-9016-e8469e351b9c" n="142.01" ana="#action-speak #action-exit" xml:id="sd1575.01">To the Spirits.</stage>
             <l n="142" rend="indent(3)" xml:id="l1576">Well done, avoid; no more.</l>
           </sp>
           <sp who="#p-4362222e-7ae0-414f-8619-456ba5bd0e70">
@@ -3943,7 +3955,7 @@
             <speaker>STE.</speaker>
             <p n="234" xml:id="l1675">Ay, and this.</p>
           </sp>
-          <stage type="sound entrance business" who="#p-b43a328e-6196-464b-9002-6f9ee6cb5ab5 #p-643e8ded-2a78-42f4-a389-6834c9d1d72a" n="234.01" ana="#action-sound #action-enter #action-action" xml:id="sd1675.01">A noise of hunters heard. Enter diverse Spirits in shape of dogs and hounds, hunting them about; Prospero and Ariel setting them on.</stage>
+          <stage type="sound entrance business" who="#p-24da541a-02d6-4d08-9332-cacc8693f00e #p-b43a328e-6196-464b-9002-6f9ee6cb5ab5 #p-643e8ded-2a78-42f4-a389-6834c9d1d72a" n="234.01" ana="#action-sound #action-enter #action-action" xml:id="sd1675.01">A noise of hunters heard. Enter diverse Spirits in shape of dogs and hounds, hunting them about; Prospero and Ariel setting them on.</stage>
           <sp who="#p-643e8ded-2a78-42f4-a389-6834c9d1d72a">
             <speaker>PROS.</speaker>
             <p n="235" xml:id="l1676">Hey, Mountain, hey!</p>
@@ -3955,7 +3967,7 @@
           <sp who="#p-643e8ded-2a78-42f4-a389-6834c9d1d72a">
             <speaker>PROS.</speaker>
             <l n="237" xml:id="l1678">Fury, Fury! There, Tyrant, there! Hark, hark!</l>
-            <stage type="exit" who="#p-cee716b4-f94d-4eb2-a55a-69cc51b26d87 #p-f10be947-b754-4c98-b396-376cf91ab9cf #p-8d559d58-b719-4e94-9a42-9816f61c1bc2" n="237.01" ana="#action-exit" xml:id="sd1678.01">Caliban, Stephano, and Trinculo are driven out.</stage>
+            <stage type="exit" who="#p-24da541a-02d6-4d08-9332-cacc8693f00e #p-cee716b4-f94d-4eb2-a55a-69cc51b26d87 #p-f10be947-b754-4c98-b396-376cf91ab9cf #p-8d559d58-b719-4e94-9a42-9816f61c1bc2" n="237.01" ana="#action-exit" xml:id="sd1678.01">Caliban, Stephano, and Trinculo are driven out.</stage>
             <l n="238" xml:id="l1679">Go, charge my goblins that they grind their joints</l>
             <l n="239" xml:id="l1680">With dry convulsions, shorten up their sinews</l>
             <l n="240" xml:id="l1681">With aged cramps, and more pinch-spotted make them</l>
@@ -4072,7 +4084,7 @@
             <l n="55" xml:id="l1748">Bury it certain fathoms in the earth,</l>
             <l n="56" xml:id="l1749">And deeper than did ever plummet sound</l>
             <l n="57" xml:id="l1750">I’ll drown my book.</l>
-            <stage type="delivery" n="57.01" ana="#action-song" xml:id="sd1750.01">Solemn music.</stage>
+            <stage type="sound" n="57.01" ana="#action-sound" xml:id="sd1750.01">Solemn music.</stage>
             <stage type="entrance" who="#p-b43a328e-6196-464b-9002-6f9ee6cb5ab5 #p-264bcb37-1434-44cb-8d1d-e2b7ac2dfb89 #p-9e7f813c-619b-4713-909c-3c99f8ecce65 #p-4abfca5a-34ec-42a8-aad5-327d1630b84a #p-85733ade-17e5-42c2-b80c-40464c866622 #p-47cfe209-2c11-4811-b12a-6108316e43f6 #p-d1caa66a-3c3d-4186-af31-7a9a39f7b3d8" n="57.02" ana="#action-enter" xml:id="sd1750.02">Here enters Ariel before; then Alonso, with a frantic gesture, attended by Gonzalo; Sebastian and Antonio in like manner, attended by Adrian and Francisco.</stage>
             <stage type="business" who="#p-264bcb37-1434-44cb-8d1d-e2b7ac2dfb89 #p-9e7f813c-619b-4713-909c-3c99f8ecce65 #p-4abfca5a-34ec-42a8-aad5-327d1630b84a #p-85733ade-17e5-42c2-b80c-40464c866622 #p-47cfe209-2c11-4811-b12a-6108316e43f6 #p-d1caa66a-3c3d-4186-af31-7a9a39f7b3d8 #p-643e8ded-2a78-42f4-a389-6834c9d1d72a" n="57.03" ana="#action-action" xml:id="sd1750.03">They all enter the circle which Prospero had made, and there stand charm’d; which Prospero observing, speaks.</stage>
             <l n="58" xml:id="l1751">A solemn air, and the best comforter</l>
@@ -4603,7 +4615,7 @@
           <stage type="exit" who="#p-643e8ded-2a78-42f4-a389-6834c9d1d72a #p-264bcb37-1434-44cb-8d1d-e2b7ac2dfb89 #p-9e7f813c-619b-4713-909c-3c99f8ecce65 #p-4abfca5a-34ec-42a8-aad5-327d1630b84a #p-85733ade-17e5-42c2-b80c-40464c866622 #p-47cfe209-2c11-4811-b12a-6108316e43f6 #p-d1caa66a-3c3d-4186-af31-7a9a39f7b3d8 #p-e24e45c8-73cd-4429-b946-b531db701123 #p-2ffa06dc-8d8e-4cb4-999a-41a9c94cc0e8 #p-b43a328e-6196-464b-9002-6f9ee6cb5ab5 #p-4362222e-7ae0-414f-8619-456ba5bd0e70 #p-ebc90147-02ce-449d-acef-94f89aa36c24" n="313.01" ana="#action-exit" xml:id="sd2044.01">Exeunt omnes.</stage>
         </div>
       </div>
-      <div type="epilogue" xml:id="epilogue-2245">
+      <div type="epilogue" xml:id="epilogue-2246">
         <head>Epilogue</head>
         <stage type="entrance" who="#p-643e8ded-2a78-42f4-a389-6834c9d1d72a" n="0.01" ana="#action-enter" xml:id="sd2044.02">
       <seg type="action">

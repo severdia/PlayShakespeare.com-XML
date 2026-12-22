@@ -9,7 +9,7 @@
         <title type="abbr">1H6</title>
         <title type="translated" xml:lang="ar">هنري السادس، الجزء 1</title>
         <title type="translated" xml:lang="zh">亨利六世：第一部</title>
-        <title type="translated" xml:lang="cs">Král Jindrich VI. Dil I</title>
+        <title type="translated" xml:lang="cs">Král Jindřich VI., díl I</title>
         <title type="translated" xml:lang="da">Henrik VI, del 1</title>
         <title type="translated" xml:lang="nl">Hendrik VI, Deel 1</title>
         <title type="translated" xml:lang="fr">Henri VI (première partie)</title>
@@ -22,7 +22,7 @@
         <title type="translated" xml:lang="lv">Henrijs VI, 1.daļa</title>
         <title type="translated" xml:lang="pt">Henrique VI, Parte I</title>
         <title type="translated" xml:lang="sr">Henri Šesti, Deo 1</title>
-        <title type="translated" xml:lang="sk">Král Jindrich VI. Dil I</title>
+        <title type="translated" xml:lang="sk">Henrich VI., 1. časť</title>
         <title type="translated" xml:lang="sw">Henry wa 6, Sehemu ya 1</title>
         <title type="translated" xml:lang="es">Enrique VI Parte 1</title>
         <title type="translated" xml:lang="uk">Генріх VI, частина 1</title>
@@ -33,14 +33,14 @@
         </respStmt>
       </titleStmt>
       <editionStmt>
-        <edition n="6.0">PlayShakespeare.com edition</edition>
+        <edition n="6.2">PlayShakespeare.com edition</edition>
       </editionStmt>
       <publicationStmt>
         <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
         <address>
           <addrLine><email>william at playshakespeare.com</email></addrLine>
         </address>
-        <date from="2005" to="2026">2005-2026</date>
+        <date from="2005" to="2027">2005-2027</date>
         <availability status="free">
           <licence>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</licence>
         </availability>
@@ -391,6 +391,10 @@
             <persName type="full">York’s Soldiers</persName>
             <persName type="speechPrefix">YORK. SOLDIERS.</persName>
           </person>
+          <person gender="male" xml:id="p-3623fbee-22e4-4180-ae88-5041569c03a1">
+            <persName type="full">French Soldiers</persName>
+            <persName type="speechPrefix">FR. SOLDIERS.</persName>
+          </person>
           <person gender="male" xml:id="p-e342444d-c6b7-4dc8-af8c-3e9cd448e2ac">
             <persName type="full">Corpse of King Henry the Fifth</persName>
             <persName type="speechPrefix">CORPSE OF HEN.</persName>
@@ -403,29 +407,29 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-1.1" xml:id="meta-scene-1.1">
         <note type="sceneMetadata">
-          <persName ref="#p-e342444d-c6b7-4dc8-af8c-3e9cd448e2ac" type="dead">The corpse of King Henry the Fifth</persName>
           <persName ref="#p-1b6a3d18-0a37-489e-a4d4-47eb8874286c">Duke of Bedford</persName>
           <persName ref="#p-e2a22c53-3657-4d24-a202-c64def5892c1">Duke of Gloucester</persName>
           <persName ref="#p-1b1b08be-919e-4b83-b869-234f27faf2af">Duke of Exeter</persName>
           <persName ref="#p-aa6de49c-c480-4e65-9880-d6cae0a6d073">Earl of Warwick</persName>
           <persName ref="#p-8df0f47d-bca9-4dd8-9cb8-b817917373b2">Bishop of Winchester</persName>
           <persName ref="#p-7ec89d7d-3259-405e-9245-ec80ada91d0c">Duke of Somerset</persName>
-          <persName ref="#p-32ddc7b3-bd23-4de6-b982-3dab24427ba4">Heralds</persName>
           <persName ref="#p-cc75b677-2f99-4e9f-ad66-89483b70b642">First Messenger</persName>
           <persName ref="#p-e485e792-4bb5-4673-bfd7-ea005470b127">Second Messenger</persName>
           <persName ref="#p-3f3b13aa-dadb-4bf8-91da-5895619b34f1">Third Messenger</persName>
+          <persName ref="#p-e342444d-c6b7-4dc8-af8c-3e9cd448e2ac" type="dead">The corpse of King Henry the Fifth</persName>
+          <persName ref="#p-32ddc7b3-bd23-4de6-b982-3dab24427ba4">Heralds</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-1.2" xml:id="meta-scene-1.2">
         <note type="sceneMetadata">
+          <persName ref="#p-ba5bd98b-34bc-4751-be6f-6aba19842ba7">Joan de Pucelle</persName>
           <persName ref="#p-0bb275b4-9c3e-4b2c-9533-829a231aba41">Charles the Dauphin of France</persName>
           <persName ref="#p-376ed160-795d-47a1-8ad4-452e29c0ce9c">Duke of Alanson</persName>
           <persName ref="#p-bbc7ffb6-48f7-481e-a21d-06a597873d2f">Reignier</persName>
-          <persName ref="#p-de197d76-cce9-43d8-b394-a1d617b4ae21">Soldiers</persName>
           <persName ref="#p-721861e7-e25a-4c2e-82b6-2c3cc0c21330">Bastard of Orléans</persName>
-          <persName ref="#p-ba5bd98b-34bc-4751-be6f-6aba19842ba7">Joan de Pucelle</persName>
+          <persName ref="#p-de197d76-cce9-43d8-b394-a1d617b4ae21">Soldiers</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -433,12 +437,13 @@
       <annotation target="#scene-1.3" xml:id="meta-scene-1.3">
         <note type="sceneMetadata">
           <persName ref="#p-e2a22c53-3657-4d24-a202-c64def5892c1">Duke of Gloucester</persName>
+          <persName ref="#p-8df0f47d-bca9-4dd8-9cb8-b817917373b2">Bishop of Winchester</persName>
           <persName ref="#p-87fabb03-d335-49f5-836d-edbe5e4f6ac6">Gloucester’s First Serving Attendant</persName>
           <persName ref="#p-9661ea62-70ce-419c-af3a-4c17201b3645">Gloucester’s Second Serving Attendant</persName>
           <persName ref="#p-32c6b7f0-6a26-49c9-b13f-1e4ac60fca75">First Warder of the Tower</persName>
           <persName ref="#p-fc1c6b3b-b22e-45f4-a1df-adec8057dbf8">Second Warder of the Tower</persName>
           <persName ref="#p-b195a596-bbcf-4965-a81f-d96e87e0d509">Lieutenant Woodville</persName>
-          <persName ref="#p-8df0f47d-bca9-4dd8-9cb8-b817917373b2">Bishop of Winchester</persName>
+          <persName ref="#p-bbdfc728-cd63-4c5e-adfc-a3bf2e0c2fd7">Winchester’s Serving Attendant</persName>
           <persName ref="#p-f1e3c6e4-389d-4875-8453-14990da359b9">Mayor of London</persName>
           <persName ref="#p-dc6f3584-0737-4dda-b4bc-d8df01acb2d7">Officers</persName>
         </note>
@@ -447,10 +452,10 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-1.4" xml:id="meta-scene-1.4">
         <note type="sceneMetadata">
+          <persName ref="#p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab">Lord Talbot</persName>
           <persName ref="#p-40307dc2-b6f3-4727-a8e2-d1872d99955c">Master Gunner of Orléans</persName>
           <persName ref="#p-c23ec317-680f-440f-89ac-6607035c04fd">Master Gunner’s Boy</persName>
           <persName ref="#p-d9d9ed54-ce0e-4855-8638-22fb5c2a0954">Earl of Salisbury</persName>
-          <persName ref="#p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab">Lord Talbot</persName>
           <persName ref="#p-1d0a684b-0a84-423a-b93a-ba833029004e">Sir William Glansdale</persName>
           <persName ref="#p-305beecf-c4bb-4c02-bab8-771123194e2a">Sir Thomas Gargrave</persName>
           <persName ref="#p-085267f9-4c25-490b-b2d5-d5cc46f4087f">Fourth Messenger</persName>
@@ -461,9 +466,10 @@
       <annotation target="#scene-1.5" xml:id="meta-scene-1.5">
         <note type="sceneMetadata">
           <persName ref="#p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab">Lord Talbot</persName>
-          <persName ref="#p-0bb275b4-9c3e-4b2c-9533-829a231aba41">Charles the Dauphin of France</persName>
           <persName ref="#p-ba5bd98b-34bc-4751-be6f-6aba19842ba7">Joan de Pucelle</persName>
+          <persName ref="#p-0bb275b4-9c3e-4b2c-9533-829a231aba41">Charles the Dauphin of France</persName>
           <persName ref="#p-e458fcf7-42bc-48cf-b407-baae9f9eda7a">Englishmen</persName>
+          <persName ref="#p-3623fbee-22e4-4180-ae88-5041569c03a1">French Soldiers</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -481,17 +487,17 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-2.1" xml:id="meta-scene-2.1">
         <note type="sceneMetadata">
-          <persName ref="#p-37e634ae-d0c8-4015-9c9c-3009b8086519">French Sergeant</persName>
-          <persName ref="#p-927420d5-39e6-41e0-9d06-73f47f9a3924">First Sentinel</persName>
-          <persName ref="#p-947ec1a0-4ef0-4fa6-acc1-041c7a02c4c8">Second Sentinel</persName>
           <persName ref="#p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab">Lord Talbot</persName>
+          <persName ref="#p-ba5bd98b-34bc-4751-be6f-6aba19842ba7">Joan de Pucelle</persName>
           <persName ref="#p-1b6a3d18-0a37-489e-a4d4-47eb8874286c">Duke of Bedford</persName>
           <persName ref="#p-4af76ef0-2c58-44dd-a933-c4e74de5b536">Duke of Burgundy</persName>
           <persName ref="#p-721861e7-e25a-4c2e-82b6-2c3cc0c21330">Bastard of Orléans</persName>
           <persName ref="#p-376ed160-795d-47a1-8ad4-452e29c0ce9c">Duke of Alanson</persName>
           <persName ref="#p-bbc7ffb6-48f7-481e-a21d-06a597873d2f">Reignier</persName>
           <persName ref="#p-0bb275b4-9c3e-4b2c-9533-829a231aba41">Charles the Dauphin of France</persName>
-          <persName ref="#p-ba5bd98b-34bc-4751-be6f-6aba19842ba7">Joan de Pucelle</persName>
+          <persName ref="#p-37e634ae-d0c8-4015-9c9c-3009b8086519">French Sergeant</persName>
+          <persName ref="#p-927420d5-39e6-41e0-9d06-73f47f9a3924">First Sentinel</persName>
+          <persName ref="#p-947ec1a0-4ef0-4fa6-acc1-041c7a02c4c8">Second Sentinel</persName>
           <persName ref="#p-ce586c13-ab64-4e81-83cc-723230d3483e">English Soldier</persName>
         </note>
       </annotation>
@@ -510,10 +516,10 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-2.3" xml:id="meta-scene-2.3">
         <note type="sceneMetadata">
+          <persName ref="#p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab">Lord Talbot</persName>
           <persName ref="#p-47471aa9-6045-4a5e-96cc-7a0ea68a6dd6">Countess of Auvergne</persName>
           <persName ref="#p-cc6cabde-c010-4c19-abf6-7b2fe36d5e55">Porter</persName>
           <persName ref="#p-af9ad477-16f9-4212-bf36-fe91808df155">Messenger of the Countess</persName>
-          <persName ref="#p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab">Lord Talbot</persName>
           <persName ref="#p-e6537f8d-e6af-4d07-afae-aca3e41c0533">Talbot’s Soldiers</persName>
         </note>
       </annotation>
@@ -533,8 +539,8 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-2.5" xml:id="meta-scene-2.5">
         <note type="sceneMetadata">
-          <persName ref="#p-3fa92b9e-ccc2-4822-a26b-2a94688edbc2">Edmund Mortimer</persName>
           <persName ref="#p-e53959fd-5f06-4aff-aff0-77853add5613">Richard Plantagenet</persName>
+          <persName ref="#p-3fa92b9e-ccc2-4822-a26b-2a94688edbc2">Edmund Mortimer</persName>
           <persName ref="#p-0c5b1723-e0bf-4d92-9317-6d2ff89b5d05">First Keeper</persName>
           <persName ref="#p-9047d450-0305-4766-ab37-1a3665acbe17">Second Keeper</persName>
         </note>
@@ -544,14 +550,13 @@
       <annotation target="#scene-3.1" xml:id="meta-scene-3.1">
         <note type="sceneMetadata">
           <persName ref="#p-315b31c1-d203-4f50-b041-ea518c19bcb7">King Henry the Sixth</persName>
+          <persName ref="#p-e53959fd-5f06-4aff-aff0-77853add5613">Richard Plantagenet</persName>
           <persName ref="#p-1b1b08be-919e-4b83-b869-234f27faf2af">Duke of Exeter</persName>
           <persName ref="#p-e2a22c53-3657-4d24-a202-c64def5892c1">Duke of Gloucester</persName>
           <persName ref="#p-8df0f47d-bca9-4dd8-9cb8-b817917373b2">Bishop of Winchester</persName>
           <persName ref="#p-aa6de49c-c480-4e65-9880-d6cae0a6d073">Earl Warwick</persName>
           <persName ref="#p-7ec89d7d-3259-405e-9245-ec80ada91d0c">Duke of Somerset</persName>
-          <persName ref="#p-1b6a3d18-0a37-489e-a4d4-47eb8874286c">Duke of Bedford</persName>
           <persName ref="#p-0a76ab2a-f877-4a3b-a198-874c7ff92987">Earl of Suffolk</persName>
-          <persName ref="#p-e53959fd-5f06-4aff-aff0-77853add5613">Richard Plantagenet</persName>
           <persName ref="#p-f1e3c6e4-389d-4875-8453-14990da359b9">Mayor of London</persName>
           <persName ref="#p-bbdfc728-cd63-4c5e-adfc-a3bf2e0c2fd7">Winchester’s Serving Attendant</persName>
           <persName ref="#p-87fabb03-d335-49f5-836d-edbe5e4f6ac6">Gloucester’s First Serving Attendant</persName>
@@ -563,28 +568,28 @@
       <annotation target="#scene-3.2" xml:id="meta-scene-3.2">
         <note type="sceneMetadata">
           <persName ref="#p-ba5bd98b-34bc-4751-be6f-6aba19842ba7">Joan de Pucelle</persName>
-          <persName ref="#p-2998c81f-259c-44a5-a043-2b7cb1932a5d">First Soldier</persName>
-          <persName ref="#p-b6d4f88c-51c8-4662-8d8b-9b5c927b1fd3">Three Soldiers</persName>
-          <persName ref="#p-50618086-adac-4f5b-9db7-ab74422d40d0">Soldier of the Watch</persName>
+          <persName ref="#p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab">Lord Talbot</persName>
           <persName ref="#p-0bb275b4-9c3e-4b2c-9533-829a231aba41">Charles the Dauphin of France</persName>
           <persName ref="#p-721861e7-e25a-4c2e-82b6-2c3cc0c21330">Bastard of Orléans</persName>
           <persName ref="#p-376ed160-795d-47a1-8ad4-452e29c0ce9c">Duke of Alanson</persName>
           <persName ref="#p-bbc7ffb6-48f7-481e-a21d-06a597873d2f">Reignier</persName>
-          <persName ref="#p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab">Lord Talbot</persName>
           <persName ref="#p-1b6a3d18-0a37-489e-a4d4-47eb8874286c">Duke of Bedford</persName>
           <persName ref="#p-4af76ef0-2c58-44dd-a933-c4e74de5b536">Duke of Burgundy</persName>
+          <persName ref="#p-2998c81f-259c-44a5-a043-2b7cb1932a5d">First Soldier</persName>
+          <persName ref="#p-50618086-adac-4f5b-9db7-ab74422d40d0">Soldier of the Watch</persName>
           <persName ref="#p-ea8de20a-b012-4aa3-a5db-2efef557a843">Sir John Falstaff</persName>
           <persName ref="#p-dcf17a7f-6945-4f13-b281-29abffe3bbed">Captain</persName>
+          <persName ref="#p-b6d4f88c-51c8-4662-8d8b-9b5c927b1fd3">Three Soldiers</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-3.3" xml:id="meta-scene-3.3">
         <note type="sceneMetadata">
+          <persName ref="#p-ba5bd98b-34bc-4751-be6f-6aba19842ba7">Joan de Pucelle</persName>
           <persName ref="#p-0bb275b4-9c3e-4b2c-9533-829a231aba41">Charles the Dauphin of France</persName>
           <persName ref="#p-721861e7-e25a-4c2e-82b6-2c3cc0c21330">Bastard of Orléans</persName>
           <persName ref="#p-376ed160-795d-47a1-8ad4-452e29c0ce9c">Duke of Alanson</persName>
-          <persName ref="#p-ba5bd98b-34bc-4751-be6f-6aba19842ba7">Joan de Pucelle</persName>
           <persName ref="#p-4af76ef0-2c58-44dd-a933-c4e74de5b536">Duke of Burgundy</persName>
         </note>
       </annotation>
@@ -593,9 +598,10 @@
       <annotation target="#scene-3.4" xml:id="meta-scene-3.4">
         <note type="sceneMetadata">
           <persName ref="#p-315b31c1-d203-4f50-b041-ea518c19bcb7">King Henry the Sixth</persName>
+          <persName ref="#p-e53959fd-5f06-4aff-aff0-77853add5613">Duke of York</persName>
+          <persName ref="#p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab">Lord Talbot</persName>
           <persName ref="#p-e2a22c53-3657-4d24-a202-c64def5892c1">Duke of Gloucester</persName>
           <persName ref="#p-8df0f47d-bca9-4dd8-9cb8-b817917373b2">Bishop of Winchester</persName>
-          <persName ref="#p-e53959fd-5f06-4aff-aff0-77853add5613">Duke of York</persName>
           <persName ref="#p-0a76ab2a-f877-4a3b-a198-874c7ff92987">Earl of Suffolk</persName>
           <persName ref="#p-7ec89d7d-3259-405e-9245-ec80ada91d0c">Duke of Somerset</persName>
           <persName ref="#p-aa6de49c-c480-4e65-9880-d6cae0a6d073">Earl Warwick</persName>
@@ -603,7 +609,6 @@
           <persName ref="#p-6a479261-583e-4c3d-a244-aa80fc606f12">Vernon</persName>
           <persName ref="#p-697be9ba-831c-45e1-bb95-c0f31091375c">Basset</persName>
           <persName ref="#p-e6537f8d-e6af-4d07-afae-aca3e41c0533">Talbot’s Soldiers</persName>
-          <persName ref="#p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab">Lord Talbot</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -611,18 +616,18 @@
       <annotation target="#scene-4.1" xml:id="meta-scene-4.1">
         <note type="sceneMetadata">
           <persName ref="#p-315b31c1-d203-4f50-b041-ea518c19bcb7">King Henry the Sixth</persName>
+          <persName ref="#p-e53959fd-5f06-4aff-aff0-77853add5613">Duke of York</persName>
+          <persName ref="#p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab">Lord Talbot</persName>
           <persName ref="#p-e2a22c53-3657-4d24-a202-c64def5892c1">Duke of Gloucester</persName>
           <persName ref="#p-8df0f47d-bca9-4dd8-9cb8-b817917373b2">Bishop of Winchester</persName>
-          <persName ref="#p-e53959fd-5f06-4aff-aff0-77853add5613">Duke of York</persName>
           <persName ref="#p-0a76ab2a-f877-4a3b-a198-874c7ff92987">Earl of Suffolk</persName>
           <persName ref="#p-7ec89d7d-3259-405e-9245-ec80ada91d0c">Duke of Somerset</persName>
           <persName ref="#p-aa6de49c-c480-4e65-9880-d6cae0a6d073">Earl Warwick</persName>
-          <persName ref="#p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab">Lord Talbot</persName>
-          <persName ref="#p-adda0e3d-a166-4916-a4a1-b9d328b0679e">Governor of Paris</persName>
           <persName ref="#p-1b1b08be-919e-4b83-b869-234f27faf2af">Duke of Exeter</persName>
-          <persName ref="#p-ea8de20a-b012-4aa3-a5db-2efef557a843">Falstaff</persName>
           <persName ref="#p-6a479261-583e-4c3d-a244-aa80fc606f12">Vernon</persName>
           <persName ref="#p-697be9ba-831c-45e1-bb95-c0f31091375c">Basset</persName>
+          <persName ref="#p-ea8de20a-b012-4aa3-a5db-2efef557a843">Falstaff</persName>
+          <persName ref="#p-adda0e3d-a166-4916-a4a1-b9d328b0679e">Governor of Paris</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -630,18 +635,18 @@
       <annotation target="#scene-4.2" xml:id="meta-scene-4.2">
         <note type="sceneMetadata">
           <persName ref="#p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab">Lord Talbot</persName>
-          <persName ref="#p-54963135-c93a-47a1-815c-6d5c6fe12ea8">Talbot’s Trumpeter</persName>
           <persName ref="#p-d6085006-7aec-4690-9b6d-b42eda69d0cf">General of the French Force at Bordeaux</persName>
+          <persName ref="#p-54963135-c93a-47a1-815c-6d5c6fe12ea8">Talbot’s Trumpeter</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-4.3" xml:id="meta-scene-4.3">
         <note type="sceneMetadata">
-          <persName ref="#p-676e74d5-3dd9-46ee-a180-d34595a58dd5">Fifth Messenger</persName>
           <persName ref="#p-e53959fd-5f06-4aff-aff0-77853add5613">Duke of York</persName>
-          <persName ref="#p-6eadfbad-cf26-4fed-bde5-86f7706e9261">York’s Soldiers</persName>
           <persName ref="#p-bd6f19f3-3d4a-4886-b6da-00acc1d0e7bd">Sir William Lucy</persName>
+          <persName ref="#p-676e74d5-3dd9-46ee-a180-d34595a58dd5">Fifth Messenger</persName>
+          <persName ref="#p-6eadfbad-cf26-4fed-bde5-86f7706e9261">York’s Soldiers</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -649,8 +654,8 @@
       <annotation target="#scene-4.4" xml:id="meta-scene-4.4">
         <note type="sceneMetadata">
           <persName ref="#p-7ec89d7d-3259-405e-9245-ec80ada91d0c">Duke of Somerset</persName>
-          <persName ref="#p-dcf17a7f-6945-4f13-b281-29abffe3bbed">Captain</persName>
           <persName ref="#p-bd6f19f3-3d4a-4886-b6da-00acc1d0e7bd">Sir William Lucy</persName>
+          <persName ref="#p-dcf17a7f-6945-4f13-b281-29abffe3bbed">Captain</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -674,16 +679,16 @@
       <annotation target="#scene-4.7" xml:id="meta-scene-4.7">
         <note type="sceneMetadata">
           <persName ref="#p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab">Lord Talbot</persName>
-          <persName ref="#p-0c440499-4a5a-486f-8d88-6512fdf3cfbd">Talbot’s Servant</persName>
-          <persName ref="#p-e6537f8d-e6af-4d07-afae-aca3e41c0533">Talbot’s Soldiers</persName>
+          <persName ref="#p-ba5bd98b-34bc-4751-be6f-6aba19842ba7">Joan de Pucelle</persName>
           <persName ref="#p-22bc1a89-0053-42d2-9b04-3baf99968703">John Talbot</persName>
           <persName ref="#p-0bb275b4-9c3e-4b2c-9533-829a231aba41">Charles the Dauphin of France</persName>
           <persName ref="#p-376ed160-795d-47a1-8ad4-452e29c0ce9c">Duke of Alanson</persName>
           <persName ref="#p-4af76ef0-2c58-44dd-a933-c4e74de5b536">Duke of Burgundy</persName>
           <persName ref="#p-721861e7-e25a-4c2e-82b6-2c3cc0c21330">Bastard of Orléans</persName>
-          <persName ref="#p-ba5bd98b-34bc-4751-be6f-6aba19842ba7">Joan de Pucelle</persName>
           <persName ref="#p-bd6f19f3-3d4a-4886-b6da-00acc1d0e7bd">Sir William Lucy</persName>
+          <persName ref="#p-0c440499-4a5a-486f-8d88-6512fdf3cfbd">Talbot’s Servant</persName>
           <persName ref="#p-fae23e24-fadb-4e2b-8a84-ed48822529fa">French Herald</persName>
+          <persName ref="#p-e6537f8d-e6af-4d07-afae-aca3e41c0533">Talbot’s Soldiers</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -693,22 +698,22 @@
           <persName ref="#p-315b31c1-d203-4f50-b041-ea518c19bcb7">King Henry the Sixth</persName>
           <persName ref="#p-e2a22c53-3657-4d24-a202-c64def5892c1">Duke of Gloucester</persName>
           <persName ref="#p-1b1b08be-919e-4b83-b869-234f27faf2af">Duke of Exeter</persName>
-          <persName ref="#p-8df0f47d-bca9-4dd8-9cb8-b817917373b2">Bishop of Winchester</persName>
+          <persName ref="#p-8df0f47d-bca9-4dd8-9cb8-b817917373b2">Cardinal Beauford</persName>
+          <persName ref="#p-54e8ef32-18ac-4d82-bfe7-0c4306c5ebcb">Papal Legate</persName>
           <persName ref="#p-ab825238-720f-46ce-a4d9-17e7d35a268c">Ambassador from the Emperor</persName>
           <persName ref="#p-fc056736-eb4b-4547-baed-81df36f619c3">Ambassador from the Earl of Armagnac</persName>
-          <persName ref="#p-54e8ef32-18ac-4d82-bfe7-0c4306c5ebcb">Papal Legate</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-5.2" xml:id="meta-scene-5.2">
         <note type="sceneMetadata">
+          <persName ref="#p-ba5bd98b-34bc-4751-be6f-6aba19842ba7">Joan de Pucelle</persName>
           <persName ref="#p-0bb275b4-9c3e-4b2c-9533-829a231aba41">Charles the Dauphin of France</persName>
           <persName ref="#p-4af76ef0-2c58-44dd-a933-c4e74de5b536">Duke of Burgundy</persName>
           <persName ref="#p-376ed160-795d-47a1-8ad4-452e29c0ce9c">Duke of Alanson</persName>
           <persName ref="#p-721861e7-e25a-4c2e-82b6-2c3cc0c21330">Bastard of Orléans</persName>
           <persName ref="#p-bbc7ffb6-48f7-481e-a21d-06a597873d2f">Reignier</persName>
-          <persName ref="#p-ba5bd98b-34bc-4751-be6f-6aba19842ba7">Joan de Pucelle</persName>
           <persName ref="#p-b91a8634-f538-445b-ab02-5171ddd7be65">Scout</persName>
         </note>
       </annotation>
@@ -717,12 +722,12 @@
       <annotation target="#scene-5.3" xml:id="meta-scene-5.3">
         <note type="sceneMetadata">
           <persName ref="#p-ba5bd98b-34bc-4751-be6f-6aba19842ba7">Joan de Pucelle</persName>
-          <persName ref="#p-c139a221-786c-42b4-8c73-5c4d356b0573">Fiends</persName>
-          <persName ref="#p-4af76ef0-2c58-44dd-a933-c4e74de5b536">Duke of Burgundy</persName>
           <persName ref="#p-e53959fd-5f06-4aff-aff0-77853add5613">Duke of York</persName>
+          <persName ref="#p-4af76ef0-2c58-44dd-a933-c4e74de5b536">Duke of Burgundy</persName>
           <persName ref="#p-0a76ab2a-f877-4a3b-a198-874c7ff92987">Earl of Suffolk</persName>
           <persName ref="#p-3e375b7a-4c1c-4f8d-91b1-4609ef64b4bc">Margaret</persName>
           <persName ref="#p-bbc7ffb6-48f7-481e-a21d-06a597873d2f">Reignier</persName>
+          <persName ref="#p-c139a221-786c-42b4-8c73-5c4d356b0573">Fiends</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -730,22 +735,22 @@
       <annotation target="#scene-5.4" xml:id="meta-scene-5.4">
         <note type="sceneMetadata">
           <persName ref="#p-e53959fd-5f06-4aff-aff0-77853add5613">Duke of York</persName>
-          <persName ref="#p-aa6de49c-c480-4e65-9880-d6cae0a6d073">Earl Warwick</persName>
-          <persName ref="#p-17083385-047c-426c-a27a-013649130335">Shepherd</persName>
           <persName ref="#p-ba5bd98b-34bc-4751-be6f-6aba19842ba7">Joan de Pucelle</persName>
+          <persName ref="#p-aa6de49c-c480-4e65-9880-d6cae0a6d073">Earl Warwick</persName>
           <persName ref="#p-8df0f47d-bca9-4dd8-9cb8-b817917373b2">Cardinal Beauford</persName>
           <persName ref="#p-0bb275b4-9c3e-4b2c-9533-829a231aba41">Charles the Dauphin of France</persName>
           <persName ref="#p-376ed160-795d-47a1-8ad4-452e29c0ce9c">Duke of Alanson</persName>
           <persName ref="#p-721861e7-e25a-4c2e-82b6-2c3cc0c21330">Bastard of Orléans</persName>
           <persName ref="#p-bbc7ffb6-48f7-481e-a21d-06a597873d2f">Reignier</persName>
+          <persName ref="#p-17083385-047c-426c-a27a-013649130335">Shepherd</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-5.5" xml:id="meta-scene-5.5">
         <note type="sceneMetadata">
-          <persName ref="#p-0a76ab2a-f877-4a3b-a198-874c7ff92987">Earl of Suffolk</persName>
           <persName ref="#p-315b31c1-d203-4f50-b041-ea518c19bcb7">King Henry the Sixth</persName>
+          <persName ref="#p-0a76ab2a-f877-4a3b-a198-874c7ff92987">Earl of Suffolk</persName>
           <persName ref="#p-e2a22c53-3657-4d24-a202-c64def5892c1">Duke of Gloucester</persName>
           <persName ref="#p-1b1b08be-919e-4b83-b869-234f27faf2af">Duke of Exeter</persName>
         </note>
@@ -902,7 +907,7 @@
         </castItem>
         <castItem corresp="#p-ce586c13-ab64-4e81-83cc-723230d3483e">
           <role gender="male">English Soldier</role>
-          <roleDesc>An English Soldier knows perfectly well how much the French fears Talbot, and uses the fact to enrich himself by scaring them off with only the sound of Talbot’s name.</roleDesc>
+          <roleDesc>An English Soldier knows perfectly well how much the French fear Talbot, and uses the fact to enrich himself by scaring them off with only the sound of Talbot’s name.</roleDesc>
         </castItem>
         <castItem corresp="#p-2998c81f-259c-44a5-a043-2b7cb1932a5d">
           <role gender="male">First Soldier</role>
@@ -938,7 +943,7 @@
         </castItem>
         <castItem corresp="#p-cc75b677-2f99-4e9f-ad66-89483b70b642">
           <role gender="male">First Messenger</role>
-          <roleDesc>The First Messenger brings news to the English court of how the French have taken back vast amounts of territory since Henry V dies.</roleDesc>
+          <roleDesc>The First Messenger brings news to the English court of how the French have taken back vast amounts of territory since Henry V died.</roleDesc>
         </castItem>
         <castItem corresp="#p-e485e792-4bb5-4673-bfd7-ea005470b127">
           <role gender="male">Second Messenger</role>
@@ -998,7 +1003,7 @@
         </castItem>
         <castItem corresp="#p-ab825238-720f-46ce-a4d9-17e7d35a268c">
           <role gender="male">Ambassador from the Emperor</role>
-          <roleDesc>Ambassador from the Emperor has brought the Emperor’s request that England and France should make peace with King Henry.</roleDesc>
+          <roleDesc>Ambassador from the Emperor has brought King Henry the Emperor’s request that England and France should make peace.</roleDesc>
         </castItem>
         <castItem corresp="#p-fc056736-eb4b-4547-baed-81df36f619c3">
           <role gender="male">Ambassador from the Earl of Armagnac</role>
@@ -1034,6 +1039,9 @@
         <castItem corresp="#p-6eadfbad-cf26-4fed-bde5-86f7706e9261">
           <role gender="male">York’s Soldiers</role>
         </castItem>
+        <castItem corresp="#p-3623fbee-22e4-4180-ae88-5041569c03a1">
+          <role gender="male">French Soldiers</role>
+        </castItem>
         <castItem corresp="#p-e342444d-c6b7-4dc8-af8c-3e9cd448e2ac">
           <role gender="male">Corpse of King Henry the Fifth</role>
           <roleDesc>In the opening funeral scene, the corpse of King Henry V is brought in by pallbearers.</roleDesc>
@@ -1046,7 +1054,7 @@
         <div type="scene" n="1.1" xml:id="scene-1.1">
           <head>Scene 1</head>
           <stage type="setting">Westminster Abbey.</stage>
-          <stage type="entrance" who="#p-1b6a3d18-0a37-489e-a4d4-47eb8874286c #p-1b1b08be-919e-4b83-b869-234f27faf2af #p-e2a22c53-3657-4d24-a202-c64def5892c1 #p-aa6de49c-c480-4e65-9880-d6cae0a6d073 #p-8df0f47d-bca9-4dd8-9cb8-b817917373b2 #p-7ec89d7d-3259-405e-9245-ec80ada91d0c" toWhom="#p-e342444d-c6b7-4dc8-af8c-3e9cd448e2ac" n="0.01" ana="#action-enter" xml:id="sd0.01">Dead march. Enter the Funeral of King Henry the Fifth, attended on by the Duke of Bedford, the Duke of Gloucester, the Duke of Exeter, the Earl of Warwick, the Bishop of Winchester, and the Duke of Somerset; Heralds, etc.</stage>
+          <stage type="entrance" who="#p-1b6a3d18-0a37-489e-a4d4-47eb8874286c #p-1b1b08be-919e-4b83-b869-234f27faf2af #p-e2a22c53-3657-4d24-a202-c64def5892c1 #p-aa6de49c-c480-4e65-9880-d6cae0a6d073 #p-8df0f47d-bca9-4dd8-9cb8-b817917373b2 #p-7ec89d7d-3259-405e-9245-ec80ada91d0c #p-32ddc7b3-bd23-4de6-b982-3dab24427ba4" toWhom="#p-e342444d-c6b7-4dc8-af8c-3e9cd448e2ac" n="0.01" ana="#action-enter" xml:id="sd0.01">Dead march. Enter the Funeral of King Henry the Fifth, attended on by the Duke of Bedford, the Duke of Gloucester, the Duke of Exeter, the Earl of Warwick, the Bishop of Winchester, and the Duke of Somerset; Heralds, etc.</stage>
           <sp who="#p-1b6a3d18-0a37-489e-a4d4-47eb8874286c">
             <speaker>BED.</speaker>
             <l n="1" xml:id="l1">Hung be the heavens with black, yield day to night!</l>
@@ -1326,11 +1334,12 @@
             <l n="176" xml:id="l176">The King from Eltam I intend to send,</l>
             <l n="177" xml:id="l177">And sit at chiefest stern of public weal.</l>
           </sp>
-          <stage type="exit" who="#p-aa6de49c-c480-4e65-9880-d6cae0a6d073 #p-8df0f47d-bca9-4dd8-9cb8-b817917373b2 #p-7ec89d7d-3259-405e-9245-ec80ada91d0c" toWhom="#p-e342444d-c6b7-4dc8-af8c-3e9cd448e2ac" n="177.01" ana="#action-exit" xml:id="sd177.01">Exeunt.</stage>
+          <stage type="exit" who="#p-aa6de49c-c480-4e65-9880-d6cae0a6d073 #p-8df0f47d-bca9-4dd8-9cb8-b817917373b2 #p-7ec89d7d-3259-405e-9245-ec80ada91d0c #p-32ddc7b3-bd23-4de6-b982-3dab24427ba4" toWhom="#p-e342444d-c6b7-4dc8-af8c-3e9cd448e2ac" n="177.01" ana="#action-exit" xml:id="sd177.01">Exeunt.</stage>
         </div>
         <div type="scene" n="1.2" xml:id="scene-1.2">
           <head>Scene 2</head>
           <stage type="setting">France. Before Orléans.</stage>
+          <stage type="sound entrance" who="#p-0bb275b4-9c3e-4b2c-9533-829a231aba41 #p-376ed160-795d-47a1-8ad4-452e29c0ce9c #p-bbc7ffb6-48f7-481e-a21d-06a597873d2f #p-de197d76-cce9-43d8-b394-a1d617b4ae21" n="0.01" ana="#action-sound #action-enter" xml:id="sd177.02">Sound a flourish. Enter Charles, Alanson, and Reignier, marching with Drum and Soldiers.</stage>
           <sp who="#p-0bb275b4-9c3e-4b2c-9533-829a231aba41">
             <speaker>CHAR.</speaker>
             <l n="1" xml:id="l178">Mars his true moving, even as in the heavens,</l>
@@ -1364,8 +1373,8 @@
             <l n="20" xml:id="l197">Him I forgive my death that killeth me,</l>
             <l n="21" xml:id="l198">When he sees me go back one foot or fly.</l>
           </sp>
-          <stage type="exit" n="21.01" ana="#action-exit" xml:id="sd198.01">Exeunt.</stage>
-          <stage type="sound entrance business exit" n="21.02" ana="#action-sound #action-enter #action-fight #action-exit" xml:id="sd198.02">Here alarum; they are beaten back by the English with great loss.</stage>
+          <stage type="exit" who="#p-0bb275b4-9c3e-4b2c-9533-829a231aba41 #p-376ed160-795d-47a1-8ad4-452e29c0ce9c #p-bbc7ffb6-48f7-481e-a21d-06a597873d2f #p-de197d76-cce9-43d8-b394-a1d617b4ae21" n="21.01" ana="#action-exit" xml:id="sd198.01">Exeunt.</stage>
+          <stage type="sound entrance business exit" who="#p-de197d76-cce9-43d8-b394-a1d617b4ae21" n="21.02" ana="#action-sound #action-enter #action-fight #action-exit" xml:id="sd198.02">Here alarum; they are beaten back by the English with great loss.</stage>
           <stage type="entrance" who="#p-0bb275b4-9c3e-4b2c-9533-829a231aba41 #p-376ed160-795d-47a1-8ad4-452e29c0ce9c #p-bbc7ffb6-48f7-481e-a21d-06a597873d2f" n="21.03" ana="#action-enter" xml:id="sd198.03">Enter Charles, Alanson, and Reignier.</stage>
           <sp who="#p-0bb275b4-9c3e-4b2c-9533-829a231aba41">
             <speaker>CHAR.</speaker>
@@ -1680,7 +1689,7 @@
             <l n="27" xml:id="l355">Open the gates unto the Lord Protector,</l>
             <l n="28" xml:id="l356">Or we’ll burst them open, if that you come not quickly.</l>
           </sp>
-          <stage type="entrance" who="#p-8df0f47d-bca9-4dd8-9cb8-b817917373b2 #p-32c6b7f0-6a26-49c9-b13f-1e4ac60fca75 #p-fc1c6b3b-b22e-45f4-a1df-adec8057dbf8" n="28.01" ana="#action-enter" xml:id="sd356.01">Enter to the Protector at the Tower gates Winchester and his Men in tawny coats.</stage>
+          <stage type="entrance" who="#p-8df0f47d-bca9-4dd8-9cb8-b817917373b2 #p-bbdfc728-cd63-4c5e-adfc-a3bf2e0c2fd7" n="28.01" ana="#action-enter" xml:id="sd356.01">Enter to the Protector at the Tower gates Winchester and his Men in tawny coats.</stage>
           <sp who="#p-8df0f47d-bca9-4dd8-9cb8-b817917373b2">
             <speaker>WIN.</speaker>
             <l n="29" xml:id="l357">How now, ambitious Humphrey, what means this?</l>
@@ -1739,7 +1748,7 @@
             <l n="55" ana="#rhyme" xml:id="l383">Thee I’ll chase hence, thou wolf in sheep’s array.</l>
             <l n="56" xml:id="l384">Out, tawny-coats! Out, scarlet hypocrite!</l>
           </sp>
-          <stage type="business entrance" who="#p-87fabb03-d335-49f5-836d-edbe5e4f6ac6 #p-9661ea62-70ce-419c-af3a-4c17201b3645 #p-32c6b7f0-6a26-49c9-b13f-1e4ac60fca75 #p-fc1c6b3b-b22e-45f4-a1df-adec8057dbf8 #p-f1e3c6e4-389d-4875-8453-14990da359b9 #p-dc6f3584-0737-4dda-b4bc-d8df01acb2d7" n="56.01" ana="#action-action #action-enter" xml:id="sd384.01">Here Gloucester’s men beat out the Cardinal’s men, and enter in the hurly-burly the Mayor of London and his Officers.</stage>
+          <stage type="business entrance" who="#p-87fabb03-d335-49f5-836d-edbe5e4f6ac6 #p-9661ea62-70ce-419c-af3a-4c17201b3645 #p-f1e3c6e4-389d-4875-8453-14990da359b9 #p-dc6f3584-0737-4dda-b4bc-d8df01acb2d7" toWhom="#p-bbdfc728-cd63-4c5e-adfc-a3bf2e0c2fd7" n="56.01" ana="#action-action #action-enter" xml:id="sd384.01">Here Gloucester’s men beat out the Cardinal’s men, and enter in the hurly-burly the Mayor of London and his Officers.</stage>
           <sp who="#p-f1e3c6e4-389d-4875-8453-14990da359b9">
             <speaker>MAY.</speaker>
             <l n="57" xml:id="l385">Fie, lords, that you, being supreme magistrates,</l>
@@ -1765,7 +1774,7 @@
             <speaker>GLOU.</speaker>
             <l n="69" xml:id="l397">I will not answer thee with words, but blows.</l>
           </sp>
-          <stage type="business" who="#p-e2a22c53-3657-4d24-a202-c64def5892c1 #p-87fabb03-d335-49f5-836d-edbe5e4f6ac6 #p-9661ea62-70ce-419c-af3a-4c17201b3645 #p-32c6b7f0-6a26-49c9-b13f-1e4ac60fca75 #p-fc1c6b3b-b22e-45f4-a1df-adec8057dbf8 #p-8df0f47d-bca9-4dd8-9cb8-b817917373b2" n="69.01" ana="#action-fight" xml:id="sd397.01">Here they skirmish again.</stage>
+          <stage type="business" who="#p-e2a22c53-3657-4d24-a202-c64def5892c1 #p-87fabb03-d335-49f5-836d-edbe5e4f6ac6 #p-9661ea62-70ce-419c-af3a-4c17201b3645 #p-bbdfc728-cd63-4c5e-adfc-a3bf2e0c2fd7 #p-8df0f47d-bca9-4dd8-9cb8-b817917373b2" n="69.01" ana="#action-fight" xml:id="sd397.01">Here they skirmish again.</stage>
           <sp who="#p-f1e3c6e4-389d-4875-8453-14990da359b9">
             <speaker>MAY.</speaker>
             <l n="70" xml:id="l398">Nought rests for me in this tumultuous strife</l>
@@ -1803,7 +1812,7 @@
             <l n="82" xml:id="l410">Abominable Gloucester, guard thy head,</l>
             <l n="83" xml:id="l411">For I intend to have it ere long.</l>
           </sp>
-          <stage type="exit" who="#p-e2a22c53-3657-4d24-a202-c64def5892c1 #p-87fabb03-d335-49f5-836d-edbe5e4f6ac6 #p-9661ea62-70ce-419c-af3a-4c17201b3645 #p-32c6b7f0-6a26-49c9-b13f-1e4ac60fca75 #p-fc1c6b3b-b22e-45f4-a1df-adec8057dbf8 #p-8df0f47d-bca9-4dd8-9cb8-b817917373b2" n="83.01" ana="#action-exit" xml:id="sd411.01">Exeunt, several ways, Gloucester and Winchester with their Servingmen.</stage>
+          <stage type="exit" who="#p-e2a22c53-3657-4d24-a202-c64def5892c1 #p-87fabb03-d335-49f5-836d-edbe5e4f6ac6 #p-9661ea62-70ce-419c-af3a-4c17201b3645 #p-bbdfc728-cd63-4c5e-adfc-a3bf2e0c2fd7 #p-8df0f47d-bca9-4dd8-9cb8-b817917373b2" n="83.01" ana="#action-exit" xml:id="sd411.01">Exeunt, several ways, Gloucester and Winchester with their Servingmen.</stage>
           <sp who="#p-f1e3c6e4-389d-4875-8453-14990da359b9">
             <speaker>MAY.</speaker>
             <l n="84" xml:id="l412">See the coast clear’d, and then we will depart.</l>
@@ -1925,7 +1934,7 @@
             <l n="68" xml:id="l482">For aught I see, this city must be famish’d,</l>
             <l n="69" xml:id="l483">Or with light skirmishes enfeebled.</l>
           </sp>
-          <stage type="business" who="#p-d9d9ed54-ce0e-4855-8638-22fb5c2a0954 #p-305beecf-c4bb-4c02-bab8-771123194e2a" n="69.01" ana="#action-fight" xml:id="sd483.01">Here they shoot, and Salisbury falls down together with Gargrave.</stage>
+          <stage type="business" who="#p-c23ec317-680f-440f-89ac-6607035c04fd" toWhom="#p-d9d9ed54-ce0e-4855-8638-22fb5c2a0954 #p-305beecf-c4bb-4c02-bab8-771123194e2a" n="69.01" ana="#action-fight" xml:id="sd483.01">Here they shoot, and Salisbury falls down together with Gargrave.</stage>
           <sp who="#p-d9d9ed54-ce0e-4855-8638-22fb5c2a0954">
             <speaker>SAL.</speaker>
             <l n="70" xml:id="l484">O Lord, have mercy on us, wretched sinners!</l>
@@ -1934,6 +1943,11 @@
             <speaker>GAR.</speaker>
             <l n="71" xml:id="l485">O Lord, have mercy on me, woeful man!</l>
           </sp>
+          <stage type="business" who="#p-305beecf-c4bb-4c02-bab8-771123194e2a" n="71.01" ana="#action-death" xml:id="sd485.01">
+        <seg type="action">
+          <seg type="actor">GAR.</seg>
+        </seg>
+      </stage>
           <sp who="#p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab">
             <speaker>TAL.</speaker>
             <l n="72" xml:id="l486">What chance is this that suddenly hath cross’d us?</l>
@@ -1962,7 +1976,7 @@
             <l n="95" xml:id="l509">Plantagenet, I will, and like thee, Nero,</l>
             <l n="96" xml:id="l510">Play on the lute, beholding the towns burn:</l>
             <l n="97" xml:id="l511">Wretched shall France be only in my name.</l>
-            <stage type="business" n="97.01" ana="#action-action" xml:id="sd511.01">Here an alarum, and it thunders and lightens.</stage>
+            <stage type="sound" n="97.01" ana="#action-sound" xml:id="sd511.01">Here an alarum, and it thunders and lightens.</stage>
             <l n="98" xml:id="l512">What stir is this? What tumult’s in the heavens?</l>
             <l n="99" xml:id="l513">Whence cometh this alarum, and the noise?</l>
           </sp>
@@ -1986,13 +2000,13 @@
             <l n="110" xml:id="l524">Convey me Salisbury into his tent,</l>
             <l n="111" xml:id="l525">And then we’ll try what these dastard Frenchmen dare.</l>
           </sp>
-          <stage type="sound exit" who="#p-d9d9ed54-ce0e-4855-8638-22fb5c2a0954 #p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab #p-1d0a684b-0a84-423a-b93a-ba833029004e #p-305beecf-c4bb-4c02-bab8-771123194e2a #p-c23ec317-680f-440f-89ac-6607035c04fd #p-085267f9-4c25-490b-b2d5-d5cc46f4087f" n="111.01" ana="#action-sound #action-exit" xml:id="sd525.01">Alarum. Exeunt bearing out the bodies.</stage>
+          <stage type="sound exit" who="#p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab #p-1d0a684b-0a84-423a-b93a-ba833029004e #p-c23ec317-680f-440f-89ac-6607035c04fd #p-085267f9-4c25-490b-b2d5-d5cc46f4087f" toWhom="#p-305beecf-c4bb-4c02-bab8-771123194e2a #p-d9d9ed54-ce0e-4855-8638-22fb5c2a0954" n="111.01" ana="#action-sound #action-exit" xml:id="sd525.01">Alarum. Exeunt bearing out the bodies.</stage>
         </div>
         <div type="scene" n="1.5" xml:id="scene-1.5">
           <head>Scene 5</head>
           <stage type="setting">France. Before Orléans.</stage>
           <stage type="entrance exit" who="#p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab #p-0bb275b4-9c3e-4b2c-9533-829a231aba41" n="0.01" ana="#action-enter #action-exit" xml:id="sd525.02">Here an alarum again, and Talbot pursueth the Dauphin, and driveth him.</stage>
-          <stage type="entrance exit" who="#p-ba5bd98b-34bc-4751-be6f-6aba19842ba7" n="0.02" ana="#action-enter #action-exit" xml:id="sd525.03">Then enter Joan De Pucelle, driving Englishmen before her, and exit after them.</stage>
+          <stage type="entrance exit" who="#p-ba5bd98b-34bc-4751-be6f-6aba19842ba7 #p-e458fcf7-42bc-48cf-b407-baae9f9eda7a" n="0.02" ana="#action-enter #action-exit" xml:id="sd525.03">Then enter Joan De Pucelle, driving Englishmen before her, and exit after them.</stage>
           <stage type="entrance" who="#p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab" n="0.03" ana="#action-enter" xml:id="sd525.04">Then enter Talbot.</stage>
           <sp who="#p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab">
             <speaker>TAL.</speaker>
@@ -2021,13 +2035,13 @@
             <speaker>PUC.</speaker>
             <l n="13" xml:id="l538">Talbot, farewell, thy hour is not yet come.</l>
             <l n="14" xml:id="l539">I must go victual Orléans forthwith.</l>
-            <stage type="sound entrance" n="14.01" ana="#action-sound #action-enter" xml:id="sd539.01">A short alarum: then enter the town with soldiers.</stage>
+            <stage type="sound entrance" who="#p-3623fbee-22e4-4180-ae88-5041569c03a1" n="14.01" ana="#action-sound #action-enter" xml:id="sd539.01">A short alarum: then enter the town with French soldiers.</stage>
             <l n="15" xml:id="l540">O’ertake me if thou canst, I scorn thy strength.</l>
             <l n="16" xml:id="l541">Go, go, cheer up thy hungry-starved men;</l>
             <l n="17" xml:id="l542">Help Salisbury to make his testament.</l>
             <l n="18" xml:id="l543">This day is ours, as many more shall be.</l>
           </sp>
-          <stage type="exit" who="#p-ba5bd98b-34bc-4751-be6f-6aba19842ba7" n="18.01" ana="#action-exit" xml:id="sd543.01">Exit.</stage>
+          <stage type="exit" who="#p-ba5bd98b-34bc-4751-be6f-6aba19842ba7 #p-3623fbee-22e4-4180-ae88-5041569c03a1" n="18.01" ana="#action-exit" xml:id="sd543.01">Exit.</stage>
           <sp who="#p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab">
             <speaker>TAL.</speaker>
             <l n="19" xml:id="l544">My thoughts are whirled like a potter’s wheel,</l>
@@ -2552,7 +2566,7 @@
             <speaker>TAL.</speaker>
             <l n="60" xml:id="l804">That will I show you presently.</l>
             <stage type="business" who="#p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab" n="60.01" ana="#action-action" xml:id="sd804.01">Winds his horn. Drums strike up; a peal of ordinance.</stage>
-            <stage type="entrance" n="60.02" ana="#action-enter" xml:id="sd804.02">Enter Talbot’s Soldiers.</stage>
+            <stage type="entrance" who="#p-e6537f8d-e6af-4d07-afae-aca3e41c0533" n="60.02" ana="#action-enter" xml:id="sd804.02">Enter Talbot’s Soldiers.</stage>
             <l n="61" xml:id="l805">How say you, madam? Are you now persuaded</l>
             <l n="62" xml:id="l806">That Talbot is but shadow of himself?</l>
             <l n="63" xml:id="l807">These are his substance, sinews, arms, and strength,</l>
@@ -2585,7 +2599,7 @@
             <l n="81" xml:id="l825">With all my heart, and think me honored</l>
             <l n="82" xml:id="l826">To feast so great a warrior in my house.</l>
           </sp>
-          <stage type="exit" who="#p-47471aa9-6045-4a5e-96cc-7a0ea68a6dd6 #p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab #p-af9ad477-16f9-4212-bf36-fe91808df155 #p-cc6cabde-c010-4c19-abf6-7b2fe36d5e55" n="82.01" ana="#action-exit" xml:id="sd826.01">Exeunt.</stage>
+          <stage type="exit" who="#p-47471aa9-6045-4a5e-96cc-7a0ea68a6dd6 #p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab #p-af9ad477-16f9-4212-bf36-fe91808df155 #p-cc6cabde-c010-4c19-abf6-7b2fe36d5e55 #p-e6537f8d-e6af-4d07-afae-aca3e41c0533" n="82.01" ana="#action-exit" xml:id="sd826.01">Exeunt.</stage>
         </div>
         <div type="scene" n="2.4" xml:id="scene-2.4">
           <head>Scene 4</head>
@@ -3070,7 +3084,7 @@
         <div type="scene" n="3.1" xml:id="scene-3.1">
           <head>Scene 1</head>
           <stage type="setting">London. The Parliament House.</stage>
-          <stage type="entrance" who="#p-315b31c1-d203-4f50-b041-ea518c19bcb7 #p-1b1b08be-919e-4b83-b869-234f27faf2af #p-e2a22c53-3657-4d24-a202-c64def5892c1 #p-8df0f47d-bca9-4dd8-9cb8-b817917373b2 #p-aa6de49c-c480-4e65-9880-d6cae0a6d073 #p-7ec89d7d-3259-405e-9245-ec80ada91d0c #p-1b6a3d18-0a37-489e-a4d4-47eb8874286c #p-0a76ab2a-f877-4a3b-a198-874c7ff92987 #p-e53959fd-5f06-4aff-aff0-77853add5613" n="0.01" ana="#action-enter" xml:id="sd1090.02">Flourish. Enter King, Exeter, Gloucester, Winchester, Warwick, Somerset, Suffolk, Richard Plantagenet, and others.</stage>
+          <stage type="entrance" who="#p-315b31c1-d203-4f50-b041-ea518c19bcb7 #p-1b1b08be-919e-4b83-b869-234f27faf2af #p-e2a22c53-3657-4d24-a202-c64def5892c1 #p-8df0f47d-bca9-4dd8-9cb8-b817917373b2 #p-aa6de49c-c480-4e65-9880-d6cae0a6d073 #p-7ec89d7d-3259-405e-9245-ec80ada91d0c #p-0a76ab2a-f877-4a3b-a198-874c7ff92987 #p-e53959fd-5f06-4aff-aff0-77853add5613" n="0.01" ana="#action-enter" xml:id="sd1090.02">Flourish. Enter King, Exeter, Gloucester, Winchester, Warwick, Somerset, Suffolk, Richard Plantagenet, and others.</stage>
           <stage type="business" who="#p-e2a22c53-3657-4d24-a202-c64def5892c1 #p-8df0f47d-bca9-4dd8-9cb8-b817917373b2" n="0.02" ana="#action-action" xml:id="sd1090.03">Gloucester offers to put up a bill; Winchester snatches it, tears it.</stage>
           <sp who="#p-8df0f47d-bca9-4dd8-9cb8-b817917373b2">
             <speaker>WIN.</speaker>
@@ -3448,7 +3462,7 @@
             <l n="185" xml:id="l1282">Your ships already are in readiness.</l>
           </sp>
           <stage type="sound" n="185.01" ana="#action-sound" xml:id="sd1282.01">Sennet. Flourish.</stage>
-          <stage type="exit" who="#p-315b31c1-d203-4f50-b041-ea518c19bcb7 #p-e2a22c53-3657-4d24-a202-c64def5892c1 #p-8df0f47d-bca9-4dd8-9cb8-b817917373b2 #p-aa6de49c-c480-4e65-9880-d6cae0a6d073 #p-7ec89d7d-3259-405e-9245-ec80ada91d0c #p-1b6a3d18-0a37-489e-a4d4-47eb8874286c #p-0a76ab2a-f877-4a3b-a198-874c7ff92987 #p-e53959fd-5f06-4aff-aff0-77853add5613" n="185.02" ana="#action-exit" xml:id="sd1282.02">Exeunt. Manet Exeter.</stage>
+          <stage type="exit" who="#p-315b31c1-d203-4f50-b041-ea518c19bcb7 #p-e2a22c53-3657-4d24-a202-c64def5892c1 #p-8df0f47d-bca9-4dd8-9cb8-b817917373b2 #p-aa6de49c-c480-4e65-9880-d6cae0a6d073 #p-7ec89d7d-3259-405e-9245-ec80ada91d0c #p-0a76ab2a-f877-4a3b-a198-874c7ff92987 #p-e53959fd-5f06-4aff-aff0-77853add5613" n="185.02" ana="#action-exit" xml:id="sd1282.02">Exeunt. Manet Exeter.</stage>
           <sp who="#p-1b1b08be-919e-4b83-b869-234f27faf2af">
             <speaker>EXE.</speaker>
             <l n="186" xml:id="l1283">Ay, we may march in England, or in France,</l>
@@ -3472,7 +3486,7 @@
         <div type="scene" n="3.2" xml:id="scene-3.2">
           <head>Scene 2</head>
           <stage type="setting">France. Before Rouen.</stage>
-          <stage type="entrance" who="#p-ba5bd98b-34bc-4751-be6f-6aba19842ba7 #p-2998c81f-259c-44a5-a043-2b7cb1932a5d" n="0.01" ana="#action-enter" xml:id="sd1297.02">Enter Pucelle, disguis’d, with four Soldiers with sacks upon their backs.</stage>
+          <stage type="entrance" who="#p-ba5bd98b-34bc-4751-be6f-6aba19842ba7 #p-2998c81f-259c-44a5-a043-2b7cb1932a5d #p-b6d4f88c-51c8-4662-8d8b-9b5c927b1fd3" n="0.01" ana="#action-enter" xml:id="sd1297.02">Enter Pucelle, disguis’d, with four Soldiers with sacks upon their backs.</stage>
           <sp who="#p-ba5bd98b-34bc-4751-be6f-6aba19842ba7">
             <speaker>PUC.</speaker>
             <l n="1" xml:id="l1298">These are the city-gates, the gates of Roan,</l>
@@ -3514,7 +3528,7 @@
             <speaker>PUC.</speaker>
             <l n="17" xml:id="l1314">Now, Roan, I’ll shake thy bulwarks to the ground.</l>
           </sp>
-          <stage type="exit" who="#p-ba5bd98b-34bc-4751-be6f-6aba19842ba7 #p-2998c81f-259c-44a5-a043-2b7cb1932a5d" n="17.01" ana="#action-exit" xml:id="sd1314.01">Exeunt to the town.</stage>
+          <stage type="exit" who="#p-ba5bd98b-34bc-4751-be6f-6aba19842ba7 #p-2998c81f-259c-44a5-a043-2b7cb1932a5d #p-b6d4f88c-51c8-4662-8d8b-9b5c927b1fd3" n="17.01" ana="#action-exit" xml:id="sd1314.01">Exeunt to the town.</stage>
           <stage type="entrance" who="#p-0bb275b4-9c3e-4b2c-9533-829a231aba41 #p-721861e7-e25a-4c2e-82b6-2c3cc0c21330 #p-376ed160-795d-47a1-8ad4-452e29c0ce9c #p-bbc7ffb6-48f7-481e-a21d-06a597873d2f" n="17.02" ana="#action-enter" xml:id="sd1314.02">Enter Charles, Bastard, Alanson, Reignier, and forces.</stage>
           <sp who="#p-0bb275b4-9c3e-4b2c-9533-829a231aba41">
             <speaker>CHAR.</speaker>
@@ -3557,7 +3571,7 @@
             <l n="34" xml:id="l1331">Enter and cry “The Dauphin!” presently,</l>
             <l n="35" xml:id="l1332">And then do execution on the watch.</l>
           </sp>
-          <stage type="sound entrance" who="#p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab" n="35.01" ana="#action-sound #action-enter" xml:id="sd1332.01">An alarum. Enter Talbot in an excursion.</stage>
+          <stage type="exit sound entrance" who="#p-0bb275b4-9c3e-4b2c-9533-829a231aba41 #p-721861e7-e25a-4c2e-82b6-2c3cc0c21330 #p-376ed160-795d-47a1-8ad4-452e29c0ce9c #p-bbc7ffb6-48f7-481e-a21d-06a597873d2f #p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab" n="35.01" ana="#action-exit #action-sound #action-enter" xml:id="sd1332.01">An alarum. Enter Talbot in an excursion.</stage>
           <sp who="#p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab">
             <speaker>TAL.</speaker>
             <l n="36" xml:id="l1333">France, thou shalt rue this treason with thy tears,</l>
@@ -3567,7 +3581,7 @@
             <l n="40" xml:id="l1337">That hardly we escap’d the pride of France.</l>
           </sp>
           <stage type="exit" who="#p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab" n="40.01" ana="#action-exit" xml:id="sd1337.01">Exit.</stage>
-          <stage type="sound entrance" who="#p-1b6a3d18-0a37-489e-a4d4-47eb8874286c #p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab #p-4af76ef0-2c58-44dd-a933-c4e74de5b536 #p-ba5bd98b-34bc-4751-be6f-6aba19842ba7" n="40.02" ana="#action-sound #action-enter" xml:id="sd1337.02">An alarum. Excursions. Bedford brought in sick in a chair. Enter Talbot and Burgundy without; within, Pucelle, Charles, Bastard, Alanson, and Reignier, on the walls.</stage>
+          <stage type="sound entrance" who="#p-1b6a3d18-0a37-489e-a4d4-47eb8874286c #p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab #p-4af76ef0-2c58-44dd-a933-c4e74de5b536 #p-ba5bd98b-34bc-4751-be6f-6aba19842ba7 #p-0bb275b4-9c3e-4b2c-9533-829a231aba41 #p-721861e7-e25a-4c2e-82b6-2c3cc0c21330 #p-376ed160-795d-47a1-8ad4-452e29c0ce9c #p-bbc7ffb6-48f7-481e-a21d-06a597873d2f" n="40.02" ana="#action-sound #action-enter" xml:id="sd1337.02">An alarum. Excursions. Bedford brought in sick in a chair. Enter Talbot and Burgundy without; within, Pucelle, Charles, Bastard, Alanson, and Reignier, on the walls.</stage>
           <sp who="#p-ba5bd98b-34bc-4751-be6f-6aba19842ba7">
             <speaker>PUC.</speaker>
             <l n="41" xml:id="l1338">Good morrow, gallants, want ye corn for bread?</l>
@@ -3951,7 +3965,7 @@
         <div type="scene" n="3.4" xml:id="scene-3.4">
           <head>Scene 4</head>
           <stage type="setting">Paris. A room in the palace.</stage>
-          <stage type="entrance" who="#p-315b31c1-d203-4f50-b041-ea518c19bcb7 #p-e2a22c53-3657-4d24-a202-c64def5892c1 #p-8df0f47d-bca9-4dd8-9cb8-b817917373b2 #p-e53959fd-5f06-4aff-aff0-77853add5613 #p-0a76ab2a-f877-4a3b-a198-874c7ff92987 #p-7ec89d7d-3259-405e-9245-ec80ada91d0c #p-aa6de49c-c480-4e65-9880-d6cae0a6d073 #p-1b1b08be-919e-4b83-b869-234f27faf2af #p-6a479261-583e-4c3d-a244-aa80fc606f12 #p-697be9ba-831c-45e1-bb95-c0f31091375c #p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab" n="0.01" ana="#action-enter" xml:id="sd1526.02">Enter the King, Gloucester, Winchester, Richard Plantagenet, now Duke of York, Suffolk, Somerset, Warwick, Exeter, Vernon, Basset, and others. To them, with his Soldiers, Talbot.</stage>
+          <stage type="entrance" who="#p-315b31c1-d203-4f50-b041-ea518c19bcb7 #p-e2a22c53-3657-4d24-a202-c64def5892c1 #p-8df0f47d-bca9-4dd8-9cb8-b817917373b2 #p-e53959fd-5f06-4aff-aff0-77853add5613 #p-0a76ab2a-f877-4a3b-a198-874c7ff92987 #p-7ec89d7d-3259-405e-9245-ec80ada91d0c #p-aa6de49c-c480-4e65-9880-d6cae0a6d073 #p-1b1b08be-919e-4b83-b869-234f27faf2af #p-6a479261-583e-4c3d-a244-aa80fc606f12 #p-697be9ba-831c-45e1-bb95-c0f31091375c #p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab #p-e6537f8d-e6af-4d07-afae-aca3e41c0533" n="0.01" ana="#action-enter" xml:id="sd1526.02">Enter the King, Gloucester, Winchester, Richard Plantagenet, now Duke of York, Suffolk, Somerset, Warwick, Exeter, Vernon, Basset, and others. To them, with his Soldiers, Talbot.</stage>
           <sp who="#p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab">
             <speaker>TAL.</speaker>
             <l n="1" xml:id="l1527">My gracious prince, and honorable peers,</l>
@@ -3993,7 +4007,7 @@
             <l n="27" xml:id="l1553">And in our coronation take your place.</l>
           </sp>
           <stage type="sound" n="27.01" ana="#action-sound" xml:id="sd1553.01">Sennet. Flourish.</stage>
-          <stage type="exit" who="#p-315b31c1-d203-4f50-b041-ea518c19bcb7 #p-e2a22c53-3657-4d24-a202-c64def5892c1 #p-8df0f47d-bca9-4dd8-9cb8-b817917373b2 #p-e53959fd-5f06-4aff-aff0-77853add5613 #p-0a76ab2a-f877-4a3b-a198-874c7ff92987 #p-aa6de49c-c480-4e65-9880-d6cae0a6d073 #p-7ec89d7d-3259-405e-9245-ec80ada91d0c #p-1b1b08be-919e-4b83-b869-234f27faf2af #p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab" n="27.02" ana="#action-exit" xml:id="sd1553.02">Exeunt. Manent Vernon and Basset.</stage>
+          <stage type="exit" who="#p-315b31c1-d203-4f50-b041-ea518c19bcb7 #p-e2a22c53-3657-4d24-a202-c64def5892c1 #p-8df0f47d-bca9-4dd8-9cb8-b817917373b2 #p-e53959fd-5f06-4aff-aff0-77853add5613 #p-0a76ab2a-f877-4a3b-a198-874c7ff92987 #p-aa6de49c-c480-4e65-9880-d6cae0a6d073 #p-7ec89d7d-3259-405e-9245-ec80ada91d0c #p-1b1b08be-919e-4b83-b869-234f27faf2af #p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab #p-e6537f8d-e6af-4d07-afae-aca3e41c0533" n="27.02" ana="#action-exit" xml:id="sd1553.02">Exeunt. Manent Vernon and Basset.</stage>
           <sp who="#p-6a479261-583e-4c3d-a244-aa80fc606f12">
             <speaker>VER.</speaker>
             <l n="28" xml:id="l1554">Now, sir, to you, that were so hot at sea,</l>
@@ -4070,7 +4084,7 @@
             <l n="11" xml:id="l1582">A letter was deliver’d to my hands,</l>
             <l n="12" xml:id="l1583">Writ to your Grace from th’ Duke of Burgundy.</l>
           </sp>
-          <stage type="business" who="#p-ea8de20a-b012-4aa3-a5db-2efef557a843" toWhom="#p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab" n="12.01" ana="#action-action" xml:id="sd1583.01">Presents it.</stage>
+          <stage type="business" who="#p-ea8de20a-b012-4aa3-a5db-2efef557a843" toWhom="#p-315b31c1-d203-4f50-b041-ea518c19bcb7" n="12.01" ana="#action-action" xml:id="sd1583.01">Presents it.</stage>
           <sp who="#p-5d85dd48-5b48-451a-999d-9d3fe7daa4ab">
             <speaker>TAL.</speaker>
             <l n="13" xml:id="l1584">Shame to the Duke of Burgundy and thee!</l>
@@ -4353,7 +4367,7 @@
             <l n="173" xml:id="l1744">To be presented, by your victories,</l>
             <l n="174" xml:id="l1745">With Charles, Alanson, and that traitorous rout.</l>
           </sp>
-          <stage type="business" n="174.01" ana="#action-action" xml:id="sd1745.01">Flourish.</stage>
+          <stage type="sound" n="174.01" ana="#action-sound" xml:id="sd1745.01">Flourish.</stage>
           <stage type="exit" who="#p-315b31c1-d203-4f50-b041-ea518c19bcb7 #p-e2a22c53-3657-4d24-a202-c64def5892c1 #p-8df0f47d-bca9-4dd8-9cb8-b817917373b2 #p-0a76ab2a-f877-4a3b-a198-874c7ff92987 #p-7ec89d7d-3259-405e-9245-ec80ada91d0c #p-697be9ba-831c-45e1-bb95-c0f31091375c" n="174.02" ana="#action-exit" xml:id="sd1745.02">Exeunt. Manent York, Warwick, Exeter, Vernon.</stage>
           <sp who="#p-aa6de49c-c480-4e65-9880-d6cae0a6d073">
             <speaker>WAR.</speaker>
@@ -4471,7 +4485,7 @@
         <div type="scene" n="4.3" xml:id="scene-4.3">
           <head>Scene 3</head>
           <stage type="setting">France. Plains in Gascony.</stage>
-          <stage type="entrance" who="#p-676e74d5-3dd9-46ee-a180-d34595a58dd5 #p-e53959fd-5f06-4aff-aff0-77853add5613" n="0.01" ana="#action-enter" xml:id="sd1822.02">Enter a Messenger that meets York. Enter York with Trumpet and many Soldiers.</stage>
+          <stage type="entrance" who="#p-676e74d5-3dd9-46ee-a180-d34595a58dd5 #p-e53959fd-5f06-4aff-aff0-77853add5613 #p-6eadfbad-cf26-4fed-bde5-86f7706e9261" n="0.01" ana="#action-enter" xml:id="sd1822.02">Enter a Messenger that meets York. Enter York with Trumpet and many Soldiers.</stage>
           <sp who="#p-e53959fd-5f06-4aff-aff0-77853add5613">
             <speaker>YORK.</speaker>
             <l n="1" xml:id="l1823">Are not the speedy scouts return’d again</l>
@@ -4547,7 +4561,7 @@
             <l n="45" ana="#rhyme" xml:id="l1867">Maine, Blois, Poictiers, and Tours, are won away,</l>
             <l n="46" ana="#rhyme" xml:id="l1868">Long all of Somerset and his delay.</l>
           </sp>
-          <stage type="exit" who="#p-e53959fd-5f06-4aff-aff0-77853add5613" n="46.01" ana="#action-exit" xml:id="sd1868.01">Exit with his Soldiers.</stage>
+          <stage type="exit" who="#p-e53959fd-5f06-4aff-aff0-77853add5613 #p-6eadfbad-cf26-4fed-bde5-86f7706e9261" n="46.01" ana="#action-exit" xml:id="sd1868.01">Exit with his Soldiers.</stage>
           <sp who="#p-bd6f19f3-3d4a-4886-b6da-00acc1d0e7bd">
             <speaker>LUCY.</speaker>
             <l n="47" xml:id="l1869">Thus while the vulture of sedition</l>
@@ -4867,7 +4881,7 @@
             <l n="15" ana="#rhyme" xml:id="l2048">His overmounting spirit; and there died</l>
             <l n="16" ana="#rhyme" xml:id="l2049">My Icarus, my blossom, in his pride.</l>
           </sp>
-          <stage type="entrance business" who="#p-22bc1a89-0053-42d2-9b04-3baf99968703" toWhom="#p-22bc1a89-0053-42d2-9b04-3baf99968703" n="16.01" ana="#action-enter #action-death" xml:id="sd2049.01">Enter Soldiers with John Talbot borne.</stage>
+          <stage type="entrance business" who="#p-e6537f8d-e6af-4d07-afae-aca3e41c0533 #p-22bc1a89-0053-42d2-9b04-3baf99968703" toWhom="#p-22bc1a89-0053-42d2-9b04-3baf99968703" n="16.01" ana="#action-enter #action-death" xml:id="sd2049.01">Enter Soldiers with John Talbot borne.</stage>
           <sp who="#p-0c440499-4a5a-486f-8d88-6512fdf3cfbd">
             <speaker>TAL. SERV.</speaker>
             <l n="17" ana="#rhyme" xml:id="l2050">O my dear lord, lo where your son is borne!</l>
@@ -5008,7 +5022,7 @@
             <l n="95" ana="#rhyme" xml:id="l2128">And now to Paris in this conquering vein,</l>
             <l n="96" ana="#rhyme" xml:id="l2129">All will be ours, now bloody Talbot’s slain.</l>
           </sp>
-          <stage type="exit" who="#p-0bb275b4-9c3e-4b2c-9533-829a231aba41 #p-376ed160-795d-47a1-8ad4-452e29c0ce9c #p-4af76ef0-2c58-44dd-a933-c4e74de5b536 #p-721861e7-e25a-4c2e-82b6-2c3cc0c21330 #p-ba5bd98b-34bc-4751-be6f-6aba19842ba7 #p-0c440499-4a5a-486f-8d88-6512fdf3cfbd #p-22bc1a89-0053-42d2-9b04-3baf99968703 #p-bd6f19f3-3d4a-4886-b6da-00acc1d0e7bd #p-fae23e24-fadb-4e2b-8a84-ed48822529fa" n="96.01" ana="#action-exit" xml:id="sd2129.01">Exeunt.</stage>
+          <stage type="exit" who="#p-0bb275b4-9c3e-4b2c-9533-829a231aba41 #p-376ed160-795d-47a1-8ad4-452e29c0ce9c #p-4af76ef0-2c58-44dd-a933-c4e74de5b536 #p-721861e7-e25a-4c2e-82b6-2c3cc0c21330 #p-ba5bd98b-34bc-4751-be6f-6aba19842ba7 #p-0c440499-4a5a-486f-8d88-6512fdf3cfbd #p-e6537f8d-e6af-4d07-afae-aca3e41c0533 #p-22bc1a89-0053-42d2-9b04-3baf99968703 #p-bd6f19f3-3d4a-4886-b6da-00acc1d0e7bd #p-fae23e24-fadb-4e2b-8a84-ed48822529fa" n="96.01" ana="#action-exit" xml:id="sd2129.01">Exeunt.</stage>
         </div>
       </div>
       <div type="act" n="5" xml:id="act-5">
@@ -5104,7 +5118,7 @@
           </sp>
           <stage type="exit" who="#p-315b31c1-d203-4f50-b041-ea518c19bcb7 #p-e2a22c53-3657-4d24-a202-c64def5892c1 #p-1b1b08be-919e-4b83-b869-234f27faf2af #p-ab825238-720f-46ce-a4d9-17e7d35a268c #p-fc056736-eb4b-4547-baed-81df36f619c3" n="50.01" ana="#action-exit" xml:id="sd2179.01">Exeunt all but Winchester and Legate.</stage>
           <sp who="#p-8df0f47d-bca9-4dd8-9cb8-b817917373b2">
-            <speaker>WIN.</speaker>
+            <speaker>CAR.</speaker>
             <l n="51" xml:id="l2180">Stay, my lord legate, you shall first receive</l>
             <l n="52" xml:id="l2181">The sum of money which I promised</l>
             <l n="53" xml:id="l2182">Should be delivered to his Holiness</l>
@@ -5116,7 +5130,7 @@
           </sp>
           <stage type="exit" who="#p-54e8ef32-18ac-4d82-bfe7-0c4306c5ebcb" n="55.01" ana="#action-exit" xml:id="sd2184.01">Exit.</stage>
           <sp who="#p-8df0f47d-bca9-4dd8-9cb8-b817917373b2">
-            <speaker>WIN.</speaker>
+            <speaker>CAR.</speaker>
             <l n="56" xml:id="l2185">Now Winchester will not submit, I trow,</l>
             <l n="57" xml:id="l2186">Or be inferior to the proudest peer.</l>
             <l n="58" xml:id="l2187">Humphrey of Gloucester, thou shalt well perceive</l>

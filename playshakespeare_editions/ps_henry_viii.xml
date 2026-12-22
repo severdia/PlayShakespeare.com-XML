@@ -7,7 +7,7 @@
     <title type="abbr">H8</title>
     <title type="translated" xml:lang="ar">هنري الثامن</title>
     <title type="translated" xml:lang="zh">亨利八世</title>
-    <title type="translated" xml:lang="cs">Král Jindrich VIII.</title>
+    <title type="translated" xml:lang="cs">Král Jindřich VIII.</title>
     <title type="translated" xml:lang="da">Henrik VIII</title>
     <title type="translated" xml:lang="nl">Hendrik VIII</title>
     <title type="translated" xml:lang="fr">Henri VIII</title>
@@ -20,7 +20,7 @@
     <title type="translated" xml:lang="lv">Henrijs VIII</title>
     <title type="translated" xml:lang="pt">Henrique VIII, A famosa história da vida do Rei Henrique VIII</title>
     <title type="translated" xml:lang="sr">Henri Osmi</title>
-    <title type="translated" xml:lang="sk">Král Jindrich VIII.</title>
+    <title type="translated" xml:lang="sk">Henrich VIII.</title>
     <title type="translated" xml:lang="sw">Henry wa 8</title>
     <title type="translated" xml:lang="es">Enrique VIII</title>
     <title type="translated" xml:lang="uk">Генріх VIII</title>
@@ -34,13 +34,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="Henry VIII">
@@ -233,11 +233,11 @@
     </castItem>
     <castItem gender="male" id="f726c352-d137-4cdf-bee5-1418535ed304">
       <role short="1. WOL. SECR.">Wolsey&#8217;s First Secretary</role>
-      <roleDesc>Wolsey&#8217;s First Secretary follows the Cardinal with his paperwork, including the deposition of Buckingham&#8217;s Surveyor.</roleDesc>
+      <roleDesc>Wolsey&#8217;s First Secretary follows the Cardinal with his paperwork, including the deposition of Buckingham&#8217;s Surveyor, and tells Wolsey that the Surveyor is ready to be interrogated.</roleDesc>
     </castItem>
     <castItem gender="male" id="4e247984-79fe-4b26-a446-05e641e820dd">
       <role short="2. WOL. SECR.">Wolsey&#8217;s Second Secretary</role>
-      <roleDesc>Wolsey&#8217;s Second Secretary follows the Cardinal with his paperwork, and informs Wolsey that Buckingham&#8217;s Surveyor is ready to be interrogated.</roleDesc>
+      <roleDesc>Wolsey&#8217;s Second Secretary follows the Cardinal with his paperwork.</roleDesc>
     </castItem>
     <castItem gender="male" id="94bc30f3-a2fa-47bf-b35a-95f37e64fa6c">
       <role short="1. SCRIBE.">First Scribe</role>
@@ -341,7 +341,7 @@
     </castItem>
     <castItem gender="male" id="99cea9ca-dc28-495e-a1d3-60cbe6e4a998">
       <role short="TWO JUDG.">Two Judges</role>
-      <roleDesc>Two Judges lead the coronation process of Queen Anne, establishing the legal side of the ceremony.</roleDesc>
+      <roleDesc>Two Judges lead the coronation procession of Queen Anne, establishing the legal side of the ceremony.</roleDesc>
     </castItem>
     <castItem gender="female" id="bdf4c671-61d9-44fb-86ff-542707ad0997">
       <role short="LADY">Lady</role>
@@ -381,7 +381,7 @@
     <castItem gender="male" id="8d872d60-525c-45a6-b4e8-9c2f682311b5">
       <role short="NOBLES.">Nobles</role>
     </castItem>
-    <castItem gender="male" id="aff8f4bb-db01-4068-a920-88061f06beb0">
+    <castItem gender="female" id="aff8f4bb-db01-4068-a920-88061f06beb0">
       <role short="LADIES.">Ladies</role>
     </castItem>
     <castItem gender="male" id="bebb2e1f-757a-49e4-8e12-02fa55a135d0">
@@ -447,16 +447,16 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>London. An ante-chamber in the palace.</scenelocation>
       <scenepersonae>
+        <scenepersona short="WOL.">Cardinal Wolsey</scenepersona>
         <scenepersona short="NOR.">Duke of Norfolk</scenepersona>
         <scenepersona short="BUCK.">Duke of Buckingham</scenepersona>
         <scenepersona short="ABER.">Lord Abergavenny</scenepersona>
-        <scenepersona short="WOL.">Cardinal Wolsey</scenepersona>
-        <scenepersona short="PURSE.">Gentleman Purse-Bearer</scenepersona>
-        <scenepersona short="GUARDS.">Guards</scenepersona>
         <scenepersona short="BRAN.">Brandon</scenepersona>
         <scenepersona short="SERG.">Sergeant at Arms</scenepersona>
         <scenepersona short="1. WOL. SECR.">Wolsey&#8217;s First Secretary</scenepersona>
         <scenepersona short="2. WOL. SECR.">Wolsey&#8217;s Second Secretary</scenepersona>
+        <scenepersona short="PURSE.">Gentleman Purse-Bearer</scenepersona>
+        <scenepersona short="GUARDS.">Guards</scenepersona>
       </scenepersonae>
       <stage sgn="32.01" sn="0.01">
         <dir>Enter the Duke of Norfolk at one door; at the other, the Duke of Buckingham and the Lord Abergavenny.</dir>
@@ -685,10 +685,11 @@
           <actor>PURSE.</actor>
           <actor>1. WOL. SECR.</actor>
           <actor>2. WOL. SECR.</actor>
+          <actor>GUARDS.</actor>
         </action>
       </stage>
       <stage sgn="166.02" sn="114.02">
-        <dir>The Cardinal in his passage fixeth his eye an Buckingham, and Buckingham on him, both full of disdain.</dir>
+        <dir>The Cardinal in his passage fixeth his eye on Buckingham, and Buckingham on him, both full of disdain.</dir>
         <action type="action">
           <actor>WOL.</actor>
           <actor>BUCK.</actor>
@@ -723,6 +724,7 @@
           <actor>PURSE.</actor>
           <actor>1. WOL. SECR.</actor>
           <actor>2. WOL. SECR.</actor>
+          <actor>GUARDS.</actor>
         </action>
       </stage>
       <sp>
@@ -857,7 +859,7 @@
         <action type="enter">
           <actor>BRAN.</actor>
           <actor>SERG.</actor>
-          <actor>Guards</actor>
+          <actor>GUARDS.</actor>
         </action>
       </stage>
       <sp>
@@ -953,7 +955,7 @@
           <actor>ABER.</actor>
           <actor>BRAN.</actor>
           <actor>SERG.</actor>
-          <actor>Guards</actor>
+          <actor>GUARDS.</actor>
         </action>
       </stage>
     </scene>
@@ -963,13 +965,13 @@
       <scenepersonae>
         <scenepersona short="KING.">King Henry</scenepersona>
         <scenepersona short="WOL.">Cardinal Wolsey</scenepersona>
-        <scenepersona short="NOBLES.">Nobles</scenepersona>
-        <scenepersona short="LOV.">Sir Thomas Lovell</scenepersona>
-        <scenepersona short="1. WOL. SECR.">Wolsey&#8217;s First Secretary</scenepersona>
-        <scenepersona short="NOR.">Duke of Norfolk</scenepersona>
         <scenepersona short="Q. KATH.">Queen Katherine</scenepersona>
+        <scenepersona short="LOV.">Sir Thomas Lovell</scenepersona>
+        <scenepersona short="NOR.">Duke of Norfolk</scenepersona>
         <scenepersona short="SUF.">Suffolk</scenepersona>
         <scenepersona short="BUCK. SURV.">Buckingham&#8217;s Surveyor</scenepersona>
+        <scenepersona short="1. WOL. SECR.">Wolsey&#8217;s First Secretary</scenepersona>
+        <scenepersona short="NOBLES.">Nobles</scenepersona>
       </scenepersonae>
       <stage sgn="300.02" sn="0.01">
         <dir>Cornets. Enter King Henry, leaning on the Cardinal&#8217;s shoulder, the Nobles, and Sir Thomas Lovell; the Cardinal places himself under the King&#8217;s feet on his right side, his Secretary in attendance.</dir>
@@ -978,7 +980,7 @@
         <action type="enter">
           <actor>KING.</actor>
           <actor>WOL.</actor>
-          <actor>Nobles</actor>
+          <actor>NOBLES.</actor>
           <actor>LOV.</actor>
           <actor>1. WOL. SECR.</actor>
         </action>
@@ -996,7 +998,7 @@
       </sp>
       <stage sgn="308.01" sn="8.01">
         <dir>A noise within, crying, &#8220;Room for the Queen!&#8221; who is usher&#8217;d by the Duke of Norfolk.</dir>
-        <action type="action">
+        <action type="speak" offstage="true">
 	</action>
       </stage>
       <stage sgn="308.02" sn="8.02">
@@ -1403,7 +1405,7 @@
         <action type="exit">
           <actor>KING.</actor>
           <actor>WOL.</actor>
-          <actor>Nobles</actor>
+          <actor>NOBLES.</actor>
           <actor>LOV.</actor>
           <actor>Q. KATH.</actor>
           <actor>NOR.</actor>
@@ -1601,17 +1603,17 @@
       <scenetitle>Scene 4</scenetitle>
       <scenelocation>A hall in York Place.</scenelocation>
       <scenepersonae>
+        <scenepersona short="WOL.">Cardinal Wolsey</scenepersona>
+        <scenepersona short="KING.">King Henry</scenepersona>
         <scenepersona short="ANNE.">Anne Boleyn</scenepersona>
-        <scenepersona short="LADIES.">Ladies</scenepersona>
-        <scenepersona short="GENTLEMEN.">Gentlemen</scenepersona>
-        <scenepersona short="GUIL.">Sir Henry Guilford</scenepersona>
         <scenepersona short="CHAM.">Lord Chamberlain</scenepersona>
         <scenepersona short="SAN.">Lord Sands</scenepersona>
         <scenepersona short="LOV.">Lovell</scenepersona>
-        <scenepersona short="WOL.">Cardinal Wolsey</scenepersona>
+        <scenepersona short="GUIL.">Sir Henry Guilford</scenepersona>
         <scenepersona short="SERV.">Servant</scenepersona>
-        <scenepersona short="KING.">King Henry</scenepersona>
         <scenepersona short="MASKERS.">Maskers</scenepersona>
+        <scenepersona short="LADIES.">Ladies</scenepersona>
+        <scenepersona short="GENTLEMEN.">Gentlemen</scenepersona>
       </scenepersonae>
       <stage sgn="627.02" sn="0.01">
         <dir>Hoboys. A small table under a state for the Cardinal, a longer table for the guests.</dir>
@@ -1622,8 +1624,8 @@
         <dir>Then enter Anne Boleyn and diverse other Ladies and Gentlemen as guests, at one door; at another door, enter Sir Henry Guilford.</dir>
         <action type="enter">
           <actor>ANNE.</actor>
-          <actor>Ladies</actor>
-          <actor>Gentlemen</actor>
+          <actor>LADIES.</actor>
+          <actor>GENTLEMEN.</actor>
           <actor>GUIL.</actor>
           <actor>SERV.</actor>
         </action>
@@ -1857,7 +1859,10 @@
         <stage sgn="708.02" sn="63.02">
           <dir>They pass directly before the Cardinal and gracefully salute him.</dir>
           <action type="action">
-	</action>
+            <actor>KING.</actor>
+            <actor>MASKERS.</actor>
+            <recipient>WOL.</recipient>
+          </action>
         </stage>
         <l gn="709" n="64" form="verse">A noble company! What are their pleasures?</l>
       </sp>
@@ -1892,8 +1897,14 @@
       </sp>
       <stage sgn="722.01" sn="76.01">
         <dir>Music. Dance.</dir>
-        <action type="song">
+        <action type="sound">
 	</action>
+        <action type="dance">
+          <actor>KING.</actor>
+          <actor>ANNE.</actor>
+          <actor>MASKERS.</actor>
+          <actor>LADIES.</actor>
+        </action>
       </stage>
       <sp>
         <speaker long="Cardinal Wolsey">WOL.</speaker>
@@ -2009,8 +2020,8 @@
         <dir>Exeunt with Trumpets.</dir>
         <action type="exit">
           <actor>ANNE.</actor>
-          <actor>Ladies</actor>
-          <actor>Gentlemen</actor>
+          <actor>LADIES.</actor>
+          <actor>GENTLEMEN.</actor>
           <actor>GUIL.</actor>
           <actor>SAN.</actor>
           <actor>LOV.</actor>
@@ -2031,12 +2042,13 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Westminster. A street.</scenelocation>
       <scenepersonae>
-        <scenepersona short="BOTH 1. GENT. AND 2. GENT.">Gentlemen</scenepersona>
         <scenepersona short="BUCK.">Buckingham</scenepersona>
-        <scenepersona short="TIPS.">Tipstaves</scenepersona>
         <scenepersona short="LOV.">Sir Thomas Lovell</scenepersona>
-        <scenepersona short="VAUX.">Sir Nicholas Vaux</scenepersona>
         <scenepersona short="SAN.">Sir Walter Sands</scenepersona>
+        <scenepersona short="1. GENT.">First Gentleman</scenepersona>
+        <scenepersona short="2. GENT.">Second Gentleman</scenepersona>
+        <scenepersona short="VAUX.">Sir Nicholas Vaux</scenepersona>
+        <scenepersona short="TIPS.">Tipstaves</scenepersona>
         <scenepersona short="HALB.">Halberdiers</scenepersona>
       </scenepersonae>
       <stage sgn="765.02" sn="0.01">
@@ -2402,17 +2414,20 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>London. An ante-chamber in the palace.</scenelocation>
       <scenepersonae>
+        <scenepersona short="KING.">King Henry</scenepersona>
+        <scenepersona short="WOL.">Wolsey</scenepersona>
         <scenepersona short="CHAM.">Lord Chamberlain</scenepersona>
         <scenepersona short="NOR.">Duke of Norfolk</scenepersona>
         <scenepersona short="SUF.">Duke of Suffolk</scenepersona>
-        <scenepersona short="KING.">King Henry</scenepersona>
-        <scenepersona short="WOL.">Wolsey</scenepersona>
         <scenepersona short="CAM.">Campeius</scenepersona>
         <scenepersona short="GARD.">Gardiner</scenepersona>
       </scenepersonae>
       <stage sgn="960.02" sn="0.01">
         <dir>Enter Lord Chamberlain reading this letter.</dir>
         <action type="enter">
+          <actor>CHAM.</actor>
+        </action>
+        <action type="read">
           <actor>CHAM.</actor>
         </action>
       </stage>
@@ -3123,26 +3138,27 @@
       <scenetitle>Scene 4</scenetitle>
       <scenelocation>A hall in Black-Friars.</scenelocation>
       <scenepersonae>
-        <scenepersona short="VERGERS">Vergers</scenepersona>
+        <scenepersona short="WOL.">Cardinal Wolsey</scenepersona>
+        <scenepersona short="KING.">King Henry</scenepersona>
+        <scenepersona short="Q. KATH.">Queen Katherine</scenepersona>
+        <scenepersona short="CAM.">Cardinal Campeius</scenepersona>
+        <scenepersona short="GRIF.">Griffith</scenepersona>
         <scenepersona short="1. SCRIBE.">First Scribe</scenepersona>
         <scenepersona short="2. SCRIBE.">Second Scribe</scenepersona>
-        <scenepersona short="ARCH. CANT.">Archbishop of Canterbury</scenepersona>
         <scenepersona short="LIN.">Bishop of Lincoln</scenepersona>
+        <scenepersona short="SERG.">Sergeant at Arms</scenepersona>
+        <scenepersona short="CRIER.">Crier</scenepersona>
+        <scenepersona short="VERGERS">Vergers</scenepersona>
+        <scenepersona short="ARCH. CANT.">Archbishop of Canterbury</scenepersona>
         <scenepersona short="BISH. ELY.">Bishop of Ely</scenepersona>
         <scenepersona short="BISH. ROCH.">Bishop of Rochester</scenepersona>
         <scenepersona short="BISH. ASAPH.">Bishop of Saint Asaph</scenepersona>
         <scenepersona short="PURSE.">Gentleman Purse-Bearer</scenepersona>
         <scenepersona short="PRIESTS">Priests</scenepersona>
-        <scenepersona short="GENT. USHER.">Gentleman Usher</scenepersona>
-        <scenepersona short="SERG.">Sergeant at Arms</scenepersona>
-        <scenepersona short="CAM.">Cardinal Campeius</scenepersona>
-        <scenepersona short="WOL.">Cardinal Wolsey</scenepersona>
         <scenepersona short="TWO NOBLE.">Noblemen</scenepersona>
-        <scenepersona short="KING.">King Henry</scenepersona>
-        <scenepersona short="Q. KATH.">Queen Katherine</scenepersona>
         <scenepersona short="BEARERS.">Two Gentlemen Bearers</scenepersona>
+        <scenepersona short="GENT. USHER.">Gentleman Usher</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
-        <scenepersona short="CRIER.">Crier</scenepersona>
       </scenepersonae>
       <stage sgn="1246.02" sn="0.01">
         <dir>Trumpets, sennet, and cornets. Enter two Vergers, with short silver wands; next them, two Scribes, in the habit of doctors; after them, the Archbishop of Canterbury alone; after him, the Bishops of Lincoln, Ely, Rochester, and Saint Asaph; next them, with some small distance, follows a Gentleman bearing the purse, with the great seal, and a cardinal&#8217;s hat; then two Priests bearing each a silver cross; then a Gentleman Usher bare-headed, accompanied with a Sergeant-at Arms bearing a silver mace; then two Gentlemen bearing two great silver pillars; after them, side by side, the two Cardinals; two Noble-Men with the sword and mace. The King takes place under the cloth of state; the two Cardinals sit under him as judges. The Queen takes place some distance from the King. The Bishops place themselves on each side the court, in manner of a consistory; below them, the Scribes. The Lords sit next the Bishops. The rest of the Attendants stand in convenient order about the stage.</dir>
@@ -3171,7 +3187,7 @@
           <actor>PRIESTS</actor>
         </action>
         <action type="enter">
-          <actor>Gentleman Usher</actor>
+          <actor>GENT. USHER.</actor>
           <actor>SERG.</actor>
         </action>
         <action type="enter">
@@ -3189,10 +3205,11 @@
         </action>
         <action type="enter">
           <actor>Q. KATH.</actor>
+          <actor>GRIF.</actor>
         </action>
         <action type="enter">
           <actor>CRIER.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -3406,7 +3423,7 @@
         <l gn="1381" n="124" form="verse">Katherine Queen of England, come into the court.</l>
       </sp>
       <sp>
-        <speaker long="King Henry the Eighth">KING.</speaker>
+        <speaker long="Griffith">GRIF.</speaker>
         <l gn="1382" n="125" form="verse">Madam, you are call&#8217;d back.</l>
       </sp>
       <sp>
@@ -3422,7 +3439,8 @@
         <dir>Exeunt Queen and her Attendants.</dir>
         <action type="exit">
           <actor>Q. KATH.</actor>
-          <actor>Attendants</actor>
+          <actor>GRIF.</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -3587,7 +3605,7 @@
           <actor>BISH. ASAPH.</actor>
           <actor>PURSE.</actor>
           <actor>PRIESTS</actor>
-          <actor>Gentleman Usher</actor>
+          <actor>GENT. USHER.</actor>
           <actor>SERG.</actor>
           <actor>BEARERS.</actor>
           <actor>CAM.</actor>
@@ -3606,17 +3624,18 @@
       <scenelocation>London. Queen Katherine&#8217;s apartment.</scenelocation>
       <scenepersonae>
         <scenepersona short="Q. KATH.">Queen Katherine</scenepersona>
-        <scenepersona short="WOMEN.">Women</scenepersona>
-        <scenepersona short="GENTLEW.">Gentlewoman</scenepersona>
-        <scenepersona short="GRIF.">Griffith</scenepersona>
         <scenepersona short="WOL.">Wolsey</scenepersona>
+        <scenepersona short="GRIF.">Griffith</scenepersona>
         <scenepersona short="CAM.">Campeius</scenepersona>
+        <scenepersona short="GENTLEW.">Gentlewoman</scenepersona>
+        <scenepersona short="WOMEN.">Women</scenepersona>
       </scenepersonae>
       <stage sgn="1504.02" sn="0.01">
         <dir>Enter Queen and her Women as at work.</dir>
         <action type="enter">
           <actor>Q. KATH.</actor>
           <actor>GENTLEW.</actor>
+          <actor>WOMEN.</actor>
         </action>
       </stage>
       <sp>
@@ -3963,6 +3982,7 @@
         <action type="exit">
           <actor>Q. KATH.</actor>
           <actor>GENTLEW.</actor>
+          <actor>WOMEN.</actor>
           <actor>WOL.</actor>
           <actor>CAM.</actor>
         </action>
@@ -3972,13 +3992,13 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>London. Antechamber to King Henry VIII&#8217;s apartment.</scenelocation>
       <scenepersonae>
+        <scenepersona short="WOL.">Wolsey</scenepersona>
+        <scenepersona short="KING.">King Henry</scenepersona>
         <scenepersona short="NOR.">Duke of Norfolk</scenepersona>
         <scenepersona short="SUF.">Duke of Suffolk</scenepersona>
         <scenepersona short="SUR.">Lord Surrey</scenepersona>
         <scenepersona short="CHAM.">Lord Chamberlain</scenepersona>
-        <scenepersona short="WOL.">Wolsey</scenepersona>
         <scenepersona short="CROM.">Cromwell</scenepersona>
-        <scenepersona short="KING.">King Henry</scenepersona>
         <scenepersona short="LOV.">Lovell</scenepersona>
       </scenepersonae>
       <stage sgn="1703.02" sn="0.01">
@@ -4967,25 +4987,26 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Westminster. A street.</scenelocation>
       <scenepersonae>
-        <scenepersona short="BOTH 1. GENT. AND 2. GENT.">Gentlemen</scenepersona>
-        <scenepersona short="TWO JUDG.">Two Judges</scenepersona>
         <scenepersona short="CHAN.">Lord Chancellor</scenepersona>
-        <scenepersona short="PURSE.">Gentleman Purse-Bearer</scenepersona>
-        <scenepersona short="CHOR.">Choristers</scenepersona>
-        <scenepersona short="MAY. LOND.">Mayor of London</scenepersona>
-        <scenepersona short="GART.">Garter</scenepersona>
-        <scenepersona short="MARQ. DORS.">Marquess Dorset</scenepersona>
         <scenepersona short="SUR.">Earl of Surrey</scenepersona>
         <scenepersona short="SUF.">Duke of Suffolk</scenepersona>
         <scenepersona short="NOR.">Duke of Norfolk</scenepersona>
-        <scenepersona short="FOUR BARONS">Cinque-Ports</scenepersona>
-        <scenepersona short="Q. KATH.">Queen</scenepersona>
-        <scenepersona short="BISH. STOK.">Bishop Stokesly of London</scenepersona>
+        <scenepersona short="ANNE.">Queen</scenepersona>
         <scenepersona short="BISH. WIN." alias="GARD.">Bishop of Winchester</scenepersona>
-        <scenepersona short="DUCH. NORF.">Duchess of Norfolk</scenepersona>
-        <scenepersona short="LADIES.">Ladies</scenepersona>
-        <scenepersona short="COUNTESSES">Countesses</scenepersona>
+        <scenepersona short="1. GENT.">First Gentleman</scenepersona>
+        <scenepersona short="2. GENT.">Second Gentleman</scenepersona>
         <scenepersona short="3. GENT.">Third Gentleman</scenepersona>
+        <scenepersona short="GART.">Garter</scenepersona>
+        <scenepersona short="TWO JUDG.">Two Judges</scenepersona>
+        <scenepersona short="PURSE.">Gentleman Purse-Bearer</scenepersona>
+        <scenepersona short="CHOR.">Choristers</scenepersona>
+        <scenepersona short="MAY. LOND.">Mayor of London</scenepersona>
+        <scenepersona short="MARQ. DORS.">Marquess Dorset</scenepersona>
+        <scenepersona short="FOUR BARONS">Cinque-Ports</scenepersona>
+        <scenepersona short="BISH. STOK.">Bishop Stokesly of London</scenepersona>
+        <scenepersona short="DUCH. NORF.">Duchess of Norfolk</scenepersona>
+        <scenepersona short="COUNTESSES">Countesses</scenepersona>
+        <scenepersona short="LADIES.">Ladies</scenepersona>
       </scenepersonae>
       <stage sgn="2236.02" sn="0.01">
         <dir>Enter two Gentlemen, meeting one another.</dir>
@@ -5136,7 +5157,7 @@
         <dir>8. A canopy borne by four of the CINQUE-PORTS; under it, the QUEEN in her robe, in her hair, richly adorned with pearl, crowned. On each side her, the BISHOPS OF LONDON and WINCHESTER.</dir>
         <action type="enter">
           <actor>FOUR BARONS</actor>
-          <actor>Q. KATH.</actor>
+          <actor>ANNE.</actor>
           <actor>BISH. STOK.</actor>
           <actor alias="GARD.">BISH. WIN.</actor>
         </action>
@@ -5151,7 +5172,7 @@
         <dir>10. Certain LADIES or COUNTESSES, with plain circlets of gold without flowers.</dir>
         <action type="enter">
           <actor>COUNTESSES</actor>
-          <actor>Ladies</actor>
+          <actor>LADIES.</actor>
         </action>
       </stage>
       <stage sgn="2277.14" sn="36.14">
@@ -5166,7 +5187,7 @@
           <actor>BISH. STOK.</actor>
           <actor alias="GARD.">BISH. WIN.</actor>
           <actor>PURSE.</actor>
-          <actor>Ladies</actor>
+          <actor>LADIES.</actor>
         </action>
       </stage>
       <sp>
@@ -5204,7 +5225,7 @@
           <action type="action">
             <actor>1. GENT.</actor>
             <actor>2. GENT.</actor>
-            <recipient>Q. KATH.</recipient>
+            <recipient>ANNE.</recipient>
           </action>
         </stage>
         <l gn="2288" n="43" form="verse">Thou hast the sweetest face I ever look&#8217;d on.</l>
@@ -5244,7 +5265,7 @@
       <stage sgn="2302.01" sn="55.01">
         <dir>Exit the last of the procession; flourish of trumpets.</dir>
         <action type="exit">
-          <actor>Q. KATH.</actor>
+          <actor>ANNE.</actor>
           <actor>SUF.</actor>
           <actor>SUR.</actor>
           <actor>NOR.</actor>
@@ -5413,9 +5434,9 @@
         <scenepersona short="KATH." alias="Q. KATH.">Katherine, Queen Dowager</scenepersona>
         <scenepersona short="GRIF.">Griffith</scenepersona>
         <scenepersona short="PAT.">Patience</scenepersona>
-        <scenepersona short="VIS. DANC.">Six Vision Dancers</scenepersona>
         <scenepersona short="MESS.">Messenger</scenepersona>
         <scenepersona short="CAP.">Lord Capuchius</scenepersona>
+        <scenepersona short="VIS. DANC.">Six Vision Dancers</scenepersona>
       </scenepersonae>
       <stage sgn="2377.02" sn="0.01">
         <dir>Enter Katherine, Queen Dowager, sick, led between Griffith, her Gentleman Usher, and Patience, her woman.</dir>
@@ -5440,7 +5461,7 @@
         <l gn="2385" n="7" form="verse">Was dead?</l>
       </sp>
       <stage sgn="2385.01" sn="7.01">
-        <action type="death">
+        <action type="death" offstage="true">
           <actor>WOL.</actor>
         </action>
       </stage>
@@ -5579,6 +5600,9 @@
         <action type="action">
           <actor>VIS. DANC.</actor>
         </action>
+        <action type="dance">
+          <actor>VIS. DANC.</actor>
+        </action>
         <action type="exit">
           <actor>VIS. DANC.</actor>
         </action>
@@ -5622,7 +5646,7 @@
       </sp>
       <stage sgn="2482.01" sn="95.01">
         <dir>Music ceases.</dir>
-        <action type="song">
+        <action type="sound">
 	</action>
       </stage>
       <sp>
@@ -5819,15 +5843,14 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>London. A gallery in the palace.</scenelocation>
       <scenepersonae>
-        <scenepersona short="GARD.">Gardiner</scenepersona>
-        <scenepersona short="BISH. WIN." alias="GARD.">Bishop of Winchester</scenepersona>
-        <scenepersona short="GARD. PAGE.">Gardiner&#8217;s Page</scenepersona>
-        <scenepersona short="LOV.">Sir Thomas Lovell</scenepersona>
         <scenepersona short="KING.">King Henry</scenepersona>
+        <scenepersona short="BISH. WIN." alias="GARD.">Bishop of Winchester</scenepersona>
+        <scenepersona short="LOV.">Sir Thomas Lovell</scenepersona>
         <scenepersona short="SUF.">Suffolk</scenepersona>
-        <scenepersona short="DEN.">Sir Anthony Denny</scenepersona>
         <scenepersona short="CRAN.">Cranmer</scenepersona>
         <scenepersona short="OLD L.">Old Lady</scenepersona>
+        <scenepersona short="GARD. PAGE.">Gardiner&#8217;s Page</scenepersona>
+        <scenepersona short="DEN.">Sir Anthony Denny</scenepersona>
         <scenepersona short="GENT.">Gentleman</scenepersona>
       </scenepersonae>
       <stage sgn="2571.02" sn="0.01">
@@ -6318,20 +6341,19 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>The lobby before the council chamber and in the council chamber.</scenelocation>
       <scenepersonae>
-        <scenepersona short="PURS.">Pursuivants</scenepersona>
-        <scenepersona short="PAGES.">Pages</scenepersona>
-        <scenepersona short="CRAN.">Cranmer</scenepersona>
-        <scenepersona short="ARCH. CANT.">Archbishop of Canterbury</scenepersona>
-        <scenepersona short="DOORKEEP.">Doorkeeper of the Council Chamber</scenepersona>
-        <scenepersona short="BUTTS.">Doctor Butts</scenepersona>
         <scenepersona short="KING.">King Henry</scenepersona>
+        <scenepersona short="CRAN.">Cranmer</scenepersona>
         <scenepersona short="CHAN.">Lord Chancellor</scenepersona>
         <scenepersona short="SUF.">Duke of Suffolk</scenepersona>
         <scenepersona short="NOR.">Duke of Norfolk</scenepersona>
         <scenepersona short="SUR.">Surrey</scenepersona>
         <scenepersona short="CHAM.">Lord Chamberlain</scenepersona>
-        <scenepersona short="GARD.">Gardiner</scenepersona>
+        <scenepersona short="BISH. WIN." alias="GARD.">Bishop of Winchester</scenepersona>
         <scenepersona short="CROM.">Cromwell</scenepersona>
+        <scenepersona short="DOORKEEP.">Doorkeeper of the Council Chamber</scenepersona>
+        <scenepersona short="BUTTS.">Doctor Butts</scenepersona>
+        <scenepersona short="PURS.">Pursuivants</scenepersona>
+        <scenepersona short="PAGES.">Pages</scenepersona>
         <scenepersona short="COUN. GUARDS">Council Guards</scenepersona>
       </scenepersonae>
       <stage sgn="2780.02" sn="0.01">
@@ -6340,7 +6362,6 @@
           <actor>PURS.</actor>
           <actor>PAGES.</actor>
           <actor>CRAN.</actor>
-          <actor>ARCH. CANT.</actor>
         </action>
       </stage>
       <sp>
@@ -6463,7 +6484,9 @@
       <stage sgn="2821.01" sn="35.01">
         <dir>Curtain, above, partially drawn, but the King and Butts remain listening.</dir>
         <action type="action">
-	</action>
+          <actor>KING.</actor>
+          <actor>BUTTS.</actor>
+        </action>
       </stage>
       <stage sgn="2821.02" sn="35.02">
         <dir>A council-table brought in with chairs and stools, and placed under the state.</dir>
@@ -6483,7 +6506,7 @@
           <actor>NOR.</actor>
           <actor>SUR.</actor>
           <actor>CHAM.</actor>
-          <actor>GARD.</actor>
+          <actor alias="GARD.">BISH. WIN.</actor>
           <actor>CROM.</actor>
         </action>
       </stage>
@@ -6893,14 +6916,13 @@
           <actor>PURS.</actor>
           <actor>PAGES.</actor>
           <actor>CRAN.</actor>
-          <actor>ARCH. CANT.</actor>
           <actor>DOORKEEP.</actor>
           <actor>CHAN.</actor>
           <actor>SUF.</actor>
           <actor>NOR.</actor>
           <actor>SUR.</actor>
           <actor>CHAM.</actor>
-          <actor>GARD.</actor>
+          <actor alias="GARD.">BISH. WIN.</actor>
           <actor>CROM.</actor>
           <actor>COUN. GUARDS</actor>
           <actor>KING.</actor>
@@ -6911,10 +6933,10 @@
       <scenetitle>Scene 3</scenetitle>
       <scenelocation>The palace-yard.</scenelocation>
       <scenepersonae>
+        <scenepersona short="CHAM.">Lord Chamberlain</scenepersona>
         <scenepersona short="PORT.">Porter</scenepersona>
         <scenepersona short="PORT. MAN.">Porter&#8217;s Man</scenepersona>
         <scenepersona short="SERV.">Servant</scenepersona>
-        <scenepersona short="CHAM.">Lord Chamberlain</scenepersona>
       </scenepersonae>
       <stage sgn="3030.02" sn="0.01">
         <dir>Noise and tumult within.</dir>
@@ -7072,12 +7094,13 @@
       <scenetitle>Scene 4</scenetitle>
       <scenelocation>London. A gallery in the palace.</scenelocation>
       <scenepersonae>
-        <scenepersona short="ALDERMEN">Aldermen</scenepersona>
-        <scenepersona short="MAY. LOND.">Lord Mayor</scenepersona>
-        <scenepersona short="GART.">Garter</scenepersona>
+        <scenepersona short="KING.">King Henry</scenepersona>
         <scenepersona short="CRAN.">Cranmer</scenepersona>
         <scenepersona short="NOR.">Duke of Norfolk</scenepersona>
         <scenepersona short="SUF.">Duke of Suffolk</scenepersona>
+        <scenepersona short="GART.">Garter</scenepersona>
+        <scenepersona short="ALDERMEN">Aldermen</scenepersona>
+        <scenepersona short="MAY. LOND.">Lord Mayor</scenepersona>
         <scenepersona short="BEARERS.">Two Gentlemen Bearers</scenepersona>
         <scenepersona short="FOUR NOBLE.">Four Noblemen</scenepersona>
         <scenepersona short="DUCH. NORF.">Duchess of Norfolk</scenepersona>
@@ -7085,7 +7108,6 @@
         <scenepersona short="MARCH.">Marchioness Dorset</scenepersona>
         <scenepersona short="LADY">Lady</scenepersona>
         <scenepersona short="LADIES.">Ladies</scenepersona>
-        <scenepersona short="KING.">King Henry</scenepersona>
         <scenepersona short="GUARD.">Guard</scenepersona>
       </scenepersonae>
       <stage sgn="3083.02" sn="0.01">
@@ -7103,7 +7125,7 @@
           <actor>PRIN. ELIZ.</actor>
           <actor>MARCH.</actor>
           <actor>LADY</actor>
-          <actor>Ladies</actor>
+          <actor>LADIES.</actor>
         </action>
       </stage>
       <stage sgn="3083.03" sn="0.02">
@@ -7120,7 +7142,7 @@
         <dir>Flourish. Enter King and Guard.</dir>
         <action type="enter">
           <actor>KING.</actor>
-          <actor>Guard</actor>
+          <actor>GUARD.</actor>
         </action>
       </stage>
       <sp>
@@ -7260,9 +7282,9 @@
           <actor>PRIN. ELIZ.</actor>
           <actor>MARCH.</actor>
           <actor>LADY</actor>
-          <actor>Ladies</actor>
+          <actor>LADIES.</actor>
           <actor>KING.</actor>
-          <actor>Guard</actor>
+          <actor>GUARD.</actor>
         </action>
       </stage>
     </scene>

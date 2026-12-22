@@ -20,7 +20,7 @@
     <title type="translated" xml:lang="lv">Karalis Džons</title>
     <title type="translated" xml:lang="pt">O Rei João, Vida e morte do Rei João</title>
     <title type="translated" xml:lang="sr">Kralj Džon</title>
-    <title type="translated" xml:lang="sk">Král Jan</title>
+    <title type="translated" xml:lang="sk">Kráľ Ján</title>
     <title type="translated" xml:lang="sw">Mfalme John</title>
     <title type="translated" xml:lang="es">El Rey Juan (La vida y la muerte del Rey Juan)</title>
     <title type="translated" xml:lang="uk">Король Іоанн</title>
@@ -33,13 +33,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="King John">
@@ -181,16 +181,16 @@
       <scenelocation>A room in King John&#8217;s palace.</scenelocation>
       <scenepersonae>
         <scenepersona short="K. JOHN.">King John</scenepersona>
+        <scenepersona short="BAST.">Philip the Bastard</scenepersona>
         <scenepersona short="Q. EL.">Queen Elinor</scenepersona>
         <scenepersona short="PEM.">Pembroke</scenepersona>
-        <scenepersona short="ESSEX.">Essex</scenepersona>
         <scenepersona short="SAL.">Salisbury</scenepersona>
         <scenepersona short="CHAT.">Chatillon of France</scenepersona>
-        <scenepersona short="SHER.">Sheriff</scenepersona>
         <scenepersona short="ROB.">Robert Faulconbridge</scenepersona>
-        <scenepersona short="BAST.">Philip the Bastard</scenepersona>
         <scenepersona short="L. FAULC.">Lady Faulconbridge</scenepersona>
+        <scenepersona short="ESSEX.">Essex</scenepersona>
         <scenepersona short="GUR.">James Gurney</scenepersona>
+        <scenepersona short="SHER.">Sheriff</scenepersona>
       </scenepersonae>
       <stage sgn="0.01" sn="0.01">
         <dir>Enter King John, Queen Elinor, Pembroke, Essex, and Salisbury, with the Chatillon of France.</dir>
@@ -725,21 +725,21 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>France. Before the town of Angiers.</scenelocation>
       <scenepersonae>
+        <scenepersona short="CONST.">Constance</scenepersona>
+        <scenepersona short="K. JOHN.">King John of England</scenepersona>
+        <scenepersona short="BAST.">Philip the Bastard</scenepersona>
         <scenepersona short="K. PHI.">King of France</scenepersona>
         <scenepersona short="LEW.">Lewis the Dauphin</scenepersona>
-        <scenepersona short="CONST.">Constance</scenepersona>
         <scenepersona short="ARTH.">Arthur</scenepersona>
         <scenepersona short="AUST.">Austria</scenepersona>
         <scenepersona short="CHAT.">Chatillon</scenepersona>
-        <scenepersona short="K. JOHN.">King John of England</scenepersona>
-        <scenepersona short="BAST.">Philip the Bastard</scenepersona>
         <scenepersona short="Q. EL.">Queen Elinor</scenepersona>
         <scenepersona short="BLANCH.">Blanch</scenepersona>
         <scenepersona short="PEM.">Pembroke</scenepersona>
         <scenepersona short="HUB.">Hubert</scenepersona>
-        <scenepersona short="CITIZENS.">Citizens</scenepersona>
         <scenepersona short="FR. HER.">Herald of France</scenepersona>
         <scenepersona short="E. HER.">English Herald</scenepersona>
+        <scenepersona short="CITIZENS.">Citizens</scenepersona>
       </scenepersonae>
       <stage sgn="278.02" sn="0.01">
         <dir>Enter, before Angiers, Philip, King of France, Lewis the Dauphin, Constance, Arthur, with forces, at one door; at the other, Austria with forces.</dir>
@@ -1116,7 +1116,7 @@
         <dir>Trumpet sounds. Enter Hubert and other Citizens upon the walls.</dir>
         <action type="enter">
           <actor>HUB.</actor>
-          <actor>Citizens</actor>
+          <actor>CITIZENS.</actor>
         </action>
       </stage>
       <sp>
@@ -1376,8 +1376,6 @@
         <action type="enter">
           <actor>K. PHI.</actor>
           <actor>LEW.</actor>
-          <actor>CONST.</actor>
-          <actor>ARTH.</actor>
           <actor>AUST.</actor>
           <actor>CHAT.</actor>
           <actor>K. JOHN.</actor>
@@ -1762,15 +1760,13 @@
           <actor>K. PHI.</actor>
           <actor>K. JOHN.</actor>
           <actor>LEW.</actor>
-          <actor>CONST.</actor>
-          <actor>ARTH.</actor>
           <actor>AUST.</actor>
           <actor>CHAT.</actor>
           <actor>Q. EL.</actor>
           <actor>BLANCH.</actor>
           <actor>PEM.</actor>
           <actor>HUB.</actor>
-          <actor>Citizens</actor>
+          <actor>CITIZENS.</actor>
           <actor>E. HER.</actor>
           <actor>FR. HER.</actor>
         </action>
@@ -1831,17 +1827,17 @@
       <scenelocation>The French King&#8217;s tent.</scenelocation>
       <scenepersonae>
         <scenepersona short="CONST.">Constance</scenepersona>
+        <scenepersona short="K. JOHN.">King John</scenepersona>
+        <scenepersona short="BAST.">Philip the Bastard</scenepersona>
         <scenepersona short="ARTH.">Arthur</scenepersona>
         <scenepersona short="SAL.">Salisbury</scenepersona>
-        <scenepersona short="K. JOHN.">King John</scenepersona>
         <scenepersona short="K. PHI.">King Philip of France</scenepersona>
         <scenepersona short="LEW.">Lewis the Dauphin</scenepersona>
         <scenepersona short="BLANCH.">Blanch</scenepersona>
         <scenepersona short="Q. EL.">Elinor</scenepersona>
-        <scenepersona short="BAST.">Philip the Bastard</scenepersona>
         <scenepersona short="AUST.">Austria</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
         <scenepersona short="PAND.">Pandulph</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="887.02" sn="0.01">
         <dir>Enter Constance, Arthur, and Salisbury.</dir>
@@ -1970,7 +1966,7 @@
           <actor>Q. EL.</actor>
           <actor>BAST.</actor>
           <actor>AUST.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -2477,7 +2473,7 @@
           <actor>Q. EL.</actor>
           <actor>PAND.</actor>
           <actor>AUST.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
     </scene>
@@ -2497,7 +2493,7 @@
         <action type="enter">
           <actor>BAST.</actor>
         </action>
-        <action type="death">
+        <action type="death" offstage="true">
           <actor>AUST.</actor>
         </action>
       </stage>
@@ -2544,9 +2540,9 @@
       <scenelocation>The plains near Angiers.</scenelocation>
       <scenepersonae>
         <scenepersona short="K. JOHN.">King John</scenepersona>
+        <scenepersona short="BAST.">Philip the Bastard</scenepersona>
         <scenepersona short="Q. EL.">Elinor</scenepersona>
         <scenepersona short="ARTH.">Arthur</scenepersona>
-        <scenepersona short="BAST.">Philip the Bastard</scenepersona>
         <scenepersona short="HUB.">Hubert</scenepersona>
         <scenepersona short="LORDS.">Lords</scenepersona>
       </scenepersonae>
@@ -2560,7 +2556,7 @@
           <actor>ARTH.</actor>
           <actor>BAST.</actor>
           <actor>HUB.</actor>
-          <actor>Lords</actor>
+          <actor>LORDS.</actor>
         </action>
       </stage>
       <sp>
@@ -2633,7 +2629,7 @@
       </sp>
       <stage sgn="1275.01" sn="18.01">
         <dir>Takes Arthur aside.</dir>
-        <action type="aside">
+        <action type="action">
           <actor>Q. EL.</actor>
           <recipient>ARTH.</recipient>
         </action>
@@ -2746,7 +2742,7 @@
           <actor>Q. EL.</actor>
           <actor>ARTH.</actor>
           <actor>HUB.</actor>
-          <actor>Lords</actor>
+          <actor>LORDS.</actor>
         </action>
       </stage>
     </scene>
@@ -2754,11 +2750,11 @@
       <scenetitle>Scene 4</scenetitle>
       <scenelocation>The plains near Angiers. King Philip&#8217;s tent.</scenelocation>
       <scenepersonae>
+        <scenepersona short="CONST.">Constance</scenepersona>
         <scenepersona short="K. PHI.">King Philip of France</scenepersona>
         <scenepersona short="LEW.">Lewis the Dauphin</scenepersona>
         <scenepersona short="PAND.">Pandulph</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
-        <scenepersona short="CONST.">Constance</scenepersona>
       </scenepersonae>
       <stage sgn="1337.02" sn="0.01">
         <dir>Enter King Philip of France, Lewis the Dauphin, Pandulph, Attendants.</dir>
@@ -2766,7 +2762,7 @@
           <actor>K. PHI.</actor>
           <actor>LEW.</actor>
           <actor>PAND.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -3085,7 +3081,7 @@
         <action type="exit">
           <actor>LEW.</actor>
           <actor>PAND.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
     </scene>
@@ -3097,8 +3093,8 @@
       <scenelocation>Northampton. A room in the castle.</scenelocation>
       <scenepersonae>
         <scenepersona short="HUB.">Hubert</scenepersona>
-        <scenepersona short="EXEC.">Executioners</scenepersona>
         <scenepersona short="ARTH.">Arthur</scenepersona>
+        <scenepersona short="EXEC.">Executioners</scenepersona>
       </scenepersonae>
       <stage sgn="1522.02" sn="0.01">
         <dir>Enter Hubert and Executioners.</dir>
@@ -3440,13 +3436,13 @@
       <scenelocation>A room in King John&#8217;s castle.</scenelocation>
       <scenepersonae>
         <scenepersona short="K. JOHN.">King John</scenepersona>
+        <scenepersona short="BAST.">Philip the Bastard</scenepersona>
         <scenepersona short="PEM.">Pembroke</scenepersona>
         <scenepersona short="SAL.">Salisbury</scenepersona>
-        <scenepersona short="LORDS.">Lords</scenepersona>
         <scenepersona short="HUB.">Hubert</scenepersona>
         <scenepersona short="MESS.">Messenger</scenepersona>
-        <scenepersona short="BAST.">Philip the Bastard</scenepersona>
         <scenepersona short="PET.">Peter of Pomfret</scenepersona>
+        <scenepersona short="LORDS.">Lords</scenepersona>
       </scenepersonae>
       <stage sgn="1667.02" sn="0.01">
         <dir>Enter King John, Pembroke, Salisbury, and other Lords.</dir>
@@ -3454,7 +3450,7 @@
           <actor>K. JOHN.</actor>
           <actor>PEM.</actor>
           <actor>SAL.</actor>
-          <actor>Lords</actor>
+          <actor>LORDS.</actor>
         </action>
       </stage>
       <sp>
@@ -3563,7 +3559,7 @@
       </sp>
       <stage sgn="1735.01" sn="68.01">
         <dir>Taking him aside.</dir>
-        <action type="aside">
+        <action type="action">
           <actor>K. JOHN.</actor>
           <recipient>HUB.</recipient>
         </action>
@@ -3632,7 +3628,9 @@
       <stage sgn="1769.01" sn="102.01">
         <dir>Exeunt Lords.</dir>
         <action type="exit">
-          <actor>Lords</actor>
+          <actor>PEM.</actor>
+          <actor>SAL.</actor>
+          <actor>LORDS.</actor>
         </action>
       </stage>
       <sp>
@@ -3950,8 +3948,6 @@
         <dir>Exeunt.</dir>
         <action type="exit">
           <actor>K. JOHN.</actor>
-          <actor>PEM.</actor>
-          <actor>SAL.</actor>
           <actor>HUB.</actor>
         </action>
       </stage>
@@ -3960,12 +3956,12 @@
       <scenetitle>Scene 3</scenetitle>
       <scenelocation>Before King John&#8217;s castle.</scenelocation>
       <scenepersonae>
+        <scenepersona short="BAST.">Philip the Bastard</scenepersona>
         <scenepersona short="ARTH.">Arthur</scenepersona>
         <scenepersona short="PEM.">Pembroke</scenepersona>
         <scenepersona short="SAL.">Salisbury</scenepersona>
-        <scenepersona short="BIG.">Bigot</scenepersona>
-        <scenepersona short="BAST.">Philip the Bastard</scenepersona>
         <scenepersona short="HUB.">Hubert de Burgh</scenepersona>
+        <scenepersona short="BIG.">Bigot</scenepersona>
       </scenepersonae>
       <stage sgn="1943.02" sn="0.01">
         <dir>Enter Arthur on the walls.</dir>
@@ -4362,16 +4358,16 @@
       <scenelocation>King John&#8217;s palace.</scenelocation>
       <scenepersonae>
         <scenepersona short="K. JOHN.">King John</scenepersona>
+        <scenepersona short="BAST.">Philip the Bastard</scenepersona>
         <scenepersona short="PAND.">Pandulph</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
-        <scenepersona short="BAST.">Philip the Bastard</scenepersona>
       </scenepersonae>
       <stage sgn="2110.02" sn="0.01">
         <dir>Enter King John and Pandulph, Attendants.</dir>
         <action type="enter">
           <actor>K. JOHN.</actor>
           <actor>PAND.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -4521,7 +4517,7 @@
         <action type="exit">
           <actor>K. JOHN.</actor>
           <actor>BAST.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
     </scene>
@@ -4529,14 +4525,14 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>The French camp at Saint Edmundsbury.</scenelocation>
       <scenepersonae>
+        <scenepersona short="BAST.">Philip the Bastard</scenepersona>
         <scenepersona short="LEW.">Lewis the Dauphin</scenepersona>
         <scenepersona short="SAL.">Salisbury</scenepersona>
         <scenepersona short="MEL.">Melune</scenepersona>
         <scenepersona short="PEM.">Pembroke</scenepersona>
+        <scenepersona short="PAND.">Pandulph</scenepersona>
         <scenepersona short="BIG.">Bigot</scenepersona>
         <scenepersona short="SOLDIERS.">Soldiers</scenepersona>
-        <scenepersona short="PAND.">Pandulph</scenepersona>
-        <scenepersona short="BAST.">Philip the Bastard</scenepersona>
       </scenepersonae>
       <stage sgn="2191.02" sn="0.01">
         <dir>Enter, in arms, Lewis the Dauphin, Salisbury, Melune, Pembroke, Bigot, Soldiers.</dir>
@@ -4546,7 +4542,7 @@
           <actor>MEL.</actor>
           <actor>PEM.</actor>
           <actor>BIG.</actor>
-          <actor>Soldiers</actor>
+          <actor>SOLDIERS.</actor>
         </action>
       </stage>
       <sp>
@@ -4809,7 +4805,7 @@
           <actor>MEL.</actor>
           <actor>PEM.</actor>
           <actor>BIG.</actor>
-          <actor>Soldiers</actor>
+          <actor>SOLDIERS.</actor>
           <actor>PAND.</actor>
           <actor>BAST.</actor>
         </action>
@@ -4891,8 +4887,8 @@
       <scenepersonae>
         <scenepersona short="SAL.">Salisbury</scenepersona>
         <scenepersona short="PEM.">Pembroke</scenepersona>
-        <scenepersona short="BIG.">Bigot</scenepersona>
         <scenepersona short="MEL.">Melune</scenepersona>
+        <scenepersona short="BIG.">Bigot</scenepersona>
       </scenepersonae>
       <stage sgn="2391.02" sn="0.01">
         <dir>Enter Salisbury, Pembroke, and Bigot.</dir>
@@ -5221,12 +5217,12 @@
       <scenetitle>Scene 7</scenetitle>
       <scenelocation>The orchard at Swinstead Abbey.</scenelocation>
       <scenepersonae>
-        <scenepersona short="P. HEN.">Prince Henry</scenepersona>
-        <scenepersona short="SAL.">Salisbury</scenepersona>
-        <scenepersona short="BIG.">Bigot</scenepersona>
-        <scenepersona short="PEM.">Pembroke</scenepersona>
         <scenepersona short="K. JOHN.">King John</scenepersona>
         <scenepersona short="BAST.">Philip the Bastard</scenepersona>
+        <scenepersona short="P. HEN.">Prince Henry</scenepersona>
+        <scenepersona short="SAL.">Salisbury</scenepersona>
+        <scenepersona short="PEM.">Pembroke</scenepersona>
+        <scenepersona short="BIG.">Bigot</scenepersona>
       </scenepersonae>
       <stage sgn="2524.02" sn="0.01">
         <dir>Enter Prince Henry, Salisbury, and Bigot.</dir>

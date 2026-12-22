@@ -9,7 +9,7 @@
         <title type="abbr">2H4</title>
         <title type="translated" xml:lang="ar">هنري الرابع، الجزء 2</title>
         <title type="translated" xml:lang="zh">亨利四世：第二部</title>
-        <title type="translated" xml:lang="cs">Druhy dil Krále Jindricha Ctvrtého</title>
+        <title type="translated" xml:lang="cs">Druhý díl krále Jindřicha Čtvrtého</title>
         <title type="translated" xml:lang="da">Henrik IV, del 2</title>
         <title type="translated" xml:lang="nl">Hendrik IV, Deel 2</title>
         <title type="translated" xml:lang="fr">Henri IV (deuxième partie)</title>
@@ -22,7 +22,7 @@
         <title type="translated" xml:lang="lv">Henrijs IV, 2.daļa</title>
         <title type="translated" xml:lang="pt">Henrique IV, Parte 2</title>
         <title type="translated" xml:lang="sr">Henri Četvrti, Deo 2</title>
-        <title type="translated" xml:lang="sk">Druhy dil Krále Jindricha Ctvrtého</title>
+        <title type="translated" xml:lang="sk">Henrich IV., 2. časť</title>
         <title type="translated" xml:lang="sw">Henry wa 4, Sehemu ya 2</title>
         <title type="translated" xml:lang="es">Enrique IV Parte 2</title>
         <title type="translated" xml:lang="uk">Генріх IV, частина 2</title>
@@ -33,14 +33,14 @@
         </respStmt>
       </titleStmt>
       <editionStmt>
-        <edition n="6.0">PlayShakespeare.com edition</edition>
+        <edition n="6.2">PlayShakespeare.com edition</edition>
       </editionStmt>
       <publicationStmt>
         <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
         <address>
           <addrLine><email>william at playshakespeare.com</email></addrLine>
         </address>
-        <date from="2005" to="2026">2005-2026</date>
+        <date from="2005" to="2027">2005-2027</date>
         <availability status="free">
           <licence>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</licence>
         </availability>
@@ -325,6 +325,10 @@
             <persName type="full">Officer</persName>
             <persName type="speechPrefix">OFF.</persName>
           </person>
+          <person gender="male" xml:id="p-a9ec733c-5270-496b-91dd-063014e9749b">
+            <persName type="full">Captain</persName>
+            <persName type="speechPrefix">CAPT.</persName>
+          </person>
           <person gender="male" xml:id="p-9aafe4ab-3aeb-41d8-94b2-fe0517238b77">
             <persName type="full">Sneak</persName>
             <persName type="speechPrefix">SNEAK.</persName>
@@ -353,6 +357,10 @@
             <persName type="full">Officers</persName>
             <persName type="speechPrefix">OFFICERS.</persName>
           </person>
+          <person gender="male" xml:id="p-45de65c5-41bf-4961-aa6c-fc3606cf1ccc">
+            <persName type="full">Servants</persName>
+            <persName type="speechPrefix">SERVANTS.</persName>
+          </person>
         </listPerson>
       </particDesc>
     </profileDesc>
@@ -369,10 +377,10 @@
       <annotation target="#scene-1.1" xml:id="meta-scene-1.1">
         <note type="sceneMetadata">
           <persName ref="#p-87fdf3dc-341d-48de-8d64-e4cf4c055507">Lord Bardolph</persName>
-          <persName ref="#p-2dc65fa5-dcb5-4f1b-b0bf-a75fe500f2ba">Porter</persName>
           <persName ref="#p-5d20eef7-25b8-4478-9e5c-71bd112d0715">Henry Percy</persName>
-          <persName ref="#p-3aa6edf1-c55e-4d27-9493-7b0cf291be9c">Travers</persName>
           <persName ref="#p-20b73b0e-1a52-4844-86e3-82ae3d077645">Morton</persName>
+          <persName ref="#p-2dc65fa5-dcb5-4f1b-b0bf-a75fe500f2ba">Porter</persName>
+          <persName ref="#p-3aa6edf1-c55e-4d27-9493-7b0cf291be9c">Travers</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -380,8 +388,8 @@
       <annotation target="#scene-1.2" xml:id="meta-scene-1.2">
         <note type="sceneMetadata">
           <persName ref="#p-85ee0bd0-5903-417b-9bb2-cbeda8489a73">Sir John Falstaff</persName>
-          <persName ref="#p-f40defc7-d00d-4724-beb3-94efa0a67863">Page</persName>
           <persName ref="#p-6d01ccd5-cd07-493a-a124-95020efee65c">Lord Chief Justice</persName>
+          <persName ref="#p-f40defc7-d00d-4724-beb3-94efa0a67863">Page</persName>
           <persName ref="#p-3b306f65-a906-44ea-b23a-f276d417701a">Servant to the Lord Chief Justice</persName>
         </note>
       </annotation>
@@ -399,16 +407,16 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-2.1" xml:id="meta-scene-2.1">
         <note type="sceneMetadata">
+          <persName ref="#p-85ee0bd0-5903-417b-9bb2-cbeda8489a73">Sir John Falstaff</persName>
           <persName ref="#p-b02162ea-4203-4145-b743-ed6555cef6e9">Hostess Quickly</persName>
+          <persName ref="#p-02a15a8e-a068-4aeb-9650-ed3347bdd65e">Bardolph</persName>
+          <persName ref="#p-6d01ccd5-cd07-493a-a124-95020efee65c">Lord Chief Justice</persName>
           <persName ref="#p-138f55b8-b10a-47a9-8b1e-6555b85c7b87">Fang</persName>
           <persName ref="#p-7cb8b37f-a612-4285-8001-307dfab335b2">Snare</persName>
-          <persName ref="#p-85ee0bd0-5903-417b-9bb2-cbeda8489a73">Sir John Falstaff</persName>
-          <persName ref="#p-02a15a8e-a068-4aeb-9650-ed3347bdd65e">Bardolph</persName>
           <persName ref="#p-f40defc7-d00d-4724-beb3-94efa0a67863">Page</persName>
-          <persName ref="#p-6d01ccd5-cd07-493a-a124-95020efee65c">Lord Chief Justice</persName>
-          <persName ref="#p-1d8fb941-3177-467d-9894-6eddecf5105e">Lord Chief Justice’s Men</persName>
           <persName ref="#p-92876533-cdd1-4a9c-b384-6b18ab79e8d0">Master Gower</persName>
-          <persName ref="#p-ed1c3f40-c570-4309-b08f-3dc14238d6c5">Officers</persName>
+          <persName ref="#p-ed1c3f40-c570-4309-b08f-3dc14238d6c5">Officer</persName>
+          <persName ref="#p-1d8fb941-3177-467d-9894-6eddecf5105e">Lord Chief Justice’s Men</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -426,25 +434,25 @@
       <annotation target="#scene-2.3" xml:id="meta-scene-2.3">
         <note type="sceneMetadata">
           <persName ref="#p-5d20eef7-25b8-4478-9e5c-71bd112d0715">Henry Percy</persName>
-          <persName ref="#p-a7fce0b6-deb9-47dc-b36f-98f592871493">Lady Northumberland</persName>
           <persName ref="#p-42e069f0-7417-4afe-80bb-0567774240d3">Lady Percy</persName>
+          <persName ref="#p-a7fce0b6-deb9-47dc-b36f-98f592871493">Lady Northumberland</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-2.4" xml:id="meta-scene-2.4">
         <note type="sceneMetadata">
+          <persName ref="#p-85ee0bd0-5903-417b-9bb2-cbeda8489a73">Sir John Falstaff</persName>
+          <persName ref="#p-e342444d-c6b7-4dc8-af8c-3e9cd448e2ac">Prince Henry</persName>
+          <persName ref="#p-b02162ea-4203-4145-b743-ed6555cef6e9">Mistress Quickly</persName>
+          <persName ref="#p-915d4c2d-5da7-4808-94bb-c95020b916a4">Doll Tearsheet</persName>
+          <persName ref="#p-051de0bf-12da-472b-99fb-2c96265b08a3">Pistol</persName>
+          <persName ref="#p-02a15a8e-a068-4aeb-9650-ed3347bdd65e">Bardolph</persName>
+          <persName ref="#p-5e0c0280-bc4e-4054-aded-0fa2f3223044">Poins</persName>
           <persName ref="#p-0e938db6-af9d-4138-81c9-3880bfefc99f">Francis</persName>
           <persName ref="#p-30befcfb-aed1-47c9-bf76-9ac80f97400f">Second Drawer</persName>
           <persName ref="#p-a017fba4-c250-4808-a985-db56f786270e">Third Drawer</persName>
-          <persName ref="#p-b02162ea-4203-4145-b743-ed6555cef6e9">Mistress Quickly</persName>
-          <persName ref="#p-915d4c2d-5da7-4808-94bb-c95020b916a4">Doll Tearsheet</persName>
-          <persName ref="#p-85ee0bd0-5903-417b-9bb2-cbeda8489a73">Sir John Falstaff</persName>
-          <persName ref="#p-051de0bf-12da-472b-99fb-2c96265b08a3">Pistol</persName>
-          <persName ref="#p-02a15a8e-a068-4aeb-9650-ed3347bdd65e">Bardolph</persName>
           <persName ref="#p-f40defc7-d00d-4724-beb3-94efa0a67863">Page</persName>
-          <persName ref="#p-e342444d-c6b7-4dc8-af8c-3e9cd448e2ac">Prince Henry</persName>
-          <persName ref="#p-5e0c0280-bc4e-4054-aded-0fa2f3223044">Poins</persName>
           <persName ref="#p-6f2f8eaf-737c-49db-91f7-a1fafff122cc">Peto</persName>
           <persName ref="#p-9aafe4ab-3aeb-41d8-94b2-fe0517238b77">Sneak</persName>
           <persName ref="#p-661879f9-cb02-41d9-bbf0-5581ed27fcf3">Musicians</persName>
@@ -455,8 +463,8 @@
       <annotation target="#scene-3.1" xml:id="meta-scene-3.1">
         <note type="sceneMetadata">
           <persName ref="#p-a7359fe3-322f-46a3-a5b4-36d22e304d2b">King Henry IV</persName>
-          <persName ref="#p-f9021fac-29df-4859-bf01-8d9ee4ba804a">King Henry’s Page</persName>
           <persName ref="#p-a847d165-3b25-4374-862c-aa3c79fc748a">Warwick</persName>
+          <persName ref="#p-f9021fac-29df-4859-bf01-8d9ee4ba804a">King Henry’s Page</persName>
           <persName ref="#p-893ad8d4-daa2-44af-b129-5a24e91e915a">Earl of Surrey</persName>
           <persName ref="#p-be78818d-fbd3-454d-b52e-e1a239516d7f">Sir John Blunt</persName>
         </note>
@@ -465,16 +473,16 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-3.2" xml:id="meta-scene-3.2">
         <note type="sceneMetadata">
+          <persName ref="#p-85ee0bd0-5903-417b-9bb2-cbeda8489a73">Falstaff</persName>
           <persName ref="#p-3fbc849f-3568-4a80-8a02-76ba04e9646f">Justice Shallow</persName>
           <persName ref="#p-3fe05d73-9e5a-42f4-9a8f-2346f0eb10c2">Justice Silence</persName>
+          <persName ref="#p-02a15a8e-a068-4aeb-9650-ed3347bdd65e">Bardolph</persName>
           <persName ref="#p-68d00db1-25f6-4fbc-bea1-fd71e5614002">Mouldy</persName>
           <persName ref="#p-72f4132d-0ce8-420a-8cb4-c55a52397e7a">Shadow</persName>
           <persName ref="#p-1f81136c-0543-4f0e-951b-9a3842ddcd19">Wart</persName>
           <persName ref="#p-fadc8cd5-337c-4ffb-8647-9ebc351411d6">Feeble</persName>
           <persName ref="#p-568c5044-1f2a-47b4-8a33-64e9e760311a">Bullcalf</persName>
-          <persName ref="#p-3b306f65-a906-44ea-b23a-f276d417701a">Servants</persName>
-          <persName ref="#p-02a15a8e-a068-4aeb-9650-ed3347bdd65e">Bardolph</persName>
-          <persName ref="#p-85ee0bd0-5903-417b-9bb2-cbeda8489a73">Falstaff</persName>
+          <persName ref="#p-45de65c5-41bf-4961-aa6c-fc3606cf1ccc">Servants</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -485,8 +493,8 @@
           <persName ref="#p-3533e0b9-0daf-467c-8e1f-9ef1c8ee6b79">Mowbray</persName>
           <persName ref="#p-87fdf3dc-341d-48de-8d64-e4cf4c055507">Lord Bardolph</persName>
           <persName ref="#p-427a35c4-2424-483a-9946-6506e8f337e0">Hastings</persName>
-          <persName ref="#p-fdbd39d8-3ae2-4233-88f8-8e9d9667c066">Messenger</persName>
           <persName ref="#p-9523c8e8-42f3-4da8-8f66-f9ec737af24f">Earl of Westmorland</persName>
+          <persName ref="#p-fdbd39d8-3ae2-4233-88f8-8e9d9667c066">Messenger</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -497,8 +505,8 @@
           <persName ref="#p-14398505-a03a-4fd7-ae0e-eb7ccabefe3a">Richard Scroop, Archbishop of York</persName>
           <persName ref="#p-3533e0b9-0daf-467c-8e1f-9ef1c8ee6b79">Mowbray</persName>
           <persName ref="#p-427a35c4-2424-483a-9946-6506e8f337e0">Lord Hastings</persName>
-          <persName ref="#p-ed1c3f40-c570-4309-b08f-3dc14238d6c5">Officer</persName>
           <persName ref="#p-9523c8e8-42f3-4da8-8f66-f9ec737af24f">Earl of Westmorland</persName>
+          <persName ref="#p-a9ec733c-5270-496b-91dd-063014e9749b">Captain</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -506,11 +514,11 @@
       <annotation target="#scene-4.3" xml:id="meta-scene-4.3">
         <note type="sceneMetadata">
           <persName ref="#p-85ee0bd0-5903-417b-9bb2-cbeda8489a73">Falstaff</persName>
-          <persName ref="#p-875ad201-79bc-496a-bee9-eb5646fd9f4f">Colevile</persName>
           <persName ref="#p-60abe1b6-e6d1-4c96-941e-98f27cbf683a">Prince John of Lancaster</persName>
           <persName ref="#p-9523c8e8-42f3-4da8-8f66-f9ec737af24f">Earl of Westmorland</persName>
-          <persName ref="#p-be78818d-fbd3-454d-b52e-e1a239516d7f">Blunt</persName>
           <persName ref="#p-02a15a8e-a068-4aeb-9650-ed3347bdd65e">Bardolph</persName>
+          <persName ref="#p-875ad201-79bc-496a-bee9-eb5646fd9f4f">Colevile</persName>
+          <persName ref="#p-be78818d-fbd3-454d-b52e-e1a239516d7f">Blunt</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -530,10 +538,10 @@
       <annotation target="#scene-4.5" xml:id="meta-scene-4.5">
         <note type="sceneMetadata">
           <persName ref="#p-a7359fe3-322f-46a3-a5b4-36d22e304d2b">King Henry IV</persName>
+          <persName ref="#p-e342444d-c6b7-4dc8-af8c-3e9cd448e2ac">Prince Henry</persName>
           <persName ref="#p-a847d165-3b25-4374-862c-aa3c79fc748a">Warwick</persName>
           <persName ref="#p-2fe39c6d-f3de-4403-a5d8-8f8f8f676e4c">Thomas Duke of Clarence</persName>
           <persName ref="#p-e2a22c53-3657-4d24-a202-c64def5892c1">Humphrey of Gloucester</persName>
-          <persName ref="#p-e342444d-c6b7-4dc8-af8c-3e9cd448e2ac">Prince Henry</persName>
           <persName ref="#p-60abe1b6-e6d1-4c96-941e-98f27cbf683a">Prince John of Lancaster</persName>
         </note>
       </annotation>
@@ -541,8 +549,8 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-5.1" xml:id="meta-scene-5.1">
         <note type="sceneMetadata">
-          <persName ref="#p-3fbc849f-3568-4a80-8a02-76ba04e9646f">Shallow</persName>
           <persName ref="#p-85ee0bd0-5903-417b-9bb2-cbeda8489a73">Falstaff</persName>
+          <persName ref="#p-3fbc849f-3568-4a80-8a02-76ba04e9646f">Shallow</persName>
           <persName ref="#p-02a15a8e-a068-4aeb-9650-ed3347bdd65e">Bardolph</persName>
           <persName ref="#p-f40defc7-d00d-4724-beb3-94efa0a67863">Page</persName>
           <persName ref="#p-0dd8941a-40a3-4a30-8e1b-529f3e5e22d6">Davy</persName>
@@ -552,13 +560,13 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-5.2" xml:id="meta-scene-5.2">
         <note type="sceneMetadata">
+          <persName ref="#p-e342444d-c6b7-4dc8-af8c-3e9cd448e2ac">King Henry the Fifth</persName>
           <persName ref="#p-a847d165-3b25-4374-862c-aa3c79fc748a">Warwick</persName>
           <persName ref="#p-6d01ccd5-cd07-493a-a124-95020efee65c">Lord Chief Justice</persName>
           <persName ref="#p-60abe1b6-e6d1-4c96-941e-98f27cbf683a">Prince John of Lancaster</persName>
           <persName ref="#p-2fe39c6d-f3de-4403-a5d8-8f8f8f676e4c">Thomas Duke of Clarence</persName>
           <persName ref="#p-e2a22c53-3657-4d24-a202-c64def5892c1">Humphrey of Gloucester</persName>
           <persName ref="#p-9523c8e8-42f3-4da8-8f66-f9ec737af24f">Earl of Westmorland</persName>
-          <persName ref="#p-e342444d-c6b7-4dc8-af8c-3e9cd448e2ac">Prince Henry</persName>
           <persName ref="#p-be78818d-fbd3-454d-b52e-e1a239516d7f">Blunt</persName>
         </note>
       </annotation>
@@ -569,40 +577,43 @@
           <persName ref="#p-85ee0bd0-5903-417b-9bb2-cbeda8489a73">Sir John Falstaff</persName>
           <persName ref="#p-3fbc849f-3568-4a80-8a02-76ba04e9646f">Shallow</persName>
           <persName ref="#p-3fe05d73-9e5a-42f4-9a8f-2346f0eb10c2">Silence</persName>
-          <persName ref="#p-0dd8941a-40a3-4a30-8e1b-529f3e5e22d6">Davy</persName>
           <persName ref="#p-02a15a8e-a068-4aeb-9650-ed3347bdd65e">Bardolph</persName>
-          <persName ref="#p-f40defc7-d00d-4724-beb3-94efa0a67863">Page</persName>
           <persName ref="#p-051de0bf-12da-472b-99fb-2c96265b08a3">Pistol</persName>
+          <persName ref="#p-0dd8941a-40a3-4a30-8e1b-529f3e5e22d6">Davy</persName>
+          <persName ref="#p-f40defc7-d00d-4724-beb3-94efa0a67863">Page</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-5.4" xml:id="meta-scene-5.4">
         <note type="sceneMetadata">
-          <persName ref="#p-1667ca05-cf5c-47fe-ac06-cd2b192c76cd">Beadle</persName>
-          <persName ref="#p-79d91429-42ef-4396-9749-bed70284ca9d">Officers</persName>
           <persName ref="#p-b02162ea-4203-4145-b743-ed6555cef6e9">Hostess Quickly</persName>
           <persName ref="#p-915d4c2d-5da7-4808-94bb-c95020b916a4">Doll Tearsheet</persName>
+          <persName ref="#p-1667ca05-cf5c-47fe-ac06-cd2b192c76cd">Beadle</persName>
+          <persName ref="#p-79d91429-42ef-4396-9749-bed70284ca9d">Officers</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-5.5" xml:id="meta-scene-5.5">
         <note type="sceneMetadata">
-          <persName ref="#p-9fd92335-075a-423f-ac09-5c22dea89106 #p-d32d0d89-7d10-442f-9d44-66d7a73a249f #p-20bd29ac-6f5a-43ad-8111-a9b32a45f82f">Strewers of Rushes</persName>
           <persName ref="#p-e342444d-c6b7-4dc8-af8c-3e9cd448e2ac">King Henry the Fifth</persName>
           <persName ref="#p-85ee0bd0-5903-417b-9bb2-cbeda8489a73">Falstaff</persName>
           <persName ref="#p-3fbc849f-3568-4a80-8a02-76ba04e9646f">Shallow</persName>
           <persName ref="#p-051de0bf-12da-472b-99fb-2c96265b08a3">Pistol</persName>
           <persName ref="#p-02a15a8e-a068-4aeb-9650-ed3347bdd65e">Bardolph</persName>
-          <persName ref="#p-f40defc7-d00d-4724-beb3-94efa0a67863">Page</persName>
           <persName ref="#p-6d01ccd5-cd07-493a-a124-95020efee65c">Lord Chief Justice</persName>
           <persName ref="#p-60abe1b6-e6d1-4c96-941e-98f27cbf683a">Prince John</persName>
+          <persName ref="#p-f40defc7-d00d-4724-beb3-94efa0a67863">Page</persName>
+          <persName ref="#p-9fd92335-075a-423f-ac09-5c22dea89106">First Strewer</persName>
+          <persName ref="#p-d32d0d89-7d10-442f-9d44-66d7a73a249f">Second Strewer</persName>
+          <persName ref="#p-20bd29ac-6f5a-43ad-8111-a9b32a45f82f">Third Strewer</persName>
+          <persName ref="#p-79d91429-42ef-4396-9749-bed70284ca9d">Officers</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
-      <annotation target="#epilogue-2512" xml:id="meta-epilogue-2512">
+      <annotation target="#epilogue-2514" xml:id="meta-epilogue-2514">
         <note type="sceneMetadata">
           <persName ref="#p-452bedab-7d0e-49f4-a8b0-83d1b5c96842">Epilogue</persName>
         </note>
@@ -817,6 +828,10 @@
           <role gender="male">Officer</role>
           <roleDesc>The Officer is a captain in the rebel army.</roleDesc>
         </castItem>
+        <castItem corresp="#p-a9ec733c-5270-496b-91dd-063014e9749b">
+          <role gender="male">Captain</role>
+          <roleDesc>A captain in the rebel army.</roleDesc>
+        </castItem>
         <castItem corresp="#p-9aafe4ab-3aeb-41d8-94b2-fe0517238b77">
           <role gender="male">Sneak</role>
           <roleDesc>Sneak is the leader of a group of musicians who play at Hostess Quickly’s tavern, available for hire for private parties.</roleDesc>
@@ -841,6 +856,9 @@
         </castItem>
         <castItem corresp="#p-79d91429-42ef-4396-9749-bed70284ca9d">
           <role gender="male">Officers</role>
+        </castItem>
+        <castItem corresp="#p-45de65c5-41bf-4961-aa6c-fc3606cf1ccc">
+          <role gender="male">Servants</role>
         </castItem>
       </castList>
     </front>
@@ -1716,7 +1734,7 @@
         <div type="scene" n="2.1" xml:id="scene-2.1">
           <head>Scene 1</head>
           <stage type="setting">London. A street.</stage>
-          <stage type="entrance" who="#p-b02162ea-4203-4145-b743-ed6555cef6e9 #p-138f55b8-b10a-47a9-8b1e-6555b85c7b87 #p-7cb8b37f-a612-4285-8001-307dfab335b2" n="0.01" ana="#action-enter" xml:id="sd452.02">Enter Hostess Quickly of the Tavern and an officer or two—Fang and Snare, Snare lagging behind.</stage>
+          <stage type="entrance" who="#p-b02162ea-4203-4145-b743-ed6555cef6e9 #p-138f55b8-b10a-47a9-8b1e-6555b85c7b87 #p-7cb8b37f-a612-4285-8001-307dfab335b2 #p-ed1c3f40-c570-4309-b08f-3dc14238d6c5" n="0.01" ana="#action-enter" xml:id="sd452.02">Enter Hostess Quickly of the Tavern and an officer or two—Fang and Snare, Snare lagging behind.</stage>
           <sp who="#p-b02162ea-4203-4145-b743-ed6555cef6e9">
             <speaker>HOST.</speaker>
             <l n="1" xml:id="l453">Master Fang, have you ent’red the action?</l>
@@ -1803,14 +1821,14 @@
           <sp who="#p-b02162ea-4203-4145-b743-ed6555cef6e9">
             <speaker>HOST.</speaker>
             <p n="23" xml:id="l475">Good people, bring a rescue or two.</p>
-            <stage type="business" who="#p-f40defc7-d00d-4724-beb3-94efa0a67863" n="23.01" ana="#action-fight" xml:id="sd475.01">The Page attacks her.</stage>
+            <stage type="business" who="#p-f40defc7-d00d-4724-beb3-94efa0a67863" toWhom="#p-b02162ea-4203-4145-b743-ed6555cef6e9" n="23.01" ana="#action-fight" xml:id="sd475.01">The Page attacks her.</stage>
             <p n="24" xml:id="l476">Thou wo’t, wo’t thou? Thou wo’t, wo’t ta? Do, do, thou rogue! Do, thou hempseed!</p>
           </sp>
           <sp who="#p-f40defc7-d00d-4724-beb3-94efa0a67863">
             <speaker>PAGE.</speaker>
             <p n="25" xml:id="l477">Away, you scullion! You rampallian! You fustilarian! I’ll tickle your catastrophe.</p>
           </sp>
-          <stage type="entrance" who="#p-6d01ccd5-cd07-493a-a124-95020efee65c" n="25.01" ana="#action-enter" xml:id="sd477.01">Enter Lord Chief Justice and his Men.</stage>
+          <stage type="entrance" who="#p-6d01ccd5-cd07-493a-a124-95020efee65c #p-1d8fb941-3177-467d-9894-6eddecf5105e" n="25.01" ana="#action-enter" xml:id="sd477.01">Enter Lord Chief Justice and his Men.</stage>
           <sp who="#p-6d01ccd5-cd07-493a-a124-95020efee65c">
             <speaker>CH. JUST.</speaker>
             <l n="26" xml:id="l478">What is the matter? Keep the peace here, ho!</l>
@@ -1938,7 +1956,7 @@
             <speaker>FAL.</speaker>
             <p n="60" xml:id="l512">No more words, let’s have her.</p>
           </sp>
-          <stage type="exit" who="#p-b02162ea-4203-4145-b743-ed6555cef6e9 #p-138f55b8-b10a-47a9-8b1e-6555b85c7b87 #p-7cb8b37f-a612-4285-8001-307dfab335b2 #p-02a15a8e-a068-4aeb-9650-ed3347bdd65e" n="60.01" ana="#action-exit" xml:id="sd512.01">Exeunt Hostess and Fang, Snare, and Bardolph.</stage>
+          <stage type="exit" who="#p-b02162ea-4203-4145-b743-ed6555cef6e9 #p-138f55b8-b10a-47a9-8b1e-6555b85c7b87 #p-7cb8b37f-a612-4285-8001-307dfab335b2 #p-02a15a8e-a068-4aeb-9650-ed3347bdd65e #p-ed1c3f40-c570-4309-b08f-3dc14238d6c5" n="60.01" ana="#action-exit" xml:id="sd512.01">Exeunt Hostess and Fang, Snare, and Bardolph.</stage>
           <sp who="#p-6d01ccd5-cd07-493a-a124-95020efee65c">
             <speaker>CH. JUST.</speaker>
             <p n="61" xml:id="l513">I have heard better news.</p>
@@ -2013,7 +2031,7 @@
             <speaker>CH. JUST.</speaker>
             <p n="80" xml:id="l532">Now the Lord lighten thee! Thou art a great fool.</p>
           </sp>
-          <stage type="exit" who="#p-85ee0bd0-5903-417b-9bb2-cbeda8489a73 #p-f40defc7-d00d-4724-beb3-94efa0a67863 #p-6d01ccd5-cd07-493a-a124-95020efee65c #p-92876533-cdd1-4a9c-b384-6b18ab79e8d0" n="80.01" ana="#action-exit" xml:id="sd532.01">Exeunt.</stage>
+          <stage type="exit" who="#p-85ee0bd0-5903-417b-9bb2-cbeda8489a73 #p-f40defc7-d00d-4724-beb3-94efa0a67863 #p-6d01ccd5-cd07-493a-a124-95020efee65c #p-1d8fb941-3177-467d-9894-6eddecf5105e #p-92876533-cdd1-4a9c-b384-6b18ab79e8d0" n="80.01" ana="#action-exit" xml:id="sd532.01">Exeunt.</stage>
         </div>
         <div type="scene" n="2.2" xml:id="scene-2.2">
           <head>Scene 2</head>
@@ -2714,7 +2732,7 @@
             <speaker>FAL.</speaker>
             <p n="85" xml:id="l759">Get you down stairs.</p>
           </sp>
-          <stage type="business" who="#p-85ee0bd0-5903-417b-9bb2-cbeda8489a73 #p-051de0bf-12da-472b-99fb-2c96265b08a3" n="85.01" ana="#action-action" xml:id="sd759.01">Drawing, and driving Pistol out.</stage>
+          <stage type="business" who="#p-85ee0bd0-5903-417b-9bb2-cbeda8489a73" toWhom="#p-051de0bf-12da-472b-99fb-2c96265b08a3" n="85.01" ana="#action-action" xml:id="sd759.01">Drawing, and driving Pistol out.</stage>
           <sp who="#p-b02162ea-4203-4145-b743-ed6555cef6e9">
             <speaker>HOST.</speaker>
             <p n="86" xml:id="l760">Here’s a goodly tumult! I’ll forswear keeping house afore I’ll be in these tirrits and frights. So! Murder, I warrant now. Alas, alas, put up your naked weapons, put up your naked weapons.</p>
@@ -2753,7 +2771,7 @@
             <speaker>DOLL.</speaker>
             <p n="94" xml:id="l768">Do, and thou dar’st for thy heart. And thou dost, I’ll canvass thee between a pair of sheets.</p>
           </sp>
-          <stage type="entrance" who="#p-9aafe4ab-3aeb-41d8-94b2-fe0517238b77" n="94.01" ana="#action-enter" xml:id="sd768.01">Enter Sneak and other musicians.</stage>
+          <stage type="entrance" who="#p-9aafe4ab-3aeb-41d8-94b2-fe0517238b77 #p-661879f9-cb02-41d9-bbf0-5581ed27fcf3" n="94.01" ana="#action-enter" xml:id="sd768.01">Enter Sneak and other musicians.</stage>
           <sp who="#p-f40defc7-d00d-4724-beb3-94efa0a67863">
             <speaker>PAGE.</speaker>
             <p n="95" xml:id="l769">The music is come, sir.</p>
@@ -3058,7 +3076,7 @@
             <stage type="delivery" who="#p-b02162ea-4203-4145-b743-ed6555cef6e9" toWhom="#p-02a15a8e-a068-4aeb-9650-ed3347bdd65e" n="177.01" ana="#action-speak" xml:id="sd851.01">To Bardolph.</stage>
             <p n="178" xml:id="l852">She comes blubber’d.—Yea! Will you come, Doll?</p>
           </sp>
-          <stage type="exit" who="#p-b02162ea-4203-4145-b743-ed6555cef6e9 #p-915d4c2d-5da7-4808-94bb-c95020b916a4 #p-9aafe4ab-3aeb-41d8-94b2-fe0517238b77" n="178.01" ana="#action-exit" xml:id="sd852.01">Exeunt.</stage>
+          <stage type="exit" who="#p-b02162ea-4203-4145-b743-ed6555cef6e9 #p-915d4c2d-5da7-4808-94bb-c95020b916a4 #p-9aafe4ab-3aeb-41d8-94b2-fe0517238b77 #p-661879f9-cb02-41d9-bbf0-5581ed27fcf3" n="178.01" ana="#action-exit" xml:id="sd852.01">Exeunt.</stage>
         </div>
       </div>
       <div type="act" n="3" xml:id="act-3">
@@ -3225,7 +3243,7 @@
         <div type="scene" n="3.2" xml:id="scene-3.2">
           <head>Scene 2</head>
           <stage type="setting">Gloucestershire. Court before Shallow’s house.</stage>
-          <stage type="entrance" who="#p-3fbc849f-3568-4a80-8a02-76ba04e9646f #p-3fe05d73-9e5a-42f4-9a8f-2346f0eb10c2 #p-68d00db1-25f6-4fbc-bea1-fd71e5614002 #p-72f4132d-0ce8-420a-8cb4-c55a52397e7a #p-1f81136c-0543-4f0e-951b-9a3842ddcd19 #p-fadc8cd5-337c-4ffb-8647-9ebc351411d6 #p-568c5044-1f2a-47b4-8a33-64e9e760311a #p-3b306f65-a906-44ea-b23a-f276d417701a" n="0.01" ana="#action-enter" xml:id="sd963.02">Enter Justice Shallow and Justice Silence, meeting; Mouldy, Shadow, Wart, Feeble, Bullcalf, and Servants behind.</stage>
+          <stage type="entrance" who="#p-3fbc849f-3568-4a80-8a02-76ba04e9646f #p-3fe05d73-9e5a-42f4-9a8f-2346f0eb10c2 #p-68d00db1-25f6-4fbc-bea1-fd71e5614002 #p-72f4132d-0ce8-420a-8cb4-c55a52397e7a #p-1f81136c-0543-4f0e-951b-9a3842ddcd19 #p-fadc8cd5-337c-4ffb-8647-9ebc351411d6 #p-568c5044-1f2a-47b4-8a33-64e9e760311a #p-45de65c5-41bf-4961-aa6c-fc3606cf1ccc" n="0.01" ana="#action-enter" xml:id="sd963.02">Enter Justice Shallow and Justice Silence, meeting; Mouldy, Shadow, Wart, Feeble, Bullcalf, and Servants behind.</stage>
           <sp who="#p-3fbc849f-3568-4a80-8a02-76ba04e9646f">
             <speaker>SHAL.</speaker>
             <p n="1" xml:id="l964">Come on, come on, come on, give me your hand, sir, give me your hand, sir. An early stirrer, by the rood! And how doth my good cousin Silence?</p>
@@ -3738,7 +3756,7 @@
             <p n="127" xml:id="l1090">Fare you well, gentle gentlemen.</p>
             <stage type="exit" who="#p-3fbc849f-3568-4a80-8a02-76ba04e9646f #p-3fe05d73-9e5a-42f4-9a8f-2346f0eb10c2" n="127.01" ana="#action-exit" xml:id="sd1090.01">Exeunt Justices.</stage>
             <p n="128" xml:id="l1091">On, Bardolph, lead the men away.</p>
-            <stage type="exit" who="#p-02a15a8e-a068-4aeb-9650-ed3347bdd65e #p-68d00db1-25f6-4fbc-bea1-fd71e5614002 #p-72f4132d-0ce8-420a-8cb4-c55a52397e7a #p-1f81136c-0543-4f0e-951b-9a3842ddcd19 #p-fadc8cd5-337c-4ffb-8647-9ebc351411d6 #p-568c5044-1f2a-47b4-8a33-64e9e760311a #p-3b306f65-a906-44ea-b23a-f276d417701a" n="128.01" ana="#action-exit" xml:id="sd1091.01">Exeunt Bardolph, recruits, etc.</stage>
+            <stage type="exit" who="#p-02a15a8e-a068-4aeb-9650-ed3347bdd65e #p-68d00db1-25f6-4fbc-bea1-fd71e5614002 #p-72f4132d-0ce8-420a-8cb4-c55a52397e7a #p-1f81136c-0543-4f0e-951b-9a3842ddcd19 #p-fadc8cd5-337c-4ffb-8647-9ebc351411d6 #p-568c5044-1f2a-47b4-8a33-64e9e760311a #p-45de65c5-41bf-4961-aa6c-fc3606cf1ccc" n="128.01" ana="#action-exit" xml:id="sd1091.01">Exeunt Bardolph, recruits, etc.</stage>
             <p n="129" xml:id="l1092">As I return, I will fetch off these justices. I do see the bottom of Justice Shallow. Lord, Lord, how subject we old men are to this vice of lying! This same starv’d justice hath done nothing but prate to me of the wildness of his youth, and the feats he hath done about Turnbull Street, and every third word a lie, duer paid to the hearer than the Turk’s tribute. I do remember him at Clement’s Inn, like a man made after supper of a cheese-paring. When ’a was naked, he was for all the world like a fork’d radish, with a head fantastically carv’d upon it with a knife. ’A was so forlorn, that his dimensions to any thick sight were invisible. ’A was the very genius of famine, yet lecherous as a monkey, and the whores call’d him mandrake. ’A came ever in the rearward of the fashion, and sung those tunes to the overscutch’d huswives that he heard the carmen whistle, and swear they were his fancies or his good-nights. And now is this Vice’s dagger become a squire, and talks as familiarly of John a’ Gaunt as if he had been sworn brother to him, and I’ll be sworn ’a ne’er saw him but once in the Tilt-yard, and then he burst his head for crowding among the marshal’s men. I saw it, and told John a’ Gaunt he beat his own name, for you might have thrust him and all his apparel into an eel-skin. The case of a treble hoboy was a mansion for him, a court, and now has he land and beefs! Well, I’ll be acquainted with him if I return, and’t shall go hard but I’ll make him a philosopher’s two stones to me. If the young dace be a bait for the old pike, I see no reason in the law of nature but I may snap at him: let time shape, and there an end.</p>
           </sp>
           <stage type="exit" who="#p-85ee0bd0-5903-417b-9bb2-cbeda8489a73" n="129.01" ana="#action-exit" xml:id="sd1092.01">Exit.</stage>
@@ -4115,7 +4133,7 @@
         <div type="scene" n="4.2" xml:id="scene-4.2">
           <head>Scene 2</head>
           <stage type="setting">Yorkshire. Another part of the Forest of Gaultree.</stage>
-          <stage type="entrance" who="#p-60abe1b6-e6d1-4c96-941e-98f27cbf683a #p-14398505-a03a-4fd7-ae0e-eb7ccabefe3a #p-3533e0b9-0daf-467c-8e1f-9ef1c8ee6b79 #p-427a35c4-2424-483a-9946-6506e8f337e0 #p-ed1c3f40-c570-4309-b08f-3dc14238d6c5 #p-9523c8e8-42f3-4da8-8f66-f9ec737af24f" n="0.01" ana="#action-enter" xml:id="sd1325.02">Enter Prince John of Lancaster and his army.</stage>
+          <stage type="entrance" who="#p-60abe1b6-e6d1-4c96-941e-98f27cbf683a #p-14398505-a03a-4fd7-ae0e-eb7ccabefe3a #p-3533e0b9-0daf-467c-8e1f-9ef1c8ee6b79 #p-427a35c4-2424-483a-9946-6506e8f337e0 #p-a9ec733c-5270-496b-91dd-063014e9749b #p-9523c8e8-42f3-4da8-8f66-f9ec737af24f" n="0.01" ana="#action-enter" xml:id="sd1325.02">Enter Prince John of Lancaster and his army.</stage>
           <sp who="#p-60abe1b6-e6d1-4c96-941e-98f27cbf683a">
             <speaker>P. JOHN.</speaker>
             <l n="1" xml:id="l1326">You are well encount’red here, my cousin Mowbray,</l>
@@ -4219,7 +4237,7 @@
             <l n="70" xml:id="l1397">This news of peace. Let them have pay, and part.</l>
             <l n="71" xml:id="l1398">I know it will well please them. Hie thee, captain.</l>
           </sp>
-          <stage type="exit" who="#p-ed1c3f40-c570-4309-b08f-3dc14238d6c5" n="71.01" ana="#action-exit" xml:id="sd1398.01">Exit Officer.</stage>
+          <stage type="exit" who="#p-a9ec733c-5270-496b-91dd-063014e9749b" n="71.01" ana="#action-exit" xml:id="sd1398.01">Exit Captain.</stage>
           <sp who="#p-14398505-a03a-4fd7-ae0e-eb7ccabefe3a">
             <speaker>ARCH.</speaker>
             <l n="72" xml:id="l1399">To you, my noble Lord of Westmorland.</l>
@@ -4263,7 +4281,7 @@
             <speaker>MOWB.</speaker>
             <l n="86" xml:id="l1414">So much the worse, if your own rule be true.</l>
           </sp>
-          <stage type="sound" n="86.01" ana="#action-sound" xml:id="sd1414.01">Shout within.</stage>
+          <stage type="sound" n="86.01" ana="#action-sound #offstage" xml:id="sd1414.01">Shout within.</stage>
           <sp who="#p-60abe1b6-e6d1-4c96-941e-98f27cbf683a">
             <speaker>P. JOHN.</speaker>
             <l n="87" xml:id="l1415">The word of peace is rend’red. Hark how they shout!</l>
@@ -4498,7 +4516,7 @@
         </div>
         <div type="scene" n="4.4" xml:id="scene-4.4">
           <head>Scene 4</head>
-          <stage type="setting">Jerusalem Chamber in Westminster.</stage>
+          <stage type="setting">Westminster. The Jerusalem Chamber.</stage>
           <stage type="entrance" who="#p-a7359fe3-322f-46a3-a5b4-36d22e304d2b #p-a847d165-3b25-4374-862c-aa3c79fc748a #p-2fe39c6d-f3de-4403-a5d8-8f8f8f676e4c #p-e2a22c53-3657-4d24-a202-c64def5892c1" n="0.01" ana="#action-enter" xml:id="sd1499.02">Enter the King, carried in a chair, Warwick, Thomas Duke of Clarence, Humphrey of Gloucester, and others.</stage>
           <sp who="#p-a7359fe3-322f-46a3-a5b4-36d22e304d2b">
             <speaker>KING.</speaker>
@@ -4739,10 +4757,13 @@
         </div>
         <div type="scene" n="4.5" xml:id="scene-4.5">
           <head>Scene 5</head>
-          <stage type="setting">Westminster. The Jerusalem Chamber.</stage>
-          <stage type="entrance" who="#p-a7359fe3-322f-46a3-a5b4-36d22e304d2b" n="0.01" ana="#action-enter" xml:id="sd1636.02">
+          <stage type="setting">Westminster. Another chamber.</stage>
+          <stage type="entrance" who="#p-a7359fe3-322f-46a3-a5b4-36d22e304d2b #p-a847d165-3b25-4374-862c-aa3c79fc748a #p-e2a22c53-3657-4d24-a202-c64def5892c1 #p-2fe39c6d-f3de-4403-a5d8-8f8f8f676e4c" n="0.01" ana="#action-enter" xml:id="sd1636.02">
         <seg type="action">
           <seg type="actor">KING.</seg>
+          <seg type="actor">WAR.</seg>
+          <seg type="actor">GLOU.</seg>
+          <seg type="actor">CLAR.</seg>
         </seg>
       </stage>
           <sp who="#p-a7359fe3-322f-46a3-a5b4-36d22e304d2b">
@@ -5358,7 +5379,7 @@
             <l n="43" xml:id="l1952">Good morrow, and God save your Majesty!</l>
           </sp>
           <sp who="#p-e342444d-c6b7-4dc8-af8c-3e9cd448e2ac">
-            <speaker>PRINCE.</speaker>
+            <speaker>K. HEN.</speaker>
             <l n="44" xml:id="l1953">This new and gorgeous garment, majesty,</l>
             <l n="45" xml:id="l1954">Sits not so easy on me as you think.</l>
             <l n="46" xml:id="l1955">Brothers, you mix your sadness with some fear:</l>
@@ -5383,7 +5404,7 @@
             <l n="62" xml:id="l1971">We hope no otherwise from your Majesty.</l>
           </sp>
           <sp who="#p-e342444d-c6b7-4dc8-af8c-3e9cd448e2ac">
-            <speaker>PRINCE.</speaker>
+            <speaker>K. HEN.</speaker>
             <l n="63" xml:id="l1972">You all look strangely on me, and you most.</l>
             <l n="64" xml:id="l1973">You are, I think, assur’d I love you not.</l>
           </sp>
@@ -5393,7 +5414,7 @@
             <l n="66" xml:id="l1975">Your Majesty hath no just cause to hate me.</l>
           </sp>
           <sp who="#p-e342444d-c6b7-4dc8-af8c-3e9cd448e2ac">
-            <speaker>PRINCE.</speaker>
+            <speaker>K. HEN.</speaker>
             <l n="67" xml:id="l1976">No?</l>
             <l n="68" xml:id="l1977">How might a prince of my great hopes forget</l>
             <l n="69" xml:id="l1978">So great indignities you laid upon me?</l>
@@ -5434,7 +5455,7 @@
             <l n="101" xml:id="l2010">My person, or my liege’s sovereignty.</l>
           </sp>
           <sp who="#p-e342444d-c6b7-4dc8-af8c-3e9cd448e2ac">
-            <speaker>PRINCE.</speaker>
+            <speaker>K. HEN.</speaker>
             <l n="102" xml:id="l2011">You are right justice, and you weigh this well,</l>
             <l n="103" xml:id="l2012">Therefore still bear the balance and the sword,</l>
             <l n="104" xml:id="l2013">And I do wish your honors may increase,</l>
@@ -5782,7 +5803,7 @@
         <div type="scene" n="5.4" xml:id="scene-5.4">
           <head>Scene 4</head>
           <stage type="setting">London. A street.</stage>
-          <stage type="entrance" who="#p-1667ca05-cf5c-47fe-ac06-cd2b192c76cd #p-b02162ea-4203-4145-b743-ed6555cef6e9 #p-915d4c2d-5da7-4808-94bb-c95020b916a4" n="0.01" ana="#action-enter" xml:id="sd2149.02">Enter Beadle and three or four Officers with Hostess Quickly and Doll Tearsheet.</stage>
+          <stage type="entrance" who="#p-1667ca05-cf5c-47fe-ac06-cd2b192c76cd #p-79d91429-42ef-4396-9749-bed70284ca9d #p-b02162ea-4203-4145-b743-ed6555cef6e9 #p-915d4c2d-5da7-4808-94bb-c95020b916a4" n="0.01" ana="#action-enter" xml:id="sd2149.02">Enter Beadle and three or four Officers with Hostess Quickly and Doll Tearsheet.</stage>
           <sp who="#p-b02162ea-4203-4145-b743-ed6555cef6e9">
             <speaker>HOST.</speaker>
             <p n="1" xml:id="l2150">No, thou arrant knave, I would to God that I might die, that I might have thee hang’d. Thou hast drawn my shoulder out of joint.</p>
@@ -5839,7 +5860,7 @@
             <speaker>BEAD.</speaker>
             <p n="14" xml:id="l2163">Very well.</p>
           </sp>
-          <stage type="exit" who="#p-1667ca05-cf5c-47fe-ac06-cd2b192c76cd #p-b02162ea-4203-4145-b743-ed6555cef6e9 #p-915d4c2d-5da7-4808-94bb-c95020b916a4" n="14.01" ana="#action-exit" xml:id="sd2163.01">Exeunt.</stage>
+          <stage type="exit" who="#p-1667ca05-cf5c-47fe-ac06-cd2b192c76cd #p-79d91429-42ef-4396-9749-bed70284ca9d #p-b02162ea-4203-4145-b743-ed6555cef6e9 #p-915d4c2d-5da7-4808-94bb-c95020b916a4" n="14.01" ana="#action-exit" xml:id="sd2163.01">Exeunt.</stage>
         </div>
         <div type="scene" n="5.5" xml:id="scene-5.5">
           <head>Scene 5</head>
@@ -5858,7 +5879,7 @@
             <p n="3" xml:id="l2166">’Twill be two o’clock ere they come from the coronation. Dispatch, dispatch.</p>
           </sp>
           <stage type="exit" who="#p-9fd92335-075a-423f-ac09-5c22dea89106 #p-d32d0d89-7d10-442f-9d44-66d7a73a249f #p-20bd29ac-6f5a-43ad-8111-a9b32a45f82f" n="3.01" ana="#action-exit" xml:id="sd2166.01">Exeunt.</stage>
-          <stage type="sound entrance" who="#p-e342444d-c6b7-4dc8-af8c-3e9cd448e2ac #p-85ee0bd0-5903-417b-9bb2-cbeda8489a73 #p-3fbc849f-3568-4a80-8a02-76ba04e9646f #p-051de0bf-12da-472b-99fb-2c96265b08a3 #p-02a15a8e-a068-4aeb-9650-ed3347bdd65e #p-f40defc7-d00d-4724-beb3-94efa0a67863" n="3.02" ana="#action-sound #action-enter #action-enter" xml:id="sd2166.02">Trumpets sound, and the King and his Train pass over the stage. After them enter Falstaff, Shallow, Pistol, Bardolph, and the Boy Page.</stage>
+          <stage type="sound entrance exit" who="#p-e342444d-c6b7-4dc8-af8c-3e9cd448e2ac #p-85ee0bd0-5903-417b-9bb2-cbeda8489a73 #p-3fbc849f-3568-4a80-8a02-76ba04e9646f #p-051de0bf-12da-472b-99fb-2c96265b08a3 #p-02a15a8e-a068-4aeb-9650-ed3347bdd65e #p-f40defc7-d00d-4724-beb3-94efa0a67863" n="3.02" ana="#action-sound #action-enter #action-exit #action-enter" xml:id="sd2166.02">Trumpets sound, and the King and his Train pass over the stage. After them enter Falstaff, Shallow, Pistol, Bardolph, and the Boy Page.</stage>
           <sp who="#p-85ee0bd0-5903-417b-9bb2-cbeda8489a73">
             <speaker>FAL.</speaker>
             <p n="4" xml:id="l2167">Stand here by me, Master Shallow, I will make the King do you grace. I will leer upon him as ’a comes by, and do but mark the countenance that he will give me.</p>
@@ -5927,7 +5948,7 @@
             <speaker>FAL.</speaker>
             <p n="26" xml:id="l2189">I will deliver her.</p>
           </sp>
-          <stage type="sound" n="26.01" ana="#action-sound" xml:id="sd2189.01">Shouts within. The trumpets sound.</stage>
+          <stage type="delivery sound" n="26.01" ana="#action-speak #action-sound #offstage" xml:id="sd2189.01">Shouts within. The trumpets sound.</stage>
           <sp who="#p-051de0bf-12da-472b-99fb-2c96265b08a3">
             <speaker>PIST.</speaker>
             <l n="27" xml:id="l2190">There roar’d the sea, and trumpet-clangor sounds.</l>
@@ -6015,7 +6036,7 @@
             <speaker>FAL.</speaker>
             <p n="66" xml:id="l2229">Fear no colors, go with me to dinner. Come, Lieutenant Pistol, come, Bardolph. I shall be sent for soon at night.</p>
           </sp>
-          <stage type="entrance" who="#p-6d01ccd5-cd07-493a-a124-95020efee65c #p-60abe1b6-e6d1-4c96-941e-98f27cbf683a" n="66.01" ana="#action-enter" xml:id="sd2229.01">Enter the Lord Chief Justice and Prince John; Officers with them.</stage>
+          <stage type="entrance" who="#p-6d01ccd5-cd07-493a-a124-95020efee65c #p-60abe1b6-e6d1-4c96-941e-98f27cbf683a #p-79d91429-42ef-4396-9749-bed70284ca9d" n="66.01" ana="#action-enter" xml:id="sd2229.01">Enter the Lord Chief Justice and Prince John; Officers with them.</stage>
           <sp who="#p-6d01ccd5-cd07-493a-a124-95020efee65c">
             <speaker>CH. JUST.</speaker>
             <p n="67" xml:id="l2230">Go carry Sir John Falstaff to the Fleet. Take all his company along with him.</p>
@@ -6034,7 +6055,7 @@
           <foreign xml:lang="es">Si fortuna me tormenta, spero contenta.</foreign>
         </p>
           </sp>
-          <stage type="exit" who="#p-85ee0bd0-5903-417b-9bb2-cbeda8489a73 #p-3fbc849f-3568-4a80-8a02-76ba04e9646f #p-051de0bf-12da-472b-99fb-2c96265b08a3 #p-02a15a8e-a068-4aeb-9650-ed3347bdd65e #p-f40defc7-d00d-4724-beb3-94efa0a67863" n="70.01" ana="#action-exit" xml:id="sd2233.01">Exeunt. Manent Prince John and the Chief Justice.</stage>
+          <stage type="exit" who="#p-85ee0bd0-5903-417b-9bb2-cbeda8489a73 #p-3fbc849f-3568-4a80-8a02-76ba04e9646f #p-051de0bf-12da-472b-99fb-2c96265b08a3 #p-02a15a8e-a068-4aeb-9650-ed3347bdd65e #p-f40defc7-d00d-4724-beb3-94efa0a67863 #p-79d91429-42ef-4396-9749-bed70284ca9d" n="70.01" ana="#action-exit" xml:id="sd2233.01">Exeunt. Manent Prince John and the Chief Justice.</stage>
           <sp who="#p-60abe1b6-e6d1-4c96-941e-98f27cbf683a">
             <speaker>P. JOHN.</speaker>
             <l n="71" xml:id="l2234">I like this fair proceeding of the King’s.</l>
@@ -6066,7 +6087,7 @@
           <stage type="exit" who="#p-6d01ccd5-cd07-493a-a124-95020efee65c #p-60abe1b6-e6d1-4c96-941e-98f27cbf683a" n="83.01" ana="#action-exit" xml:id="sd2246.01">Exeunt.</stage>
         </div>
       </div>
-      <div type="epilogue" xml:id="epilogue-2512">
+      <div type="epilogue" xml:id="epilogue-2514">
         <head>Epilogue</head>
         <sp who="#p-452bedab-7d0e-49f4-a8b0-83d1b5c96842">
           <speaker>EPILOGUE</speaker>

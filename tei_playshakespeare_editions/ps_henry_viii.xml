@@ -9,7 +9,7 @@
         <title type="abbr">H8</title>
         <title type="translated" xml:lang="ar">هنري الثامن</title>
         <title type="translated" xml:lang="zh">亨利八世</title>
-        <title type="translated" xml:lang="cs">Král Jindrich VIII.</title>
+        <title type="translated" xml:lang="cs">Král Jindřich VIII.</title>
         <title type="translated" xml:lang="da">Henrik VIII</title>
         <title type="translated" xml:lang="nl">Hendrik VIII</title>
         <title type="translated" xml:lang="fr">Henri VIII</title>
@@ -22,7 +22,7 @@
         <title type="translated" xml:lang="lv">Henrijs VIII</title>
         <title type="translated" xml:lang="pt">Henrique VIII, A famosa história da vida do Rei Henrique VIII</title>
         <title type="translated" xml:lang="sr">Henri Osmi</title>
-        <title type="translated" xml:lang="sk">Král Jindrich VIII.</title>
+        <title type="translated" xml:lang="sk">Henrich VIII.</title>
         <title type="translated" xml:lang="sw">Henry wa 8</title>
         <title type="translated" xml:lang="es">Enrique VIII</title>
         <title type="translated" xml:lang="uk">Генріх VIII</title>
@@ -34,14 +34,14 @@
         </respStmt>
       </titleStmt>
       <editionStmt>
-        <edition n="6.0">PlayShakespeare.com edition</edition>
+        <edition n="6.2">PlayShakespeare.com edition</edition>
       </editionStmt>
       <publicationStmt>
         <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
         <address>
           <addrLine><email>william at playshakespeare.com</email></addrLine>
         </address>
-        <date from="2005" to="2026">2005-2026</date>
+        <date from="2005" to="2027">2005-2027</date>
         <availability status="free">
           <licence>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</licence>
         </availability>
@@ -66,6 +66,9 @@
           <category xml:id="action-aside">
             <catDesc>action-aside</catDesc>
           </category>
+          <category xml:id="action-dance">
+            <catDesc>action-dance</catDesc>
+          </category>
           <category xml:id="action-death">
             <catDesc>action-death</catDesc>
           </category>
@@ -74,6 +77,9 @@
           </category>
           <category xml:id="action-exit">
             <catDesc>action-exit</catDesc>
+          </category>
+          <category xml:id="action-read">
+            <catDesc>action-read</catDesc>
           </category>
           <category xml:id="action-song">
             <catDesc>action-song</catDesc>
@@ -425,7 +431,7 @@
             <persName type="full">Nobles</persName>
             <persName type="speechPrefix">NOBLES.</persName>
           </person>
-          <person gender="male" xml:id="p-aff8f4bb-db01-4068-a920-88061f06beb0">
+          <person gender="female" xml:id="p-aff8f4bb-db01-4068-a920-88061f06beb0">
             <persName type="full">Ladies</persName>
             <persName type="speechPrefix">LADIES.</persName>
           </person>
@@ -464,16 +470,16 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-1.1" xml:id="meta-scene-1.1">
         <note type="sceneMetadata">
+          <persName ref="#p-215850ca-498f-45fa-9fec-b706725cac20">Cardinal Wolsey</persName>
           <persName ref="#p-1833e10e-1d20-49da-adc5-19d622422a53">Duke of Norfolk</persName>
           <persName ref="#p-72fdf6f5-56e5-4c32-af39-c3ab0b8cd761">Duke of Buckingham</persName>
           <persName ref="#p-5fead93b-0bfb-4301-b0a5-e91e7cf1e3fb">Lord Abergavenny</persName>
-          <persName ref="#p-215850ca-498f-45fa-9fec-b706725cac20">Cardinal Wolsey</persName>
-          <persName ref="#p-1a875832-9b04-4298-918c-06a8086ff4b4">Gentleman Purse-Bearer</persName>
-          <persName ref="#p-0de41adf-85af-4172-a3c8-98c3263091eb">Guards</persName>
           <persName ref="#p-0be46fb5-916c-440a-9666-f6e1b12580ee">Brandon</persName>
           <persName ref="#p-4e60f10b-99be-400b-be6f-060df6d746f6">Sergeant at Arms</persName>
           <persName ref="#p-f726c352-d137-4cdf-bee5-1418535ed304">Wolsey’s First Secretary</persName>
           <persName ref="#p-4e247984-79fe-4b26-a446-05e641e820dd">Wolsey’s Second Secretary</persName>
+          <persName ref="#p-1a875832-9b04-4298-918c-06a8086ff4b4">Gentleman Purse-Bearer</persName>
+          <persName ref="#p-0de41adf-85af-4172-a3c8-98c3263091eb">Guards</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -482,13 +488,13 @@
         <note type="sceneMetadata">
           <persName ref="#p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54">King Henry</persName>
           <persName ref="#p-215850ca-498f-45fa-9fec-b706725cac20">Cardinal Wolsey</persName>
-          <persName ref="#p-8d872d60-525c-45a6-b4e8-9c2f682311b5">Nobles</persName>
-          <persName ref="#p-fe6e9364-d658-47fb-b5c0-bd398b06669e">Sir Thomas Lovell</persName>
-          <persName ref="#p-f726c352-d137-4cdf-bee5-1418535ed304">Wolsey’s First Secretary</persName>
-          <persName ref="#p-1833e10e-1d20-49da-adc5-19d622422a53">Duke of Norfolk</persName>
           <persName ref="#p-abecdbb8-9f4d-4a7e-867d-19d29e0123e9">Queen Katherine</persName>
+          <persName ref="#p-fe6e9364-d658-47fb-b5c0-bd398b06669e">Sir Thomas Lovell</persName>
+          <persName ref="#p-1833e10e-1d20-49da-adc5-19d622422a53">Duke of Norfolk</persName>
           <persName ref="#p-49f84de4-fdfe-422e-88fb-96af500ef8aa">Suffolk</persName>
           <persName ref="#p-094ae6a0-78b8-46b5-a758-137287d8740a">Buckingham’s Surveyor</persName>
+          <persName ref="#p-f726c352-d137-4cdf-bee5-1418535ed304">Wolsey’s First Secretary</persName>
+          <persName ref="#p-8d872d60-525c-45a6-b4e8-9c2f682311b5">Nobles</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -504,29 +510,30 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-1.4" xml:id="meta-scene-1.4">
         <note type="sceneMetadata">
+          <persName ref="#p-215850ca-498f-45fa-9fec-b706725cac20">Cardinal Wolsey</persName>
+          <persName ref="#p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54">King Henry</persName>
           <persName ref="#p-da94d2ae-571b-42bf-8db1-944d3c869447">Anne Boleyn</persName>
-          <persName ref="#p-aff8f4bb-db01-4068-a920-88061f06beb0">Ladies</persName>
-          <persName ref="#p-bebb2e1f-757a-49e4-8e12-02fa55a135d0">Gentlemen</persName>
-          <persName ref="#p-2fccda37-f3cf-49cc-9ca0-d48d25a885db">Sir Henry Guilford</persName>
           <persName ref="#p-e3af21d9-a567-4845-ba9c-513940eb28a9">Lord Chamberlain</persName>
           <persName ref="#p-a7f71b54-b254-49ef-94dd-5225786bf6d6">Lord Sands</persName>
           <persName ref="#p-fe6e9364-d658-47fb-b5c0-bd398b06669e">Lovell</persName>
-          <persName ref="#p-215850ca-498f-45fa-9fec-b706725cac20">Cardinal Wolsey</persName>
+          <persName ref="#p-2fccda37-f3cf-49cc-9ca0-d48d25a885db">Sir Henry Guilford</persName>
           <persName ref="#p-cbea7585-fbe0-4f6f-973a-a94d8234006b">Servant</persName>
-          <persName ref="#p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54">King Henry</persName>
           <persName ref="#p-13b85f88-f745-4e37-a905-5ac7160d0ca7">Maskers</persName>
+          <persName ref="#p-aff8f4bb-db01-4068-a920-88061f06beb0">Ladies</persName>
+          <persName ref="#p-bebb2e1f-757a-49e4-8e12-02fa55a135d0">Gentlemen</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-2.1" xml:id="meta-scene-2.1">
         <note type="sceneMetadata">
-          <persName ref="#p-98055bef-cdc9-4563-8216-9129fa73426c #p-5c257128-e57d-45a7-8f83-c223fabf0dd2">Gentlemen</persName>
           <persName ref="#p-72fdf6f5-56e5-4c32-af39-c3ab0b8cd761">Buckingham</persName>
-          <persName ref="#p-61f49e28-89ce-4cf2-886b-5f37467b6208">Tipstaves</persName>
           <persName ref="#p-fe6e9364-d658-47fb-b5c0-bd398b06669e">Sir Thomas Lovell</persName>
-          <persName ref="#p-b69a58ab-b4a6-44f5-88a7-57e289c142ae">Sir Nicholas Vaux</persName>
           <persName ref="#p-a7f71b54-b254-49ef-94dd-5225786bf6d6">Sir Walter Sands</persName>
+          <persName ref="#p-98055bef-cdc9-4563-8216-9129fa73426c">First Gentleman</persName>
+          <persName ref="#p-5c257128-e57d-45a7-8f83-c223fabf0dd2">Second Gentleman</persName>
+          <persName ref="#p-b69a58ab-b4a6-44f5-88a7-57e289c142ae">Sir Nicholas Vaux</persName>
+          <persName ref="#p-61f49e28-89ce-4cf2-886b-5f37467b6208">Tipstaves</persName>
           <persName ref="#p-ffc98a97-ab80-4c8a-b65c-381eb820e0bf">Halberdiers</persName>
         </note>
       </annotation>
@@ -534,11 +541,11 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-2.2" xml:id="meta-scene-2.2">
         <note type="sceneMetadata">
+          <persName ref="#p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54">King Henry</persName>
+          <persName ref="#p-215850ca-498f-45fa-9fec-b706725cac20">Wolsey</persName>
           <persName ref="#p-e3af21d9-a567-4845-ba9c-513940eb28a9">Lord Chamberlain</persName>
           <persName ref="#p-1833e10e-1d20-49da-adc5-19d622422a53">Duke of Norfolk</persName>
           <persName ref="#p-49f84de4-fdfe-422e-88fb-96af500ef8aa">Duke of Suffolk</persName>
-          <persName ref="#p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54">King Henry</persName>
-          <persName ref="#p-215850ca-498f-45fa-9fec-b706725cac20">Wolsey</persName>
           <persName ref="#p-77920c99-5c4b-4ed4-90e6-a2fd40acc062">Campeius</persName>
           <persName ref="#p-b7acc4d7-5df3-4894-a04b-8c195650d39b">Gardiner</persName>
         </note>
@@ -556,26 +563,27 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-2.4" xml:id="meta-scene-2.4">
         <note type="sceneMetadata">
-          <persName ref="#p-ac3587ae-7897-4942-a425-37b622e1b317">Vergers</persName>
+          <persName ref="#p-215850ca-498f-45fa-9fec-b706725cac20">Cardinal Wolsey</persName>
+          <persName ref="#p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54">King Henry</persName>
+          <persName ref="#p-abecdbb8-9f4d-4a7e-867d-19d29e0123e9">Queen Katherine</persName>
+          <persName ref="#p-77920c99-5c4b-4ed4-90e6-a2fd40acc062">Cardinal Campeius</persName>
+          <persName ref="#p-e9e7e5ef-a967-4b60-8fad-ab70eeb48568">Griffith</persName>
           <persName ref="#p-94bc30f3-a2fa-47bf-b35a-95f37e64fa6c">First Scribe</persName>
           <persName ref="#p-e486c02c-976e-4f72-912d-7989a8317351">Second Scribe</persName>
-          <persName ref="#p-e8b55195-9661-420a-b12a-ccff7b3e1cc1">Archbishop of Canterbury</persName>
           <persName ref="#p-12cb8d2d-a610-42c8-a556-b5a16d88ef2d">Bishop of Lincoln</persName>
+          <persName ref="#p-4e60f10b-99be-400b-be6f-060df6d746f6">Sergeant at Arms</persName>
+          <persName ref="#p-77984f92-34b3-421a-9f2a-d0db40147edc">Crier</persName>
+          <persName ref="#p-ac3587ae-7897-4942-a425-37b622e1b317">Vergers</persName>
+          <persName ref="#p-e8b55195-9661-420a-b12a-ccff7b3e1cc1">Archbishop of Canterbury</persName>
           <persName ref="#p-c497550f-a92c-4d6e-b32b-19361bedeb12">Bishop of Ely</persName>
           <persName ref="#p-cb532aec-5a08-4333-a097-14cc8f4270b4">Bishop of Rochester</persName>
           <persName ref="#p-89224ae1-3291-4e19-8fbf-ad9391fd9f49">Bishop of Saint Asaph</persName>
           <persName ref="#p-1a875832-9b04-4298-918c-06a8086ff4b4">Gentleman Purse-Bearer</persName>
           <persName ref="#p-64cf89a4-6b55-4579-bc7d-9ee81520c6e5">Priests</persName>
-          <persName ref="#p-d37a2510-7d4d-46a7-9e0f-e795104ac7f9">Gentleman Usher</persName>
-          <persName ref="#p-4e60f10b-99be-400b-be6f-060df6d746f6">Sergeant at Arms</persName>
-          <persName ref="#p-77920c99-5c4b-4ed4-90e6-a2fd40acc062">Cardinal Campeius</persName>
-          <persName ref="#p-215850ca-498f-45fa-9fec-b706725cac20">Cardinal Wolsey</persName>
           <persName ref="#p-5547f6fc-e6f4-452b-8009-984acbaadf88">Noblemen</persName>
-          <persName ref="#p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54">King Henry</persName>
-          <persName ref="#p-abecdbb8-9f4d-4a7e-867d-19d29e0123e9">Queen Katherine</persName>
           <persName ref="#p-f3b52e8a-34ff-42de-bc4c-af61f9382471">Two Gentlemen Bearers</persName>
+          <persName ref="#p-d37a2510-7d4d-46a7-9e0f-e795104ac7f9">Gentleman Usher</persName>
           <persName ref="#p-7cd6d593-f48a-4d90-8845-5d678bf6a5aa">Attendants</persName>
-          <persName ref="#p-77984f92-34b3-421a-9f2a-d0db40147edc">Crier</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -583,24 +591,24 @@
       <annotation target="#scene-3.1" xml:id="meta-scene-3.1">
         <note type="sceneMetadata">
           <persName ref="#p-abecdbb8-9f4d-4a7e-867d-19d29e0123e9">Queen Katherine</persName>
-          <persName ref="#p-9bd8696a-c0f3-44c8-a421-474421f65c62">Women</persName>
-          <persName ref="#p-bc14d75a-b821-4e61-b339-7708a3091f63">Gentlewoman</persName>
-          <persName ref="#p-e9e7e5ef-a967-4b60-8fad-ab70eeb48568">Griffith</persName>
           <persName ref="#p-215850ca-498f-45fa-9fec-b706725cac20">Wolsey</persName>
+          <persName ref="#p-e9e7e5ef-a967-4b60-8fad-ab70eeb48568">Griffith</persName>
           <persName ref="#p-77920c99-5c4b-4ed4-90e6-a2fd40acc062">Campeius</persName>
+          <persName ref="#p-bc14d75a-b821-4e61-b339-7708a3091f63">Gentlewoman</persName>
+          <persName ref="#p-9bd8696a-c0f3-44c8-a421-474421f65c62">Women</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-3.2" xml:id="meta-scene-3.2">
         <note type="sceneMetadata">
+          <persName ref="#p-215850ca-498f-45fa-9fec-b706725cac20">Wolsey</persName>
+          <persName ref="#p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54">King Henry</persName>
           <persName ref="#p-1833e10e-1d20-49da-adc5-19d622422a53">Duke of Norfolk</persName>
           <persName ref="#p-49f84de4-fdfe-422e-88fb-96af500ef8aa">Duke of Suffolk</persName>
           <persName ref="#p-af348844-a521-4baf-a52d-6b288037c8de">Lord Surrey</persName>
           <persName ref="#p-e3af21d9-a567-4845-ba9c-513940eb28a9">Lord Chamberlain</persName>
-          <persName ref="#p-215850ca-498f-45fa-9fec-b706725cac20">Wolsey</persName>
           <persName ref="#p-dfb7f268-73b8-4feb-bad7-f2a2f3b0f197">Cromwell</persName>
-          <persName ref="#p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54">King Henry</persName>
           <persName ref="#p-fe6e9364-d658-47fb-b5c0-bd398b06669e">Lovell</persName>
         </note>
       </annotation>
@@ -608,25 +616,26 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-4.1" xml:id="meta-scene-4.1">
         <note type="sceneMetadata">
-          <persName ref="#p-98055bef-cdc9-4563-8216-9129fa73426c #p-5c257128-e57d-45a7-8f83-c223fabf0dd2">Gentlemen</persName>
-          <persName ref="#p-99cea9ca-dc28-495e-a1d3-60cbe6e4a998">Two Judges</persName>
           <persName ref="#p-68ce919b-82c0-42e9-a070-806caf95e2af">Lord Chancellor</persName>
-          <persName ref="#p-1a875832-9b04-4298-918c-06a8086ff4b4">Gentleman Purse-Bearer</persName>
-          <persName ref="#p-48afbd5c-63d4-40ba-9046-9c1edaefccd6">Choristers</persName>
-          <persName ref="#p-2e94a9ed-58f4-49fa-ba8d-dedc39ed4ad3">Mayor of London</persName>
-          <persName ref="#p-e01a6e2f-35cc-4c4d-90a7-ea7b02284f3f">Garter</persName>
-          <persName ref="#p-8467369e-3c62-496f-bbf3-2f36586d4d32">Marquess Dorset</persName>
           <persName ref="#p-af348844-a521-4baf-a52d-6b288037c8de">Earl of Surrey</persName>
           <persName ref="#p-49f84de4-fdfe-422e-88fb-96af500ef8aa">Duke of Suffolk</persName>
           <persName ref="#p-1833e10e-1d20-49da-adc5-19d622422a53">Duke of Norfolk</persName>
-          <persName ref="#p-7d57972f-990f-4442-81a1-fb3b424d815f">Cinque-Ports</persName>
-          <persName ref="#p-abecdbb8-9f4d-4a7e-867d-19d29e0123e9">Queen</persName>
-          <persName ref="#p-db343bba-2db9-4a62-93d5-8c34ac8517ca">Bishop Stokesly of London</persName>
+          <persName ref="#p-da94d2ae-571b-42bf-8db1-944d3c869447">Queen</persName>
           <persName ref="#p-b7acc4d7-5df3-4894-a04b-8c195650d39b">Bishop of Winchester</persName>
-          <persName ref="#p-e3589b82-16e5-440d-8a8c-d8a429e166ba">Duchess of Norfolk</persName>
-          <persName ref="#p-aff8f4bb-db01-4068-a920-88061f06beb0">Ladies</persName>
-          <persName ref="#p-8cadaadf-cebe-43d6-9113-125a32e4fc18">Countesses</persName>
+          <persName ref="#p-98055bef-cdc9-4563-8216-9129fa73426c">First Gentleman</persName>
+          <persName ref="#p-5c257128-e57d-45a7-8f83-c223fabf0dd2">Second Gentleman</persName>
           <persName ref="#p-b8427749-079f-464e-bd1e-e20f7c19e072">Third Gentleman</persName>
+          <persName ref="#p-e01a6e2f-35cc-4c4d-90a7-ea7b02284f3f">Garter</persName>
+          <persName ref="#p-99cea9ca-dc28-495e-a1d3-60cbe6e4a998">Two Judges</persName>
+          <persName ref="#p-1a875832-9b04-4298-918c-06a8086ff4b4">Gentleman Purse-Bearer</persName>
+          <persName ref="#p-48afbd5c-63d4-40ba-9046-9c1edaefccd6">Choristers</persName>
+          <persName ref="#p-2e94a9ed-58f4-49fa-ba8d-dedc39ed4ad3">Mayor of London</persName>
+          <persName ref="#p-8467369e-3c62-496f-bbf3-2f36586d4d32">Marquess Dorset</persName>
+          <persName ref="#p-7d57972f-990f-4442-81a1-fb3b424d815f">Cinque-Ports</persName>
+          <persName ref="#p-db343bba-2db9-4a62-93d5-8c34ac8517ca">Bishop Stokesly of London</persName>
+          <persName ref="#p-e3589b82-16e5-440d-8a8c-d8a429e166ba">Duchess of Norfolk</persName>
+          <persName ref="#p-8cadaadf-cebe-43d6-9113-125a32e4fc18">Countesses</persName>
+          <persName ref="#p-aff8f4bb-db01-4068-a920-88061f06beb0">Ladies</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -636,24 +645,23 @@
           <persName ref="#p-abecdbb8-9f4d-4a7e-867d-19d29e0123e9">Katherine, Queen Dowager</persName>
           <persName ref="#p-e9e7e5ef-a967-4b60-8fad-ab70eeb48568">Griffith</persName>
           <persName ref="#p-5b597890-3dc4-4d7a-8c6c-db5f13d53778">Patience</persName>
-          <persName ref="#p-06dcfbdd-0eee-4d10-bb0b-f80cc4fe1bdc">Six Vision Dancers</persName>
           <persName ref="#p-3f9ea4dc-9d82-4220-b17f-6ba27a1b643a">Messenger</persName>
           <persName ref="#p-12468870-69d8-4fb6-9234-fdaa97f66732">Lord Capuchius</persName>
+          <persName ref="#p-06dcfbdd-0eee-4d10-bb0b-f80cc4fe1bdc">Six Vision Dancers</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-5.1" xml:id="meta-scene-5.1">
         <note type="sceneMetadata">
-          <persName ref="#p-b7acc4d7-5df3-4894-a04b-8c195650d39b">Gardiner</persName>
-          <persName ref="#p-b7acc4d7-5df3-4894-a04b-8c195650d39b">Bishop of Winchester</persName>
-          <persName ref="#p-65684139-c326-40e5-9f63-4a57af8ce69f">Gardiner’s Page</persName>
-          <persName ref="#p-fe6e9364-d658-47fb-b5c0-bd398b06669e">Sir Thomas Lovell</persName>
           <persName ref="#p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54">King Henry</persName>
+          <persName ref="#p-b7acc4d7-5df3-4894-a04b-8c195650d39b">Bishop of Winchester</persName>
+          <persName ref="#p-fe6e9364-d658-47fb-b5c0-bd398b06669e">Sir Thomas Lovell</persName>
           <persName ref="#p-49f84de4-fdfe-422e-88fb-96af500ef8aa">Suffolk</persName>
-          <persName ref="#p-7d19b840-4a87-444a-8b99-bf9968c6e6f7">Sir Anthony Denny</persName>
           <persName ref="#p-7e3bd934-ea33-4079-9840-d65c2b02248f">Cranmer</persName>
           <persName ref="#p-4f61197b-cc64-42a9-af19-77db6b4ca21c">Old Lady</persName>
+          <persName ref="#p-65684139-c326-40e5-9f63-4a57af8ce69f">Gardiner’s Page</persName>
+          <persName ref="#p-7d19b840-4a87-444a-8b99-bf9968c6e6f7">Sir Anthony Denny</persName>
           <persName ref="#p-6ba2fe50-1904-4a95-9e2a-bc26590f9213">Gentleman</persName>
         </note>
       </annotation>
@@ -661,20 +669,19 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-5.2" xml:id="meta-scene-5.2">
         <note type="sceneMetadata">
-          <persName ref="#p-a456aa10-2182-4ec2-ab9f-dbfe25728fe9">Pursuivants</persName>
-          <persName ref="#p-a7170bed-80fc-4c6a-bc86-ccc8ee0287e9">Pages</persName>
-          <persName ref="#p-7e3bd934-ea33-4079-9840-d65c2b02248f">Cranmer</persName>
-          <persName ref="#p-e8b55195-9661-420a-b12a-ccff7b3e1cc1">Archbishop of Canterbury</persName>
-          <persName ref="#p-62dba596-7160-402f-a36a-402038957105">Doorkeeper of the Council Chamber</persName>
-          <persName ref="#p-3b0ac61f-b2b6-41ec-acd1-eb4b8f6a9a87">Doctor Butts</persName>
           <persName ref="#p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54">King Henry</persName>
+          <persName ref="#p-7e3bd934-ea33-4079-9840-d65c2b02248f">Cranmer</persName>
           <persName ref="#p-68ce919b-82c0-42e9-a070-806caf95e2af">Lord Chancellor</persName>
           <persName ref="#p-49f84de4-fdfe-422e-88fb-96af500ef8aa">Duke of Suffolk</persName>
           <persName ref="#p-1833e10e-1d20-49da-adc5-19d622422a53">Duke of Norfolk</persName>
           <persName ref="#p-af348844-a521-4baf-a52d-6b288037c8de">Surrey</persName>
           <persName ref="#p-e3af21d9-a567-4845-ba9c-513940eb28a9">Lord Chamberlain</persName>
-          <persName ref="#p-b7acc4d7-5df3-4894-a04b-8c195650d39b">Gardiner</persName>
+          <persName ref="#p-b7acc4d7-5df3-4894-a04b-8c195650d39b">Bishop of Winchester</persName>
           <persName ref="#p-dfb7f268-73b8-4feb-bad7-f2a2f3b0f197">Cromwell</persName>
+          <persName ref="#p-62dba596-7160-402f-a36a-402038957105">Doorkeeper of the Council Chamber</persName>
+          <persName ref="#p-3b0ac61f-b2b6-41ec-acd1-eb4b8f6a9a87">Doctor Butts</persName>
+          <persName ref="#p-a456aa10-2182-4ec2-ab9f-dbfe25728fe9">Pursuivants</persName>
+          <persName ref="#p-a7170bed-80fc-4c6a-bc86-ccc8ee0287e9">Pages</persName>
           <persName ref="#p-90e4ab49-2d26-44e2-aea3-878c463657db">Council Guards</persName>
         </note>
       </annotation>
@@ -682,22 +689,23 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-5.3" xml:id="meta-scene-5.3">
         <note type="sceneMetadata">
+          <persName ref="#p-e3af21d9-a567-4845-ba9c-513940eb28a9">Lord Chamberlain</persName>
           <persName ref="#p-c39af073-ba5c-4d70-972d-4c930223b490">Porter</persName>
           <persName ref="#p-2b6e6f61-63f4-4a8d-a411-e3ef81b4620f">Porter’s Man</persName>
           <persName ref="#p-cbea7585-fbe0-4f6f-973a-a94d8234006b">Servant</persName>
-          <persName ref="#p-e3af21d9-a567-4845-ba9c-513940eb28a9">Lord Chamberlain</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-5.4" xml:id="meta-scene-5.4">
         <note type="sceneMetadata">
-          <persName ref="#p-a065a49e-a522-4321-bc13-996858e41768">Aldermen</persName>
-          <persName ref="#p-2e94a9ed-58f4-49fa-ba8d-dedc39ed4ad3">Lord Mayor</persName>
-          <persName ref="#p-e01a6e2f-35cc-4c4d-90a7-ea7b02284f3f">Garter</persName>
+          <persName ref="#p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54">King Henry</persName>
           <persName ref="#p-7e3bd934-ea33-4079-9840-d65c2b02248f">Cranmer</persName>
           <persName ref="#p-1833e10e-1d20-49da-adc5-19d622422a53">Duke of Norfolk</persName>
           <persName ref="#p-49f84de4-fdfe-422e-88fb-96af500ef8aa">Duke of Suffolk</persName>
+          <persName ref="#p-e01a6e2f-35cc-4c4d-90a7-ea7b02284f3f">Garter</persName>
+          <persName ref="#p-a065a49e-a522-4321-bc13-996858e41768">Aldermen</persName>
+          <persName ref="#p-2e94a9ed-58f4-49fa-ba8d-dedc39ed4ad3">Lord Mayor</persName>
           <persName ref="#p-f3b52e8a-34ff-42de-bc4c-af61f9382471">Two Gentlemen Bearers</persName>
           <persName ref="#p-293f8059-480d-4895-a4ca-81bb88df5f23">Four Noblemen</persName>
           <persName ref="#p-e3589b82-16e5-440d-8a8c-d8a429e166ba">Duchess of Norfolk</persName>
@@ -705,7 +713,6 @@
           <persName ref="#p-36fff639-f57f-4a3c-8470-44bd5203577b">Marchioness Dorset</persName>
           <persName ref="#p-bdf4c671-61d9-44fb-86ff-542707ad0997">Lady</persName>
           <persName ref="#p-aff8f4bb-db01-4068-a920-88061f06beb0">Ladies</persName>
-          <persName ref="#p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54">King Henry</persName>
           <persName ref="#p-23b2a2b3-95f9-4551-8955-1bea3432c96a">Guard</persName>
         </note>
       </annotation>
@@ -884,11 +891,11 @@
         </castItem>
         <castItem corresp="#p-f726c352-d137-4cdf-bee5-1418535ed304">
           <role gender="male">Wolsey’s First Secretary</role>
-          <roleDesc>Wolsey’s First Secretary follows the Cardinal with his paperwork, including the deposition of Buckingham’s Surveyor.</roleDesc>
+          <roleDesc>Wolsey’s First Secretary follows the Cardinal with his paperwork, including the deposition of Buckingham’s Surveyor, and tells Wolsey that the Surveyor is ready to be interrogated.</roleDesc>
         </castItem>
         <castItem corresp="#p-4e247984-79fe-4b26-a446-05e641e820dd">
           <role gender="male">Wolsey’s Second Secretary</role>
-          <roleDesc>Wolsey’s Second Secretary follows the Cardinal with his paperwork, and informs Wolsey that Buckingham’s Surveyor is ready to be interrogated.</roleDesc>
+          <roleDesc>Wolsey’s Second Secretary follows the Cardinal with his paperwork.</roleDesc>
         </castItem>
         <castItem corresp="#p-94bc30f3-a2fa-47bf-b35a-95f37e64fa6c">
           <role gender="male">First Scribe</role>
@@ -992,7 +999,7 @@
         </castItem>
         <castItem corresp="#p-99cea9ca-dc28-495e-a1d3-60cbe6e4a998">
           <role gender="male">Two Judges</role>
-          <roleDesc>Two Judges lead the coronation process of Queen Anne, establishing the legal side of the ceremony.</roleDesc>
+          <roleDesc>Two Judges lead the coronation procession of Queen Anne, establishing the legal side of the ceremony.</roleDesc>
         </castItem>
         <castItem corresp="#p-bdf4c671-61d9-44fb-86ff-542707ad0997">
           <role gender="female">Lady</role>
@@ -1033,7 +1040,7 @@
           <role gender="male">Nobles</role>
         </castItem>
         <castItem corresp="#p-aff8f4bb-db01-4068-a920-88061f06beb0">
-          <role gender="male">Ladies</role>
+          <role gender="female">Ladies</role>
         </castItem>
         <castItem corresp="#p-bebb2e1f-757a-49e4-8e12-02fa55a135d0">
           <role gender="male">Gentlemen</role>
@@ -1309,8 +1316,8 @@
             <l n="113" xml:id="l165">You’ll find it wholesome. Lo, where comes that rock</l>
             <l n="114" xml:id="l166">That I advise your shunning.</l>
           </sp>
-          <stage type="entrance" who="#p-215850ca-498f-45fa-9fec-b706725cac20 #p-1a875832-9b04-4298-918c-06a8086ff4b4 #p-f726c352-d137-4cdf-bee5-1418535ed304 #p-4e247984-79fe-4b26-a446-05e641e820dd" n="114.01" ana="#action-enter" xml:id="sd166.01">Enter Cardinal Wolsey, the purse borne before him, certain of the Guard, and two Secretaries with papers.</stage>
-          <stage type="business" who="#p-215850ca-498f-45fa-9fec-b706725cac20 #p-72fdf6f5-56e5-4c32-af39-c3ab0b8cd761" n="114.02" ana="#action-action" xml:id="sd166.02">The Cardinal in his passage fixeth his eye an Buckingham, and Buckingham on him, both full of disdain.</stage>
+          <stage type="entrance" who="#p-215850ca-498f-45fa-9fec-b706725cac20 #p-1a875832-9b04-4298-918c-06a8086ff4b4 #p-f726c352-d137-4cdf-bee5-1418535ed304 #p-4e247984-79fe-4b26-a446-05e641e820dd #p-0de41adf-85af-4172-a3c8-98c3263091eb" n="114.01" ana="#action-enter" xml:id="sd166.01">Enter Cardinal Wolsey, the purse borne before him, certain of the Guard, and two Secretaries with papers.</stage>
+          <stage type="business" who="#p-215850ca-498f-45fa-9fec-b706725cac20 #p-72fdf6f5-56e5-4c32-af39-c3ab0b8cd761" n="114.02" ana="#action-action" xml:id="sd166.02">The Cardinal in his passage fixeth his eye on Buckingham, and Buckingham on him, both full of disdain.</stage>
           <sp who="#p-215850ca-498f-45fa-9fec-b706725cac20">
             <speaker>WOL.</speaker>
             <l n="115" xml:id="l167">The Duke of Buckingham’s surveyor? Ha?</l>
@@ -1333,7 +1340,7 @@
             <l n="118" xml:id="l172">Well, we shall then know more, and Buckingham</l>
             <l n="119" xml:id="l173">Shall lessen this big look.</l>
           </sp>
-          <stage type="exit" who="#p-215850ca-498f-45fa-9fec-b706725cac20 #p-1a875832-9b04-4298-918c-06a8086ff4b4 #p-f726c352-d137-4cdf-bee5-1418535ed304 #p-4e247984-79fe-4b26-a446-05e641e820dd" n="119.01" ana="#action-exit" xml:id="sd173.01">Exeunt Cardinal and his Train.</stage>
+          <stage type="exit" who="#p-215850ca-498f-45fa-9fec-b706725cac20 #p-1a875832-9b04-4298-918c-06a8086ff4b4 #p-f726c352-d137-4cdf-bee5-1418535ed304 #p-4e247984-79fe-4b26-a446-05e641e820dd #p-0de41adf-85af-4172-a3c8-98c3263091eb" n="119.01" ana="#action-exit" xml:id="sd173.01">Exeunt Cardinal and his Train.</stage>
           <sp who="#p-72fdf6f5-56e5-4c32-af39-c3ab0b8cd761">
             <speaker>BUCK.</speaker>
             <l n="120" xml:id="l174">This butcher’s cur is venom’d-mouth’d, and I</l>
@@ -1461,7 +1468,7 @@
             <l n="196" xml:id="l260">I do pronounce him in that very shape</l>
             <l n="197" xml:id="l261">He shall appear in proof.</l>
           </sp>
-          <stage type="entrance" who="#p-0be46fb5-916c-440a-9666-f6e1b12580ee #p-4e60f10b-99be-400b-be6f-060df6d746f6" n="197.01" ana="#action-enter" xml:id="sd261.01">Enter Brandon, a Sergeant at Arms before him, and two or three of the Guard.</stage>
+          <stage type="entrance" who="#p-0be46fb5-916c-440a-9666-f6e1b12580ee #p-4e60f10b-99be-400b-be6f-060df6d746f6 #p-0de41adf-85af-4172-a3c8-98c3263091eb" n="197.01" ana="#action-enter" xml:id="sd261.01">Enter Brandon, a Sergeant at Arms before him, and two or three of the Guard.</stage>
           <sp who="#p-0be46fb5-916c-440a-9666-f6e1b12580ee">
             <speaker>BRAN.</speaker>
             <l n="198" xml:id="l262">Your office, sergeant; execute it.</l>
@@ -1541,12 +1548,12 @@
             <l n="225" xml:id="l299">Whose figure even this instant cloud puts on</l>
             <l n="226" xml:id="l300">By dark’ning my clear sun. My lord, farewell.</l>
           </sp>
-          <stage type="exit" who="#p-1833e10e-1d20-49da-adc5-19d622422a53 #p-72fdf6f5-56e5-4c32-af39-c3ab0b8cd761 #p-5fead93b-0bfb-4301-b0a5-e91e7cf1e3fb #p-0be46fb5-916c-440a-9666-f6e1b12580ee #p-4e60f10b-99be-400b-be6f-060df6d746f6" n="226.01" ana="#action-exit" xml:id="sd300.01">Exeunt.</stage>
+          <stage type="exit" who="#p-1833e10e-1d20-49da-adc5-19d622422a53 #p-72fdf6f5-56e5-4c32-af39-c3ab0b8cd761 #p-5fead93b-0bfb-4301-b0a5-e91e7cf1e3fb #p-0be46fb5-916c-440a-9666-f6e1b12580ee #p-4e60f10b-99be-400b-be6f-060df6d746f6 #p-0de41adf-85af-4172-a3c8-98c3263091eb" n="226.01" ana="#action-exit" xml:id="sd300.01">Exeunt.</stage>
         </div>
         <div type="scene" n="1.2" xml:id="scene-1.2">
           <head>Scene 2</head>
           <stage type="setting">London. The council chamber.</stage>
-          <stage type="sound entrance" who="#p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54 #p-215850ca-498f-45fa-9fec-b706725cac20 #p-fe6e9364-d658-47fb-b5c0-bd398b06669e #p-f726c352-d137-4cdf-bee5-1418535ed304" n="0.01" ana="#action-sound #action-enter" xml:id="sd300.02">Cornets. Enter King Henry, leaning on the Cardinal’s shoulder, the Nobles, and Sir Thomas Lovell; the Cardinal places himself under the King’s feet on his right side, his Secretary in attendance.</stage>
+          <stage type="sound entrance" who="#p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54 #p-215850ca-498f-45fa-9fec-b706725cac20 #p-8d872d60-525c-45a6-b4e8-9c2f682311b5 #p-fe6e9364-d658-47fb-b5c0-bd398b06669e #p-f726c352-d137-4cdf-bee5-1418535ed304" n="0.01" ana="#action-sound #action-enter" xml:id="sd300.02">Cornets. Enter King Henry, leaning on the Cardinal’s shoulder, the Nobles, and Sir Thomas Lovell; the Cardinal places himself under the King’s feet on his right side, his Secretary in attendance.</stage>
           <sp who="#p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54">
             <speaker>KING.</speaker>
             <l n="1" xml:id="l301">My life itself, and the best heart of it,</l>
@@ -1558,7 +1565,7 @@
             <l n="7" xml:id="l307">And point by point the treasons of his master</l>
             <l n="8" xml:id="l308">He shall again relate.</l>
           </sp>
-          <stage type="business" n="8.01" ana="#action-action" xml:id="sd308.01">A noise within, crying, “Room for the Queen!” who is usher’d by the Duke of Norfolk.</stage>
+          <stage type="delivery" n="8.01" ana="#action-speak #offstage" xml:id="sd308.01">A noise within, crying, “Room for the Queen!” who is usher’d by the Duke of Norfolk.</stage>
           <stage type="entrance" who="#p-abecdbb8-9f4d-4a7e-867d-19d29e0123e9 #p-1833e10e-1d20-49da-adc5-19d622422a53 #p-49f84de4-fdfe-422e-88fb-96af500ef8aa" n="8.02" ana="#action-enter" xml:id="sd308.02">Enter the Queen Katherine, Norfolk, and Suffolk; she kneels.</stage>
           <stage type="business" who="#p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54 #p-abecdbb8-9f4d-4a7e-867d-19d29e0123e9" n="8.03" ana="#action-action" xml:id="sd308.03">The King riseth from his state, takes her up, kisses, and placeth her by him.</stage>
           <sp who="#p-abecdbb8-9f4d-4a7e-867d-19d29e0123e9">
@@ -1929,7 +1936,7 @@
             <l n="213" ana="#rhyme" xml:id="l543">Let him not seek’t of us. By day and night,</l>
             <l n="214" ana="#rhyme" xml:id="l544">He’s traitor to th’ height.</l>
           </sp>
-          <stage type="exit" who="#p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54 #p-215850ca-498f-45fa-9fec-b706725cac20 #p-fe6e9364-d658-47fb-b5c0-bd398b06669e #p-abecdbb8-9f4d-4a7e-867d-19d29e0123e9 #p-1833e10e-1d20-49da-adc5-19d622422a53 #p-49f84de4-fdfe-422e-88fb-96af500ef8aa #p-094ae6a0-78b8-46b5-a758-137287d8740a" n="214.01" ana="#action-exit" xml:id="sd544.01">Exeunt.</stage>
+          <stage type="exit" who="#p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54 #p-215850ca-498f-45fa-9fec-b706725cac20 #p-8d872d60-525c-45a6-b4e8-9c2f682311b5 #p-fe6e9364-d658-47fb-b5c0-bd398b06669e #p-abecdbb8-9f4d-4a7e-867d-19d29e0123e9 #p-1833e10e-1d20-49da-adc5-19d622422a53 #p-49f84de4-fdfe-422e-88fb-96af500ef8aa #p-094ae6a0-78b8-46b5-a758-137287d8740a" n="214.01" ana="#action-exit" xml:id="sd544.01">Exeunt.</stage>
         </div>
         <div type="scene" n="1.3" xml:id="scene-1.3">
           <head>Scene 3</head>
@@ -2097,7 +2104,7 @@
           <head>Scene 4</head>
           <stage type="setting">A hall in York Place.</stage>
           <stage type="sound" n="0.01" ana="#action-sound" xml:id="sd627.02">Hoboys. A small table under a state for the Cardinal, a longer table for the guests.</stage>
-          <stage type="entrance" who="#p-da94d2ae-571b-42bf-8db1-944d3c869447 #p-2fccda37-f3cf-49cc-9ca0-d48d25a885db #p-cbea7585-fbe0-4f6f-973a-a94d8234006b" n="0.02" ana="#action-enter" xml:id="sd627.03">Then enter Anne Boleyn and diverse other Ladies and Gentlemen as guests, at one door; at another door, enter Sir Henry Guilford.</stage>
+          <stage type="entrance" who="#p-da94d2ae-571b-42bf-8db1-944d3c869447 #p-aff8f4bb-db01-4068-a920-88061f06beb0 #p-bebb2e1f-757a-49e4-8e12-02fa55a135d0 #p-2fccda37-f3cf-49cc-9ca0-d48d25a885db #p-cbea7585-fbe0-4f6f-973a-a94d8234006b" n="0.02" ana="#action-enter" xml:id="sd627.03">Then enter Anne Boleyn and diverse other Ladies and Gentlemen as guests, at one door; at another door, enter Sir Henry Guilford.</stage>
           <sp who="#p-2fccda37-f3cf-49cc-9ca0-d48d25a885db">
             <speaker>GUIL.</speaker>
             <l n="1" xml:id="l628">Ladies, a general welcome from his Grace</l>
@@ -2269,7 +2276,7 @@
             <l n="62" xml:id="l707">A good digestion to you all; and once more</l>
             <l n="63" xml:id="l708">I show’r a welcome on ye. Welcome all!</l>
             <stage type="sound entrance" who="#p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54 #p-e3af21d9-a567-4845-ba9c-513940eb28a9 #p-13b85f88-f745-4e37-a905-5ac7160d0ca7" n="63.01" ana="#action-sound #action-enter" xml:id="sd708.01">Hoboys. Enter King and others as Maskers, habited like shepherds, usher’d by the Lord Chamberlain.</stage>
-            <stage type="business" n="63.02" ana="#action-action" xml:id="sd708.02">They pass directly before the Cardinal and gracefully salute him.</stage>
+            <stage type="business" who="#p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54 #p-13b85f88-f745-4e37-a905-5ac7160d0ca7" toWhom="#p-215850ca-498f-45fa-9fec-b706725cac20" n="63.02" ana="#action-action" xml:id="sd708.02">They pass directly before the Cardinal and gracefully salute him.</stage>
             <l n="64" xml:id="l709">A noble company! What are their pleasures?</l>
           </sp>
           <sp who="#p-e3af21d9-a567-4845-ba9c-513940eb28a9">
@@ -2295,7 +2302,7 @@
             <l n="75" xml:id="l721">The fairest hand I ever touch’d! O Beauty,</l>
             <l n="76" xml:id="l722">Till now I never knew thee!</l>
           </sp>
-          <stage type="delivery" n="76.01" ana="#action-song" xml:id="sd722.01">Music. Dance.</stage>
+          <stage type="sound business" who="#p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54 #p-da94d2ae-571b-42bf-8db1-944d3c869447 #p-13b85f88-f745-4e37-a905-5ac7160d0ca7 #p-aff8f4bb-db01-4068-a920-88061f06beb0" n="76.01" ana="#action-sound #action-dance" xml:id="sd722.01">Music. Dance.</stage>
           <sp who="#p-215850ca-498f-45fa-9fec-b706725cac20">
             <speaker>WOL.</speaker>
             <l n="77" xml:id="l723">My lord!</l>
@@ -2395,7 +2402,7 @@
             <l n="107" xml:id="l764">To lead ’em once again, and then let’s dream</l>
             <l n="108" xml:id="l765">Who’s best in favor. Let the music knock it.</l>
           </sp>
-          <stage type="exit sound" who="#p-da94d2ae-571b-42bf-8db1-944d3c869447 #p-2fccda37-f3cf-49cc-9ca0-d48d25a885db #p-a7f71b54-b254-49ef-94dd-5225786bf6d6 #p-fe6e9364-d658-47fb-b5c0-bd398b06669e #p-215850ca-498f-45fa-9fec-b706725cac20 #p-cbea7585-fbe0-4f6f-973a-a94d8234006b #p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54 #p-e3af21d9-a567-4845-ba9c-513940eb28a9 #p-13b85f88-f745-4e37-a905-5ac7160d0ca7" n="108.01" ana="#action-exit #action-sound" xml:id="sd765.01">Exeunt with Trumpets.</stage>
+          <stage type="exit sound" who="#p-da94d2ae-571b-42bf-8db1-944d3c869447 #p-aff8f4bb-db01-4068-a920-88061f06beb0 #p-bebb2e1f-757a-49e4-8e12-02fa55a135d0 #p-2fccda37-f3cf-49cc-9ca0-d48d25a885db #p-a7f71b54-b254-49ef-94dd-5225786bf6d6 #p-fe6e9364-d658-47fb-b5c0-bd398b06669e #p-215850ca-498f-45fa-9fec-b706725cac20 #p-cbea7585-fbe0-4f6f-973a-a94d8234006b #p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54 #p-e3af21d9-a567-4845-ba9c-513940eb28a9 #p-13b85f88-f745-4e37-a905-5ac7160d0ca7" n="108.01" ana="#action-exit #action-sound" xml:id="sd765.01">Exeunt with Trumpets.</stage>
         </div>
       </div>
       <div type="act" n="2" xml:id="act-2">
@@ -2735,7 +2742,7 @@
         <div type="scene" n="2.2" xml:id="scene-2.2">
           <head>Scene 2</head>
           <stage type="setting">London. An ante-chamber in the palace.</stage>
-          <stage type="entrance" who="#p-e3af21d9-a567-4845-ba9c-513940eb28a9" n="0.01" ana="#action-enter" xml:id="sd960.02">Enter Lord Chamberlain reading this letter.</stage>
+          <stage type="entrance delivery" who="#p-e3af21d9-a567-4845-ba9c-513940eb28a9" n="0.01" ana="#action-enter #action-read" xml:id="sd960.02">Enter Lord Chamberlain reading this letter.</stage>
           <sp who="#p-e3af21d9-a567-4845-ba9c-513940eb28a9">
             <speaker>CHAM.</speaker>
             <p n="1" xml:id="l961">
@@ -3294,7 +3301,7 @@
         <div type="scene" n="2.4" xml:id="scene-2.4">
           <head>Scene 4</head>
           <stage type="setting">A hall in Black-Friars.</stage>
-          <stage type="sound entrance" who="#p-ac3587ae-7897-4942-a425-37b622e1b317 #p-94bc30f3-a2fa-47bf-b35a-95f37e64fa6c #p-e486c02c-976e-4f72-912d-7989a8317351 #p-e8b55195-9661-420a-b12a-ccff7b3e1cc1 #p-12cb8d2d-a610-42c8-a556-b5a16d88ef2d #p-c497550f-a92c-4d6e-b32b-19361bedeb12 #p-cb532aec-5a08-4333-a097-14cc8f4270b4 #p-89224ae1-3291-4e19-8fbf-ad9391fd9f49 #p-1a875832-9b04-4298-918c-06a8086ff4b4 #p-64cf89a4-6b55-4579-bc7d-9ee81520c6e5 #p-4e60f10b-99be-400b-be6f-060df6d746f6 #p-f3b52e8a-34ff-42de-bc4c-af61f9382471 #p-77920c99-5c4b-4ed4-90e6-a2fd40acc062 #p-215850ca-498f-45fa-9fec-b706725cac20 #p-5547f6fc-e6f4-452b-8009-984acbaadf88 #p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54 #p-abecdbb8-9f4d-4a7e-867d-19d29e0123e9 #p-77984f92-34b3-421a-9f2a-d0db40147edc" n="0.01" ana="#action-sound #action-enter #action-enter #action-enter #action-enter #action-enter #action-enter #action-enter #action-enter #action-enter #action-enter #action-enter #action-enter #action-enter" xml:id="sd1246.02">Trumpets, sennet, and cornets. Enter two Vergers, with short silver wands; next them, two Scribes, in the habit of doctors; after them, the Archbishop of Canterbury alone; after him, the Bishops of Lincoln, Ely, Rochester, and Saint Asaph; next them, with some small distance, follows a Gentleman bearing the purse, with the great seal, and a cardinal’s hat; then two Priests bearing each a silver cross; then a Gentleman Usher bare-headed, accompanied with a Sergeant-at Arms bearing a silver mace; then two Gentlemen bearing two great silver pillars; after them, side by side, the two Cardinals; two Noble-Men with the sword and mace. The King takes place under the cloth of state; the two Cardinals sit under him as judges. The Queen takes place some distance from the King. The Bishops place themselves on each side the court, in manner of a consistory; below them, the Scribes. The Lords sit next the Bishops. The rest of the Attendants stand in convenient order about the stage.</stage>
+          <stage type="sound entrance" who="#p-ac3587ae-7897-4942-a425-37b622e1b317 #p-94bc30f3-a2fa-47bf-b35a-95f37e64fa6c #p-e486c02c-976e-4f72-912d-7989a8317351 #p-e8b55195-9661-420a-b12a-ccff7b3e1cc1 #p-12cb8d2d-a610-42c8-a556-b5a16d88ef2d #p-c497550f-a92c-4d6e-b32b-19361bedeb12 #p-cb532aec-5a08-4333-a097-14cc8f4270b4 #p-89224ae1-3291-4e19-8fbf-ad9391fd9f49 #p-1a875832-9b04-4298-918c-06a8086ff4b4 #p-64cf89a4-6b55-4579-bc7d-9ee81520c6e5 #p-d37a2510-7d4d-46a7-9e0f-e795104ac7f9 #p-4e60f10b-99be-400b-be6f-060df6d746f6 #p-f3b52e8a-34ff-42de-bc4c-af61f9382471 #p-77920c99-5c4b-4ed4-90e6-a2fd40acc062 #p-215850ca-498f-45fa-9fec-b706725cac20 #p-5547f6fc-e6f4-452b-8009-984acbaadf88 #p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54 #p-abecdbb8-9f4d-4a7e-867d-19d29e0123e9 #p-e9e7e5ef-a967-4b60-8fad-ab70eeb48568 #p-77984f92-34b3-421a-9f2a-d0db40147edc #p-7cd6d593-f48a-4d90-8845-5d678bf6a5aa" n="0.01" ana="#action-sound #action-enter #action-enter #action-enter #action-enter #action-enter #action-enter #action-enter #action-enter #action-enter #action-enter #action-enter #action-enter #action-enter" xml:id="sd1246.02">Trumpets, sennet, and cornets. Enter two Vergers, with short silver wands; next them, two Scribes, in the habit of doctors; after them, the Archbishop of Canterbury alone; after him, the Bishops of Lincoln, Ely, Rochester, and Saint Asaph; next them, with some small distance, follows a Gentleman bearing the purse, with the great seal, and a cardinal’s hat; then two Priests bearing each a silver cross; then a Gentleman Usher bare-headed, accompanied with a Sergeant-at Arms bearing a silver mace; then two Gentlemen bearing two great silver pillars; after them, side by side, the two Cardinals; two Noble-Men with the sword and mace. The King takes place under the cloth of state; the two Cardinals sit under him as judges. The Queen takes place some distance from the King. The Bishops place themselves on each side the court, in manner of a consistory; below them, the Scribes. The Lords sit next the Bishops. The rest of the Attendants stand in convenient order about the stage.</stage>
           <sp who="#p-215850ca-498f-45fa-9fec-b706725cac20">
             <speaker>WOL.</speaker>
             <l n="1" xml:id="l1247">Whilst our commission from Rome is read,</l>
@@ -3495,8 +3502,8 @@
             <speaker>CRIER.</speaker>
             <l n="124" xml:id="l1381">Katherine Queen of England, come into the court.</l>
           </sp>
-          <sp who="#p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54">
-            <speaker>KING.</speaker>
+          <sp who="#p-e9e7e5ef-a967-4b60-8fad-ab70eeb48568">
+            <speaker>GRIF.</speaker>
             <l n="125" xml:id="l1382">Madam, you are call’d back.</l>
           </sp>
           <sp who="#p-abecdbb8-9f4d-4a7e-867d-19d29e0123e9">
@@ -3508,7 +3515,7 @@
             <l n="130" xml:id="l1387">Upon this business my appearance make</l>
             <l n="131" xml:id="l1388">In any of their courts.</l>
           </sp>
-          <stage type="exit" who="#p-abecdbb8-9f4d-4a7e-867d-19d29e0123e9" n="131.01" ana="#action-exit" xml:id="sd1388.01">Exeunt Queen and her Attendants.</stage>
+          <stage type="exit" who="#p-abecdbb8-9f4d-4a7e-867d-19d29e0123e9 #p-e9e7e5ef-a967-4b60-8fad-ab70eeb48568 #p-7cd6d593-f48a-4d90-8845-5d678bf6a5aa" n="131.01" ana="#action-exit" xml:id="sd1388.01">Exeunt Queen and her Attendants.</stage>
           <sp who="#p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54">
             <speaker>KING.</speaker>
             <l n="131" rend="indent(5)" xml:id="l1389">Go thy ways, Kate.</l>
@@ -3653,7 +3660,7 @@
             <l n="238" xml:id="l1503">My comfort comes along.—Break up the court!</l>
             <l n="239" xml:id="l1504">I say, set on.</l>
           </sp>
-          <stage type="exit" who="#p-ac3587ae-7897-4942-a425-37b622e1b317 #p-94bc30f3-a2fa-47bf-b35a-95f37e64fa6c #p-e486c02c-976e-4f72-912d-7989a8317351 #p-e8b55195-9661-420a-b12a-ccff7b3e1cc1 #p-12cb8d2d-a610-42c8-a556-b5a16d88ef2d #p-c497550f-a92c-4d6e-b32b-19361bedeb12 #p-cb532aec-5a08-4333-a097-14cc8f4270b4 #p-89224ae1-3291-4e19-8fbf-ad9391fd9f49 #p-1a875832-9b04-4298-918c-06a8086ff4b4 #p-64cf89a4-6b55-4579-bc7d-9ee81520c6e5 #p-4e60f10b-99be-400b-be6f-060df6d746f6 #p-f3b52e8a-34ff-42de-bc4c-af61f9382471 #p-77920c99-5c4b-4ed4-90e6-a2fd40acc062 #p-215850ca-498f-45fa-9fec-b706725cac20 #p-5547f6fc-e6f4-452b-8009-984acbaadf88 #p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54 #p-77984f92-34b3-421a-9f2a-d0db40147edc" n="239.01" ana="#action-exit" xml:id="sd1504.01">Exeunt in manner as they enter’d.</stage>
+          <stage type="exit" who="#p-ac3587ae-7897-4942-a425-37b622e1b317 #p-94bc30f3-a2fa-47bf-b35a-95f37e64fa6c #p-e486c02c-976e-4f72-912d-7989a8317351 #p-e8b55195-9661-420a-b12a-ccff7b3e1cc1 #p-12cb8d2d-a610-42c8-a556-b5a16d88ef2d #p-c497550f-a92c-4d6e-b32b-19361bedeb12 #p-cb532aec-5a08-4333-a097-14cc8f4270b4 #p-89224ae1-3291-4e19-8fbf-ad9391fd9f49 #p-1a875832-9b04-4298-918c-06a8086ff4b4 #p-64cf89a4-6b55-4579-bc7d-9ee81520c6e5 #p-d37a2510-7d4d-46a7-9e0f-e795104ac7f9 #p-4e60f10b-99be-400b-be6f-060df6d746f6 #p-f3b52e8a-34ff-42de-bc4c-af61f9382471 #p-77920c99-5c4b-4ed4-90e6-a2fd40acc062 #p-215850ca-498f-45fa-9fec-b706725cac20 #p-5547f6fc-e6f4-452b-8009-984acbaadf88 #p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54 #p-77984f92-34b3-421a-9f2a-d0db40147edc" n="239.01" ana="#action-exit" xml:id="sd1504.01">Exeunt in manner as they enter’d.</stage>
         </div>
       </div>
       <div type="act" n="3" xml:id="act-3">
@@ -3661,7 +3668,7 @@
         <div type="scene" n="3.1" xml:id="scene-3.1">
           <head>Scene 1</head>
           <stage type="setting">London. Queen Katherine’s apartment.</stage>
-          <stage type="entrance" who="#p-abecdbb8-9f4d-4a7e-867d-19d29e0123e9 #p-bc14d75a-b821-4e61-b339-7708a3091f63" n="0.01" ana="#action-enter" xml:id="sd1504.02">Enter Queen and her Women as at work.</stage>
+          <stage type="entrance" who="#p-abecdbb8-9f4d-4a7e-867d-19d29e0123e9 #p-bc14d75a-b821-4e61-b339-7708a3091f63 #p-9bd8696a-c0f3-44c8-a421-474421f65c62" n="0.01" ana="#action-enter" xml:id="sd1504.02">Enter Queen and her Women as at work.</stage>
           <sp who="#p-abecdbb8-9f4d-4a7e-867d-19d29e0123e9">
             <speaker>Q. KATH.</speaker>
             <l n="1" xml:id="l1505">Take thy lute, wench, my soul grows sad with troubles.</l>
@@ -3975,7 +3982,7 @@
             <l n="182" ana="#rhyme" xml:id="l1702">That little thought, when she set footing here,</l>
             <l n="183" ana="#rhyme" xml:id="l1703">She should have bought her dignities so dear.</l>
           </sp>
-          <stage type="exit" who="#p-abecdbb8-9f4d-4a7e-867d-19d29e0123e9 #p-bc14d75a-b821-4e61-b339-7708a3091f63 #p-215850ca-498f-45fa-9fec-b706725cac20 #p-77920c99-5c4b-4ed4-90e6-a2fd40acc062" n="183.01" ana="#action-exit" xml:id="sd1703.01">Exeunt.</stage>
+          <stage type="exit" who="#p-abecdbb8-9f4d-4a7e-867d-19d29e0123e9 #p-bc14d75a-b821-4e61-b339-7708a3091f63 #p-9bd8696a-c0f3-44c8-a421-474421f65c62 #p-215850ca-498f-45fa-9fec-b706725cac20 #p-77920c99-5c4b-4ed4-90e6-a2fd40acc062" n="183.01" ana="#action-exit" xml:id="sd1703.01">Exeunt.</stage>
         </div>
         <div type="scene" n="3.2" xml:id="scene-3.2">
           <head>Scene 2</head>
@@ -4960,10 +4967,10 @@
           <stage type="entrance" who="#p-2e94a9ed-58f4-49fa-ba8d-dedc39ed4ad3 #p-e01a6e2f-35cc-4c4d-90a7-ea7b02284f3f" n="36.08" ana="#action-enter" xml:id="sd2277.08">5. MAYOR OF LONDON, bearing the mace. Then GARTER, in his coat of arms, and on his head he wore a gilt copper crown.</stage>
           <stage type="entrance" who="#p-8467369e-3c62-496f-bbf3-2f36586d4d32 #p-af348844-a521-4baf-a52d-6b288037c8de" n="36.09" ana="#action-enter" xml:id="sd2277.09">6. MARQUESS DORSET, bearing a scepter of gold, on his head a demi-coronal of gold. With him, the EARL OF SURREY, bearing the rod of silver with the dove, crowned with an earl’s coronet. Collars of Esses.</stage>
           <stage type="entrance" who="#p-49f84de4-fdfe-422e-88fb-96af500ef8aa #p-1833e10e-1d20-49da-adc5-19d622422a53" n="36.10" ana="#action-enter" xml:id="sd2277.10">7. DUKE OF SUFFOLK, in his robe of estate, his coronet on his head, bearing a long white wand, as High Steward. With him, the DUKE OF NORFOLK, with the rod of marshalship, a coronet on his head. Collars of Esses.</stage>
-          <stage type="entrance" who="#p-7d57972f-990f-4442-81a1-fb3b424d815f #p-abecdbb8-9f4d-4a7e-867d-19d29e0123e9 #p-db343bba-2db9-4a62-93d5-8c34ac8517ca #p-b7acc4d7-5df3-4894-a04b-8c195650d39b" n="36.11" ana="#action-enter" xml:id="sd2277.11">8. A canopy borne by four of the CINQUE-PORTS; under it, the QUEEN in her robe, in her hair, richly adorned with pearl, crowned. On each side her, the BISHOPS OF LONDON and WINCHESTER.</stage>
+          <stage type="entrance" who="#p-7d57972f-990f-4442-81a1-fb3b424d815f #p-da94d2ae-571b-42bf-8db1-944d3c869447 #p-db343bba-2db9-4a62-93d5-8c34ac8517ca #p-b7acc4d7-5df3-4894-a04b-8c195650d39b" n="36.11" ana="#action-enter" xml:id="sd2277.11">8. A canopy borne by four of the CINQUE-PORTS; under it, the QUEEN in her robe, in her hair, richly adorned with pearl, crowned. On each side her, the BISHOPS OF LONDON and WINCHESTER.</stage>
           <stage type="entrance" who="#p-e3589b82-16e5-440d-8a8c-d8a429e166ba" n="36.12" ana="#action-enter" xml:id="sd2277.12">9. The old DUCHESS OF NORFOLK, in a coronal of gold, wrought with flowers, bearing the Queen’s train.</stage>
-          <stage type="entrance" who="#p-8cadaadf-cebe-43d6-9113-125a32e4fc18" n="36.13" ana="#action-enter" xml:id="sd2277.13">10. Certain LADIES or COUNTESSES, with plain circlets of gold without flowers.</stage>
-          <stage type="exit" who="#p-99cea9ca-dc28-495e-a1d3-60cbe6e4a998 #p-68ce919b-82c0-42e9-a070-806caf95e2af #p-48afbd5c-63d4-40ba-9046-9c1edaefccd6 #p-2e94a9ed-58f4-49fa-ba8d-dedc39ed4ad3 #p-e01a6e2f-35cc-4c4d-90a7-ea7b02284f3f #p-8467369e-3c62-496f-bbf3-2f36586d4d32 #p-db343bba-2db9-4a62-93d5-8c34ac8517ca #p-b7acc4d7-5df3-4894-a04b-8c195650d39b #p-1a875832-9b04-4298-918c-06a8086ff4b4" n="36.14" ana="#action-exit" xml:id="sd2277.14">Exeunt, first passing over the stage in order and state, and then a great flourish of trumpets.</stage>
+          <stage type="entrance" who="#p-8cadaadf-cebe-43d6-9113-125a32e4fc18 #p-aff8f4bb-db01-4068-a920-88061f06beb0" n="36.13" ana="#action-enter" xml:id="sd2277.13">10. Certain LADIES or COUNTESSES, with plain circlets of gold without flowers.</stage>
+          <stage type="exit" who="#p-99cea9ca-dc28-495e-a1d3-60cbe6e4a998 #p-68ce919b-82c0-42e9-a070-806caf95e2af #p-48afbd5c-63d4-40ba-9046-9c1edaefccd6 #p-2e94a9ed-58f4-49fa-ba8d-dedc39ed4ad3 #p-e01a6e2f-35cc-4c4d-90a7-ea7b02284f3f #p-8467369e-3c62-496f-bbf3-2f36586d4d32 #p-db343bba-2db9-4a62-93d5-8c34ac8517ca #p-b7acc4d7-5df3-4894-a04b-8c195650d39b #p-1a875832-9b04-4298-918c-06a8086ff4b4 #p-aff8f4bb-db01-4068-a920-88061f06beb0" n="36.14" ana="#action-exit" xml:id="sd2277.14">Exeunt, first passing over the stage in order and state, and then a great flourish of trumpets.</stage>
           <sp who="#p-5c257128-e57d-45a7-8f83-c223fabf0dd2">
             <speaker>2. GENT.</speaker>
             <l n="37" xml:id="l2278">A royal train, believe me. These I know.</l>
@@ -4994,7 +5001,7 @@
           <sp who="#p-5c257128-e57d-45a7-8f83-c223fabf0dd2">
             <speaker>2. GENT.</speaker>
             <l n="42" rend="indent(7)" xml:id="l2287">Heaven bless thee!</l>
-            <stage type="business" who="#p-98055bef-cdc9-4563-8216-9129fa73426c #p-5c257128-e57d-45a7-8f83-c223fabf0dd2" toWhom="#p-abecdbb8-9f4d-4a7e-867d-19d29e0123e9" n="42.01" ana="#action-action" xml:id="sd2287.01">Looking on the Queen.</stage>
+            <stage type="business" who="#p-98055bef-cdc9-4563-8216-9129fa73426c #p-5c257128-e57d-45a7-8f83-c223fabf0dd2" toWhom="#p-da94d2ae-571b-42bf-8db1-944d3c869447" n="42.01" ana="#action-action" xml:id="sd2287.01">Looking on the Queen.</stage>
             <l n="43" xml:id="l2288">Thou hast the sweetest face I ever look’d on.</l>
             <l n="44" xml:id="l2289">Sir, as I have a soul, she is an angel;</l>
             <l n="45" xml:id="l2290">Our king has all the Indies in his arms,</l>
@@ -5029,7 +5036,7 @@
             <speaker>2. GENT.</speaker>
             <l n="55" rend="indent(6)" xml:id="l2302">No more of that.</l>
           </sp>
-          <stage type="exit" who="#p-abecdbb8-9f4d-4a7e-867d-19d29e0123e9 #p-49f84de4-fdfe-422e-88fb-96af500ef8aa #p-af348844-a521-4baf-a52d-6b288037c8de #p-1833e10e-1d20-49da-adc5-19d622422a53 #p-8cadaadf-cebe-43d6-9113-125a32e4fc18 #p-7d57972f-990f-4442-81a1-fb3b424d815f #p-e3589b82-16e5-440d-8a8c-d8a429e166ba" n="55.01" ana="#action-exit" xml:id="sd2302.01">Exit the last of the procession; flourish of trumpets.</stage>
+          <stage type="exit" who="#p-da94d2ae-571b-42bf-8db1-944d3c869447 #p-49f84de4-fdfe-422e-88fb-96af500ef8aa #p-af348844-a521-4baf-a52d-6b288037c8de #p-1833e10e-1d20-49da-adc5-19d622422a53 #p-8cadaadf-cebe-43d6-9113-125a32e4fc18 #p-7d57972f-990f-4442-81a1-fb3b424d815f #p-e3589b82-16e5-440d-8a8c-d8a429e166ba" n="55.01" ana="#action-exit" xml:id="sd2302.01">Exit the last of the procession; flourish of trumpets.</stage>
           <stage type="entrance" who="#p-b8427749-079f-464e-bd1e-e20f7c19e072" n="55.02" ana="#action-enter" xml:id="sd2302.02">Enter a third Gentleman.</stage>
           <sp who="#p-98055bef-cdc9-4563-8216-9129fa73426c">
             <speaker>1. GENT.</speaker>
@@ -5189,7 +5196,7 @@
             <l n="6" xml:id="l2384">That the great child of honor, Cardinal Wolsey,</l>
             <l n="7" xml:id="l2385">Was dead?</l>
           </sp>
-          <stage type="business" who="#p-215850ca-498f-45fa-9fec-b706725cac20" n="7.01" ana="#action-death" xml:id="sd2385.01">
+          <stage type="business" who="#p-215850ca-498f-45fa-9fec-b706725cac20" n="7.01" ana="#action-death #offstage" xml:id="sd2385.01">
         <seg type="action">
           <seg type="actor">WOL.</seg>
         </seg>
@@ -5311,7 +5318,7 @@
           </sp>
           <stage type="business" n="82.01" ana="#action-action" xml:id="sd2466.01">The Vision.</stage>
           <stage type="entrance" who="#p-06dcfbdd-0eee-4d10-bb0b-f80cc4fe1bdc" n="82.02" ana="#action-enter" xml:id="sd2466.02">Enter, solemnly tripping one after another, six personages, clad in white robes, wearing on their heads garlands of bays, and golden vizards on their faces, branches of bays or palm in their hands.</stage>
-          <stage type="business exit" who="#p-06dcfbdd-0eee-4d10-bb0b-f80cc4fe1bdc" n="82.03" ana="#action-action #action-exit" xml:id="sd2466.03">They first congee unto her, then dance; and, at certain changes, the first two hold a spare garland over her head, at which the other four make reverend curtsies. Then the two that held the garland deliver the same to the other next two, who observe the same order in their changes, and holding the garland over her head; which done, they deliver the same garland to the last two, who likewise observe the same order; at which (as it were by inspiration) she makes (in her sleep) signs of rejoicing, and holdeth up her hands to heaven: and so in their dancing vanish, carrying the garland with them. The music continues.</stage>
+          <stage type="business exit" who="#p-06dcfbdd-0eee-4d10-bb0b-f80cc4fe1bdc" n="82.03" ana="#action-action #action-dance #action-exit" xml:id="sd2466.03">They first congee unto her, then dance; and, at certain changes, the first two hold a spare garland over her head, at which the other four make reverend curtsies. Then the two that held the garland deliver the same to the other next two, who observe the same order in their changes, and holding the garland over her head; which done, they deliver the same garland to the last two, who likewise observe the same order; at which (as it were by inspiration) she makes (in her sleep) signs of rejoicing, and holdeth up her hands to heaven: and so in their dancing vanish, carrying the garland with them. The music continues.</stage>
           <sp who="#p-abecdbb8-9f4d-4a7e-867d-19d29e0123e9">
             <speaker>KATH.</speaker>
             <l n="83" xml:id="l2467">Spirits of peace, where are ye? Are ye all gone?</l>
@@ -5349,7 +5356,7 @@
             <l n="94" rend="indent(4)" xml:id="l2481">Bid the music leave,</l>
             <l n="95" xml:id="l2482">They are harsh and heavy to me.</l>
           </sp>
-          <stage type="delivery" n="95.01" ana="#action-song" xml:id="sd2482.01">Music ceases.</stage>
+          <stage type="sound" n="95.01" ana="#action-sound" xml:id="sd2482.01">Music ceases.</stage>
           <sp who="#p-5b597890-3dc4-4d7a-8c6c-db5f13d53778">
             <speaker>PAT.</speaker>
             <l n="95" rend="indent(7)" xml:id="l2483">Do you note</l>
@@ -5896,7 +5903,7 @@
         <div type="scene" n="5.2" xml:id="scene-5.2">
           <head>Scene 2</head>
           <stage type="setting">The lobby before the council chamber and in the council chamber.</stage>
-          <stage type="entrance" who="#p-a456aa10-2182-4ec2-ab9f-dbfe25728fe9 #p-a7170bed-80fc-4c6a-bc86-ccc8ee0287e9 #p-7e3bd934-ea33-4079-9840-d65c2b02248f #p-e8b55195-9661-420a-b12a-ccff7b3e1cc1" n="0.01" ana="#action-enter" xml:id="sd2780.02">Pursuivants, Pages, etc., attending. Enter Cranmer, Archbishop of Canterbury.</stage>
+          <stage type="entrance" who="#p-a456aa10-2182-4ec2-ab9f-dbfe25728fe9 #p-a7170bed-80fc-4c6a-bc86-ccc8ee0287e9 #p-7e3bd934-ea33-4079-9840-d65c2b02248f" n="0.01" ana="#action-enter" xml:id="sd2780.02">Pursuivants, Pages, etc., attending. Enter Cranmer, Archbishop of Canterbury.</stage>
           <sp who="#p-7e3bd934-ea33-4079-9840-d65c2b02248f">
             <speaker>CRAN.</speaker>
             <l n="1" xml:id="l2781">I hope I am not too late, and yet the gentleman</l>
@@ -5983,7 +5990,7 @@
             <l n="34" xml:id="l2820">Let ’em alone, and draw the curtain close;</l>
             <l n="35" xml:id="l2821">We shall hear more anon.</l>
           </sp>
-          <stage type="business" n="35.01" ana="#action-action" xml:id="sd2821.01">Curtain, above, partially drawn, but the King and Butts remain listening.</stage>
+          <stage type="business" who="#p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54 #p-3b0ac61f-b2b6-41ec-acd1-eb4b8f6a9a87" n="35.01" ana="#action-action" xml:id="sd2821.01">Curtain, above, partially drawn, but the King and Butts remain listening.</stage>
           <stage type="business" n="35.02" ana="#action-action" xml:id="sd2821.02">A council-table brought in with chairs and stools, and placed under the state.</stage>
           <stage type="entrance" who="#p-68ce919b-82c0-42e9-a070-806caf95e2af" n="35.03" ana="#action-enter" xml:id="sd2821.03">Enter Lord Chancellor; places himself at the upper end of the table on the left hand; a seat being left void above him, as for Canterbury’s seat.</stage>
           <stage type="entrance" who="#p-49f84de4-fdfe-422e-88fb-96af500ef8aa #p-1833e10e-1d20-49da-adc5-19d622422a53 #p-af348844-a521-4baf-a52d-6b288037c8de #p-e3af21d9-a567-4845-ba9c-513940eb28a9 #p-b7acc4d7-5df3-4894-a04b-8c195650d39b #p-dfb7f268-73b8-4feb-bad7-f2a2f3b0f197" n="35.04" ana="#action-enter" xml:id="sd2821.04">Duke of Suffolk, Duke of Norfolk, Surrey, Lord Chamberlain, Gardiner seat themselves in order on each side, Cromwell at lower end, as secretary.</stage>
@@ -6360,7 +6367,7 @@
             <l n="214" ana="#rhyme" xml:id="l3029">As I have made ye one, lords, one remain:</l>
             <l n="215" ana="#rhyme" xml:id="l3030">So I grow stronger, you more honor gain.</l>
           </sp>
-          <stage type="exit" who="#p-a456aa10-2182-4ec2-ab9f-dbfe25728fe9 #p-a7170bed-80fc-4c6a-bc86-ccc8ee0287e9 #p-7e3bd934-ea33-4079-9840-d65c2b02248f #p-e8b55195-9661-420a-b12a-ccff7b3e1cc1 #p-62dba596-7160-402f-a36a-402038957105 #p-68ce919b-82c0-42e9-a070-806caf95e2af #p-49f84de4-fdfe-422e-88fb-96af500ef8aa #p-1833e10e-1d20-49da-adc5-19d622422a53 #p-af348844-a521-4baf-a52d-6b288037c8de #p-e3af21d9-a567-4845-ba9c-513940eb28a9 #p-b7acc4d7-5df3-4894-a04b-8c195650d39b #p-dfb7f268-73b8-4feb-bad7-f2a2f3b0f197 #p-90e4ab49-2d26-44e2-aea3-878c463657db #p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54" n="215.01" ana="#action-exit" xml:id="sd3030.01">Exeunt.</stage>
+          <stage type="exit" who="#p-a456aa10-2182-4ec2-ab9f-dbfe25728fe9 #p-a7170bed-80fc-4c6a-bc86-ccc8ee0287e9 #p-7e3bd934-ea33-4079-9840-d65c2b02248f #p-62dba596-7160-402f-a36a-402038957105 #p-68ce919b-82c0-42e9-a070-806caf95e2af #p-49f84de4-fdfe-422e-88fb-96af500ef8aa #p-1833e10e-1d20-49da-adc5-19d622422a53 #p-af348844-a521-4baf-a52d-6b288037c8de #p-e3af21d9-a567-4845-ba9c-513940eb28a9 #p-b7acc4d7-5df3-4894-a04b-8c195650d39b #p-dfb7f268-73b8-4feb-bad7-f2a2f3b0f197 #p-90e4ab49-2d26-44e2-aea3-878c463657db #p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54" n="215.01" ana="#action-exit" xml:id="sd3030.01">Exeunt.</stage>
         </div>
         <div type="scene" n="5.3" xml:id="scene-5.3">
           <head>Scene 3</head>
@@ -6488,13 +6495,13 @@
         <div type="scene" n="5.4" xml:id="scene-5.4">
           <head>Scene 4</head>
           <stage type="setting">London. A gallery in the palace.</stage>
-          <stage type="entrance" who="#p-a065a49e-a522-4321-bc13-996858e41768 #p-2e94a9ed-58f4-49fa-ba8d-dedc39ed4ad3 #p-e01a6e2f-35cc-4c4d-90a7-ea7b02284f3f #p-7e3bd934-ea33-4079-9840-d65c2b02248f #p-1833e10e-1d20-49da-adc5-19d622422a53 #p-49f84de4-fdfe-422e-88fb-96af500ef8aa #p-f3b52e8a-34ff-42de-bc4c-af61f9382471 #p-293f8059-480d-4895-a4ca-81bb88df5f23 #p-e3589b82-16e5-440d-8a8c-d8a429e166ba #p-9d6dfe29-f63c-48fd-b0c6-9564baac490d #p-36fff639-f57f-4a3c-8470-44bd5203577b #p-bdf4c671-61d9-44fb-86ff-542707ad0997" n="0.01" ana="#action-enter" xml:id="sd3083.02">Enter trumpets, sounding; then two Aldermen, Lord Mayor, Garter, Cranmer, Duke of Norfolk with his marshal’s staff, Duke of Suffolk, two Gentlemen bearing great standing-bowls for the christening gifts; then four Noblemen bearing a canopy, under which the Duchess of Norfolk, godmother, bearing the child richly habited in a mantle, etc., train borne by a Lady; then follows the Marchioness Dorset, the other godmother, and Ladies.</stage>
+          <stage type="entrance" who="#p-a065a49e-a522-4321-bc13-996858e41768 #p-2e94a9ed-58f4-49fa-ba8d-dedc39ed4ad3 #p-e01a6e2f-35cc-4c4d-90a7-ea7b02284f3f #p-7e3bd934-ea33-4079-9840-d65c2b02248f #p-1833e10e-1d20-49da-adc5-19d622422a53 #p-49f84de4-fdfe-422e-88fb-96af500ef8aa #p-f3b52e8a-34ff-42de-bc4c-af61f9382471 #p-293f8059-480d-4895-a4ca-81bb88df5f23 #p-e3589b82-16e5-440d-8a8c-d8a429e166ba #p-9d6dfe29-f63c-48fd-b0c6-9564baac490d #p-36fff639-f57f-4a3c-8470-44bd5203577b #p-bdf4c671-61d9-44fb-86ff-542707ad0997 #p-aff8f4bb-db01-4068-a920-88061f06beb0" n="0.01" ana="#action-enter" xml:id="sd3083.02">Enter trumpets, sounding; then two Aldermen, Lord Mayor, Garter, Cranmer, Duke of Norfolk with his marshal’s staff, Duke of Suffolk, two Gentlemen bearing great standing-bowls for the christening gifts; then four Noblemen bearing a canopy, under which the Duchess of Norfolk, godmother, bearing the child richly habited in a mantle, etc., train borne by a Lady; then follows the Marchioness Dorset, the other godmother, and Ladies.</stage>
           <stage type="business" who="#p-e01a6e2f-35cc-4c4d-90a7-ea7b02284f3f" n="0.02" ana="#action-action" xml:id="sd3083.03">The troop pass once about the stage, and Garter speaks.</stage>
           <sp who="#p-e01a6e2f-35cc-4c4d-90a7-ea7b02284f3f">
             <speaker>GART.</speaker>
             <p n="1" xml:id="l3084">Heaven, from thy endless goodness send prosperous life, long, and ever happy, to the high and mighty Princess of England, Elizabeth!</p>
           </sp>
-          <stage type="entrance" who="#p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54" n="1.01" ana="#action-enter" xml:id="sd3084.01">Flourish. Enter King and Guard.</stage>
+          <stage type="entrance" who="#p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54 #p-23b2a2b3-95f9-4551-8955-1bea3432c96a" n="1.01" ana="#action-enter" xml:id="sd3084.01">Flourish. Enter King and Guard.</stage>
           <sp who="#p-7e3bd934-ea33-4079-9840-d65c2b02248f">
             <speaker>CRAN.</speaker>
             <stage type="business" who="#p-7e3bd934-ea33-4079-9840-d65c2b02248f" n="1.02" ana="#action-action" xml:id="sd3084.02">Kneeling.</stage>
@@ -6606,7 +6613,7 @@
             <l n="73" ana="#rhyme" xml:id="l3162">H’as business at his house; for all shall stay:</l>
             <l n="74" ana="#rhyme" xml:id="l3163">This little one shall make it Holy-day.</l>
           </sp>
-          <stage type="exit" who="#p-a065a49e-a522-4321-bc13-996858e41768 #p-2e94a9ed-58f4-49fa-ba8d-dedc39ed4ad3 #p-e01a6e2f-35cc-4c4d-90a7-ea7b02284f3f #p-7e3bd934-ea33-4079-9840-d65c2b02248f #p-1833e10e-1d20-49da-adc5-19d622422a53 #p-49f84de4-fdfe-422e-88fb-96af500ef8aa #p-f3b52e8a-34ff-42de-bc4c-af61f9382471 #p-293f8059-480d-4895-a4ca-81bb88df5f23 #p-e3589b82-16e5-440d-8a8c-d8a429e166ba #p-9d6dfe29-f63c-48fd-b0c6-9564baac490d #p-36fff639-f57f-4a3c-8470-44bd5203577b #p-bdf4c671-61d9-44fb-86ff-542707ad0997 #p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54" n="74.01" ana="#action-exit" xml:id="sd3163.01">Exeunt.</stage>
+          <stage type="exit" who="#p-a065a49e-a522-4321-bc13-996858e41768 #p-2e94a9ed-58f4-49fa-ba8d-dedc39ed4ad3 #p-e01a6e2f-35cc-4c4d-90a7-ea7b02284f3f #p-7e3bd934-ea33-4079-9840-d65c2b02248f #p-1833e10e-1d20-49da-adc5-19d622422a53 #p-49f84de4-fdfe-422e-88fb-96af500ef8aa #p-f3b52e8a-34ff-42de-bc4c-af61f9382471 #p-293f8059-480d-4895-a4ca-81bb88df5f23 #p-e3589b82-16e5-440d-8a8c-d8a429e166ba #p-9d6dfe29-f63c-48fd-b0c6-9564baac490d #p-36fff639-f57f-4a3c-8470-44bd5203577b #p-bdf4c671-61d9-44fb-86ff-542707ad0997 #p-aff8f4bb-db01-4068-a920-88061f06beb0 #p-c884cb0c-9189-4c4c-a64c-a2f5fe44bc54 #p-23b2a2b3-95f9-4551-8955-1bea3432c96a" n="74.01" ana="#action-exit" xml:id="sd3163.01">Exeunt.</stage>
         </div>
       </div>
       <div type="epilogue" xml:id="epilogue-3461">

@@ -22,7 +22,7 @@
         <title type="translated" xml:lang="lv">Atēnietis Timons</title>
         <title type="translated" xml:lang="pt">Timão de Atenas</title>
         <title type="translated" xml:lang="sr">Timon Atinjanin</title>
-        <title type="translated" xml:lang="sk">Timon Athénský</title>
+        <title type="translated" xml:lang="sk">Timon Aténsky</title>
         <title type="translated" xml:lang="sw">Timon wa Athens</title>
         <title type="translated" xml:lang="es">Timón de Atenas</title>
         <title type="translated" xml:lang="uk">Тимон Афінський</title>
@@ -34,14 +34,14 @@
         </respStmt>
       </titleStmt>
       <editionStmt>
-        <edition n="6.0">PlayShakespeare.com edition</edition>
+        <edition n="6.2">PlayShakespeare.com edition</edition>
       </editionStmt>
       <publicationStmt>
         <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
         <address>
           <addrLine><email>william at playshakespeare.com</email></addrLine>
         </address>
-        <date from="2005" to="2026">2005-2026</date>
+        <date from="2005" to="2027">2005-2027</date>
         <availability status="free">
           <licence>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</licence>
         </availability>
@@ -66,6 +66,9 @@
           <category xml:id="action-aside">
             <catDesc>action-aside</catDesc>
           </category>
+          <category xml:id="action-dance">
+            <catDesc>action-dance</catDesc>
+          </category>
           <category xml:id="action-death">
             <catDesc>action-death</catDesc>
           </category>
@@ -77,9 +80,6 @@
           </category>
           <category xml:id="action-read">
             <catDesc>action-read</catDesc>
-          </category>
-          <category xml:id="action-song">
-            <catDesc>action-song</catDesc>
           </category>
           <category xml:id="action-sound">
             <catDesc>action-sound</catDesc>
@@ -214,15 +214,15 @@
             <persName type="full">Philotus</persName>
             <persName type="speechPrefix">PHI.</persName>
           </person>
-          <person gender="male" xml:id="p-04b30248-0e8d-4396-8285-bdb3b3bb0a5a">
+          <person gender="female" xml:id="p-04b30248-0e8d-4396-8285-bdb3b3bb0a5a">
             <persName type="full">Phrynia</persName>
             <persName type="speechPrefix">PHRY.</persName>
-            <persName type="alias">Both Phrynia and Timan</persName>
+            <persName type="alias">Both Phrynia and Timandra</persName>
           </person>
           <person gender="female" xml:id="p-c2d575e8-b337-4f87-ba5c-e4f8444c1137">
             <persName type="full">Timandra</persName>
             <persName type="speechPrefix">TIMAN.</persName>
-            <persName type="alias">Both Phrynia and Timan</persName>
+            <persName type="alias">Both Phrynia and Timandra</persName>
           </person>
           <person gender="male" xml:id="p-3531b913-682b-4613-a1d5-52189a90cc06">
             <persName type="full">First Senator</persName>
@@ -330,8 +330,8 @@
             <persName type="speechPrefix">MESS. VENT.</persName>
           </person>
           <person gender="male" xml:id="p-21be3ffa-36f6-4848-9375-cda12a9c44cc">
-            <persName type="full">Timon’s Page</persName>
-            <persName type="speechPrefix">TIM. PAGE.</persName>
+            <persName type="full">Page</persName>
+            <persName type="speechPrefix">PAGE.</persName>
           </person>
           <person gender="male" xml:id="p-5ec4318e-5d84-44db-a985-48e0094892a9">
             <persName type="full">Senators</persName>
@@ -357,42 +357,42 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-1.1" xml:id="meta-scene-1.1">
         <note type="sceneMetadata">
+          <persName ref="#p-c9df550c-840d-45a4-aa50-39b533445fc0">Lord Timon</persName>
           <persName ref="#p-8b79bf4c-bc82-4b2c-a0cc-eaf03b9d6862">Poet</persName>
           <persName ref="#p-1843be92-0332-4783-91fe-7aba5528c560">Painter</persName>
-          <persName ref="#p-14a041ae-65bb-4d30-b695-5749e218f19e">Jeweler</persName>
-          <persName ref="#p-f80a1fe7-9c29-4f41-b752-580dfd68e1df">Merchant</persName>
-          <persName ref="#p-5ec4318e-5d84-44db-a985-48e0094892a9">Senators</persName>
-          <persName ref="#p-c9df550c-840d-45a4-aa50-39b533445fc0">Lord Timon</persName>
-          <persName ref="#p-c8669cd1-6caa-4f04-9b12-99627e526deb">Messenger</persName>
-          <persName ref="#p-005431f7-a378-4ebf-baf2-cbb666bc43d6">Lucilius</persName>
-          <persName ref="#p-1da80fb4-1a5d-4ed4-986c-ece5a8f3b110">Servants</persName>
           <persName ref="#p-4439188e-34bc-42f0-bdf1-aa5faf319e0e">Old Athenian</persName>
           <persName ref="#p-8a7cc70b-bd0a-413d-91d8-779b06c27cc9">Apemantus</persName>
-          <persName ref="#p-9915a542-831d-4053-8dc3-761de086319f">Messenger from Ventidius</persName>
           <persName ref="#p-7d37549f-09f3-43a3-9264-59ed10995c4a">Alcibiades</persName>
-          <persName ref="#p-fb78238f-6de4-4f04-8ca7-71e6f7c5773c #p-83ba65b7-4049-49ba-b59e-ba5effbd19e5">Lords</persName>
+          <persName ref="#p-14a041ae-65bb-4d30-b695-5749e218f19e">Jeweler</persName>
+          <persName ref="#p-f80a1fe7-9c29-4f41-b752-580dfd68e1df">Merchant</persName>
+          <persName ref="#p-c8669cd1-6caa-4f04-9b12-99627e526deb">Messenger</persName>
+          <persName ref="#p-005431f7-a378-4ebf-baf2-cbb666bc43d6">Lucilius</persName>
+          <persName ref="#p-9915a542-831d-4053-8dc3-761de086319f">Messenger from Ventidius</persName>
+          <persName ref="#p-fb78238f-6de4-4f04-8ca7-71e6f7c5773c">First Lord</persName>
+          <persName ref="#p-83ba65b7-4049-49ba-b59e-ba5effbd19e5">Second Lord</persName>
+          <persName ref="#p-5ec4318e-5d84-44db-a985-48e0094892a9">Senators</persName>
+          <persName ref="#p-1da80fb4-1a5d-4ed4-986c-ece5a8f3b110">Servants</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-1.2" xml:id="meta-scene-1.2">
         <note type="sceneMetadata">
-          <persName ref="#p-8735f2a3-ab8f-4db6-bc59-66df85b25659">Flavius</persName>
           <persName ref="#p-c9df550c-840d-45a4-aa50-39b533445fc0">Lord Timon</persName>
-          <persName ref="#p-e2f65537-0fb3-4dc7-9400-4bcde3333b96">States</persName>
+          <persName ref="#p-8735f2a3-ab8f-4db6-bc59-66df85b25659">Flavius</persName>
+          <persName ref="#p-7d37549f-09f3-43a3-9264-59ed10995c4a">Alcibiades</persName>
+          <persName ref="#p-8064e377-c990-4dd0-95ef-b65f5e14567f">Ventidius</persName>
+          <persName ref="#p-8a7cc70b-bd0a-413d-91d8-779b06c27cc9">Apemantus</persName>
+          <persName ref="#p-121bf218-7ac9-479c-ad4c-5a47febb2775">Flaminius</persName>
+          <persName ref="#p-a1b71428-370a-4a3f-85af-9b4dc6098763">Servilius</persName>
           <persName ref="#p-fb78238f-6de4-4f04-8ca7-71e6f7c5773c">First Lord</persName>
           <persName ref="#p-83ba65b7-4049-49ba-b59e-ba5effbd19e5">Second Lord</persName>
           <persName ref="#p-45460451-a5a3-408c-b947-0116a90bb97c">Third Lord</persName>
           <persName ref="#p-78d1cc0d-2b24-47cf-97fa-665667e6165c">Fourth Lord</persName>
-          <persName ref="#p-7d37549f-09f3-43a3-9264-59ed10995c4a">Alcibiades</persName>
-          <persName ref="#p-8064e377-c990-4dd0-95ef-b65f5e14567f">Ventidius</persName>
-          <persName ref="#p-8a7cc70b-bd0a-413d-91d8-779b06c27cc9">Apemantus</persName>
-          <persName ref="#p-1da80fb4-1a5d-4ed4-986c-ece5a8f3b110">Servants</persName>
           <persName ref="#p-ef96bcb9-87c5-4ed9-b7b6-e1cad7b21a5f">Cupid</persName>
-          <persName ref="#p-121bf218-7ac9-479c-ad4c-5a47febb2775">Flaminius</persName>
-          <persName ref="#p-a1b71428-370a-4a3f-85af-9b4dc6098763">Servilius</persName>
           <persName ref="#p-11f9ba7e-f026-4dc3-aef4-81f063499f5a">First Lady Amazon Masker</persName>
           <persName ref="#p-6549a83c-7b7e-4e29-b046-5719599b83a9">Ladies</persName>
+          <persName ref="#p-e2f65537-0fb3-4dc7-9400-4bcde3333b96">States</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -407,18 +407,18 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-2.2" xml:id="meta-scene-2.2">
         <note type="sceneMetadata">
+          <persName ref="#p-c9df550c-840d-45a4-aa50-39b533445fc0">Timon</persName>
           <persName ref="#p-8735f2a3-ab8f-4db6-bc59-66df85b25659">Steward Flavius</persName>
+          <persName ref="#p-7d37549f-09f3-43a3-9264-59ed10995c4a">Alcibiades</persName>
+          <persName ref="#p-8a7cc70b-bd0a-413d-91d8-779b06c27cc9">Apemantus</persName>
+          <persName ref="#p-906d5ae3-9cee-47fc-8a6d-38c3545a81ef">Fool</persName>
+          <persName ref="#p-121bf218-7ac9-479c-ad4c-5a47febb2775">Flaminius</persName>
+          <persName ref="#p-a1b71428-370a-4a3f-85af-9b4dc6098763">Servilius</persName>
           <persName ref="#p-50328268-4c2d-4170-9f09-5b7472888518">Caphis</persName>
           <persName ref="#p-bcd70082-fb2d-41fb-af0a-517d59d75b69">Servant of Isidore</persName>
           <persName ref="#p-9300c15a-5157-4c4d-9a5c-ce5167cf4ab1">Varro’s First Servant</persName>
           <persName ref="#p-c9f64e28-d635-4515-bfe2-58ab561acf02">Varro’s Second Servant</persName>
-          <persName ref="#p-c9df550c-840d-45a4-aa50-39b533445fc0">Timon</persName>
-          <persName ref="#p-7d37549f-09f3-43a3-9264-59ed10995c4a">Alcibiades</persName>
-          <persName ref="#p-8a7cc70b-bd0a-413d-91d8-779b06c27cc9">Apemantus</persName>
-          <persName ref="#p-906d5ae3-9cee-47fc-8a6d-38c3545a81ef">Fool</persName>
-          <persName ref="#p-21be3ffa-36f6-4848-9375-cda12a9c44cc">Timon’s Page</persName>
-          <persName ref="#p-121bf218-7ac9-479c-ad4c-5a47febb2775">Flaminius</persName>
-          <persName ref="#p-a1b71428-370a-4a3f-85af-9b4dc6098763">Servilius</persName>
+          <persName ref="#p-21be3ffa-36f6-4848-9375-cda12a9c44cc">Page</persName>
           <persName ref="#p-bd37f308-a410-4bd5-ae23-ac2903cde5f0">Timon’s Servant</persName>
         </note>
       </annotation>
@@ -436,33 +436,34 @@
       <annotation target="#scene-3.2" xml:id="meta-scene-3.2">
         <note type="sceneMetadata">
           <persName ref="#p-a5d67d46-8405-4a08-8121-213e120b4788">Lucius</persName>
+          <persName ref="#p-a1b71428-370a-4a3f-85af-9b4dc6098763">Servilius</persName>
           <persName ref="#p-2ed047de-39f4-4091-954e-e5a2949689ad">First Stranger</persName>
           <persName ref="#p-c78efefd-7eb1-47cc-9704-34249f1407e5">Second Stranger</persName>
           <persName ref="#p-47fb55bb-89ca-4363-ad27-04a266633144">Third Stranger</persName>
-          <persName ref="#p-a1b71428-370a-4a3f-85af-9b4dc6098763">Servilius</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-3.3" xml:id="meta-scene-3.3">
         <note type="sceneMetadata">
-          <persName ref="#p-bd37f308-a410-4bd5-ae23-ac2903cde5f0">Timon’s Servant</persName>
           <persName ref="#p-5f153f72-15dc-430a-bf27-14187ad049a5">Sempronius</persName>
+          <persName ref="#p-bd37f308-a410-4bd5-ae23-ac2903cde5f0">Timon’s Servant</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-3.4" xml:id="meta-scene-3.4">
         <note type="sceneMetadata">
-          <persName ref="#p-9300c15a-5157-4c4d-9a5c-ce5167cf4ab1 #p-c9f64e28-d635-4515-bfe2-58ab561acf02">Varro’s two Servants</persName>
+          <persName ref="#p-c9df550c-840d-45a4-aa50-39b533445fc0">Timon</persName>
           <persName ref="#p-ab9c1c52-cfff-4624-9ec3-171a57fb347e">Titus</persName>
-          <persName ref="#p-8c8a7c2d-d844-4c3d-ac69-89ee17bc8be2">Lucius’ Servant</persName>
-          <persName ref="#p-e4b14fa5-9a21-4c4b-9ac5-7db457863193">Hortensius</persName>
-          <persName ref="#p-10023726-81f7-463e-9434-db213efe03e8">Philotus</persName>
           <persName ref="#p-121bf218-7ac9-479c-ad4c-5a47febb2775">Flaminius</persName>
           <persName ref="#p-8735f2a3-ab8f-4db6-bc59-66df85b25659">Steward Flavius</persName>
           <persName ref="#p-a1b71428-370a-4a3f-85af-9b4dc6098763">Servilius</persName>
-          <persName ref="#p-c9df550c-840d-45a4-aa50-39b533445fc0">Timon</persName>
+          <persName ref="#p-9300c15a-5157-4c4d-9a5c-ce5167cf4ab1">Varro’s First Servant</persName>
+          <persName ref="#p-c9f64e28-d635-4515-bfe2-58ab561acf02">Varro’s Second Servant</persName>
+          <persName ref="#p-8c8a7c2d-d844-4c3d-ac69-89ee17bc8be2">Lucius’ Servant</persName>
+          <persName ref="#p-e4b14fa5-9a21-4c4b-9ac5-7db457863193">Hortensius</persName>
+          <persName ref="#p-10023726-81f7-463e-9434-db213efe03e8">Philotus</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -470,7 +471,7 @@
       <annotation target="#scene-3.5" xml:id="meta-scene-3.5">
         <note type="sceneMetadata">
           <persName ref="#p-3531b913-682b-4613-a1d5-52189a90cc06">First Senator</persName>
-          <persName ref="#p-1c90b949-c5b8-4b51-854e-c42feca0684b">First Senator</persName>
+          <persName ref="#p-1c90b949-c5b8-4b51-854e-c42feca0684b">Second Senator</persName>
           <persName ref="#p-e095f8a0-2445-494a-a5de-50edd3fdfd72">Third Senator</persName>
           <persName ref="#p-7d37549f-09f3-43a3-9264-59ed10995c4a">Alcibiades</persName>
           <persName ref="#p-cf7ff3f5-f621-48bc-84ea-f788f9cb2859">Attendants</persName>
@@ -480,17 +481,17 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-3.6" xml:id="meta-scene-3.6">
         <note type="sceneMetadata">
-          <persName ref="#p-1da80fb4-1a5d-4ed4-986c-ece5a8f3b110">Servants</persName>
+          <persName ref="#p-c9df550c-840d-45a4-aa50-39b533445fc0">Timon</persName>
           <persName ref="#p-3531b913-682b-4613-a1d5-52189a90cc06">First Senator</persName>
-          <persName ref="#p-1c90b949-c5b8-4b51-854e-c42feca0684b">First Senator</persName>
+          <persName ref="#p-1c90b949-c5b8-4b51-854e-c42feca0684b">Second Senator</persName>
           <persName ref="#p-e095f8a0-2445-494a-a5de-50edd3fdfd72">Third Senator</persName>
           <persName ref="#p-430018b0-06f8-4c18-848e-9e8284ba8b14">Fourth Senator</persName>
-          <persName ref="#p-c9df550c-840d-45a4-aa50-39b533445fc0">Timon</persName>
-          <persName ref="#p-cf7ff3f5-f621-48bc-84ea-f788f9cb2859">Attendants</persName>
           <persName ref="#p-fb78238f-6de4-4f04-8ca7-71e6f7c5773c">First Lord</persName>
           <persName ref="#p-83ba65b7-4049-49ba-b59e-ba5effbd19e5">Second Lord</persName>
           <persName ref="#p-45460451-a5a3-408c-b947-0116a90bb97c">Third Lord</persName>
           <persName ref="#p-78d1cc0d-2b24-47cf-97fa-665667e6165c">Fourth Lord</persName>
+          <persName ref="#p-1da80fb4-1a5d-4ed4-986c-ece5a8f3b110">Servants</persName>
+          <persName ref="#p-cf7ff3f5-f621-48bc-84ea-f788f9cb2859">Attendants</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -516,23 +517,25 @@
         <note type="sceneMetadata">
           <persName ref="#p-c9df550c-840d-45a4-aa50-39b533445fc0">Timon</persName>
           <persName ref="#p-7d37549f-09f3-43a3-9264-59ed10995c4a">Alcibiades</persName>
+          <persName ref="#p-8a7cc70b-bd0a-413d-91d8-779b06c27cc9">Apemantus</persName>
+          <persName ref="#p-8735f2a3-ab8f-4db6-bc59-66df85b25659">Steward Flavius</persName>
           <persName ref="#p-04b30248-0e8d-4396-8285-bdb3b3bb0a5a">Phrynia</persName>
           <persName ref="#p-c2d575e8-b337-4f87-ba5c-e4f8444c1137">Timandra</persName>
-          <persName ref="#p-8a7cc70b-bd0a-413d-91d8-779b06c27cc9">Apemantus</persName>
-          <persName ref="#p-f5bad299-8f5e-4f00-8067-24babe7e4a24 #p-6e47667f-7c68-4553-966e-b1f3551c818b #p-c77dd76a-40be-49cd-a578-65a0d2c46f62">Bandits</persName>
-          <persName ref="#p-8735f2a3-ab8f-4db6-bc59-66df85b25659">Steward Flavius</persName>
+          <persName ref="#p-f5bad299-8f5e-4f00-8067-24babe7e4a24">First Bandit</persName>
+          <persName ref="#p-6e47667f-7c68-4553-966e-b1f3551c818b">Second Bandit</persName>
+          <persName ref="#p-c77dd76a-40be-49cd-a578-65a0d2c46f62">Third Bandit</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-5.1" xml:id="meta-scene-5.1">
         <note type="sceneMetadata">
+          <persName ref="#p-c9df550c-840d-45a4-aa50-39b533445fc0">Timon</persName>
           <persName ref="#p-8b79bf4c-bc82-4b2c-a0cc-eaf03b9d6862">Poet</persName>
           <persName ref="#p-1843be92-0332-4783-91fe-7aba5528c560">Painter</persName>
-          <persName ref="#p-c9df550c-840d-45a4-aa50-39b533445fc0">Timon</persName>
           <persName ref="#p-8735f2a3-ab8f-4db6-bc59-66df85b25659">Steward Flavius</persName>
           <persName ref="#p-3531b913-682b-4613-a1d5-52189a90cc06">First Senator</persName>
-          <persName ref="#p-1c90b949-c5b8-4b51-854e-c42feca0684b">First Senator</persName>
+          <persName ref="#p-1c90b949-c5b8-4b51-854e-c42feca0684b">Second Senator</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -540,7 +543,7 @@
       <annotation target="#scene-5.2" xml:id="meta-scene-5.2">
         <note type="sceneMetadata">
           <persName ref="#p-3531b913-682b-4613-a1d5-52189a90cc06">First Senator</persName>
-          <persName ref="#p-1c90b949-c5b8-4b51-854e-c42feca0684b">First Senator</persName>
+          <persName ref="#p-1c90b949-c5b8-4b51-854e-c42feca0684b">Second Senator</persName>
           <persName ref="#p-e095f8a0-2445-494a-a5de-50edd3fdfd72">Third Senator</persName>
           <persName ref="#p-430018b0-06f8-4c18-848e-9e8284ba8b14">Fourth Senator</persName>
           <persName ref="#p-c8669cd1-6caa-4f04-9b12-99627e526deb">Messenger</persName>
@@ -559,7 +562,7 @@
         <note type="sceneMetadata">
           <persName ref="#p-7d37549f-09f3-43a3-9264-59ed10995c4a">Alcibiades</persName>
           <persName ref="#p-3531b913-682b-4613-a1d5-52189a90cc06">First Senator</persName>
-          <persName ref="#p-1c90b949-c5b8-4b51-854e-c42feca0684b">First Senator</persName>
+          <persName ref="#p-1c90b949-c5b8-4b51-854e-c42feca0684b">Second Senator</persName>
           <persName ref="#p-112a4dc4-05c0-4465-99c0-38169501d25a">Soldier</persName>
         </note>
       </annotation>
@@ -670,7 +673,7 @@
           <roleDesc>Philotus is the servant of one of Timon’s creditors, sent to recover the debt, though he has little hope of doing so.</roleDesc>
         </castItem>
         <castItem corresp="#p-04b30248-0e8d-4396-8285-bdb3b3bb0a5a">
-          <role gender="male">Phrynia</role>
+          <role gender="female">Phrynia</role>
           <roleDesc>Phrynia is one of Alcibiades’s mistresses, accompanying him and his army as he marches on Athens.</roleDesc>
         </castItem>
         <castItem corresp="#p-c2d575e8-b337-4f87-ba5c-e4f8444c1137">
@@ -766,8 +769,8 @@
           <roleDesc>A Messenger from Ventidius comes to beg Timon to pay off the debt when Ventidius is arrested for non-repayment of five talents, a huge sum.</roleDesc>
         </castItem>
         <castItem corresp="#p-21be3ffa-36f6-4848-9375-cda12a9c44cc">
-          <role gender="male">Timon’s Page</role>
-          <roleDesc>Timon’s Page is sent to bring two letters, one to Timon and one to Alcibiades.</roleDesc>
+          <role gender="male">Page</role>
+          <roleDesc>A Page is sent to bring two letters, one to Timon and one to Alcibiades.</roleDesc>
         </castItem>
         <castItem corresp="#p-5ec4318e-5d84-44db-a985-48e0094892a9">
           <role gender="male">Senators</role>
@@ -914,7 +917,7 @@
             <l n="38" xml:id="l46">It tutors nature. Artificial strife</l>
             <l n="39" xml:id="l47">Lives in these touches, livelier than life.</l>
           </sp>
-          <stage type="entrance" n="39.01" ana="#action-enter" xml:id="sd47.01">Enter certain Senators and pass over.</stage>
+          <stage type="entrance" who="#p-5ec4318e-5d84-44db-a985-48e0094892a9" n="39.01" ana="#action-enter" xml:id="sd47.01">Enter certain Senators and pass over.</stage>
           <sp who="#p-1843be92-0332-4783-91fe-7aba5528c560">
             <speaker>PAIN.</speaker>
             <l n="40" xml:id="l48">How this lord is followed!</l>
@@ -1015,7 +1018,7 @@
             <l n="94" xml:id="l107">To show Lord Timon that mean eyes have seen</l>
             <l n="95" xml:id="l108">The foot above the head.</l>
           </sp>
-          <stage type="sound entrance" who="#p-c9df550c-840d-45a4-aa50-39b533445fc0 #p-9915a542-831d-4053-8dc3-761de086319f #p-005431f7-a378-4ebf-baf2-cbb666bc43d6" n="95.01" ana="#action-sound #action-enter" xml:id="sd108.01">Trumpets sound. Enter Lord Timon, addressing himself courteously to every suitor, a Messenger from Ventidius talking with him; Lucilius and other Servants following.</stage>
+          <stage type="sound entrance" who="#p-c9df550c-840d-45a4-aa50-39b533445fc0 #p-9915a542-831d-4053-8dc3-761de086319f #p-005431f7-a378-4ebf-baf2-cbb666bc43d6 #p-1da80fb4-1a5d-4ed4-986c-ece5a8f3b110" n="95.01" ana="#action-sound #action-enter" xml:id="sd108.01">Trumpets sound. Enter Lord Timon, addressing himself courteously to every suitor, a Messenger from Ventidius talking with him; Lucilius and other Servants following.</stage>
           <sp who="#p-c9df550c-840d-45a4-aa50-39b533445fc0">
             <speaker>TIM.</speaker>
             <l n="95" rend="indent(5)" xml:id="l109">Imprison’d is he, say you?</l>
@@ -1461,7 +1464,7 @@
           <sp who="#p-c9df550c-840d-45a4-aa50-39b533445fc0">
             <speaker>TIM.</speaker>
             <l n="233" xml:id="l260">Pray entertain them, give them guide to us.</l>
-            <stage type="exit" n="233.01" ana="#action-exit" xml:id="sd260.01">Exeunt some Attendants.</stage>
+            <stage type="exit" who="#p-1da80fb4-1a5d-4ed4-986c-ece5a8f3b110" n="233.01" ana="#action-exit" xml:id="sd260.01">Exeunt some Attendants.</stage>
             <l n="234" xml:id="l261">You must needs dine with me; go not you hence</l>
             <l n="235" xml:id="l262">Till I have thank’d you. When dinner’s done,</l>
             <l n="236" xml:id="l263">Show me this piece. I am joyful of your sights.</l>
@@ -1487,7 +1490,7 @@
             <l n="244" xml:id="l273">Ere we depart, we’ll share a bounteous time</l>
             <l n="245" xml:id="l274">In different pleasures. Pray you let us in.</l>
           </sp>
-          <stage type="exit" who="#p-8b79bf4c-bc82-4b2c-a0cc-eaf03b9d6862 #p-1843be92-0332-4783-91fe-7aba5528c560 #p-14a041ae-65bb-4d30-b695-5749e218f19e #p-f80a1fe7-9c29-4f41-b752-580dfd68e1df #p-c9df550c-840d-45a4-aa50-39b533445fc0 #p-c8669cd1-6caa-4f04-9b12-99627e526deb #p-7d37549f-09f3-43a3-9264-59ed10995c4a" n="245.01" ana="#action-exit" xml:id="sd274.01">Exeunt all but Apemantus.</stage>
+          <stage type="exit" who="#p-8b79bf4c-bc82-4b2c-a0cc-eaf03b9d6862 #p-1843be92-0332-4783-91fe-7aba5528c560 #p-14a041ae-65bb-4d30-b695-5749e218f19e #p-f80a1fe7-9c29-4f41-b752-580dfd68e1df #p-c9df550c-840d-45a4-aa50-39b533445fc0 #p-c8669cd1-6caa-4f04-9b12-99627e526deb #p-7d37549f-09f3-43a3-9264-59ed10995c4a #p-5ec4318e-5d84-44db-a985-48e0094892a9" n="245.01" ana="#action-exit" xml:id="sd274.01">Exeunt all but Apemantus.</stage>
           <stage type="entrance" who="#p-fb78238f-6de4-4f04-8ca7-71e6f7c5773c #p-83ba65b7-4049-49ba-b59e-ba5effbd19e5" n="245.02" ana="#action-enter" xml:id="sd274.02">Enter two Lords.</stage>
           <sp who="#p-fb78238f-6de4-4f04-8ca7-71e6f7c5773c">
             <speaker>1. LORD.</speaker>
@@ -1579,7 +1582,7 @@
           <head>Scene 2</head>
           <stage type="setting">A banqueting-room in Timon’s house.</stage>
           <stage type="sound entrance" who="#p-8735f2a3-ab8f-4db6-bc59-66df85b25659" n="0.01" ana="#action-sound #action-enter" xml:id="sd300.02">Hoboys playing loud music. A great banquet serv’d in, Flavius and others attending.</stage>
-          <stage type="entrance" who="#p-c9df550c-840d-45a4-aa50-39b533445fc0 #p-fb78238f-6de4-4f04-8ca7-71e6f7c5773c #p-83ba65b7-4049-49ba-b59e-ba5effbd19e5 #p-45460451-a5a3-408c-b947-0116a90bb97c #p-78d1cc0d-2b24-47cf-97fa-665667e6165c #p-7d37549f-09f3-43a3-9264-59ed10995c4a #p-8064e377-c990-4dd0-95ef-b65f5e14567f" n="0.02" ana="#action-enter" xml:id="sd300.03">Then enter Lord Timon, the States, the Athenian Lords, Alcibiades, and Ventidius, which Timon redeem’d from prison.</stage>
+          <stage type="entrance" who="#p-c9df550c-840d-45a4-aa50-39b533445fc0 #p-e2f65537-0fb3-4dc7-9400-4bcde3333b96 #p-fb78238f-6de4-4f04-8ca7-71e6f7c5773c #p-83ba65b7-4049-49ba-b59e-ba5effbd19e5 #p-45460451-a5a3-408c-b947-0116a90bb97c #p-78d1cc0d-2b24-47cf-97fa-665667e6165c #p-7d37549f-09f3-43a3-9264-59ed10995c4a #p-8064e377-c990-4dd0-95ef-b65f5e14567f" n="0.02" ana="#action-enter" xml:id="sd300.03">Then enter Lord Timon, the States, the Athenian Lords, Alcibiades, and Ventidius, which Timon redeem’d from prison.</stage>
           <stage type="entrance" who="#p-8a7cc70b-bd0a-413d-91d8-779b06c27cc9" n="0.03" ana="#action-enter" xml:id="sd300.04">Then comes, dropping after all, Apemantus, discontentedly, like himself.</stage>
           <sp who="#p-8064e377-c990-4dd0-95ef-b65f5e14567f">
             <speaker>VEN.</speaker>
@@ -1615,7 +1618,7 @@
             <l n="19" xml:id="l321">Pray sit, more welcome are ye to my fortunes</l>
             <l n="20" xml:id="l322">Than my fortunes to me.</l>
           </sp>
-          <stage type="business" who="#p-c9df550c-840d-45a4-aa50-39b533445fc0 #p-fb78238f-6de4-4f04-8ca7-71e6f7c5773c #p-83ba65b7-4049-49ba-b59e-ba5effbd19e5 #p-45460451-a5a3-408c-b947-0116a90bb97c #p-78d1cc0d-2b24-47cf-97fa-665667e6165c #p-7d37549f-09f3-43a3-9264-59ed10995c4a #p-8064e377-c990-4dd0-95ef-b65f5e14567f #p-8a7cc70b-bd0a-413d-91d8-779b06c27cc9 #p-8735f2a3-ab8f-4db6-bc59-66df85b25659" n="20.01" ana="#action-action" xml:id="sd322.01">They sit.</stage>
+          <stage type="business" who="#p-c9df550c-840d-45a4-aa50-39b533445fc0 #p-e2f65537-0fb3-4dc7-9400-4bcde3333b96 #p-fb78238f-6de4-4f04-8ca7-71e6f7c5773c #p-83ba65b7-4049-49ba-b59e-ba5effbd19e5 #p-45460451-a5a3-408c-b947-0116a90bb97c #p-78d1cc0d-2b24-47cf-97fa-665667e6165c #p-7d37549f-09f3-43a3-9264-59ed10995c4a #p-8064e377-c990-4dd0-95ef-b65f5e14567f #p-8a7cc70b-bd0a-413d-91d8-779b06c27cc9 #p-8735f2a3-ab8f-4db6-bc59-66df85b25659" n="20.01" ana="#action-action" xml:id="sd322.01">They sit.</stage>
           <sp who="#p-fb78238f-6de4-4f04-8ca7-71e6f7c5773c">
             <speaker>1. LORD.</speaker>
             <l n="21" xml:id="l323">My lord, we always have confess’d it.</l>
@@ -1805,7 +1808,7 @@
             <speaker>1. LORD.</speaker>
             <l n="87" xml:id="l391">You see, my lord, how ample y’ are belov’d.</l>
           </sp>
-          <stage type="delivery" n="87.01" ana="#action-song" xml:id="sd391.01">Music.</stage>
+          <stage type="sound" n="87.01" ana="#action-sound" xml:id="sd391.01">Music.</stage>
           <stage type="entrance" who="#p-ef96bcb9-87c5-4ed9-b7b6-e1cad7b21a5f #p-11f9ba7e-f026-4dc3-aef4-81f063499f5a #p-6549a83c-7b7e-4e29-b046-5719599b83a9" n="87.02" ana="#action-enter" xml:id="sd391.02">Enter Cupid with the masque of Ladies, as Amazons, with lutes in their hands, dancing and playing.</stage>
           <sp who="#p-8a7cc70b-bd0a-413d-91d8-779b06c27cc9">
             <speaker>APEM.</speaker>
@@ -1825,7 +1828,7 @@
             <l n="101" ana="#rhyme" xml:id="l405">Would one day stamp upon me. ’T ’as been done;</l>
             <l n="102" ana="#rhyme" xml:id="l406">Men shut their doors against a setting sun.</l>
           </sp>
-          <stage type="business" who="#p-fb78238f-6de4-4f04-8ca7-71e6f7c5773c #p-83ba65b7-4049-49ba-b59e-ba5effbd19e5 #p-45460451-a5a3-408c-b947-0116a90bb97c #p-78d1cc0d-2b24-47cf-97fa-665667e6165c" n="102.01" ana="#action-action" xml:id="sd406.01">The Lords rise from table, with much adoring of Timon, and to show their loves, each single out an Amazon, and all dance, men with women, a lofty strain or two to the hoboys, and cease.</stage>
+          <stage type="business" who="#p-fb78238f-6de4-4f04-8ca7-71e6f7c5773c #p-83ba65b7-4049-49ba-b59e-ba5effbd19e5 #p-45460451-a5a3-408c-b947-0116a90bb97c #p-78d1cc0d-2b24-47cf-97fa-665667e6165c #p-11f9ba7e-f026-4dc3-aef4-81f063499f5a #p-6549a83c-7b7e-4e29-b046-5719599b83a9" n="102.01" ana="#action-dance" xml:id="sd406.01">The Lords rise from table, with much adoring of Timon, and to show their loves, each single out an Amazon, and all dance, men with women, a lofty strain or two to the hoboys, and cease.</stage>
           <sp who="#p-c9df550c-840d-45a4-aa50-39b533445fc0">
             <speaker>TIM.</speaker>
             <l n="103" xml:id="l407">You have done our pleasures much grace, fair ladies,</l>
@@ -2055,7 +2058,7 @@
             <speaker>TIM.</speaker>
             <l n="183" xml:id="l500">Ready for his friends.</l>
           </sp>
-          <stage type="exit" who="#p-fb78238f-6de4-4f04-8ca7-71e6f7c5773c #p-83ba65b7-4049-49ba-b59e-ba5effbd19e5 #p-45460451-a5a3-408c-b947-0116a90bb97c #p-78d1cc0d-2b24-47cf-97fa-665667e6165c #p-7d37549f-09f3-43a3-9264-59ed10995c4a #p-8064e377-c990-4dd0-95ef-b65f5e14567f" n="183.01" ana="#action-exit" xml:id="sd500.01">Exeunt Lords and others. Apemantus and Timon remain.</stage>
+          <stage type="exit" who="#p-fb78238f-6de4-4f04-8ca7-71e6f7c5773c #p-83ba65b7-4049-49ba-b59e-ba5effbd19e5 #p-45460451-a5a3-408c-b947-0116a90bb97c #p-78d1cc0d-2b24-47cf-97fa-665667e6165c #p-7d37549f-09f3-43a3-9264-59ed10995c4a #p-8064e377-c990-4dd0-95ef-b65f5e14567f #p-e2f65537-0fb3-4dc7-9400-4bcde3333b96" n="183.01" ana="#action-exit" xml:id="sd500.01">Exeunt Lords and others. Apemantus and Timon remain.</stage>
           <sp who="#p-8a7cc70b-bd0a-413d-91d8-779b06c27cc9">
             <speaker>APEM.</speaker>
             <l n="183" rend="indent(5)" xml:id="l501">What a coil’s here!</l>
@@ -2381,13 +2384,13 @@
             <speaker>APEM.</speaker>
             <p n="66" xml:id="l628">Good, gramercy.</p>
           </sp>
-          <stage type="entrance" who="#p-21be3ffa-36f6-4848-9375-cda12a9c44cc" n="66.01" ana="#action-enter" xml:id="sd628.01">Enter Timon’s Page.</stage>
+          <stage type="entrance" who="#p-21be3ffa-36f6-4848-9375-cda12a9c44cc" n="66.01" ana="#action-enter" xml:id="sd628.01">Enter a Page.</stage>
           <sp who="#p-906d5ae3-9cee-47fc-8a6d-38c3545a81ef">
             <speaker>FOOL.</speaker>
             <p n="67" xml:id="l629">Look you, here comes my master’s page.</p>
           </sp>
           <sp who="#p-21be3ffa-36f6-4848-9375-cda12a9c44cc">
-            <speaker>TIM. PAGE.</speaker>
+            <speaker>PAGE.</speaker>
             <stage type="delivery" who="#p-21be3ffa-36f6-4848-9375-cda12a9c44cc" toWhom="#p-906d5ae3-9cee-47fc-8a6d-38c3545a81ef" n="67.01" ana="#action-speak" xml:id="sd629.01">To the Fool.</stage>
             <p n="68" xml:id="l630">Why, how now, captain? What do you in this wise company? How dost thou, Apemantus?</p>
           </sp>
@@ -2396,7 +2399,7 @@
             <p n="69" xml:id="l631">Would I had a rod in my mouth, that I might answer thee profitably.</p>
           </sp>
           <sp who="#p-21be3ffa-36f6-4848-9375-cda12a9c44cc">
-            <speaker>TIM. PAGE.</speaker>
+            <speaker>PAGE.</speaker>
             <p n="70" xml:id="l632">Prithee, Apemantus, read me the superscription of these letters, I know not which is which.</p>
           </sp>
           <sp who="#p-8a7cc70b-bd0a-413d-91d8-779b06c27cc9">
@@ -2404,7 +2407,7 @@
             <p n="71" xml:id="l633">Canst not read?</p>
           </sp>
           <sp who="#p-21be3ffa-36f6-4848-9375-cda12a9c44cc">
-            <speaker>TIM. PAGE.</speaker>
+            <speaker>PAGE.</speaker>
             <p n="72" xml:id="l634">No.</p>
           </sp>
           <sp who="#p-8a7cc70b-bd0a-413d-91d8-779b06c27cc9">
@@ -2412,7 +2415,7 @@
             <p n="73" xml:id="l635">There will little learning die then that day thou art hang’d. This is to Lord Timon, this to Alcibiades. Go, thou wast born a bastard, and thou’t die a bawd.</p>
           </sp>
           <sp who="#p-21be3ffa-36f6-4848-9375-cda12a9c44cc">
-            <speaker>TIM. PAGE.</speaker>
+            <speaker>PAGE.</speaker>
             <p n="74" xml:id="l636">Thou wast whelp’d a dog, and thou shalt famish a dog’s death. Answer not, I am gone.</p>
           </sp>
           <stage type="exit" who="#p-21be3ffa-36f6-4848-9375-cda12a9c44cc" n="74.01" ana="#action-exit" xml:id="sd636.01">Exit.</stage>
@@ -3325,7 +3328,7 @@
         <div type="scene" n="3.5" xml:id="scene-3.5">
           <head>Scene 5</head>
           <stage type="setting">Athens. The Senate House.</stage>
-          <stage type="entrance" who="#p-3531b913-682b-4613-a1d5-52189a90cc06 #p-1c90b949-c5b8-4b51-854e-c42feca0684b #p-e095f8a0-2445-494a-a5de-50edd3fdfd72 #p-7d37549f-09f3-43a3-9264-59ed10995c4a" n="0.01" ana="#action-enter" xml:id="sd1006.02">Enter three Senators at one door, Alcibiades meeting them, with Attendants.</stage>
+          <stage type="entrance" who="#p-3531b913-682b-4613-a1d5-52189a90cc06 #p-1c90b949-c5b8-4b51-854e-c42feca0684b #p-e095f8a0-2445-494a-a5de-50edd3fdfd72 #p-7d37549f-09f3-43a3-9264-59ed10995c4a #p-cf7ff3f5-f621-48bc-84ea-f788f9cb2859" n="0.01" ana="#action-enter" xml:id="sd1006.02">Enter three Senators at one door, Alcibiades meeting them, with Attendants.</stage>
           <sp who="#p-3531b913-682b-4613-a1d5-52189a90cc06">
             <speaker>1. SEN.</speaker>
             <l n="1" xml:id="l1007">My lord, you have my voice to’t; the fault’s</l>
@@ -3510,7 +3513,7 @@
             <l n="101" xml:id="l1114">Attend our weightier judgment. And not to swell our spirit,</l>
             <l n="102" xml:id="l1115">He shall be executed presently.</l>
           </sp>
-          <stage type="exit" who="#p-3531b913-682b-4613-a1d5-52189a90cc06 #p-1c90b949-c5b8-4b51-854e-c42feca0684b #p-e095f8a0-2445-494a-a5de-50edd3fdfd72" n="102.01" ana="#action-exit" xml:id="sd1115.01">Exeunt Senators.</stage>
+          <stage type="exit" who="#p-3531b913-682b-4613-a1d5-52189a90cc06 #p-1c90b949-c5b8-4b51-854e-c42feca0684b #p-e095f8a0-2445-494a-a5de-50edd3fdfd72 #p-cf7ff3f5-f621-48bc-84ea-f788f9cb2859" n="102.01" ana="#action-exit" xml:id="sd1115.01">Exeunt Senators.</stage>
           <sp who="#p-7d37549f-09f3-43a3-9264-59ed10995c4a">
             <speaker>ALCIB.</speaker>
             <l n="103" xml:id="l1116">Now the gods keep you old enough that you may live</l>
@@ -3533,7 +3536,7 @@
         <div type="scene" n="3.6" xml:id="scene-3.6">
           <head>Scene 6</head>
           <stage type="setting">Athens. A banqueting-room in Timon’s house.</stage>
-          <stage type="entrance business" n="0.01" ana="#action-enter #action-action" xml:id="sd1129.02">Music. Tables set out: Servants attending.</stage>
+          <stage type="entrance business" who="#p-1da80fb4-1a5d-4ed4-986c-ece5a8f3b110" n="0.01" ana="#action-enter #action-action" xml:id="sd1129.02">Music. Tables set out: Servants attending.</stage>
           <stage type="entrance" who="#p-3531b913-682b-4613-a1d5-52189a90cc06 #p-1c90b949-c5b8-4b51-854e-c42feca0684b #p-e095f8a0-2445-494a-a5de-50edd3fdfd72 #p-430018b0-06f8-4c18-848e-9e8284ba8b14 #p-fb78238f-6de4-4f04-8ca7-71e6f7c5773c #p-83ba65b7-4049-49ba-b59e-ba5effbd19e5 #p-45460451-a5a3-408c-b947-0116a90bb97c #p-78d1cc0d-2b24-47cf-97fa-665667e6165c" n="0.02" ana="#action-enter" xml:id="sd1129.03">Enter diverse friends of Timon, Senators and other Lords, at several doors.</stage>
           <sp who="#p-fb78238f-6de4-4f04-8ca7-71e6f7c5773c">
             <speaker>1. LORD.</speaker>
@@ -3583,7 +3586,7 @@
             <speaker>2. LORD.</speaker>
             <p n="12" xml:id="l1141">He sent to me, sir—Here he comes.</p>
           </sp>
-          <stage type="entrance" who="#p-c9df550c-840d-45a4-aa50-39b533445fc0" n="12.01" ana="#action-enter" xml:id="sd1141.01">Enter Timon and Attendants.</stage>
+          <stage type="entrance" who="#p-c9df550c-840d-45a4-aa50-39b533445fc0 #p-cf7ff3f5-f621-48bc-84ea-f788f9cb2859" n="12.01" ana="#action-enter" xml:id="sd1141.01">Enter Timon and Attendants.</stage>
           <sp who="#p-c9df550c-840d-45a4-aa50-39b533445fc0">
             <speaker>TIM.</speaker>
             <p n="13" xml:id="l1142">With all my heart, gentlemen both; and how fare you?</p>
@@ -3617,7 +3620,7 @@
             <speaker>TIM.</speaker>
             <p n="20" xml:id="l1149">Ah, my good friend, what cheer?</p>
           </sp>
-          <stage type="business" n="20.01" ana="#action-action" xml:id="sd1149.01">The banquet brought in.</stage>
+          <stage type="business" who="#p-cf7ff3f5-f621-48bc-84ea-f788f9cb2859" n="20.01" ana="#action-action" xml:id="sd1149.01">The banquet brought in.</stage>
           <sp who="#p-83ba65b7-4049-49ba-b59e-ba5effbd19e5">
             <speaker>2. LORD.</speaker>
             <p n="21" xml:id="l1150">My most honorable lord, I am e’en sick of shame that, when your lordship this other day sent to me, I was so unfortunate a beggar.</p>
@@ -3733,7 +3736,7 @@
             <l n="62" xml:id="l1191">Burn house! Sink Athens! Henceforth hated be</l>
             <l n="63" xml:id="l1192">Of Timon man and all humanity!</l>
           </sp>
-          <stage type="exit" who="#p-c9df550c-840d-45a4-aa50-39b533445fc0 #p-3531b913-682b-4613-a1d5-52189a90cc06 #p-1c90b949-c5b8-4b51-854e-c42feca0684b #p-e095f8a0-2445-494a-a5de-50edd3fdfd72 #p-430018b0-06f8-4c18-848e-9e8284ba8b14 #p-fb78238f-6de4-4f04-8ca7-71e6f7c5773c #p-83ba65b7-4049-49ba-b59e-ba5effbd19e5 #p-45460451-a5a3-408c-b947-0116a90bb97c #p-78d1cc0d-2b24-47cf-97fa-665667e6165c" n="63.01" ana="#action-exit" xml:id="sd1192.01">Exit.</stage>
+          <stage type="exit" who="#p-c9df550c-840d-45a4-aa50-39b533445fc0 #p-3531b913-682b-4613-a1d5-52189a90cc06 #p-1c90b949-c5b8-4b51-854e-c42feca0684b #p-e095f8a0-2445-494a-a5de-50edd3fdfd72 #p-430018b0-06f8-4c18-848e-9e8284ba8b14 #p-fb78238f-6de4-4f04-8ca7-71e6f7c5773c #p-83ba65b7-4049-49ba-b59e-ba5effbd19e5 #p-45460451-a5a3-408c-b947-0116a90bb97c #p-78d1cc0d-2b24-47cf-97fa-665667e6165c #p-cf7ff3f5-f621-48bc-84ea-f788f9cb2859 #p-1da80fb4-1a5d-4ed4-986c-ece5a8f3b110" n="63.01" ana="#action-exit" xml:id="sd1192.01">Exit.</stage>
           <stage type="entrance" who="#p-3531b913-682b-4613-a1d5-52189a90cc06 #p-1c90b949-c5b8-4b51-854e-c42feca0684b #p-e095f8a0-2445-494a-a5de-50edd3fdfd72 #p-430018b0-06f8-4c18-848e-9e8284ba8b14 #p-fb78238f-6de4-4f04-8ca7-71e6f7c5773c #p-83ba65b7-4049-49ba-b59e-ba5effbd19e5 #p-45460451-a5a3-408c-b947-0116a90bb97c #p-78d1cc0d-2b24-47cf-97fa-665667e6165c" n="63.02" ana="#action-enter" xml:id="sd1192.02">Enter the Senators with other Lords again.</stage>
           <sp who="#p-fb78238f-6de4-4f04-8ca7-71e6f7c5773c">
             <speaker>1. LORD.</speaker>
@@ -5011,7 +5014,7 @@
             <l n="29" xml:id="l1849">Which argues a great sickness in his judgment</l>
             <l n="30" xml:id="l1850">That makes it.</l>
           </sp>
-          <stage type="entrance" who="#p-c9df550c-840d-45a4-aa50-39b533445fc0" n="30.01" ana="#action-enter" xml:id="sd1850.01">Enter Timon from his cave.</stage>
+          <stage type="business" who="#p-c9df550c-840d-45a4-aa50-39b533445fc0" n="30.01" ana="#action-action" xml:id="sd1850.01">Enter Timon from his cave.</stage>
           <sp who="#p-c9df550c-840d-45a4-aa50-39b533445fc0">
             <speaker>TIM.</speaker>
             <stage type="delivery" who="#p-c9df550c-840d-45a4-aa50-39b533445fc0" n="30.02" ana="#action-aside" xml:id="sd1850.02">Aside.</stage>
@@ -5501,7 +5504,7 @@
             <speaker>SOLD.</speaker>
             <l n="1" xml:id="l2095">By all description this should be the place.</l>
             <l n="2" xml:id="l2096">Who’s here? Speak ho! No answer? What is this?</l>
-            <stage type="delivery business" who="#p-112a4dc4-05c0-4465-99c0-38169501d25a #p-c9df550c-840d-45a4-aa50-39b533445fc0" n="2.01" ana="#action-read #action-death" xml:id="sd2096.01">Reads.</stage>
+            <stage type="delivery business" who="#p-112a4dc4-05c0-4465-99c0-38169501d25a #p-c9df550c-840d-45a4-aa50-39b533445fc0" n="2.01" ana="#action-read #action-death #offstage" xml:id="sd2096.01">Reads.</stage>
             <l n="3" ana="#rhyme" xml:id="l2097">
           <q type="read">“Timon is dead, who hath outstretch’d his span:</q>
         </l>

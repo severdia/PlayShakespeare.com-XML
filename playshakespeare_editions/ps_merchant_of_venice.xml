@@ -18,9 +18,9 @@
     <title type="translated" xml:lang="it">Il mercante di Venezia</title>
     <title type="translated" xml:lang="ja">ヴェニスの商人</title>
     <title type="translated" xml:lang="lv">Venēcijas tirgotājs</title>
-    <title type="translated" xml:lang="pt">Botelho, o mouro de Venezia</title>
+    <title type="translated" xml:lang="pt">O Mercador de Veneza</title>
     <title type="translated" xml:lang="sr">Mletački trgovac</title>
-    <title type="translated" xml:lang="sk">Kupec benátský</title>
+    <title type="translated" xml:lang="sk">Benátsky kupec</title>
     <title type="translated" xml:lang="sw">Mfanyabiashara wa Venice</title>
     <title type="translated" xml:lang="es">El mercader de Venecia</title>
     <title type="translated" xml:lang="uk">Венеційський купець</title>
@@ -33,13 +33,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="The Merchant of Venice">
@@ -161,9 +161,9 @@
       <scenelocation>Venice. A street.</scenelocation>
       <scenepersonae>
         <scenepersona short="ANT.">Antonio</scenepersona>
+        <scenepersona short="BASS.">Bassanio</scenepersona>
         <scenepersona short="SAL.">Salerio</scenepersona>
         <scenepersona short="SOL.">Solanio</scenepersona>
-        <scenepersona short="BASS.">Bassanio</scenepersona>
         <scenepersona short="LOR.">Lorenzo</scenepersona>
         <scenepersona short="GRA.">Gratiano</scenepersona>
       </scenepersonae>
@@ -1006,16 +1006,16 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Belmont. A room in Portia&#8217;s house.</scenelocation>
       <scenepersonae>
-        <scenepersona short="MOR.">Prince of Morocco</scenepersona>
-        <scenepersona short="FOLLOWERS.">Followers</scenepersona>
         <scenepersona short="POR.">Portia</scenepersona>
+        <scenepersona short="MOR.">Prince of Morocco</scenepersona>
         <scenepersona short="NER.">Nerissa</scenepersona>
+        <scenepersona short="FOLLOWERS.">Followers</scenepersona>
       </scenepersonae>
       <stage sgn="383.02" sn="0.01">
         <dir>Flourish cornets. Enter the Prince of Morocco, a tawny Moor, all in white, and three or four Followers accordingly, with Portia, Nerissa, and their Train.</dir>
         <action type="enter">
           <actor>MOR.</actor>
-          <actor>Followers</actor>
+          <actor>FOLLOWERS.</actor>
           <actor>POR.</actor>
           <actor>NER.</actor>
         </action>
@@ -1096,7 +1096,7 @@
 	</action>
         <action type="exit">
           <actor>MOR.</actor>
-          <actor>Followers</actor>
+          <actor>FOLLOWERS.</actor>
           <actor>POR.</actor>
           <actor>NER.</actor>
         </action>
@@ -1106,12 +1106,12 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>Venice. A street.</scenelocation>
       <scenepersonae>
+        <scenepersona short="BASS.">Bassanio</scenepersona>
         <scenepersona short="LAUN.">Launcelot Gobbo</scenepersona>
         <scenepersona short="GOB.">Old Gobbo</scenepersona>
-        <scenepersona short="BASS.">Bassanio</scenepersona>
-        <scenepersona short="FOLLOWERS.">Followers</scenepersona>
-        <scenepersona short="LEON.">Leonardo</scenepersona>
         <scenepersona short="GRA.">Gratiano</scenepersona>
+        <scenepersona short="LEON.">Leonardo</scenepersona>
+        <scenepersona short="FOLLOWERS.">Followers</scenepersona>
       </scenepersonae>
       <stage sgn="432.02" sn="0.01">
         <dir>Enter the Clown Launcelot Gobbo alone.</dir>
@@ -1258,7 +1258,7 @@
         <action type="enter">
           <actor>BASS.</actor>
           <actor>LEON.</actor>
-          <actor>Followers</actor>
+          <actor>FOLLOWERS.</actor>
         </action>
       </stage>
       <sp>
@@ -1268,7 +1268,7 @@
       <stage sgn="461.01" sn="29.01">
         <dir>Exit one of his men.</dir>
         <action type="exit">
-          <actor>Followers</actor>
+          <actor>FOLLOWERS.</actor>
         </action>
       </stage>
       <sp>
@@ -1806,11 +1806,11 @@
       <scenetitle>Scene 6</scenetitle>
       <scenelocation>Venice. Before Shylock&#8217;s house.</scenelocation>
       <scenepersonae>
+        <scenepersona short="ANT.">Antonio</scenepersona>
         <scenepersona short="GRA.">Gratiano</scenepersona>
         <scenepersona short="SAL.">Salerio</scenepersona>
         <scenepersona short="LOR.">Lorenzo</scenepersona>
         <scenepersona short="JES.">Jessica</scenepersona>
-        <scenepersona short="ANT.">Antonio</scenepersona>
       </scenepersonae>
       <stage sgn="636.02" sn="0.01">
         <dir>Enter two of the masquers, Gratiano and Salerio.</dir>
@@ -2278,17 +2278,17 @@
       <scenetitle>Scene 9</scenetitle>
       <scenelocation>Belmont. A room in Portia&#8217;s house.</scenelocation>
       <scenepersonae>
-        <scenepersona short="NER.">Nerissa</scenepersona>
-        <scenepersona short="SERVITOR.">Servitor</scenepersona>
-        <scenepersona short="AR.">Prince of Arragon</scenepersona>
         <scenepersona short="POR.">Portia</scenepersona>
+        <scenepersona short="NER.">Nerissa</scenepersona>
+        <scenepersona short="AR.">Prince of Arragon</scenepersona>
         <scenepersona short="STEPH.">Stephano</scenepersona>
+        <scenepersona short="SERVITOR.">Servitor</scenepersona>
       </scenepersonae>
       <stage sgn="841.02" sn="0.01">
         <dir>Enter Nerissa and a servant.</dir>
         <action type="enter">
           <actor>NER.</actor>
-          <actor>Servitor</actor>
+          <actor>SERVITOR.</actor>
         </action>
       </stage>
       <sp>
@@ -2522,7 +2522,7 @@
         <dir>Exeunt.</dir>
         <action type="exit">
           <actor>NER.</actor>
-          <actor>Servitor</actor>
+          <actor>SERVITOR.</actor>
           <actor>POR.</actor>
           <actor>STEPH.</actor>
         </action>
@@ -2535,9 +2535,9 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Venice. A street.</scenelocation>
       <scenepersonae>
+        <scenepersona short="SHY.">Shylock</scenepersona>
         <scenepersona short="SOL.">Solanio</scenepersona>
         <scenepersona short="SAL.">Salerio</scenepersona>
-        <scenepersona short="SHY.">Shylock</scenepersona>
         <scenepersona short="ANT. SERV.">Antonio&#8217;s Servant</scenepersona>
         <scenepersona short="TUB.">Tubal</scenepersona>
       </scenepersonae>
@@ -2855,14 +2855,16 @@
       </sp>
       <stage sgn="1048.01" sn="62.01">
         <dir>Here music.</dir>
-        <action type="song">
+        <action type="sound">
 	</action>
       </stage>
       <stage sgn="1048.02" sn="62.02">
         <dir>A song, the whilst Bassanio comments on the caskets to himself.</dir>
         <action type="song">
-          <actor>BASS.</actor>
           <actor>SING.</actor>
+        </action>
+        <action type="speak">
+          <actor>BASS.</actor>
         </action>
       </stage>
       <sp>
@@ -3334,8 +3336,8 @@
       <scenelocation>Venice. A street.</scenelocation>
       <scenepersonae>
         <scenepersona short="SHY.">Shylock</scenepersona>
-        <scenepersona short="SOL.">Solanio</scenepersona>
         <scenepersona short="ANT.">Antonio</scenepersona>
+        <scenepersona short="SOL.">Solanio</scenepersona>
         <scenepersona short="JAIL.">Jailer</scenepersona>
       </scenepersonae>
       <stage sgn="1312.02" sn="0.01">
@@ -3769,21 +3771,21 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Venice. A court of justice.</scenelocation>
       <scenepersonae>
-        <scenepersona short="DUKE.">Duke</scenepersona>
-        <scenepersona short="MAGNIFICOES.">Magnificoes</scenepersona>
         <scenepersona short="ANT.">Antonio</scenepersona>
         <scenepersona short="BASS.">Bassanio</scenepersona>
+        <scenepersona short="SHY.">Shylock</scenepersona>
+        <scenepersona short="POR." alias="BAL.">Portia</scenepersona>
+        <scenepersona short="DUKE.">Duke</scenepersona>
         <scenepersona short="SAL.">Salerio</scenepersona>
         <scenepersona short="GRA.">Gratiano</scenepersona>
-        <scenepersona short="SHY.">Shylock</scenepersona>
         <scenepersona short="NER." alias="CLERK.">Nerissa</scenepersona>
-        <scenepersona short="POR." alias="BAL.">Portia</scenepersona>
+        <scenepersona short="MAGNIFICOES.">Magnificoes</scenepersona>
       </scenepersonae>
       <stage sgn="1486.02" sn="0.01">
         <dir>Enter the Duke, the Magnificoes, Antonio, Bassanio, Salerio, and Gratiano with others.</dir>
         <action type="enter">
           <actor>DUKE.</actor>
-          <actor>Magnificoes</actor>
+          <actor>MAGNIFICOES.</actor>
           <actor>ANT.</actor>
           <actor>BASS.</actor>
           <actor>SAL.</actor>
@@ -4613,7 +4615,7 @@
         <dir>Exeunt Duke and his Train.</dir>
         <action type="exit">
           <actor>DUKE.</actor>
-          <actor>Magnificoes</actor>
+          <actor>MAGNIFICOES.</actor>
         </action>
       </stage>
       <sp>
@@ -4752,12 +4754,12 @@
       <stage sgn="1944.02" sn="0.01">
         <dir>Enter Portia and Nerissa disguised as before.</dir>
         <action type="enter">
-          <actor>POR.</actor>
-          <actor>NER.</actor>
+          <actor alias="BAL.">POR.</actor>
+          <actor alias="CLERK.">NER.</actor>
         </action>
       </stage>
       <sp>
-        <speaker long="Portia">POR.</speaker>
+        <speaker long="Portia (as Balthazar)" alias="BAL.">POR.</speaker>
         <l gn="1945" n="1" form="verse">Inquire the Jew&#8217;s house out, give him this deed,</l>
         <l gn="1946" n="2" form="verse">And let him sign it. We&#8217;ll away tonight,</l>
         <l gn="1947" n="3" form="verse">And be a day before our husbands home.</l>
@@ -4777,7 +4779,7 @@
         <l gn="1952" n="8" form="verse">Your company at dinner.</l>
       </sp>
       <sp>
-        <speaker long="Portia">POR.</speaker>
+        <speaker long="Portia (as Balthazar)" alias="BAL.">POR.</speaker>
         <l gn="1953" n="8" form="verse" rend="indent(5)">That cannot be.</l>
         <l gn="1954" n="9" form="verse">His ring I do accept most thankfully,</l>
         <l gn="1955" n="10" form="verse">And so I pray you tell him; furthermore,</l>
@@ -4788,25 +4790,25 @@
         <l gn="1957" n="12" form="verse">That will I do.</l>
       </sp>
       <sp>
-        <speaker long="Nerissa">NER.</speaker>
+        <speaker long="Nerissa (as Lawyer&#8217;s Clerk)" alias="CLERK.">NER.</speaker>
         <l gn="1958" n="12" form="verse" rend="indent(3)">Sir, I would speak with you.</l>
         <stage sgn="1958.01" sn="12.01">
           <dir>Aside to Portia.</dir>
           <action type="aside">
-            <actor>NER.</actor>
-            <recipient>POR.</recipient>
+            <actor alias="CLERK.">NER.</actor>
+            <recipient alias="BAL.">POR.</recipient>
           </action>
         </stage>
         <l gn="1959" n="13" form="verse">I&#8217;ll see if I can get my husband&#8217;s ring,</l>
         <l gn="1960" n="14" form="verse">Which I did make him swear to keep forever.</l>
       </sp>
       <sp>
-        <speaker long="Portia">POR.</speaker>
+        <speaker long="Portia (as Balthazar)" alias="BAL.">POR.</speaker>
         <stage sgn="1960.01" sn="14.01">
           <dir>Aside to Nerissa.</dir>
           <action type="aside">
-            <actor>POR.</actor>
-            <recipient>NER.</recipient>
+            <actor alias="BAL.">POR.</actor>
+            <recipient alias="CLERK.">NER.</recipient>
           </action>
         </stage>
         <l gn="1961" n="15" form="verse">Thou mayst, I warrant. We shall have old swearing</l>
@@ -4815,14 +4817,14 @@
         <l gn="1964" n="18" form="verse">Away, make haste. Thou know&#8217;st where I will tarry.</l>
       </sp>
       <sp>
-        <speaker long="Nerissa">NER.</speaker>
+        <speaker long="Nerissa (as Lawyer&#8217;s Clerk)" alias="CLERK.">NER.</speaker>
         <l gn="1965" n="19" form="verse">Come, good sir, will you show me to this house?</l>
       </sp>
       <stage sgn="1965.01" sn="19.01">
         <dir>Exeunt.</dir>
         <action type="exit">
-          <actor>POR.</actor>
-          <actor>NER.</actor>
+          <actor alias="BAL.">POR.</actor>
+          <actor alias="CLERK.">NER.</actor>
           <actor>GRA.</actor>
         </action>
       </stage>
@@ -4834,16 +4836,16 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Belmont. Outside Portia&#8217;s house.</scenelocation>
       <scenepersonae>
-        <scenepersona short="LOR.">Lorenzo</scenepersona>
-        <scenepersona short="JES.">Jessica</scenepersona>
-        <scenepersona short="STEPH.">Stephano</scenepersona>
-        <scenepersona short="LAUN.">Launcelot</scenepersona>
-        <scenepersona short="MUSICIANS.">Musicians</scenepersona>
         <scenepersona short="POR.">Portia</scenepersona>
-        <scenepersona short="NER.">Nerissa</scenepersona>
         <scenepersona short="BASS.">Bassanio</scenepersona>
         <scenepersona short="ANT.">Antonio</scenepersona>
+        <scenepersona short="LOR.">Lorenzo</scenepersona>
+        <scenepersona short="JES.">Jessica</scenepersona>
+        <scenepersona short="LAUN.">Launcelot</scenepersona>
+        <scenepersona short="NER.">Nerissa</scenepersona>
         <scenepersona short="GRA.">Gratiano</scenepersona>
+        <scenepersona short="STEPH.">Stephano</scenepersona>
+        <scenepersona short="MUSICIANS.">Musicians</scenepersona>
         <scenepersona short="FOLLOWERS.">Followers</scenepersona>
       </scenepersonae>
       <stage sgn="1965.02" sn="0.01">
@@ -5017,7 +5019,7 @@
         <stage sgn="2034.01" sn="62.01">
           <dir>Enter Musicians.</dir>
           <action type="enter">
-            <actor>Musicians</actor>
+            <actor>MUSICIANS.</actor>
           </action>
         </stage>
         <l gn="2035" n="63" form="verse">Come ho, and wake Diana with a hymn,</l>
@@ -5026,8 +5028,8 @@
       </sp>
       <stage sgn="2037.01" sn="65.01">
         <dir>Play Music.</dir>
-        <action type="song">
-          <actor>Musicians</actor>
+        <action type="sound">
+          <actor>MUSICIANS.</actor>
         </action>
       </stage>
       <sp>
@@ -5108,8 +5110,8 @@
       </sp>
       <stage sgn="2079.01" sn="107.01">
         <dir>Music ceases.</dir>
-        <action type="song">
-          <actor>Musicians</actor>
+        <action type="sound">
+          <actor>MUSICIANS.</actor>
         </action>
       </stage>
       <sp>
@@ -5167,7 +5169,7 @@
           <actor>BASS.</actor>
           <actor>ANT.</actor>
           <actor>GRA.</actor>
-          <actor>Followers</actor>
+          <actor>FOLLOWERS.</actor>
         </action>
       </stage>
       <sp>
@@ -5527,13 +5529,13 @@
         <action type="exit">
           <actor>LOR.</actor>
           <actor>JES.</actor>
-          <actor>Musicians</actor>
+          <actor>MUSICIANS.</actor>
           <actor>POR.</actor>
           <actor>NER.</actor>
           <actor>BASS.</actor>
           <actor>ANT.</actor>
           <actor>GRA.</actor>
-          <actor>Followers</actor>
+          <actor>FOLLOWERS.</actor>
         </action>
       </stage>
     </scene>

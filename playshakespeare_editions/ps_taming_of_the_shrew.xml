@@ -7,10 +7,10 @@
     <title type="abbr">TS</title>
     <title type="translated" xml:lang="ar">ترويض النمرة</title>
     <title type="translated" xml:lang="zh">驯悍记</title>
-    <title type="translated" xml:lang="cs">Zkroceni zl&#233; zeny</title>
+    <title type="translated" xml:lang="cs">Zkrocení zlé ženy</title>
     <title type="translated" xml:lang="da">Trold kan tæmmes</title>
     <title type="translated" xml:lang="nl">Het temmen van de feeks</title>
-    <title type="translated" xml:lang="fr">La M&#233;gère apprivois&#233;e</title>
+    <title type="translated" xml:lang="fr">La Mégère apprivoisée</title>
     <title type="translated" xml:lang="de">Der Widerspenstigen Zähmung</title>
     <title type="translated" xml:lang="el">Το Ημέρωμα της Στρίγγλας</title>
     <title type="translated" xml:lang="hi">ज़िद्दी औरत का वश में करना</title>
@@ -33,13 +33,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="Taming of the Shrew">
@@ -188,6 +188,9 @@
     </castItem>
     <castItem gender="male" id="1830c9ea-6a26-4c34-a202-86ddbc0776a8">
       <role short="PET.">Peter</role>
+      <persaliases>
+        <role short="ALL SERV.">All Servants</role>
+      </persaliases>
       <roleDesc>Peter is a servant at Petruchio&#8217;s house, who serves at table.</roleDesc>
     </castItem>
     <castItem gender="male" id="42a8cc08-a8df-4717-94f7-fbbd08641b6b">
@@ -256,9 +259,9 @@
       <scenelocation>Before an alehouse on a heath.</scenelocation>
       <scenepersonae>
         <scenepersona short="SLY.">Christopher Sly</scenepersona>
+        <scenepersona short="LORD.">Lord</scenepersona>
         <scenepersona short="1. SERV.">First Servingman</scenepersona>
         <scenepersona short="HOST.">Hostess</scenepersona>
-        <scenepersona short="LORD.">Lord</scenepersona>
         <scenepersona short="1. HUN.">First Huntsman</scenepersona>
         <scenepersona short="2. HUN.">Second Huntsman</scenepersona>
         <scenepersona short="1. PLAY.">First Player</scenepersona>
@@ -508,7 +511,9 @@
         <stage sgn="97.01" sn="97.01">
           <dir>Exit one with the Players.</dir>
           <action type="exit">
+            <actor>2. HUN.</actor>
             <actor>1. PLAY.</actor>
+            <actor>2. PLAY.</actor>
           </action>
         </stage>
         <l gn="98" n="98" form="verse">Sirrah, go you to Barthol&#8217;mew my page,</l>
@@ -556,8 +561,6 @@
         <dir>Exeunt.</dir>
         <action type="exit">
           <actor>1. HUN.</actor>
-          <actor>2. HUN.</actor>
-          <actor>2. PLAY.</actor>
           <actor>LORD.</actor>
         </action>
       </stage>
@@ -567,10 +570,10 @@
       <scenelocation>A bedchamber in the Lord&#8217;s house.</scenelocation>
       <scenepersonae>
         <scenepersona short="SLY.">Sly</scenepersona>
+        <scenepersona short="LORD.">Lord</scenepersona>
         <scenepersona short="1. SERV.">First Servant</scenepersona>
         <scenepersona short="2. SERV.">Second Servant</scenepersona>
         <scenepersona short="3. SERV.">Third Servant</scenepersona>
-        <scenepersona short="LORD.">Lord</scenepersona>
         <scenepersona short="PAGE.">Page (Bartholomew)</scenepersona>
         <scenepersona short="MESS.">Messenger</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
@@ -636,7 +639,7 @@
         <l gn="151" n="20" form="verse">Wilt thou have music? Hark, Apollo plays,</l>
         <stage sgn="151.01" sn="20.01">
           <dir>Music.</dir>
-          <action type="song">
+          <action type="sound">
 	</action>
         </stage>
         <l gn="152" n="21" form="verse">And twenty caged nightingales do sing.</l>
@@ -749,7 +752,7 @@
         <dir>Enter the Page as a lady, with Attendants.</dir>
         <action type="enter">
           <actor>PAGE.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -876,7 +879,7 @@
           <actor>2. SERV.</actor>
           <actor>3. SERV.</actor>
           <actor>PAGE.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
         <action type="exit">
           <actor>SLY.</actor>
@@ -885,7 +888,7 @@
           <actor>2. SERV.</actor>
           <actor>3. SERV.</actor>
           <actor>PAGE.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
     </prologue>
@@ -893,19 +896,19 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Padua. A public square.</scenelocation>
       <scenepersonae>
-        <scenepersona short="LUC.">Lucentio</scenepersona>
         <scenepersona short="TRA.">Tranio</scenepersona>
-        <scenepersona short="BAP.">Baptista</scenepersona>
         <scenepersona short="KATH.">Katherina</scenepersona>
+        <scenepersona short="LUC.">Lucentio</scenepersona>
+        <scenepersona short="BAP.">Baptista</scenepersona>
         <scenepersona short="BIAN.">Bianca</scenepersona>
         <scenepersona short="GRE.">Gremio</scenepersona>
         <scenepersona short="HOR.">Hortensio</scenepersona>
         <scenepersona short="BION.">Biondello</scenepersona>
+        <scenepersona short="SLY.">Sly</scenepersona>
+        <scenepersona short="LORD.">Lord</scenepersona>
         <scenepersona short="1. SERV.">First Servingman</scenepersona>
         <scenepersona short="2. SERV.">Second Servingman</scenepersona>
         <scenepersona short="3. SERV.">Third Servingman</scenepersona>
-        <scenepersona short="SLY.">Sly</scenepersona>
-        <scenepersona short="LORD.">Lord</scenepersona>
         <scenepersona short="PAGE.">Page (Bartholomew)</scenepersona>
       </scenepersonae>
       <stage sgn="254.02" sn="0.01">
@@ -1426,11 +1429,11 @@
       <scenelocation>Padua. Before Hortensio&#8217;s house.</scenelocation>
       <scenepersonae>
         <scenepersona short="PETR.">Petruchio</scenepersona>
+        <scenepersona short="TRA." alias="LUCE.">Tranio</scenepersona>
         <scenepersona short="GRU.">Grumio</scenepersona>
         <scenepersona short="HOR.">Hortensio</scenepersona>
         <scenepersona short="GRE.">Gremio</scenepersona>
         <scenepersona short="LUC." alias="CAMB.">Lucentio</scenepersona>
-        <scenepersona short="TRA." alias="LUCE.">Tranio</scenepersona>
         <scenepersona short="BION.">Biondello</scenepersona>
       </scenepersonae>
       <stage sgn="477.02" sn="0.01">
@@ -1697,7 +1700,7 @@
         <l gn="598" n="121" form="verse">To whom they go to. What will you read to her?</l>
       </sp>
       <sp>
-        <speaker long="Lucentio" alias="CAMB.">LUC.</speaker>
+        <speaker long="Lucentio (as Cambio)" alias="CAMB.">LUC.</speaker>
         <l gn="599" n="122" form="verse">What e&#8217;er I read to her, I&#8217;ll plead for you</l>
         <l gn="600" n="123" form="verse">As for my patron, stand you so assur&#8217;d,</l>
         <l gn="601" n="124" form="verse">As firmly as yourself were still in place,</l>
@@ -1876,11 +1879,11 @@
         <l gn="674" n="194" form="rhyme">I love no chiders, sir. Biondello, let&#8217;s away.</l>
       </sp>
       <sp>
-        <speaker long="Lucentio">LUC.</speaker>
+        <speaker long="Lucentio (as Cambio)" alias="CAMB.">LUC.</speaker>
         <stage sgn="674.01" sn="194.01">
           <dir>Aside.</dir>
           <action type="aside">
-            <actor>LUC.</actor>
+            <actor alias="CAMB.">LUC.</actor>
           </action>
         </stage>
         <l gn="675" n="195" form="verse">Well begun, Tranio.</l>
@@ -1938,7 +1941,7 @@
         <l gn="697" n="214" form="verse">What, this gentleman will out-talk us all.</l>
       </sp>
       <sp>
-        <speaker long="Lucentio" alias="CAMB.">LUC.</speaker>
+        <speaker long="Lucentio (as Cambio)" alias="CAMB.">LUC.</speaker>
         <l gn="698" n="215" form="verse">Sir, give him head, I know he&#8217;ll prove a jade.</l>
       </sp>
       <sp>
@@ -2014,7 +2017,7 @@
           <actor>GRU.</actor>
           <actor>HOR.</actor>
           <actor>GRE.</actor>
-          <actor>LUC.</actor>
+          <actor alias="CAMB.">LUC.</actor>
           <actor>TRA.</actor>
           <actor>BION.</actor>
         </action>
@@ -2028,13 +2031,13 @@
       <scenelocation>Padua. A room in Baptista Minola&#8217;s house.</scenelocation>
       <scenepersonae>
         <scenepersona short="KATH.">Katherina</scenepersona>
+        <scenepersona short="PETR.">Petruchio</scenepersona>
+        <scenepersona short="TRA." alias="LUCE.">Tranio</scenepersona>
         <scenepersona short="BIAN.">Bianca</scenepersona>
         <scenepersona short="BAP.">Baptista</scenepersona>
         <scenepersona short="GRE.">Gremio</scenepersona>
-        <scenepersona short="LUC.">Lucentio</scenepersona>
-        <scenepersona short="PETR.">Petruchio</scenepersona>
+        <scenepersona short="LUC." alias="CAMB.">Lucentio</scenepersona>
         <scenepersona short="HOR." alias="LITIO.">Hortensio</scenepersona>
-        <scenepersona short="TRA." alias="LUCE.">Tranio</scenepersona>
         <scenepersona short="BION.">Biondello</scenepersona>
         <scenepersona short="BAP. SERV.">Baptista&#8217;s Servant</scenepersona>
       </scenepersonae>
@@ -2158,7 +2161,7 @@
         <dir>Enter Gremio, Lucentio in the habit of a mean man, Petruchio with Hortensio as a musician Litio, and Tranio as Lucentio with his boy Biondello bearing a lute and books.</dir>
         <action type="enter">
           <actor>GRE.</actor>
-          <actor>LUC.</actor>
+          <actor alias="CAMB.">LUC.</actor>
           <actor>PETR.</actor>
           <actor alias="LITIO.">HOR.</actor>
           <actor>TRA.</actor>
@@ -2255,7 +2258,7 @@
           <dir>Presenting Lucentio.</dir>
           <action type="action">
             <actor>GRE.</actor>
-            <recipient>LUC.</recipient>
+            <recipient alias="CAMB.">LUC.</recipient>
           </action>
         </stage>
         <l gn="807" n="76" form="prose">that hath been long studying at Rheims, as cunning in Greek, Latin, and other languages, as the other in music and mathematics. His name is Cambio; pray accept his service.</l>
@@ -2317,7 +2320,7 @@
           <dir>Exit Baptista&#8217;s Servant with Lucentio and Hortensio, Biondello following.</dir>
           <action type="exit">
             <actor>BAP. SERV.</actor>
-            <actor>LUC.</actor>
+            <actor alias="CAMB.">LUC.</actor>
             <actor alias="LITIO.">HOR.</actor>
             <actor>BION.</actor>
           </action>
@@ -3022,7 +3025,7 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Padua. Baptista&#8217;s house.</scenelocation>
       <scenepersonae>
-        <scenepersona short="LUC.">Lucentio</scenepersona>
+        <scenepersona short="LUC." alias="CAMB.">Lucentio</scenepersona>
         <scenepersona short="HOR." alias="LITIO.">Hortensio</scenepersona>
         <scenepersona short="BIAN.">Bianca</scenepersona>
         <scenepersona short="BAP. MESS.">Baptista&#8217;s Messenger</scenepersona>
@@ -3030,7 +3033,7 @@
       <stage sgn="1139.02" sn="0.01">
         <dir>Enter Lucentio as Cambio, Hortensio as Litio, and Bianca.</dir>
         <action type="enter">
-          <actor>LUC.</actor>
+          <actor alias="CAMB.">LUC.</actor>
           <actor>HOR.</actor>
           <actor>BIAN.</actor>
         </action>
@@ -3177,7 +3180,7 @@
         <stage sgn="1191.01" sn="51.01">
           <dir>Aside.</dir>
           <action type="aside">
-            <actor>LUC.</actor>
+            <actor alias="CAMB.">LUC.</actor>
           </action>
         </stage>
         <l gn="1192" n="52" form="verse">And watch withal, for but I be deceiv&#8217;d,</l>
@@ -3261,7 +3264,7 @@
       <stage sgn="1216.01" sn="76.01">
         <dir>Exit.</dir>
         <action type="exit">
-          <actor>LUC.</actor>
+          <actor alias="CAMB.">LUC.</actor>
         </action>
       </stage>
       <sp>
@@ -3284,17 +3287,17 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>Padua. Before Baptista&#8217;s house.</scenelocation>
       <scenepersonae>
-        <scenepersona short="BAP.">Baptista</scenepersona>
-        <scenepersona short="GRE.">Gremio</scenepersona>
         <scenepersona short="TRA." alias="LUCE.">Tranio</scenepersona>
         <scenepersona short="KATH.">Katherina</scenepersona>
+        <scenepersona short="PETR.">Petruchio</scenepersona>
+        <scenepersona short="BAP.">Baptista</scenepersona>
+        <scenepersona short="GRE.">Gremio</scenepersona>
         <scenepersona short="BIAN.">Bianca</scenepersona>
         <scenepersona short="LUC." alias="CAMB.">Lucentio</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
         <scenepersona short="BION.">Biondello</scenepersona>
-        <scenepersona short="PETR.">Petruchio</scenepersona>
         <scenepersona short="GRU.">Grumio</scenepersona>
-        <scenepersona short="HOR.">Hortensio</scenepersona>
+        <scenepersona short="HOR." alias="LITIO.">Hortensio</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="1222.02" sn="0.01">
         <dir>Enter Baptista, Gremio, Tranio as Lucentio, Katherine, Bianca, Lucentio as Cambio, and others, attendants.</dir>
@@ -3304,8 +3307,8 @@
           <actor>TRA.</actor>
           <actor>KATH.</actor>
           <actor>BIAN.</actor>
-          <actor>LUC.</actor>
-          <actor>Attendants</actor>
+          <actor alias="CAMB.">LUC.</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -3579,7 +3582,7 @@
         <action type="exit">
           <actor>BAP.</actor>
           <actor>GRE.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -3596,7 +3599,7 @@
         <l gn="1331" n="109" form="verse">And marry sweet Bianca with consent.</l>
       </sp>
       <sp>
-        <speaker long="Lucentio" alias="CAMB.">LUC.</speaker>
+        <speaker long="Lucentio (as Cambio)" alias="CAMB.">LUC.</speaker>
         <l gn="1332" n="110" form="verse">Were it not that my fellow schoolmaster</l>
         <l gn="1333" n="111" form="verse">Doth watch Bianca&#8217;s steps so narrowly,</l>
         <l gn="1334" n="112" form="verse">&#8217;Twere good methinks to steal our marriage,</l>
@@ -3683,7 +3686,7 @@
       </sp>
       <stage sgn="1377.01" sn="155.01">
         <dir>Music plays.</dir>
-        <action type="song">
+        <action type="sound">
 	</action>
       </stage>
       <stage sgn="1377.02" sn="155.02">
@@ -3692,7 +3695,7 @@
           <actor>PETR.</actor>
           <actor>KATH.</actor>
           <actor>BIAN.</actor>
-          <actor>HOR.</actor>
+          <actor alias="LITIO.">HOR.</actor>
           <actor>BAP.</actor>
           <actor>GRU.</actor>
         </action>
@@ -3837,7 +3840,7 @@
         <l gn="1439" n="214" form="verse">Of all mad matches never was the like.</l>
       </sp>
       <sp>
-        <speaker long="Lucentio" alias="CAMB.">LUC.</speaker>
+        <speaker long="Lucentio (as Cambio)" alias="CAMB.">LUC.</speaker>
         <l gn="1440" n="215" form="verse">Mistress, what&#8217;s your opinion of your sister?</l>
       </sp>
       <sp>
@@ -3868,11 +3871,11 @@
         <dir>Exeunt.</dir>
         <action type="exit">
           <actor>TRA.</actor>
-          <actor>LUC.</actor>
+          <actor alias="CAMB.">LUC.</actor>
           <actor>BION.</actor>
           <actor>GRE.</actor>
           <actor>BIAN.</actor>
-          <actor>HOR.</actor>
+          <actor alias="LITIO.">HOR.</actor>
           <actor>BAP.</actor>
         </action>
       </stage>
@@ -3884,6 +3887,8 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Petruchio&#8217;s country house.</scenelocation>
       <scenepersonae>
+        <scenepersona short="PETR.">Petruchio</scenepersona>
+        <scenepersona short="KATH.">Katherina</scenepersona>
         <scenepersona short="GRU.">Grumio</scenepersona>
         <scenepersona short="CURT.">Curtis</scenepersona>
         <scenepersona short="JOS.">Joseph</scenepersona>
@@ -3891,8 +3896,6 @@
         <scenepersona short="PET.">Peter</scenepersona>
         <scenepersona short="PHIL.">Philip</scenepersona>
         <scenepersona short="NICH.">Nicholas</scenepersona>
-        <scenepersona short="PETR.">Petruchio</scenepersona>
-        <scenepersona short="KATH.">Katherina</scenepersona>
       </scenepersonae>
       <stage sgn="1449.02" sn="0.01">
         <dir>Enter Grumio.</dir>
@@ -4161,7 +4164,11 @@
         <stage sgn="1516.01" sn="67.01">
           <dir>Exeunt Servants.</dir>
           <action type="exit">
-            <actor>ALL SERV.</actor>
+            <actor>NATH.</actor>
+            <actor>PHIL.</actor>
+            <actor>JOS.</actor>
+            <actor>NICH.</actor>
+            <actor>PET.</actor>
             <actor>GRU.</actor>
             <actor>CURT.</actor>
           </action>
@@ -4267,7 +4274,11 @@
       <stage sgn="1547.01" sn="95.01">
         <dir>Exeunt Servants.</dir>
         <action type="exit">
-          <actor>ALL SERV.</actor>
+          <actor>NATH.</actor>
+          <actor>JOS.</actor>
+          <actor>PHIL.</actor>
+          <actor>NICH.</actor>
+          <actor>PET.</actor>
         </action>
       </stage>
       <sp>
@@ -4298,6 +4309,7 @@
         <dir>Enter Servants severally.</dir>
         <action type="enter">
           <actor>ALL SERV.</actor>
+          <actor>GRU.</actor>
         </action>
       </stage>
       <sp>
@@ -4330,6 +4342,7 @@
         <dir>Exeunt.</dir>
         <action type="exit">
           <actor>ALL SERV.</actor>
+          <actor>GRU.</actor>
           <actor>CURT.</actor>
         </action>
       </stage>
@@ -4398,7 +4411,7 @@
         <l gn="1593" n="3" form="verse">I tell you, sir, she bears me fair in hand.</l>
       </sp>
       <sp>
-        <speaker long="Hortensio" alias="LITIO.">HOR.</speaker>
+        <speaker long="Hortensio (as Litio)" alias="LITIO.">HOR.</speaker>
         <l gn="1594" n="4" form="verse">Sir, to satisfy you in what I have said,</l>
         <l gn="1595" n="5" form="verse">Stand by and mark the manner of his teaching.</l>
       </sp>
@@ -4417,7 +4430,7 @@
         </action>
       </stage>
       <sp>
-        <speaker long="Lucentio" alias="CAMB.">LUC.</speaker>
+        <speaker long="Lucentio (as Cambio)" alias="CAMB.">LUC.</speaker>
         <l gn="1596" n="6" form="verse">Now, mistress, profit you in what you read?</l>
       </sp>
       <sp>
@@ -4425,7 +4438,7 @@
         <l gn="1597" n="7" form="verse">What, master, read you? First resolve me that.</l>
       </sp>
       <sp>
-        <speaker long="Lucentio" alias="CAMB.">LUC.</speaker>
+        <speaker long="Lucentio (as Cambio)" alias="CAMB.">LUC.</speaker>
         <l gn="1598" n="8" form="verse">I read that I profess, the Art to Love.</l>
       </sp>
       <sp>
@@ -4433,7 +4446,7 @@
         <l gn="1599" n="9" form="verse">And may you prove, sir, master of your art!</l>
       </sp>
       <sp>
-        <speaker long="Lucentio" alias="CAMB.">LUC.</speaker>
+        <speaker long="Lucentio (as Cambio)" alias="CAMB.">LUC.</speaker>
         <l gn="1600" n="10" form="verse">While you, sweet dear, prove mistress of my heart!</l>
       </sp>
       <stage sgn="1600.01" sn="10.01">
@@ -4444,7 +4457,7 @@
         </action>
       </stage>
       <sp>
-        <speaker long="Hortensio" alias="LITIO.">HOR.</speaker>
+        <speaker long="Hortensio (as Litio)" alias="LITIO.">HOR.</speaker>
         <l gn="1601" n="11" form="verse">Quick proceeders, marry! Now tell me, I pray,</l>
         <l gn="1602" n="12" form="verse">You that durst swear that your mistress Bianca</l>
         <l gn="1603" n="13" form="verse">Lov&#8217;d none in the world so well as Lucentio.</l>
@@ -4455,7 +4468,7 @@
         <l gn="1605" n="15" form="verse">I tell thee, Litio, this is wonderful.</l>
       </sp>
       <sp>
-        <speaker long="Hortensio" alias="LITIO.">HOR.</speaker>
+        <speaker long="Hortensio (as Litio)" alias="LITIO.">HOR.</speaker>
         <l gn="1606" n="16" form="verse">Mistake no more, I am not Litio,</l>
         <l gn="1607" n="17" form="verse">Nor a musician, as I seem to be,</l>
         <l gn="1608" n="18" form="verse">But one that scorn to live in this disguise</l>
@@ -4473,7 +4486,7 @@
         <l gn="1616" n="26" form="verse">Forswear Bianca and her love forever.</l>
       </sp>
       <sp>
-        <speaker long="Hortensio" alias="LITIO.">HOR.</speaker>
+        <speaker long="Hortensio">HOR.</speaker>
         <l gn="1617" n="27" form="verse">See how they kiss and court! <foreign xml:lang="it">Signior</foreign> Lucentio,</l>
         <l gn="1618" n="28" form="verse">Here is my hand, and here I firmly vow</l>
         <l gn="1619" n="29" form="verse">Never to woo her more, but do forswear her</l>
@@ -4501,7 +4514,7 @@
       <stage sgn="1633.01" sn="43.01">
         <dir>Exit.</dir>
         <action type="exit">
-          <actor alias="LITIO.">HOR.</actor>
+          <actor>HOR.</actor>
         </action>
       </stage>
       <sp>
@@ -4520,7 +4533,7 @@
         <l gn="1639" n="49" form="verse">Mistress, we have.</l>
       </sp>
       <sp>
-        <speaker long="Lucentio" alias="CAMB.">LUC.</speaker>
+        <speaker long="Lucentio (as Cambio)" alias="CAMB.">LUC.</speaker>
         <l gn="1640" n="49" form="verse" rend="indent(4)">Then we are rid of Litio.</l>
       </sp>
       <sp>
@@ -4578,7 +4591,7 @@
         <l gn="1658" n="66" form="verse">In gait and countenance surely like a father.</l>
       </sp>
       <sp>
-        <speaker long="Lucentio" alias="CAMB.">LUC.</speaker>
+        <speaker long="Lucentio (as Cambio)" alias="CAMB.">LUC.</speaker>
         <l gn="1659" n="67" form="verse">And what of him, Tranio?</l>
       </sp>
       <sp>
@@ -4727,8 +4740,8 @@
       <scenelocation>A room in Petruchio&#8217;s house.</scenelocation>
       <scenepersonae>
         <scenepersona short="KATH.">Katherina</scenepersona>
-        <scenepersona short="GRU.">Grumio</scenepersona>
         <scenepersona short="PETR.">Petruchio</scenepersona>
+        <scenepersona short="GRU.">Grumio</scenepersona>
         <scenepersona short="HOR.">Hortensio</scenepersona>
         <scenepersona short="TAI.">Tailor</scenepersona>
         <scenepersona short="HAB.">Haberdasher</scenepersona>
@@ -5555,18 +5568,16 @@
         <scenepersona short="PETR.">Petruchio</scenepersona>
         <scenepersona short="KATH.">Kate</scenepersona>
         <scenepersona short="HOR.">Hortensio</scenepersona>
-        <scenepersona short="SERVANTS.">Servants</scenepersona>
         <scenepersona short="VIN.">Vincentio</scenepersona>
-        <scenepersona short="LORD.">Lord</scenepersona>
+        <scenepersona short="SERVANTS.">Servants</scenepersona>
       </scenepersonae>
       <stage sgn="1992.02" sn="0.01">
-        <dir>Enter Petruchio, Kate, Hortensio, Lord, and Servants.</dir>
+        <dir>Enter Petruchio, Kate, Hortensio, and Servants.</dir>
         <action type="enter">
           <actor>PETR.</actor>
           <actor>KATH.</actor>
           <actor>HOR.</actor>
-          <actor>LORD.</actor>
-          <actor>Servants</actor>
+          <actor>SERVANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -5689,7 +5700,7 @@
         <l gn="2044" n="51" form="verse">We shall be joyful of thy company.</l>
       </sp>
       <sp>
-        <speaker long="Lord">LORD.</speaker>
+        <speaker long="Vincentio">VIN.</speaker>
         <l gn="2045" n="52" form="verse">Fair sir, and you my merry mistress,</l>
         <l gn="2046" n="53" form="verse">That with your strange encounter much amaz&#8217;d me,</l>
         <l gn="2047" n="54" form="verse">My name is call&#8217;d Vincentio, my dwelling Pisa,</l>
@@ -5701,7 +5712,7 @@
         <l gn="2050" n="57" form="verse">What is his name?</l>
       </sp>
       <sp>
-        <speaker long="Lord">LORD.</speaker>
+        <speaker long="Vincentio">VIN.</speaker>
         <l gn="2051" n="57" form="verse" rend="indent(4)">Lucentio, gentle sir.</l>
       </sp>
       <sp>
@@ -5720,7 +5731,7 @@
         <l gn="2063" n="69" form="verse">Who will of thy arrival be full joyous.</l>
       </sp>
       <sp>
-        <speaker long="Lord">LORD.</speaker>
+        <speaker long="Vincentio">VIN.</speaker>
         <l gn="2064" n="70" form="verse">But is this true, or is it else your pleasure,</l>
         <l gn="2065" n="71" form="verse">Like pleasant travelers, to break a jest</l>
         <l gn="2066" n="72" form="verse">Upon the company you overtake?</l>
@@ -5739,8 +5750,7 @@
         <action type="exit">
           <actor>PETR.</actor>
           <actor>KATH.</actor>
-          <actor>LORD.</actor>
-          <actor>Servants</actor>
+          <actor>SERVANTS.</actor>
           <actor>VIN.</actor>
         </action>
       </stage>
@@ -5764,21 +5774,20 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Padua. Before Lucentio&#8217;s house.</scenelocation>
       <scenepersonae>
+        <scenepersona short="PETR.">Petruchio</scenepersona>
+        <scenepersona short="KATH.">Kate</scenepersona>
+        <scenepersona short="TRA." alias="LUCE.">Tranio</scenepersona>
         <scenepersona short="BION.">Biondello</scenepersona>
         <scenepersona short="LUC.">Lucentio</scenepersona>
         <scenepersona short="BIAN.">Bianca</scenepersona>
         <scenepersona short="GRE.">Gremio</scenepersona>
-        <scenepersona short="PETR.">Petruchio</scenepersona>
-        <scenepersona short="KATH.">Kate</scenepersona>
         <scenepersona short="VIN.">Vincentio</scenepersona>
         <scenepersona short="GRU.">Grumio</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
         <scenepersona short="PED." alias="VINC.">Pedant</scenepersona>
-        <scenepersona short="SERVANTS.">Servants</scenepersona>
         <scenepersona short="BAP.">Baptista</scenepersona>
-        <scenepersona short="TRA." alias="LUCE.">Tranio</scenepersona>
         <scenepersona short="OFF.">Officer</scenepersona>
-        <scenepersona short="LORD.">Lord</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
+        <scenepersona short="SERVANTS.">Servants</scenepersona>
       </scenepersonae>
       <stage sgn="2072.02" sn="0.01">
         <dir>Enter Biondello, Lucentio, and Bianca; Gremio is out before.</dir>
@@ -5822,7 +5831,7 @@
           <actor>KATH.</actor>
           <actor>VIN.</actor>
           <actor>GRU.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -5993,8 +6002,7 @@
           <actor>PED.</actor>
           <actor>BAP.</actor>
           <actor alias="LUCE.">TRA.</actor>
-          <actor>Servants</actor>
-          <actor>LORD.</actor>
+          <actor>SERVANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -6043,11 +6051,11 @@
         <stage sgn="2116.01" sn="44.01">
           <dir>Exit Servant, who returns with an Officer.</dir>
           <action type="exit">
-            <actor>Servant</actor>
+            <actor>SERVANTS.</actor>
           </action>
           <action type="enter">
             <actor>OFF.</actor>
-            <actor>Servant</actor>
+            <actor>SERVANTS.</actor>
           </action>
         </stage>
         <l gn="2117" n="45" form="prose">Carry this mad knave to the jail. Father Baptista, I charge you see that he be forthcoming.</l>
@@ -6123,7 +6131,7 @@
         </action>
       </stage>
       <sp>
-        <speaker long="Lord">LORD.</speaker>
+        <speaker long="Vincentio">VIN.</speaker>
         <l gn="2130" n="57" form="verse" rend="indent(5)">Lives my sweet son?</l>
       </sp>
       <sp>
@@ -6196,8 +6204,7 @@
         <dir>Exit.</dir>
         <action type="exit">
           <actor>BAP.</actor>
-          <actor>LORD.</actor>
-          <actor>Servants</actor>
+          <actor>SERVANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -6261,7 +6268,7 @@
           <actor>PETR.</actor>
           <actor>KATH.</actor>
           <actor>GRU.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
     </scene>
@@ -6269,16 +6276,16 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>Padua. Lucentio&#8217;s house.</scenelocation>
       <scenepersonae>
+        <scenepersona short="PETR.">Petruchio</scenepersona>
+        <scenepersona short="KATH.">Katherina</scenepersona>
+        <scenepersona short="TRA.">Tranio</scenepersona>
         <scenepersona short="BAP.">Baptista</scenepersona>
         <scenepersona short="VIN.">Vincentio</scenepersona>
         <scenepersona short="GRE.">Gremio</scenepersona>
         <scenepersona short="PED.">Pedant</scenepersona>
         <scenepersona short="LUC.">Lucentio</scenepersona>
         <scenepersona short="BIAN.">Bianca</scenepersona>
-        <scenepersona short="PETR.">Petruchio</scenepersona>
-        <scenepersona short="KATH.">Katherina</scenepersona>
         <scenepersona short="HOR.">Hortensio</scenepersona>
-        <scenepersona short="TRA.">Tranio</scenepersona>
         <scenepersona short="BION.">Biondello</scenepersona>
         <scenepersona short="GRU.">Grumio</scenepersona>
         <scenepersona short="WID.">Widow</scenepersona>
@@ -6300,7 +6307,7 @@
           <actor>BION.</actor>
           <actor>GRU.</actor>
           <actor>WID.</actor>
-          <actor>Servingmen</actor>
+          <actor>SERVINGMEN.</actor>
         </action>
       </stage>
       <sp>
@@ -6879,7 +6886,7 @@
           <actor>HOR.</actor>
           <actor>TRA.</actor>
           <actor>BION.</actor>
-          <actor>Servingmen</actor>
+          <actor>SERVINGMEN.</actor>
           <actor>BIAN.</actor>
           <actor>WID.</actor>
         </action>

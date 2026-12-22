@@ -7,7 +7,7 @@
     <title type="abbr">AW</title>
     <title type="translated" xml:lang="ar">الأمور بخواتمها</title>
     <title type="translated" xml:lang="zh">终成眷属</title>
-    <title type="translated" xml:lang="cs">Dobry konec všechno spravi</title>
+    <title type="translated" xml:lang="cs">Konec dobrý, všechno dobré</title>
     <title type="translated" xml:lang="da">Når enden er god</title>
     <title type="translated" xml:lang="nl">Eind goed, al goed</title>
     <title type="translated" xml:lang="fr">Tout est bien qui finit bien</title>
@@ -20,7 +20,7 @@
     <title type="translated" xml:lang="lv">Beigas labas, viss labs</title>
     <title type="translated" xml:lang="pt">Bem Está o que Bem Acaba</title>
     <title type="translated" xml:lang="sr">Sve je dobro što se dobro svrši</title>
-    <title type="translated" xml:lang="sk">Konec dobry, všechno dobré</title>
+    <title type="translated" xml:lang="sk">Koniec dobrý, všetko dobré</title>
     <title type="translated" xml:lang="sw">Mwisho Mwema Hufanya Yote Kuwa Mema</title>
     <title type="translated" xml:lang="es">A buen fin no hay mal principio</title>
     <title type="translated" xml:lang="uk">Все добре, що добре закінчується</title>
@@ -34,13 +34,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="All&#8217;s Well That Ends Well">
@@ -584,11 +584,12 @@
       <scenelocation>Paris. The King&#8217;s palace.</scenelocation>
       <scenepersonae>
         <scenepersona short="KING.">King of France</scenepersona>
-        <scenepersona short="BOTH LORDS.">Lords</scenepersona>
-        <scenepersona short="KING. ATT.">King&#8217;s Attendants</scenepersona>
         <scenepersona short="BER.">Bertram</scenepersona>
+        <scenepersona short="1. LORD. DUM.">First French Lord Dumaine</scenepersona>
+        <scenepersona short="2. LORD. DUM.">Second French Lord Dumaine</scenepersona>
         <scenepersona short="LAF.">Lafew</scenepersona>
         <scenepersona short="PAR.">Parolles</scenepersona>
+        <scenepersona short="KING. ATT.">King&#8217;s Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="135.02" sn="0.01">
         <dir>Flourish cornets. Enter the King of France with letters, Lords, and diverse Attendants.</dir>
@@ -598,7 +599,7 @@
           <actor>KING.</actor>
           <actor>1. LORD. DUM.</actor>
           <actor>2. LORD. DUM.</actor>
-          <actor>King&#8217;s Attendants</actor>
+          <actor>KING. ATT.</actor>
         </action>
       </stage>
       <sp>
@@ -758,7 +759,7 @@
           <actor>KING.</actor>
           <actor>1. LORD. DUM.</actor>
           <actor>2. LORD. DUM.</actor>
-          <actor>Attendants</actor>
+          <actor>KING. ATT.</actor>
         </action>
       </stage>
     </scene>
@@ -767,9 +768,9 @@
       <scenelocation>Roussillon. A room in the Count&#8217;s palace.</scenelocation>
       <scenepersonae>
         <scenepersona short="COUNT.">Countess</scenepersona>
-        <scenepersona short="STEW.">Steward Rinaldo</scenepersona>
-        <scenepersona short="CLO.">Clown Lavatch</scenepersona>
         <scenepersona short="HEL.">Helena</scenepersona>
+        <scenepersona short="CLO.">Clown Lavatch</scenepersona>
+        <scenepersona short="STEW.">Steward Rinaldo</scenepersona>
       </scenepersonae>
       <stage sgn="221.02" sn="0.01">
         <dir>Enter Countess, Steward Rinaldo, and Clown Lavatch.</dir>
@@ -1200,11 +1201,12 @@
       <scenelocation>Paris. The King&#8217;s palace.</scenelocation>
       <scenepersonae>
         <scenepersona short="KING.">King</scenepersona>
-        <scenepersona short="BOTH LORDS.">Lords</scenepersona>
         <scenepersona short="BER.">Bertram Count Roussillon</scenepersona>
+        <scenepersona short="HEL.">Helena</scenepersona>
+        <scenepersona short="1. LORD. DUM.">First French Lord Dumaine</scenepersona>
+        <scenepersona short="2. LORD. DUM.">Second French Lord Dumaine</scenepersona>
         <scenepersona short="PAR.">Parolles</scenepersona>
         <scenepersona short="LAF.">Lafew</scenepersona>
-        <scenepersona short="HEL.">Helena</scenepersona>
       </scenepersonae>
       <stage sgn="413.02" sn="0.01">
         <dir>Enter the King, with diverse young Lords taking leave for the Florentine war, (Bertram) Count Roussillon, and Parolles. Flourish cornets.</dir>
@@ -1828,16 +1830,15 @@
       <scenelocation>Paris. The King&#8217;s palace.</scenelocation>
       <scenepersonae>
         <scenepersona short="BER.">Bertram</scenepersona>
-        <scenepersona short="LAF.">Lafew</scenepersona>
-        <scenepersona short="PAR.">Parolles</scenepersona>
         <scenepersona short="KING.">King</scenepersona>
         <scenepersona short="HEL.">Helena</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
-        <scenepersona short="BOTH LORDS.">Lords</scenepersona>
+        <scenepersona short="LAF.">Lafew</scenepersona>
+        <scenepersona short="PAR.">Parolles</scenepersona>
         <scenepersona short="1. LORD.">First French Lord</scenepersona>
         <scenepersona short="2. LORD.">Second French Lord</scenepersona>
         <scenepersona short="3. LORD.">Third French Lord</scenepersona>
         <scenepersona short="4. LORD.">Fourth French Lord</scenepersona>
+        <scenepersona short="KING. ATT.">King&#8217;s Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="658.02" sn="0.01">
         <dir>Enter count Bertram, Lafew, and Parolles.</dir>
@@ -1963,7 +1964,7 @@
         <action type="enter">
           <actor>KING.</actor>
           <actor>HEL.</actor>
-          <actor>King&#8217;s Attendants</actor>
+          <actor>KING. ATT.</actor>
         </action>
       </stage>
       <sp>
@@ -1993,7 +1994,7 @@
         <l gn="691" n="33" form="verse">The confirmation of my promis&#8217;d gift,</l>
         <l gn="692" n="34" form="verse">Which but attends thy naming.</l>
         <stage sgn="692.01" sn="34.01">
-          <dir>Enter three or four Lords.</dir>
+          <dir>Enter four Lords.</dir>
           <action type="enter">
             <actor>1. LORD.</actor>
             <actor>2. LORD.</actor>
@@ -2289,7 +2290,7 @@
           <actor>2. LORD.</actor>
           <actor>3. LORD.</actor>
           <actor>4. LORD.</actor>
-          <actor>King&#8217;s Attendants</actor>
+          <actor>KING. ATT.</actor>
         </action>
       </stage>
       <stage sgn="826.02" sn="161.02">
@@ -2691,10 +2692,10 @@
       <scenetitle>Scene 5</scenetitle>
       <scenelocation>Paris. Another room in the King&#8217;s palace.</scenelocation>
       <scenepersonae>
-        <scenepersona short="LAF.">Lafew</scenepersona>
         <scenepersona short="BER.">Bertram</scenepersona>
-        <scenepersona short="PAR.">Parolles</scenepersona>
         <scenepersona short="HEL.">Helena</scenepersona>
+        <scenepersona short="LAF.">Lafew</scenepersona>
+        <scenepersona short="PAR.">Parolles</scenepersona>
       </scenepersonae>
       <stage sgn="931.02" sn="0.01">
         <dir>Enter Lafew and Bertram.</dir>
@@ -2962,8 +2963,9 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Florence. The Duke&#8217;s palace.</scenelocation>
       <scenepersonae>
+        <scenepersona short="1. LORD. DUM.">First French Lord Dumaine</scenepersona>
+        <scenepersona short="2. LORD. DUM.">Second French Lord Dumaine</scenepersona>
         <scenepersona short="DUKE.">Duke of Florence</scenepersona>
-        <scenepersona short="BOTH LORDS.">Two French Lords</scenepersona>
         <scenepersona short="1. SOLD. AS INTERPRETER.">First Soldier as Interpreter</scenepersona>
         <scenepersona short="2. SOLD.">Second Soldier</scenepersona>
       </scenepersonae>
@@ -2973,6 +2975,8 @@
           <actor>DUKE.</actor>
           <actor>1. LORD. DUM.</actor>
           <actor>2. LORD. DUM.</actor>
+          <actor>1. SOLD. AS INTERPRETER.</actor>
+          <actor>2. SOLD.</actor>
         </action>
       </stage>
       <sp>
@@ -3029,6 +3033,8 @@
           <actor>DUKE.</actor>
           <actor>1. LORD. DUM.</actor>
           <actor>2. LORD. DUM.</actor>
+          <actor>1. SOLD. AS INTERPRETER.</actor>
+          <actor>2. SOLD.</actor>
         </action>
       </stage>
     </scene>
@@ -3037,9 +3043,10 @@
       <scenelocation>Roussillon. The Count&#8217;s palace.</scenelocation>
       <scenepersonae>
         <scenepersona short="COUNT.">Countess</scenepersona>
-        <scenepersona short="CLO.">Clown</scenepersona>
         <scenepersona short="HEL.">Helena</scenepersona>
-        <scenepersona short="BOTH LORDS.">Two French Lords</scenepersona>
+        <scenepersona short="CLO.">Clown</scenepersona>
+        <scenepersona short="1. LORD. DUM.">First French Lord Dumaine</scenepersona>
+        <scenepersona short="2. LORD. DUM.">Second French Lord Dumaine</scenepersona>
       </scenepersonae>
       <stage sgn="1034.02" sn="0.01">
         <dir>Enter Countess and Clown.</dir>
@@ -3361,11 +3368,11 @@
       <scenetitle>Scene 3</scenetitle>
       <scenelocation>Florence. Before the Duke&#8217;s palace.</scenelocation>
       <scenepersonae>
-        <scenepersona short="DUKE.">Duke of Florence</scenepersona>
         <scenepersona short="BER.">Bertram Count of Roussillon</scenepersona>
+        <scenepersona short="PAR.">Parolles</scenepersona>
+        <scenepersona short="DUKE.">Duke of Florence</scenepersona>
         <scenepersona short="1. SOLD. AS INTERPRETER.">First Soldier as Interpreter</scenepersona>
         <scenepersona short="2. SOLD.">Second Soldier</scenepersona>
-        <scenepersona short="PAR.">Parolles</scenepersona>
       </scenepersonae>
       <stage sgn="1144.02" sn="0.01">
         <dir>Flourish. Enter the Duke of Florence, Bertram Count of Roussillon, Drum and Trumpets, Soldiers, Parolles.</dir>
@@ -3533,14 +3540,14 @@
       <scenetitle>Scene 5</scenetitle>
       <scenelocation>Without the walls of Florence.</scenelocation>
       <scenepersonae>
-        <scenepersona short="WID.">Old Widow of Florence</scenepersona>
-        <scenepersona short="DIA.">Diana</scenepersona>
-        <scenepersona short="VIOL.">Violenta</scenepersona>
-        <scenepersona short="MAR.">Mariana</scenepersona>
-        <scenepersona short="CITIZENS.">Citizens</scenepersona>
         <scenepersona short="HEL." alias="PIL.">Helena</scenepersona>
         <scenepersona short="BER.">Bertram Count Roussillon</scenepersona>
+        <scenepersona short="WID.">Old Widow of Florence</scenepersona>
+        <scenepersona short="DIA.">Diana</scenepersona>
         <scenepersona short="PAR.">Parolles</scenepersona>
+        <scenepersona short="MAR.">Mariana</scenepersona>
+        <scenepersona short="VIOL.">Violenta</scenepersona>
+        <scenepersona short="CITIZENS.">Citizens</scenepersona>
       </scenepersonae>
       <stage sgn="1202.02" sn="0.01">
         <dir>A tucket afar off. Enter old Widow of Florence, her daughter, Diana, Violenta, and Mariana, with other Citizens.</dir>
@@ -3551,7 +3558,7 @@
           <actor>DIA.</actor>
           <actor>MAR.</actor>
           <actor>VIOL.</actor>
-          <actor>Citizens</actor>
+          <actor>CITIZENS.</actor>
         </action>
       </stage>
       <sp>
@@ -3819,7 +3826,7 @@
           <actor>DIA.</actor>
           <actor>MAR.</actor>
           <actor>VIOL.</actor>
-          <actor>Citizens</actor>
+          <actor>CITIZENS.</actor>
           <actor alias="PIL.">HEL.</actor>
         </action>
       </stage>
@@ -3829,7 +3836,8 @@
       <scenelocation>Camp before Florence.</scenelocation>
       <scenepersonae>
         <scenepersona short="BER.">Bertram Count Roussillon</scenepersona>
-        <scenepersona short="BOTH LORDS.">Two French Lords</scenepersona>
+        <scenepersona short="1. LORD. DUM.">First French Lord Dumaine</scenepersona>
+        <scenepersona short="2. LORD. DUM.">Second French Lord Dumaine</scenepersona>
         <scenepersona short="PAR.">Parolles</scenepersona>
       </scenepersonae>
       <stage sgn="1291.02" sn="0.01">
@@ -4139,9 +4147,9 @@
       <scenelocation>Without the Florentine camp.</scenelocation>
       <scenepersonae>
         <scenepersona short="2. LORD. DUM.">Second French Lord</scenepersona>
+        <scenepersona short="PAR.">Parolles</scenepersona>
         <scenepersona short="1. SOLD. AS INTERPRETER.">First Soldier as Interpreter</scenepersona>
         <scenepersona short="2. SOLD.">Second Soldier</scenepersona>
-        <scenepersona short="PAR.">Parolles</scenepersona>
       </scenepersonae>
       <stage sgn="1390.02" sn="0.01">
         <dir>Enter Second French Lord with five or six other Soldiers in ambush.</dir>
@@ -4627,18 +4635,21 @@
       <scenetitle>Scene 3</scenetitle>
       <scenelocation>The Florentine camp.</scenelocation>
       <scenepersonae>
-        <scenepersona short="BOTH LORDS.">French Lords</scenepersona>
+        <scenepersona short="BER.">Bertram</scenepersona>
+        <scenepersona short="1. LORD. DUM.">First French Lord Dumaine</scenepersona>
+        <scenepersona short="2. LORD. DUM.">Second French Lord Dumaine</scenepersona>
+        <scenepersona short="PAR.">Parolles</scenepersona>
         <scenepersona short="1. SOLD. AS INTERPRETER.">First Soldier as Interpreter</scenepersona>
         <scenepersona short="2. SOLD.">Second Soldier</scenepersona>
         <scenepersona short="MESS.">Messenger</scenepersona>
-        <scenepersona short="BER.">Bertram</scenepersona>
-        <scenepersona short="PAR.">Parolles</scenepersona>
       </scenepersonae>
       <stage sgn="1533.02" sn="0.01">
         <dir>Enter the two French Lords and some two or three Soldiers.</dir>
         <action type="enter">
           <actor>1. LORD. DUM.</actor>
           <actor>2. LORD. DUM.</actor>
+          <actor>1. SOLD. AS INTERPRETER.</actor>
+          <actor>2. SOLD.</actor>
         </action>
       </stage>
       <sp>
@@ -4799,7 +4810,9 @@
       <stage sgn="1568.01" sn="35.01">
         <dir>Exeunt Soldiers.</dir>
         <action type="exit">
-	</action>
+          <actor>1. SOLD. AS INTERPRETER.</actor>
+          <actor>2. SOLD.</actor>
+        </action>
       </stage>
       <sp>
         <speaker long="Bertram, Count of Roussillon">BER.</speaker>
@@ -4822,6 +4835,7 @@
         <action type="enter">
           <actor>PAR.</actor>
           <actor>1. SOLD. AS INTERPRETER.</actor>
+          <actor>2. SOLD.</actor>
         </action>
       </stage>
       <sp>
@@ -5205,6 +5219,7 @@
           <dir>Unblinding him.</dir>
           <action type="action">
             <actor>1. SOLD. AS INTERPRETER.</actor>
+            <actor>2. SOLD.</actor>
             <recipient>PAR.</recipient>
           </action>
         </stage>
@@ -5254,6 +5269,7 @@
         <dir>Exit with Soldiers.</dir>
         <action type="exit">
           <actor>1. SOLD. AS INTERPRETER.</actor>
+          <actor>2. SOLD.</actor>
         </action>
       </stage>
       <sp>
@@ -5361,8 +5377,8 @@
       <scenetitle>Scene 5</scenetitle>
       <scenelocation>Roussillon. The Count&#8217;s palace.</scenelocation>
       <scenepersonae>
-        <scenepersona short="CLO.">Clown</scenepersona>
         <scenepersona short="COUNT.">Countess of Roussillon</scenepersona>
+        <scenepersona short="CLO.">Clown</scenepersona>
         <scenepersona short="LAF.">Lafew</scenepersona>
       </scenepersonae>
       <stage sgn="1719.02" sn="0.01">
@@ -5556,8 +5572,8 @@
         <scenepersona short="HEL.">Helena</scenepersona>
         <scenepersona short="WID.">Old Widow of Florence</scenepersona>
         <scenepersona short="DIA.">Diana</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
         <scenepersona short="GENT.">Gentleman</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="1757.02" sn="0.01">
         <dir>Enter Helena, Widow, and Diana, with two Attendants.</dir>
@@ -5565,7 +5581,7 @@
           <actor>HEL.</actor>
           <actor>WID.</actor>
           <actor>DIA.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -5674,7 +5690,7 @@
           <actor>WID.</actor>
           <actor>DIA.</actor>
           <actor>GENT.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
     </scene>
@@ -5794,15 +5810,16 @@
       <scenepersonae>
         <scenepersona short="KING.">King</scenepersona>
         <scenepersona short="COUNT.">Countess of Roussillon</scenepersona>
-        <scenepersona short="LAF.">Lafew</scenepersona>
-        <scenepersona short="BOTH LORDS.">Two French Lords</scenepersona>
-        <scenepersona short="KING. ATT.">King&#8217;s Attendants</scenepersona>
         <scenepersona short="BER.">Bertram</scenepersona>
-        <scenepersona short="GENT.">Gentleman</scenepersona>
+        <scenepersona short="HEL.">Helena</scenepersona>
+        <scenepersona short="LAF.">Lafew</scenepersona>
+        <scenepersona short="1. LORD. DUM.">First French Lord Dumaine</scenepersona>
+        <scenepersona short="2. LORD. DUM.">Second French Lord Dumaine</scenepersona>
         <scenepersona short="WID.">Old Widow of Florence</scenepersona>
         <scenepersona short="DIA.">Diana</scenepersona>
         <scenepersona short="PAR.">Parolles</scenepersona>
-        <scenepersona short="HEL.">Helena</scenepersona>
+        <scenepersona short="GENT.">Gentleman</scenepersona>
+        <scenepersona short="KING. ATT.">King&#8217;s Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="1821.02" sn="0.01">
         <dir>Flourish. Enter King, old Lady Countess, Lafew, the two French Lords, with Attendants.</dir>
@@ -5813,7 +5830,7 @@
           <actor>1. LORD. DUM.</actor>
           <actor>2. LORD. DUM.</actor>
           <actor>GENT.</actor>
-          <actor>King&#8217;s Attendants</actor>
+          <actor>KING. ATT.</actor>
         </action>
       </stage>
       <sp>
@@ -6051,6 +6068,7 @@
         <stage sgn="1957.01" sn="120.01">
           <dir>Guards seize Bertram.</dir>
           <action type="action">
+            <actor>KING. ATT.</actor>
             <recipient>BER.</recipient>
           </action>
         </stage>
@@ -6070,6 +6088,10 @@
         <dir>Exit guarded.</dir>
         <action type="exit">
           <actor>BER.</actor>
+          <actor>KING. ATT.</actor>
+        </action>
+        <action type="enter">
+          <actor>KING. ATT.</actor>
         </action>
       </stage>
       <stage sgn="1965.02" sn="127.02">
@@ -6120,7 +6142,8 @@
         <stage sgn="1982.01" sn="143.01">
           <dir>Exeunt some Attendants.</dir>
           <action type="exit">
-	</action>
+            <actor>KING. ATT.</actor>
+          </action>
         </stage>
         <l gn="1983" n="144" form="verse">I am afeard the life of Helen, lady,</l>
         <l gn="1984" n="145" form="verse">Was foully snatch&#8217;d.</l>
@@ -6133,6 +6156,7 @@
         <dir>Enter Bertram guarded.</dir>
         <action type="enter">
           <actor>BER.</actor>
+          <actor>KING. ATT.</actor>
         </action>
       </stage>
       <sp>
@@ -6259,7 +6283,8 @@
       <stage sgn="2039.01" sn="194.01">
         <dir>Exit an Attendant.</dir>
         <action type="exit">
-	</action>
+          <actor>KING. ATT.</actor>
+        </action>
       </stage>
       <sp>
         <speaker long="Bertram, Count of Roussillon">BER.</speaker>
@@ -6609,6 +6634,8 @@
       </sp>
       <stage sgn="2165.01" sn="304.01">
         <dir>Flourish.</dir>
+        <action type="sound">
+	</action>
         <action type="exit">
           <actor>KING.</actor>
           <actor>COUNT.</actor>
@@ -6621,7 +6648,7 @@
           <actor>PAR.</actor>
           <actor>WID.</actor>
           <actor>HEL.</actor>
-          <actor>King&#8217;s Attendants</actor>
+          <actor>KING. ATT.</actor>
         </action>
       </stage>
     </scene>

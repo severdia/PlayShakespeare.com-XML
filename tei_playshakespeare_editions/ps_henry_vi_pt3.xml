@@ -9,20 +9,20 @@
         <title type="abbr">3H6</title>
         <title type="translated" xml:lang="ar">هنري السادس، الجزء 3</title>
         <title type="translated" xml:lang="zh">亨利六世：第三部</title>
-        <title type="translated" xml:lang="cs">Král Jindrich VI. Dil III</title>
+        <title type="translated" xml:lang="cs">Král Jindřich VI., díl III</title>
         <title type="translated" xml:lang="da">Henrik VI, del 3</title>
         <title type="translated" xml:lang="nl">Hendrik VI, Deel 3</title>
         <title type="translated" xml:lang="fr">Henri VI (troisième partie)</title>
-        <title type="translated" xml:lang="de">Heinrich VI, Teil 3n</title>
+        <title type="translated" xml:lang="de">Heinrich VI, Teil 3</title>
         <title type="translated" xml:lang="el">Ερρίκος ΣΤ', 3ο μέρος</title>
         <title type="translated" xml:lang="hi">हेनरी छठा, भाग 3</title>
-        <title type="translated" xml:lang="hu">VI. Henrik, III.rész</title>
+        <title type="translated" xml:lang="hu">VI. Henrik, III. rész</title>
         <title type="translated" xml:lang="it">Enrico VI, parte III</title>
         <title type="translated" xml:lang="ja">ヘンリー六世 第3部</title>
         <title type="translated" xml:lang="lv">Henrijs VI, 3.daļa</title>
         <title type="translated" xml:lang="pt">Henrique VI, Parte III</title>
         <title type="translated" xml:lang="sr">Henri Šesti, Deo 3</title>
-        <title type="translated" xml:lang="sk">Král Jindrich VI. Dil III</title>
+        <title type="translated" xml:lang="sk">Henrich VI., 3. časť</title>
         <title type="translated" xml:lang="sw">Henry wa 6, Sehemu ya 3</title>
         <title type="translated" xml:lang="es">Enrique VI Parte 3</title>
         <title type="translated" xml:lang="uk">Генріх VI, частина 3</title>
@@ -33,14 +33,14 @@
         </respStmt>
       </titleStmt>
       <editionStmt>
-        <edition n="6.0">PlayShakespeare.com edition</edition>
+        <edition n="6.2">PlayShakespeare.com edition</edition>
       </editionStmt>
       <publicationStmt>
         <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
         <address>
           <addrLine><email>william at playshakespeare.com</email></addrLine>
         </address>
-        <date from="2005" to="2026">2005-2026</date>
+        <date from="2005" to="2027">2005-2027</date>
         <availability status="free">
           <licence>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</licence>
         </availability>
@@ -85,6 +85,9 @@
           </category>
           <category xml:id="action-speak">
             <catDesc>action-speak</catDesc>
+          </category>
+          <category xml:id="offstage">
+            <catDesc>offstage</catDesc>
           </category>
           <category xml:id="rhyme">
             <catDesc>rhyme</catDesc>
@@ -326,8 +329,8 @@
             <persName type="speechPrefix">BOURB.</persName>
           </person>
           <person gender="female" xml:id="p-e414c98e-75ed-426b-a6c5-d90cdbfd2080">
-            <persName type="full">Nurse Bess</persName>
-            <persName type="speechPrefix">BESS.</persName>
+            <persName type="full">Nurse</persName>
+            <persName type="speechPrefix">NURSE.</persName>
           </person>
           <person gender="male" xml:id="p-765a949d-1be2-4ef3-8112-4b8d3f210c53">
             <persName type="full">Prince Edward (Ned)</persName>
@@ -360,17 +363,17 @@
           <persName ref="#p-e53959fd-5f06-4aff-aff0-77853add5613">Duke of York</persName>
           <persName ref="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">Edward, Earl of March</persName>
           <persName ref="#p-31c9b280-77e9-49f9-bc69-f6cd0566400d">Richard</persName>
-          <persName ref="#p-9ee53c85-3bd5-49d1-9b94-4bc1d79854fa">Norfolk</persName>
-          <persName ref="#p-5b0a1a9b-1f1e-4a37-8eee-60631ebec74f">Montague</persName>
           <persName ref="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7">Warwick</persName>
-          <persName ref="#p-9e7bb88d-b519-4872-85f7-64de6972c5e0">Soldiers</persName>
           <persName ref="#p-315b31c1-d203-4f50-b041-ea518c19bcb7">King Henry</persName>
+          <persName ref="#p-3e375b7a-4c1c-4f8d-91b1-4609ef64b4bc">Queen Margaret</persName>
+          <persName ref="#p-5b0a1a9b-1f1e-4a37-8eee-60631ebec74f">Montague</persName>
           <persName ref="#p-d533f3e3-6cfa-4abc-b451-4c178d0a4b64">Clifford</persName>
           <persName ref="#p-1f459120-3c22-42ed-96e9-ff9aa8e2a33e">Northumberland</persName>
           <persName ref="#p-c40d4517-469b-4775-8434-8fd57ca3f5ce">Westmorland</persName>
           <persName ref="#p-62025eb3-165d-40d0-95e3-50d6abc01cb1">Exeter</persName>
-          <persName ref="#p-3e375b7a-4c1c-4f8d-91b1-4609ef64b4bc">Queen Margaret</persName>
           <persName ref="#p-c6dc03f2-d59e-47a2-b386-20ece1aa1fce">Prince Edward</persName>
+          <persName ref="#p-9ee53c85-3bd5-49d1-9b94-4bc1d79854fa">Norfolk</persName>
+          <persName ref="#p-9e7bb88d-b519-4872-85f7-64de6972c5e0">Soldiers</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -379,8 +382,8 @@
         <note type="sceneMetadata">
           <persName ref="#p-31c9b280-77e9-49f9-bc69-f6cd0566400d">Richard</persName>
           <persName ref="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">Edward, Earl of March</persName>
-          <persName ref="#p-5b0a1a9b-1f1e-4a37-8eee-60631ebec74f">Montague</persName>
           <persName ref="#p-e53959fd-5f06-4aff-aff0-77853add5613">Duke of York</persName>
+          <persName ref="#p-5b0a1a9b-1f1e-4a37-8eee-60631ebec74f">Montague</persName>
           <persName ref="#p-775cf549-090f-41bf-afac-718e7ee64d27">First Yorkist Messenger</persName>
           <persName ref="#p-bdc67cfa-ad55-45b4-99be-70039a958337">Sir John Mortimer</persName>
           <persName ref="#p-859f018c-ad67-4224-98ce-3979e0d79088">Sir Hugh Mortimer</persName>
@@ -391,8 +394,8 @@
       <annotation target="#scene-1.3" xml:id="meta-scene-1.3">
         <note type="sceneMetadata">
           <persName ref="#p-8bbb4ac7-3b1e-4f73-b7d1-84f11885a22d">Rutland</persName>
-          <persName ref="#p-ced2c87d-2599-49bf-98b6-4094875b62c0">Tutor</persName>
           <persName ref="#p-d533f3e3-6cfa-4abc-b451-4c178d0a4b64">Clifford</persName>
+          <persName ref="#p-ced2c87d-2599-49bf-98b6-4094875b62c0">Tutor</persName>
           <persName ref="#p-9e7bb88d-b519-4872-85f7-64de6972c5e0">Soldiers</persName>
         </note>
       </annotation>
@@ -414,9 +417,9 @@
         <note type="sceneMetadata">
           <persName ref="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">Edward, Earl of March</persName>
           <persName ref="#p-31c9b280-77e9-49f9-bc69-f6cd0566400d">Richard</persName>
-          <persName ref="#p-01e699ba-721d-4d04-98a2-d8da206a8b09">Second Yorkist Messenger</persName>
           <persName ref="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7">Warwick</persName>
           <persName ref="#p-5b0a1a9b-1f1e-4a37-8eee-60631ebec74f">Marquess Montague</persName>
+          <persName ref="#p-01e699ba-721d-4d04-98a2-d8da206a8b09">Second Yorkist Messenger</persName>
           <persName ref="#p-c6ba60eb-9ea6-4a06-8d5f-f483b875b1da">Norfolk Messenger</persName>
         </note>
       </annotation>
@@ -426,16 +429,16 @@
         <note type="sceneMetadata">
           <persName ref="#p-315b31c1-d203-4f50-b041-ea518c19bcb7">King Henry</persName>
           <persName ref="#p-3e375b7a-4c1c-4f8d-91b1-4609ef64b4bc">Queen Margaret</persName>
-          <persName ref="#p-d533f3e3-6cfa-4abc-b451-4c178d0a4b64">Clifford</persName>
-          <persName ref="#p-1f459120-3c22-42ed-96e9-ff9aa8e2a33e">Northumberland</persName>
-          <persName ref="#p-c6dc03f2-d59e-47a2-b386-20ece1aa1fce">Prince Edward</persName>
-          <persName ref="#p-fb4ef6f7-dda2-4bc9-87af-e4b278d332e8">First Lancastrian Messenger</persName>
           <persName ref="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">Edward, Earl of March</persName>
           <persName ref="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7">Warwick</persName>
           <persName ref="#p-31c9b280-77e9-49f9-bc69-f6cd0566400d">Richard</persName>
+          <persName ref="#p-d533f3e3-6cfa-4abc-b451-4c178d0a4b64">Clifford</persName>
+          <persName ref="#p-1f459120-3c22-42ed-96e9-ff9aa8e2a33e">Northumberland</persName>
+          <persName ref="#p-c6dc03f2-d59e-47a2-b386-20ece1aa1fce">Prince Edward</persName>
           <persName ref="#p-3f029f21-c1a3-4d3e-823d-2ef6502c9770">George of Clarence</persName>
-          <persName ref="#p-9ee53c85-3bd5-49d1-9b94-4bc1d79854fa">Norfolk</persName>
           <persName ref="#p-5b0a1a9b-1f1e-4a37-8eee-60631ebec74f">Montague</persName>
+          <persName ref="#p-fb4ef6f7-dda2-4bc9-87af-e4b278d332e8">First Lancastrian Messenger</persName>
+          <persName ref="#p-9ee53c85-3bd5-49d1-9b94-4bc1d79854fa">Norfolk</persName>
           <persName ref="#p-9e7bb88d-b519-4872-85f7-64de6972c5e0">Soldiers</persName>
         </note>
       </annotation>
@@ -445,8 +448,8 @@
         <note type="sceneMetadata">
           <persName ref="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7">Warwick</persName>
           <persName ref="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">Edward, Earl of March</persName>
-          <persName ref="#p-3f029f21-c1a3-4d3e-823d-2ef6502c9770">George of Clarence</persName>
           <persName ref="#p-31c9b280-77e9-49f9-bc69-f6cd0566400d">Richard</persName>
+          <persName ref="#p-3f029f21-c1a3-4d3e-823d-2ef6502c9770">George of Clarence</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -454,8 +457,8 @@
       <annotation target="#scene-2.4" xml:id="meta-scene-2.4">
         <note type="sceneMetadata">
           <persName ref="#p-31c9b280-77e9-49f9-bc69-f6cd0566400d">Richard</persName>
-          <persName ref="#p-d533f3e3-6cfa-4abc-b451-4c178d0a4b64">Clifford</persName>
           <persName ref="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7">Warwick</persName>
+          <persName ref="#p-d533f3e3-6cfa-4abc-b451-4c178d0a4b64">Clifford</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -463,9 +466,9 @@
       <annotation target="#scene-2.5" xml:id="meta-scene-2.5">
         <note type="sceneMetadata">
           <persName ref="#p-315b31c1-d203-4f50-b041-ea518c19bcb7">King Henry</persName>
+          <persName ref="#p-3e375b7a-4c1c-4f8d-91b1-4609ef64b4bc">Queen Margaret</persName>
           <persName ref="#p-5c3da7ad-261e-419a-9926-f9f2280cff4d">A Son That Has Killed His Father</persName>
           <persName ref="#p-17a49e9d-80ea-4978-8f6d-55d52606be40">A Father That Has Killed His Son</persName>
-          <persName ref="#p-3e375b7a-4c1c-4f8d-91b1-4609ef64b4bc">Queen Margaret</persName>
           <persName ref="#p-c6dc03f2-d59e-47a2-b386-20ece1aa1fce">Prince Edward</persName>
           <persName ref="#p-62025eb3-165d-40d0-95e3-50d6abc01cb1">Exeter</persName>
         </note>
@@ -474,22 +477,22 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-2.6" xml:id="meta-scene-2.6">
         <note type="sceneMetadata">
-          <persName ref="#p-d533f3e3-6cfa-4abc-b451-4c178d0a4b64">Clifford</persName>
           <persName ref="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">Edward, Earl of March</persName>
           <persName ref="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7">Warwick</persName>
           <persName ref="#p-31c9b280-77e9-49f9-bc69-f6cd0566400d">Richard</persName>
-          <persName ref="#p-9e7bb88d-b519-4872-85f7-64de6972c5e0">Soldiers</persName>
+          <persName ref="#p-d533f3e3-6cfa-4abc-b451-4c178d0a4b64">Clifford</persName>
           <persName ref="#p-5b0a1a9b-1f1e-4a37-8eee-60631ebec74f">Montague</persName>
           <persName ref="#p-3f029f21-c1a3-4d3e-823d-2ef6502c9770">George of Clarence</persName>
+          <persName ref="#p-9e7bb88d-b519-4872-85f7-64de6972c5e0">Soldiers</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-3.1" xml:id="meta-scene-3.1">
         <note type="sceneMetadata">
+          <persName ref="#p-315b31c1-d203-4f50-b041-ea518c19bcb7">King Henry</persName>
           <persName ref="#p-62d19063-64a6-49dc-8e9e-c950fb1f1d0c">First Gamekeeper</persName>
           <persName ref="#p-558e3b6e-09be-4d3a-9489-66c68f2bcd18">Second Gamekeeper</persName>
-          <persName ref="#p-315b31c1-d203-4f50-b041-ea518c19bcb7">King Henry</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -507,14 +510,14 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-3.3" xml:id="meta-scene-3.3">
         <note type="sceneMetadata">
+          <persName ref="#p-3e375b7a-4c1c-4f8d-91b1-4609ef64b4bc">Queen Margaret</persName>
+          <persName ref="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7">Warwick</persName>
           <persName ref="#p-1c60b2ad-376c-451e-b5d7-ca17adad61fa">Lewis the French King</persName>
           <persName ref="#p-796e0f0a-0ad8-4ba8-9c95-6b2265927882">Lady Bona</persName>
-          <persName ref="#p-c131124a-fd85-44e8-8abe-b15138af17a0">Admiral Bourbon</persName>
           <persName ref="#p-c6dc03f2-d59e-47a2-b386-20ece1aa1fce">Prince Edward</persName>
-          <persName ref="#p-3e375b7a-4c1c-4f8d-91b1-4609ef64b4bc">Queen Margaret</persName>
           <persName ref="#p-ae54c018-ea1b-4f65-8c93-71a20dd5e7e1">Earl of Oxford</persName>
-          <persName ref="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7">Warwick</persName>
           <persName ref="#p-689ec98d-ebc3-4132-9f8e-6012c298d9bc">Post</persName>
+          <persName ref="#p-c131124a-fd85-44e8-8abe-b15138af17a0">Admiral Bourbon</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -522,15 +525,15 @@
       <annotation target="#scene-4.1" xml:id="meta-scene-4.1">
         <note type="sceneMetadata">
           <persName ref="#p-31c9b280-77e9-49f9-bc69-f6cd0566400d">Richard of Gloucester</persName>
+          <persName ref="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">King Edward</persName>
           <persName ref="#p-3f029f21-c1a3-4d3e-823d-2ef6502c9770">Clarence</persName>
           <persName ref="#p-e7999bba-814d-433e-9867-a1e8ba656e2b">Somerset</persName>
           <persName ref="#p-5b0a1a9b-1f1e-4a37-8eee-60631ebec74f">Montague</persName>
-          <persName ref="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">King Edward</persName>
           <persName ref="#p-c9ac8209-6d7c-4574-8d69-63421e509ab5">Queen Elizabeth</persName>
-          <persName ref="#p-5d36dacb-bfa2-483e-81a3-8aaa9bfdd5c8">Pembroke</persName>
-          <persName ref="#p-03f92983-d9a2-43e3-b173-a0507ac81925">Stafford</persName>
           <persName ref="#p-aa32f49e-307b-42f8-9f9b-cd0c8b42fc9c">Hastings</persName>
           <persName ref="#p-689ec98d-ebc3-4132-9f8e-6012c298d9bc">Post</persName>
+          <persName ref="#p-5d36dacb-bfa2-483e-81a3-8aaa9bfdd5c8">Pembroke</persName>
+          <persName ref="#p-03f92983-d9a2-43e3-b173-a0507ac81925">Stafford</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -539,34 +542,34 @@
         <note type="sceneMetadata">
           <persName ref="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7">Warwick</persName>
           <persName ref="#p-ae54c018-ea1b-4f65-8c93-71a20dd5e7e1">Oxford</persName>
-          <persName ref="#p-f3abe824-e2ce-440e-a3e9-c51d1dbe622b">French Soldiers</persName>
           <persName ref="#p-3f029f21-c1a3-4d3e-823d-2ef6502c9770">Clarence</persName>
           <persName ref="#p-e7999bba-814d-433e-9867-a1e8ba656e2b">Somerset</persName>
+          <persName ref="#p-f3abe824-e2ce-440e-a3e9-c51d1dbe622b">French Soldiers</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-4.3" xml:id="meta-scene-4.3">
         <note type="sceneMetadata">
-          <persName ref="#p-73e7e84b-a7fd-45f3-8c5e-3f12b45c8d31">First Watchman</persName>
-          <persName ref="#p-672787e9-89eb-4164-96cf-8b8ae2e4d209">Second Watchman</persName>
-          <persName ref="#p-0a421759-e443-498f-9ce9-d81a1d86d48b">Third Watchman</persName>
           <persName ref="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7">Warwick</persName>
+          <persName ref="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">King Edward</persName>
+          <persName ref="#p-31c9b280-77e9-49f9-bc69-f6cd0566400d">Richard of Gloucester</persName>
           <persName ref="#p-3f029f21-c1a3-4d3e-823d-2ef6502c9770">Clarence</persName>
           <persName ref="#p-ae54c018-ea1b-4f65-8c93-71a20dd5e7e1">Oxford</persName>
           <persName ref="#p-e7999bba-814d-433e-9867-a1e8ba656e2b">Somerset</persName>
-          <persName ref="#p-f3abe824-e2ce-440e-a3e9-c51d1dbe622b">French Soldiers</persName>
-          <persName ref="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">King Edward</persName>
-          <persName ref="#p-31c9b280-77e9-49f9-bc69-f6cd0566400d">Richard of Gloucester</persName>
           <persName ref="#p-aa32f49e-307b-42f8-9f9b-cd0c8b42fc9c">Hastings</persName>
+          <persName ref="#p-73e7e84b-a7fd-45f3-8c5e-3f12b45c8d31">First Watchman</persName>
+          <persName ref="#p-672787e9-89eb-4164-96cf-8b8ae2e4d209">Second Watchman</persName>
+          <persName ref="#p-0a421759-e443-498f-9ce9-d81a1d86d48b">Third Watchman</persName>
+          <persName ref="#p-f3abe824-e2ce-440e-a3e9-c51d1dbe622b">French Soldiers</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-4.4" xml:id="meta-scene-4.4">
         <note type="sceneMetadata">
-          <persName ref="#p-a2817555-c4a8-450b-9405-9285bfa05d54">Rivers</persName>
           <persName ref="#p-c9ac8209-6d7c-4574-8d69-63421e509ab5">Queen Elizabeth</persName>
+          <persName ref="#p-a2817555-c4a8-450b-9405-9285bfa05d54">Rivers</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -574,10 +577,10 @@
       <annotation target="#scene-4.5" xml:id="meta-scene-4.5">
         <note type="sceneMetadata">
           <persName ref="#p-31c9b280-77e9-49f9-bc69-f6cd0566400d">Richard of Gloucester</persName>
-          <persName ref="#p-aa32f49e-307b-42f8-9f9b-cd0c8b42fc9c">Lord Hastings</persName>
-          <persName ref="#p-650396e7-f5c8-4389-89e3-f87631c337fa">Sir William Stanley</persName>
           <persName ref="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">King Edward</persName>
+          <persName ref="#p-aa32f49e-307b-42f8-9f9b-cd0c8b42fc9c">Lord Hastings</persName>
           <persName ref="#p-951a2612-8046-4b44-85e1-754d969780ae">Huntsman</persName>
+          <persName ref="#p-650396e7-f5c8-4389-89e3-f87631c337fa">Sir William Stanley</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -585,14 +588,14 @@
       <annotation target="#scene-4.6" xml:id="meta-scene-4.6">
         <note type="sceneMetadata">
           <persName ref="#p-315b31c1-d203-4f50-b041-ea518c19bcb7">King Henry the Sixth</persName>
-          <persName ref="#p-3f029f21-c1a3-4d3e-823d-2ef6502c9770">Clarence</persName>
           <persName ref="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7">Warwick</persName>
+          <persName ref="#p-3f029f21-c1a3-4d3e-823d-2ef6502c9770">Clarence</persName>
           <persName ref="#p-e7999bba-814d-433e-9867-a1e8ba656e2b">Somerset</persName>
-          <persName ref="#p-2c95f6ce-d4be-4d7f-aa8a-fb136933a711">Henry Richmond</persName>
           <persName ref="#p-ae54c018-ea1b-4f65-8c93-71a20dd5e7e1">Oxford</persName>
           <persName ref="#p-5b0a1a9b-1f1e-4a37-8eee-60631ebec74f">Montague</persName>
           <persName ref="#p-d76f99b7-4e29-4fa9-b807-2bacb28db8cd">Lieutenant of the Tower</persName>
           <persName ref="#p-8a2de035-2c07-446f-b8a2-6001752d7d2a">Warwick’s Messenger</persName>
+          <persName ref="#p-2c95f6ce-d4be-4d7f-aa8a-fb136933a711">Henry Richmond</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -602,12 +605,12 @@
           <persName ref="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">King Edward</persName>
           <persName ref="#p-31c9b280-77e9-49f9-bc69-f6cd0566400d">Richard of Gloucester</persName>
           <persName ref="#p-aa32f49e-307b-42f8-9f9b-cd0c8b42fc9c">Hastings</persName>
+          <persName ref="#p-3b36f3de-47aa-4a55-a17a-2d0316054e64">Sir John Montgomery</persName>
           <persName ref="#p-71bc2275-e6d9-400a-947b-242e85dfbfd4">Yorkist Soldier</persName>
-          <persName ref="#p-9e7bb88d-b519-4872-85f7-64de6972c5e0">Soldiers</persName>
-          <persName ref="#p-3c26c5e7-3702-49a5-a3cb-9f929764c4fc">Hollanders</persName>
           <persName ref="#p-062dee63-fa55-4a66-8aa9-11b9b63d1c81">Mayor of York</persName>
           <persName ref="#p-9082a397-ee7e-48be-8dd0-47b3a2ff1767">Aldermen of York</persName>
-          <persName ref="#p-3b36f3de-47aa-4a55-a17a-2d0316054e64">Sir John Montgomery</persName>
+          <persName ref="#p-9e7bb88d-b519-4872-85f7-64de6972c5e0">Soldiers</persName>
+          <persName ref="#p-3c26c5e7-3702-49a5-a3cb-9f929764c4fc">Hollanders</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -616,13 +619,13 @@
         <note type="sceneMetadata">
           <persName ref="#p-315b31c1-d203-4f50-b041-ea518c19bcb7">King Henry</persName>
           <persName ref="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7">Warwick</persName>
+          <persName ref="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">King Edward</persName>
+          <persName ref="#p-31c9b280-77e9-49f9-bc69-f6cd0566400d">Richard of Gloucester</persName>
           <persName ref="#p-5b0a1a9b-1f1e-4a37-8eee-60631ebec74f">Montague</persName>
           <persName ref="#p-3f029f21-c1a3-4d3e-823d-2ef6502c9770">Clarence</persName>
           <persName ref="#p-ae54c018-ea1b-4f65-8c93-71a20dd5e7e1">Oxford</persName>
           <persName ref="#p-62025eb3-165d-40d0-95e3-50d6abc01cb1">Exeter</persName>
-          <persName ref="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">King Edward</persName>
           <persName ref="#p-9e7bb88d-b519-4872-85f7-64de6972c5e0">Soldiers</persName>
-          <persName ref="#p-31c9b280-77e9-49f9-bc69-f6cd0566400d">Richard of Gloucester</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -630,17 +633,17 @@
       <annotation target="#scene-5.1" xml:id="meta-scene-5.1">
         <note type="sceneMetadata">
           <persName ref="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7">Warwick</persName>
-          <persName ref="#p-7216deda-82b2-4162-8915-48a61aa44356">Mayor of Coventry</persName>
-          <persName ref="#p-2ba4e4cf-0fdb-4c3a-999d-d8634ebbd834">Oxford Messenger</persName>
-          <persName ref="#p-7cd58338-11c0-4281-9214-ae2b180faefe">Montague Messenger</persName>
-          <persName ref="#p-1e0c838f-4e9d-4f2b-bbd8-75f44a02dd5a">Sir John Somervile</persName>
           <persName ref="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">King Edward</persName>
           <persName ref="#p-31c9b280-77e9-49f9-bc69-f6cd0566400d">Richard of Gloucester</persName>
-          <persName ref="#p-9e7bb88d-b519-4872-85f7-64de6972c5e0">Soldiers</persName>
           <persName ref="#p-ae54c018-ea1b-4f65-8c93-71a20dd5e7e1">Oxford</persName>
           <persName ref="#p-5b0a1a9b-1f1e-4a37-8eee-60631ebec74f">Montague</persName>
           <persName ref="#p-e7999bba-814d-433e-9867-a1e8ba656e2b">Somerset</persName>
           <persName ref="#p-3f029f21-c1a3-4d3e-823d-2ef6502c9770">Clarence</persName>
+          <persName ref="#p-2ba4e4cf-0fdb-4c3a-999d-d8634ebbd834">Oxford Messenger</persName>
+          <persName ref="#p-7cd58338-11c0-4281-9214-ae2b180faefe">Montague Messenger</persName>
+          <persName ref="#p-1e0c838f-4e9d-4f2b-bbd8-75f44a02dd5a">Sir John Somervile</persName>
+          <persName ref="#p-7216deda-82b2-4162-8915-48a61aa44356">Mayor of Coventry</persName>
+          <persName ref="#p-9e7bb88d-b519-4872-85f7-64de6972c5e0">Soldiers</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -667,14 +670,14 @@
       <annotation target="#scene-5.4" xml:id="meta-scene-5.4">
         <note type="sceneMetadata">
           <persName ref="#p-3e375b7a-4c1c-4f8d-91b1-4609ef64b4bc">Queen Margaret</persName>
+          <persName ref="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">King Edward</persName>
+          <persName ref="#p-31c9b280-77e9-49f9-bc69-f6cd0566400d">Richard of Gloucester</persName>
           <persName ref="#p-c6dc03f2-d59e-47a2-b386-20ece1aa1fce">Prince Edward</persName>
           <persName ref="#p-e7999bba-814d-433e-9867-a1e8ba656e2b">Somerset</persName>
           <persName ref="#p-ae54c018-ea1b-4f65-8c93-71a20dd5e7e1">Oxford</persName>
-          <persName ref="#p-9e7bb88d-b519-4872-85f7-64de6972c5e0">Soldiers</persName>
-          <persName ref="#p-e1954576-3d57-48cc-9fe3-5d460485dd76">Second Lancastrian Messenger</persName>
-          <persName ref="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">King Edward</persName>
-          <persName ref="#p-31c9b280-77e9-49f9-bc69-f6cd0566400d">Richard of Gloucester</persName>
           <persName ref="#p-3f029f21-c1a3-4d3e-823d-2ef6502c9770">Clarence</persName>
+          <persName ref="#p-e1954576-3d57-48cc-9fe3-5d460485dd76">Second Lancastrian Messenger</persName>
+          <persName ref="#p-9e7bb88d-b519-4872-85f7-64de6972c5e0">Soldiers</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -685,10 +688,10 @@
           <persName ref="#p-31c9b280-77e9-49f9-bc69-f6cd0566400d">Richard of Gloucester</persName>
           <persName ref="#p-3e375b7a-4c1c-4f8d-91b1-4609ef64b4bc">Queen Margaret</persName>
           <persName ref="#p-3f029f21-c1a3-4d3e-823d-2ef6502c9770">Clarence</persName>
-          <persName ref="#p-9e7bb88d-b519-4872-85f7-64de6972c5e0">Soldiers</persName>
           <persName ref="#p-ae54c018-ea1b-4f65-8c93-71a20dd5e7e1">Oxford</persName>
           <persName ref="#p-e7999bba-814d-433e-9867-a1e8ba656e2b">Somerset</persName>
           <persName ref="#p-c6dc03f2-d59e-47a2-b386-20ece1aa1fce">Prince Edward</persName>
+          <persName ref="#p-9e7bb88d-b519-4872-85f7-64de6972c5e0">Soldiers</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -705,11 +708,11 @@
       <annotation target="#scene-5.7" xml:id="meta-scene-5.7">
         <note type="sceneMetadata">
           <persName ref="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">King Edward</persName>
+          <persName ref="#p-31c9b280-77e9-49f9-bc69-f6cd0566400d">Richard of Gloucester</persName>
           <persName ref="#p-c9ac8209-6d7c-4574-8d69-63421e509ab5">Queen Elizabeth</persName>
           <persName ref="#p-3f029f21-c1a3-4d3e-823d-2ef6502c9770">Clarence</persName>
-          <persName ref="#p-31c9b280-77e9-49f9-bc69-f6cd0566400d">Richard of Gloucester</persName>
           <persName ref="#p-aa32f49e-307b-42f8-9f9b-cd0c8b42fc9c">Hastings</persName>
-          <persName ref="#p-e414c98e-75ed-426b-a6c5-d90cdbfd2080">Nurse Bess</persName>
+          <persName ref="#p-e414c98e-75ed-426b-a6c5-d90cdbfd2080">Nurse</persName>
           <persName ref="#p-765a949d-1be2-4ef3-8112-4b8d3f210c53">Prince</persName>
           <persName ref="#p-65bc78da-8944-415e-ba8f-68964302e970">Attendants</persName>
         </note>
@@ -778,7 +781,7 @@
         </castItem>
         <castItem corresp="#p-62025eb3-165d-40d0-95e3-50d6abc01cb1">
           <role gender="male">Duke of Exeter</role>
-          <roleDesc>The Duke of Exeter, first of the Lancastrian and then of the Yorkist party, is at first a strong supporter of King Henry, but has to admit that the Duke of York’s claim to the throne is unanswerable.</roleDesc>
+          <roleDesc>The Duke of Exeter, of the Lancastrian party, is at first a strong supporter of King Henry, but has to admit that the Duke of York’s claim to the throne is unanswerable.</roleDesc>
         </castItem>
         <castItem corresp="#p-5b0a1a9b-1f1e-4a37-8eee-60631ebec74f">
           <role gender="male">Marquess Montague</role>
@@ -941,8 +944,8 @@
           <roleDesc>Lord Bourbon is King Lewis’s admiral, sent by the latter to help Margaret and Warwick invade England.</roleDesc>
         </castItem>
         <castItem corresp="#p-e414c98e-75ed-426b-a6c5-d90cdbfd2080">
-          <role gender="female">Nurse Bess</role>
-          <roleDesc>Nurse Bess carries the infant son of King Edward (also named Edward) when the King has his brothers pledge loyalty to his heir.</roleDesc>
+          <role gender="female">Nurse</role>
+          <roleDesc>The Nurse carries the infant son of King Edward (also named Edward) when the King has his brothers pledge loyalty to his heir.</roleDesc>
         </castItem>
         <castItem corresp="#p-765a949d-1be2-4ef3-8112-4b8d3f210c53">
           <role gender="male">Prince Edward (Ned)</role>
@@ -968,7 +971,7 @@
         <div type="scene" n="1.1" xml:id="scene-1.1">
           <head>Scene 1</head>
           <stage type="setting">London. The Parliament House.</stage>
-          <stage type="sound entrance" who="#p-e53959fd-5f06-4aff-aff0-77853add5613 #p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-9ee53c85-3bd5-49d1-9b94-4bc1d79854fa #p-5b0a1a9b-1f1e-4a37-8eee-60631ebec74f #p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7" n="0.01" ana="#action-sound #action-enter" xml:id="sd0.01">Alarum. Enter Richard Plantagenet, the Duke of York, Edward, Richard, Norfolk, Montague, Warwick, with Drum and Soldiers, with white roses in their hats.</stage>
+          <stage type="sound entrance" who="#p-e53959fd-5f06-4aff-aff0-77853add5613 #p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-9ee53c85-3bd5-49d1-9b94-4bc1d79854fa #p-5b0a1a9b-1f1e-4a37-8eee-60631ebec74f #p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7 #p-9e7bb88d-b519-4872-85f7-64de6972c5e0" n="0.01" ana="#action-sound #action-enter" xml:id="sd0.01">Alarum. Enter Richard Plantagenet, the Duke of York, Edward, Richard, Norfolk, Montague, Warwick, with Drum and Soldiers, with white roses in their hats.</stage>
           <sp who="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7">
             <speaker>WAR.</speaker>
             <l n="1" xml:id="l1">I wonder how the King escap’d our hands.</l>
@@ -1376,7 +1379,7 @@
             <l n="168" xml:id="l169">And over the chair of state, where now he sits,</l>
             <l n="169" xml:id="l170">Write up his title with usurping blood.</l>
           </sp>
-          <stage type="business" who="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7" n="169.01" ana="#action-action" xml:id="sd170.01">He stamps with his foot, and the Soldiers show themselves.</stage>
+          <stage type="business" who="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7 #p-9e7bb88d-b519-4872-85f7-64de6972c5e0" n="169.01" ana="#action-action" xml:id="sd170.01">He stamps with his foot, and the Soldiers show themselves.</stage>
           <sp who="#p-315b31c1-d203-4f50-b041-ea518c19bcb7">
             <speaker>KING.</speaker>
             <l n="170" xml:id="l171">My Lord of Warwick, hear but one word:</l>
@@ -1498,17 +1501,17 @@
             <speaker>WAR.</speaker>
             <l n="207" xml:id="l210">And I’ll keep London with my soldiers.</l>
           </sp>
-          <stage type="exit" who="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7" n="207.01" ana="#action-exit" xml:id="sd210.01">Exit with Soldiers.</stage>
+          <stage type="exit" who="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7 #p-9e7bb88d-b519-4872-85f7-64de6972c5e0" n="207.01" ana="#action-exit" xml:id="sd210.01">Exit with Soldiers.</stage>
           <sp who="#p-9ee53c85-3bd5-49d1-9b94-4bc1d79854fa">
             <speaker>NORF.</speaker>
             <l n="208" xml:id="l211">And I to Norfolk with my followers.</l>
           </sp>
-          <stage type="exit" who="#p-9ee53c85-3bd5-49d1-9b94-4bc1d79854fa" n="208.01" ana="#action-exit" xml:id="sd211.01">Exit with Soldiers.</stage>
+          <stage type="exit" who="#p-9ee53c85-3bd5-49d1-9b94-4bc1d79854fa #p-9e7bb88d-b519-4872-85f7-64de6972c5e0" n="208.01" ana="#action-exit" xml:id="sd211.01">Exit with Soldiers.</stage>
           <sp who="#p-5b0a1a9b-1f1e-4a37-8eee-60631ebec74f">
             <speaker>MONT.</speaker>
             <l n="209" xml:id="l212">And I unto the sea, from whence I came.</l>
           </sp>
-          <stage type="exit" who="#p-5b0a1a9b-1f1e-4a37-8eee-60631ebec74f" n="209.01" ana="#action-exit" xml:id="sd212.01">Exit with Soldiers.</stage>
+          <stage type="exit" who="#p-5b0a1a9b-1f1e-4a37-8eee-60631ebec74f #p-9e7bb88d-b519-4872-85f7-64de6972c5e0" n="209.01" ana="#action-exit" xml:id="sd212.01">Exit with Soldiers.</stage>
           <sp who="#p-315b31c1-d203-4f50-b041-ea518c19bcb7">
             <speaker>KING.</speaker>
             <l n="210" xml:id="l213">And I with grief and sorrow to the court.</l>
@@ -1805,7 +1808,7 @@
             <l n="1" xml:id="l353">Ah, whither shall I fly to scape their hands?</l>
             <l n="2" xml:id="l354">Ah, tutor, look where bloody Clifford comes!</l>
           </sp>
-          <stage type="entrance" who="#p-d533f3e3-6cfa-4abc-b451-4c178d0a4b64" n="2.01" ana="#action-enter" xml:id="sd354.01">Enter Clifford and Soldiers.</stage>
+          <stage type="entrance" who="#p-d533f3e3-6cfa-4abc-b451-4c178d0a4b64 #p-9e7bb88d-b519-4872-85f7-64de6972c5e0" n="2.01" ana="#action-enter" xml:id="sd354.01">Enter Clifford and Soldiers.</stage>
           <sp who="#p-d533f3e3-6cfa-4abc-b451-4c178d0a4b64">
             <speaker>CLIF.</speaker>
             <l n="3" xml:id="l355">Chaplain, away, thy priesthood saves thy life.</l>
@@ -1825,7 +1828,7 @@
             <l n="8" xml:id="l360">Ah, Clifford, murder not this innocent child,</l>
             <l n="9" xml:id="l361">Lest thou be hated both of God and man.</l>
           </sp>
-          <stage type="exit" toWhom="#p-ced2c87d-2599-49bf-98b6-4094875b62c0" n="9.01" ana="#action-exit" xml:id="sd361.01">Exit dragged off by Soldiers.</stage>
+          <stage type="exit" who="#p-9e7bb88d-b519-4872-85f7-64de6972c5e0" toWhom="#p-ced2c87d-2599-49bf-98b6-4094875b62c0" n="9.01" ana="#action-exit" xml:id="sd361.01">Exit dragged off by Soldiers.</stage>
           <sp who="#p-d533f3e3-6cfa-4abc-b451-4c178d0a4b64">
             <speaker>CLIF.</speaker>
             <l n="10" xml:id="l362">How now? Is he dead already? Or is it fear</l>
@@ -1948,7 +1951,7 @@
             <l n="24" xml:id="l429">And were I strong, I would not shun their fury.</l>
             <l n="25" xml:id="l430">The sands are numb’red that makes up my life,</l>
             <l n="26" xml:id="l431">Here must I stay, and here my life must end.</l>
-            <stage type="entrance" who="#p-3e375b7a-4c1c-4f8d-91b1-4609ef64b4bc #p-d533f3e3-6cfa-4abc-b451-4c178d0a4b64 #p-1f459120-3c22-42ed-96e9-ff9aa8e2a33e #p-c6dc03f2-d59e-47a2-b386-20ece1aa1fce" n="26.01" ana="#action-enter" xml:id="sd431.01">Enter the Queen Margaret, Clifford, Northumberland, the young Prince Edward, and Soldiers.</stage>
+            <stage type="entrance" who="#p-3e375b7a-4c1c-4f8d-91b1-4609ef64b4bc #p-d533f3e3-6cfa-4abc-b451-4c178d0a4b64 #p-1f459120-3c22-42ed-96e9-ff9aa8e2a33e #p-c6dc03f2-d59e-47a2-b386-20ece1aa1fce #p-9e7bb88d-b519-4872-85f7-64de6972c5e0" n="26.01" ana="#action-enter" xml:id="sd431.01">Enter the Queen Margaret, Clifford, Northumberland, the young Prince Edward, and Soldiers.</stage>
             <l n="27" xml:id="l432">Come, bloody Clifford, rough Northumberland,</l>
             <l n="28" xml:id="l433">I dare your quenchless fury to more rage.</l>
             <l n="29" xml:id="l434">I am your butt, and I abide your shot.</l>
@@ -2008,7 +2011,7 @@
             <l n="59" xml:id="l464">It is war’s prize to take all vantages,</l>
             <l n="60" xml:id="l465">And ten to one is no impeach of valor.</l>
           </sp>
-          <stage type="business" who="#p-d533f3e3-6cfa-4abc-b451-4c178d0a4b64 #p-1f459120-3c22-42ed-96e9-ff9aa8e2a33e" toWhom="#p-e53959fd-5f06-4aff-aff0-77853add5613" n="60.01" ana="#action-action" xml:id="sd465.01">They lay hands on York, who struggles.</stage>
+          <stage type="business" who="#p-d533f3e3-6cfa-4abc-b451-4c178d0a4b64 #p-1f459120-3c22-42ed-96e9-ff9aa8e2a33e #p-9e7bb88d-b519-4872-85f7-64de6972c5e0" toWhom="#p-e53959fd-5f06-4aff-aff0-77853add5613" n="60.01" ana="#action-action" xml:id="sd465.01">They lay hands on York, who struggles.</stage>
           <sp who="#p-d533f3e3-6cfa-4abc-b451-4c178d0a4b64">
             <speaker>CLIF.</speaker>
             <l n="61" xml:id="l466">Ay, ay, so strives the woodcock with the gin.</l>
@@ -2181,14 +2184,14 @@
             <l n="179" xml:id="l584">Off with his head, and set it on York gates,</l>
             <l n="180" xml:id="l585">So York may overlook the town of York.</l>
           </sp>
-          <stage type="exit" who="#p-3e375b7a-4c1c-4f8d-91b1-4609ef64b4bc #p-d533f3e3-6cfa-4abc-b451-4c178d0a4b64 #p-1f459120-3c22-42ed-96e9-ff9aa8e2a33e #p-c6dc03f2-d59e-47a2-b386-20ece1aa1fce" n="180.01" ana="#action-exit" xml:id="sd585.01">Flourish. Exeunt.</stage>
+          <stage type="exit" who="#p-3e375b7a-4c1c-4f8d-91b1-4609ef64b4bc #p-d533f3e3-6cfa-4abc-b451-4c178d0a4b64 #p-1f459120-3c22-42ed-96e9-ff9aa8e2a33e #p-c6dc03f2-d59e-47a2-b386-20ece1aa1fce #p-9e7bb88d-b519-4872-85f7-64de6972c5e0" n="180.01" ana="#action-exit" xml:id="sd585.01">Flourish. Exeunt.</stage>
         </div>
       </div>
       <div type="act" n="2" xml:id="act-2">
         <head>Act 2</head>
         <div type="scene" n="2.1" xml:id="scene-2.1">
           <head>Scene 1</head>
-          <stage type="setting">Hertfordshire. A plain near Mortimer’s Cross.</stage>
+          <stage type="setting">Herefordshire. A plain near Mortimer’s Cross.</stage>
           <stage type="entrance" who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d" n="0.01" ana="#action-enter" xml:id="sd585.02">A march. Enter Edward, Richard, and their power.</stage>
           <sp who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">
             <speaker>EDW.</speaker>
@@ -2628,7 +2631,7 @@
             <l n="79" xml:id="l873">And hearten those that fight in your defense.</l>
             <l n="80" xml:id="l874">Unsheathe your sword, good father; cry “Saint George!”</l>
           </sp>
-          <stage type="entrance" who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770 #p-9ee53c85-3bd5-49d1-9b94-4bc1d79854fa #p-5b0a1a9b-1f1e-4a37-8eee-60631ebec74f" n="80.01" ana="#action-enter" xml:id="sd874.01">March. Enter Edward, Warwick, Richard, George of Clarence, Norfolk, Montague, and Soldiers.</stage>
+          <stage type="entrance" who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770 #p-9ee53c85-3bd5-49d1-9b94-4bc1d79854fa #p-5b0a1a9b-1f1e-4a37-8eee-60631ebec74f #p-9e7bb88d-b519-4872-85f7-64de6972c5e0" n="80.01" ana="#action-enter" xml:id="sd874.01">March. Enter Edward, Warwick, Richard, George of Clarence, Norfolk, Montague, and Soldiers.</stage>
           <sp who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">
             <speaker>EDW.</speaker>
             <l n="81" xml:id="l875">Now, perjur’d Henry, wilt thou kneel for grace,</l>
@@ -2828,7 +2831,7 @@
             <l n="176" ana="#rhyme" xml:id="l970">No, wrangling woman, we’ll no longer stay,</l>
             <l n="177" ana="#rhyme" xml:id="l971">These words will cost ten thousand lives this day.</l>
           </sp>
-          <stage type="exit" who="#p-315b31c1-d203-4f50-b041-ea518c19bcb7 #p-3e375b7a-4c1c-4f8d-91b1-4609ef64b4bc #p-d533f3e3-6cfa-4abc-b451-4c178d0a4b64 #p-1f459120-3c22-42ed-96e9-ff9aa8e2a33e #p-c6dc03f2-d59e-47a2-b386-20ece1aa1fce #p-fb4ef6f7-dda2-4bc9-87af-e4b278d332e8 #p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770 #p-9ee53c85-3bd5-49d1-9b94-4bc1d79854fa #p-5b0a1a9b-1f1e-4a37-8eee-60631ebec74f" n="177.01" ana="#action-exit" xml:id="sd971.01">Exeunt omnes.</stage>
+          <stage type="exit" who="#p-315b31c1-d203-4f50-b041-ea518c19bcb7 #p-3e375b7a-4c1c-4f8d-91b1-4609ef64b4bc #p-d533f3e3-6cfa-4abc-b451-4c178d0a4b64 #p-1f459120-3c22-42ed-96e9-ff9aa8e2a33e #p-c6dc03f2-d59e-47a2-b386-20ece1aa1fce #p-fb4ef6f7-dda2-4bc9-87af-e4b278d332e8 #p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770 #p-9ee53c85-3bd5-49d1-9b94-4bc1d79854fa #p-5b0a1a9b-1f1e-4a37-8eee-60631ebec74f #p-9e7bb88d-b519-4872-85f7-64de6972c5e0" n="177.01" ana="#action-exit" xml:id="sd971.01">Exeunt omnes.</stage>
         </div>
         <div type="scene" n="2.3" xml:id="scene-2.3">
           <head>Scene 3</head>
@@ -3114,7 +3117,7 @@
             <speaker>SON.</speaker>
             <l n="113" xml:id="l1153">I’ll bear thee hence, where I may weep my fill.</l>
           </sp>
-          <stage type="exit" who="#p-5c3da7ad-261e-419a-9926-f9f2280cff4d #p-17a49e9d-80ea-4978-8f6d-55d52606be40" n="113.01" ana="#action-exit" xml:id="sd1153.01">Exit with his father.</stage>
+          <stage type="exit" who="#p-5c3da7ad-261e-419a-9926-f9f2280cff4d" n="113.01" ana="#action-exit" xml:id="sd1153.01">Exit with his father.</stage>
           <sp who="#p-17a49e9d-80ea-4978-8f6d-55d52606be40">
             <speaker>FATH.</speaker>
             <l n="114" xml:id="l1154">These arms of mine shall be thy winding-sheet;</l>
@@ -3127,7 +3130,7 @@
             <l n="121" ana="#rhyme" xml:id="l1161">I’ll bear thee hence, and let them fight that will,</l>
             <l n="122" ana="#rhyme" xml:id="l1162">For I have murdered where I should not kill.</l>
           </sp>
-          <stage type="exit" who="#p-17a49e9d-80ea-4978-8f6d-55d52606be40 #p-5c3da7ad-261e-419a-9926-f9f2280cff4d" n="122.01" ana="#action-exit" xml:id="sd1162.01">Exit with his son.</stage>
+          <stage type="exit" who="#p-17a49e9d-80ea-4978-8f6d-55d52606be40" n="122.01" ana="#action-exit" xml:id="sd1162.01">Exit with his son.</stage>
           <sp who="#p-315b31c1-d203-4f50-b041-ea518c19bcb7">
             <speaker>KING.</speaker>
             <l n="123" xml:id="l1163">Sad-hearted men, much overgone with care,</l>
@@ -3201,7 +3204,7 @@
             <l n="30" ana="#rhyme" xml:id="l1209">I stabb’d your fathers’ bosoms, split my breast.</l>
           </sp>
           <stage type="business" who="#p-d533f3e3-6cfa-4abc-b451-4c178d0a4b64" n="30.01" ana="#action-action" xml:id="sd1209.01">He faints.</stage>
-          <stage type="entrance" who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-5b0a1a9b-1f1e-4a37-8eee-60631ebec74f #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770" n="30.02" ana="#action-enter" xml:id="sd1209.02">Alarum and retreat. Enter Edward, Warwick, Richard, and Soldiers, Montague, and George of Clarence.</stage>
+          <stage type="entrance" who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-9e7bb88d-b519-4872-85f7-64de6972c5e0 #p-5b0a1a9b-1f1e-4a37-8eee-60631ebec74f #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770" n="30.02" ana="#action-enter" xml:id="sd1209.02">Alarum and retreat. Enter Edward, Warwick, Richard, and Soldiers, Montague, and George of Clarence.</stage>
           <sp who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">
             <speaker>EDW.</speaker>
             <l n="31" xml:id="l1210">Now breathe we, lords, good fortune bids us pause</l>
@@ -3353,7 +3356,7 @@
             <l n="110" xml:id="l1289">Richard, be Duke of Gloucester. Now to London</l>
             <l n="111" xml:id="l1290">To see these honors in possession.</l>
           </sp>
-          <stage type="exit" who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-5b0a1a9b-1f1e-4a37-8eee-60631ebec74f #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770" n="111.01" ana="#action-exit" xml:id="sd1290.01">Exeunt.</stage>
+          <stage type="exit" who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-9e7bb88d-b519-4872-85f7-64de6972c5e0 #p-5b0a1a9b-1f1e-4a37-8eee-60631ebec74f #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770" n="111.01" ana="#action-exit" xml:id="sd1290.01">Exeunt.</stage>
         </div>
       </div>
       <div type="act" n="3" xml:id="act-3">
@@ -4051,7 +4054,7 @@
             <speaker>K. LEW.</speaker>
             <l n="15" xml:id="l1602">What e’er it be, be thou still like thyself,</l>
             <l n="16" xml:id="l1603">And sit thee by our side.</l>
-            <stage type="business" who="#p-3e375b7a-4c1c-4f8d-91b1-4609ef64b4bc" n="16.01" ana="#action-action" xml:id="sd1603.01">Seats her by him.</stage>
+            <stage type="business" who="#p-1c60b2ad-376c-451e-b5d7-ca17adad61fa" toWhom="#p-3e375b7a-4c1c-4f8d-91b1-4609ef64b4bc" n="16.01" ana="#action-action" xml:id="sd1603.01">Seats her by him.</stage>
             <l n="16" rend="indent(5)" xml:id="l1604">Yield not thy neck</l>
             <l n="17" xml:id="l1605">To fortune’s yoke, but let thy dauntless mind</l>
             <l n="18" xml:id="l1606">Still ride in triumph over all mischance.</l>
@@ -4836,7 +4839,7 @@
         <div type="scene" n="4.2" xml:id="scene-4.2">
           <head>Scene 2</head>
           <stage type="setting">A plain in Warwickshire.</stage>
-          <stage type="entrance" who="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7 #p-ae54c018-ea1b-4f65-8c93-71a20dd5e7e1" n="0.01" ana="#action-enter" xml:id="sd2006.02">Enter Warwick and Oxford in England, with French Soldiers.</stage>
+          <stage type="entrance" who="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7 #p-ae54c018-ea1b-4f65-8c93-71a20dd5e7e1 #p-f3abe824-e2ce-440e-a3e9-c51d1dbe622b" n="0.01" ana="#action-enter" xml:id="sd2006.02">Enter Warwick and Oxford in England, with French Soldiers.</stage>
           <sp who="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7">
             <speaker>WAR.</speaker>
             <l n="1" xml:id="l2007">Trust me, my lord, all hitherto goes well,</l>
@@ -4877,7 +4880,7 @@
             <l n="28" xml:id="l2034">Why then, let’s on our way in silent sort.</l>
             <l n="29" xml:id="l2035">For Warwick and his friends, God and Saint George!</l>
           </sp>
-          <stage type="exit" who="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7 #p-ae54c018-ea1b-4f65-8c93-71a20dd5e7e1 #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770 #p-e7999bba-814d-433e-9867-a1e8ba656e2b" n="29.01" ana="#action-exit" xml:id="sd2035.01">Exeunt.</stage>
+          <stage type="exit" who="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7 #p-ae54c018-ea1b-4f65-8c93-71a20dd5e7e1 #p-f3abe824-e2ce-440e-a3e9-c51d1dbe622b #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770 #p-e7999bba-814d-433e-9867-a1e8ba656e2b" n="29.01" ana="#action-exit" xml:id="sd2035.01">Exeunt.</stage>
         </div>
         <div type="scene" n="4.3" xml:id="scene-4.3">
           <head>Scene 3</head>
@@ -4938,7 +4941,7 @@
             <l n="21" xml:id="l2056">Ay; wherefore else guard we his royal tent</l>
             <l n="22" xml:id="l2057">But to defend his person from night-foes?</l>
           </sp>
-          <stage type="entrance" who="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7 #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770 #p-ae54c018-ea1b-4f65-8c93-71a20dd5e7e1 #p-e7999bba-814d-433e-9867-a1e8ba656e2b" n="22.01" ana="#action-enter" xml:id="sd2057.01">Enter Warwick, Clarence, Oxford, Somerset, and French Soldiers, silent all.</stage>
+          <stage type="entrance" who="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7 #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770 #p-ae54c018-ea1b-4f65-8c93-71a20dd5e7e1 #p-e7999bba-814d-433e-9867-a1e8ba656e2b #p-f3abe824-e2ce-440e-a3e9-c51d1dbe622b" n="22.01" ana="#action-enter" xml:id="sd2057.01">Enter Warwick, Clarence, Oxford, Somerset, and French Soldiers, silent all.</stage>
           <sp who="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7">
             <speaker>WAR.</speaker>
             <l n="23" xml:id="l2058">This is his tent, and see where stand his guard.</l>
@@ -4953,8 +4956,8 @@
             <speaker>2. WATCH.</speaker>
             <l n="27" xml:id="l2062">Stay, or thou diest!</l>
           </sp>
-          <stage type="exit" who="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7 #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770 #p-ae54c018-ea1b-4f65-8c93-71a20dd5e7e1 #p-e7999bba-814d-433e-9867-a1e8ba656e2b" n="27.01" ana="#action-exit" xml:id="sd2062.01">Warwick and the rest cry all, “Warwick! Warwick!” and set upon the Guard, who fly, crying, “Arm! Arm!”, Warwick and the rest following them.</stage>
-          <stage type="sound entrance" who="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7 #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770 #p-ae54c018-ea1b-4f65-8c93-71a20dd5e7e1 #p-e7999bba-814d-433e-9867-a1e8ba656e2b #p-8b2bfb1e-80cd-4491-a94c-321b293818c8" n="27.02" ana="#action-sound #action-enter" xml:id="sd2062.02">The Drum playing and Trumpet sounding, enter Warwick, Somerset, and the rest, bringing the King Edward out in his gown, sitting in a chair.</stage>
+          <stage type="exit" who="#p-73e7e84b-a7fd-45f3-8c5e-3f12b45c8d31 #p-672787e9-89eb-4164-96cf-8b8ae2e4d209 #p-0a421759-e443-498f-9ce9-d81a1d86d48b #p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7 #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770 #p-ae54c018-ea1b-4f65-8c93-71a20dd5e7e1 #p-e7999bba-814d-433e-9867-a1e8ba656e2b #p-f3abe824-e2ce-440e-a3e9-c51d1dbe622b" n="27.01" ana="#action-exit" xml:id="sd2062.01">Warwick and the rest cry all, “Warwick! Warwick!” and set upon the Guard, who fly, crying, “Arm! Arm!”, Warwick and the rest following them.</stage>
+          <stage type="sound entrance" who="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7 #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770 #p-ae54c018-ea1b-4f65-8c93-71a20dd5e7e1 #p-e7999bba-814d-433e-9867-a1e8ba656e2b #p-f3abe824-e2ce-440e-a3e9-c51d1dbe622b #p-8b2bfb1e-80cd-4491-a94c-321b293818c8" n="27.02" ana="#action-sound #action-enter" xml:id="sd2062.02">The Drum playing and Trumpet sounding, enter Warwick, Somerset, and the rest, bringing the King Edward out in his gown, sitting in a chair.</stage>
           <stage type="entrance exit" who="#p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-aa32f49e-307b-42f8-9f9b-cd0c8b42fc9c" n="27.03" ana="#action-enter #action-exit" xml:id="sd2062.03">Richard of Gloucester and Hastings fly over the stage.</stage>
           <sp who="#p-e7999bba-814d-433e-9867-a1e8ba656e2b">
             <speaker>D. SOM.</speaker>
@@ -5006,7 +5009,7 @@
             <l n="56" xml:id="l2092">Lewis and the Lady Bona send to him.</l>
             <l n="57" xml:id="l2093">Now for awhile farewell, good Duke of York.</l>
           </sp>
-          <stage type="exit" toWhom="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7" n="57.01" ana="#action-exit" xml:id="sd2093.01">They lead him out forcibly.</stage>
+          <stage type="business" who="#p-f3abe824-e2ce-440e-a3e9-c51d1dbe622b" toWhom="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8" n="57.01" ana="#action-action" xml:id="sd2093.01">They lead him out forcibly.</stage>
           <sp who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">
             <speaker>K. EDW.</speaker>
             <l n="58" ana="#rhyme" xml:id="l2094">What fates impose, that men must needs abide;</l>
@@ -5024,7 +5027,7 @@
             <l n="63" xml:id="l2099">To free King Henry from imprisonment,</l>
             <l n="64" xml:id="l2100">And see him seated in the regal throne.</l>
           </sp>
-          <stage type="exit" who="#p-73e7e84b-a7fd-45f3-8c5e-3f12b45c8d31 #p-672787e9-89eb-4164-96cf-8b8ae2e4d209 #p-0a421759-e443-498f-9ce9-d81a1d86d48b #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770 #p-ae54c018-ea1b-4f65-8c93-71a20dd5e7e1" n="64.01" ana="#action-exit" xml:id="sd2100.01">Exeunt.</stage>
+          <stage type="exit" who="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7 #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770 #p-ae54c018-ea1b-4f65-8c93-71a20dd5e7e1 #p-f3abe824-e2ce-440e-a3e9-c51d1dbe622b" n="64.01" ana="#action-exit" xml:id="sd2100.01">Exeunt.</stage>
         </div>
         <div type="scene" n="4.4" xml:id="scene-4.4">
           <head>Scene 4</head>
@@ -5364,7 +5367,7 @@
         <div type="scene" n="4.7" xml:id="scene-4.7">
           <head>Scene 7</head>
           <stage type="setting">Before York.</stage>
-          <stage type="entrance" who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-aa32f49e-307b-42f8-9f9b-cd0c8b42fc9c #p-71bc2275-e6d9-400a-947b-242e85dfbfd4" n="0.01" ana="#action-enter" xml:id="sd2268.02">Flourish. Enter King Edward, Richard of Gloucester, Hastings, and Soldiers, a troop of Hollanders.</stage>
+          <stage type="entrance" who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-aa32f49e-307b-42f8-9f9b-cd0c8b42fc9c #p-71bc2275-e6d9-400a-947b-242e85dfbfd4 #p-9e7bb88d-b519-4872-85f7-64de6972c5e0 #p-3c26c5e7-3702-49a5-a3cb-9f929764c4fc" n="0.01" ana="#action-enter" xml:id="sd2268.02">Flourish. Enter King Edward, Richard of Gloucester, Hastings, and Soldiers, a troop of Hollanders.</stage>
           <sp who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">
             <speaker>K. EDW.</speaker>
             <l n="1" xml:id="l2269">Now, brother Richard, Lord Hastings, and the rest,</l>
@@ -5393,7 +5396,7 @@
             <speaker>HAST.</speaker>
             <l n="16" xml:id="l2284">My liege, I’ll knock once more to summon them.</l>
           </sp>
-          <stage type="entrance" who="#p-062dee63-fa55-4a66-8aa9-11b9b63d1c81" n="16.01" ana="#action-enter" xml:id="sd2284.01">Enter on the walls the Mayor of York and his brethren the Aldermen.</stage>
+          <stage type="entrance" who="#p-062dee63-fa55-4a66-8aa9-11b9b63d1c81 #p-9082a397-ee7e-48be-8dd0-47b3a2ff1767" n="16.01" ana="#action-enter" xml:id="sd2284.01">Enter on the walls the Mayor of York and his brethren the Aldermen.</stage>
           <sp who="#p-062dee63-fa55-4a66-8aa9-11b9b63d1c81">
             <speaker>MAY.</speaker>
             <l n="17" xml:id="l2285">My lords, we were forewarned of your coming,</l>
@@ -5429,7 +5432,7 @@
             <speaker>MAY.</speaker>
             <l n="29" xml:id="l2297">Ay, say you so? The gates shall then be opened.</l>
           </sp>
-          <stage type="exit" who="#p-062dee63-fa55-4a66-8aa9-11b9b63d1c81" n="29.01" ana="#action-exit" xml:id="sd2297.01">He descends with the Aldermen.</stage>
+          <stage type="exit" who="#p-062dee63-fa55-4a66-8aa9-11b9b63d1c81 #p-9082a397-ee7e-48be-8dd0-47b3a2ff1767" n="29.01" ana="#action-exit" xml:id="sd2297.01">He descends with the Aldermen.</stage>
           <sp who="#p-31c9b280-77e9-49f9-bc69-f6cd0566400d">
             <speaker>GLOU.</speaker>
             <l n="30" xml:id="l2298">A wise stout captain, and soon persuaded!</l>
@@ -5441,7 +5444,7 @@
             <l n="33" xml:id="l2301">I doubt not, I, but we shall soon persuade</l>
             <l n="34" xml:id="l2302">Both him and all his brothers unto reason.</l>
           </sp>
-          <stage type="entrance" who="#p-062dee63-fa55-4a66-8aa9-11b9b63d1c81" n="34.01" ana="#action-enter" xml:id="sd2302.01">Enter the Mayor and two Aldermen below.</stage>
+          <stage type="entrance" who="#p-062dee63-fa55-4a66-8aa9-11b9b63d1c81 #p-9082a397-ee7e-48be-8dd0-47b3a2ff1767" n="34.01" ana="#action-enter" xml:id="sd2302.01">Enter the Mayor and two Aldermen below.</stage>
           <sp who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">
             <speaker>K. EDW.</speaker>
             <l n="35" xml:id="l2303">So, Master Mayor; these gates must not be shut,</l>
@@ -5451,7 +5454,7 @@
             <l n="38" xml:id="l2306">For Edward will defend the town and thee,</l>
             <l n="39" xml:id="l2307">And all those friends that deign to follow me.</l>
           </sp>
-          <stage type="entrance" who="#p-3b36f3de-47aa-4a55-a17a-2d0316054e64" n="39.01" ana="#action-enter" xml:id="sd2307.01">March. Enter Montgomery with Drum and Soldiers.</stage>
+          <stage type="entrance" who="#p-3b36f3de-47aa-4a55-a17a-2d0316054e64 #p-9e7bb88d-b519-4872-85f7-64de6972c5e0" n="39.01" ana="#action-enter" xml:id="sd2307.01">March. Enter Montgomery with Drum and Soldiers.</stage>
           <sp who="#p-31c9b280-77e9-49f9-bc69-f6cd0566400d">
             <speaker>GLOU.</speaker>
             <l n="40" xml:id="l2308">Brother, this is Sir John Montgomery,</l>
@@ -5559,7 +5562,7 @@
             <l n="85" ana="#rhyme" xml:id="l2353">Come on, brave soldiers; doubt not of the day,</l>
             <l n="86" ana="#rhyme" xml:id="l2354">And that once gotten, doubt not of large pay.</l>
           </sp>
-          <stage type="exit" who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-aa32f49e-307b-42f8-9f9b-cd0c8b42fc9c #p-71bc2275-e6d9-400a-947b-242e85dfbfd4 #p-062dee63-fa55-4a66-8aa9-11b9b63d1c81 #p-3b36f3de-47aa-4a55-a17a-2d0316054e64" n="86.01" ana="#action-exit" xml:id="sd2354.01">Exeunt.</stage>
+          <stage type="exit" who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-aa32f49e-307b-42f8-9f9b-cd0c8b42fc9c #p-71bc2275-e6d9-400a-947b-242e85dfbfd4 #p-9e7bb88d-b519-4872-85f7-64de6972c5e0 #p-3c26c5e7-3702-49a5-a3cb-9f929764c4fc #p-062dee63-fa55-4a66-8aa9-11b9b63d1c81 #p-9082a397-ee7e-48be-8dd0-47b3a2ff1767 #p-3b36f3de-47aa-4a55-a17a-2d0316054e64" n="86.01" ana="#action-exit" xml:id="sd2354.01">Exeunt.</stage>
         </div>
         <div type="scene" n="4.8" xml:id="scene-4.8">
           <head>Scene 8</head>
@@ -5660,12 +5663,12 @@
             <l n="49" xml:id="l2404">And when the lion fawns upon the lamb,</l>
             <l n="50" xml:id="l2405">The lamb will never cease to follow him.</l>
           </sp>
-          <stage type="business" n="50.01" ana="#action-action" xml:id="sd2405.01">Shout within, “A Lancaster! A Lancaster!”</stage>
+          <stage type="delivery" n="50.01" ana="#action-speak #offstage" xml:id="sd2405.01">Shout within, “A Lancaster! A Lancaster!”</stage>
           <sp who="#p-62025eb3-165d-40d0-95e3-50d6abc01cb1">
             <speaker>EXE.</speaker>
             <l n="51" xml:id="l2406">Hark, hark, my lord, what shouts are these?</l>
           </sp>
-          <stage type="entrance" who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d" n="51.01" ana="#action-enter" xml:id="sd2406.01">Enter King Edward and his Soldiers with Gloucester and others.</stage>
+          <stage type="entrance" who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-9e7bb88d-b519-4872-85f7-64de6972c5e0" n="51.01" ana="#action-enter" xml:id="sd2406.01">Enter King Edward and his Soldiers with Gloucester and others.</stage>
           <sp who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">
             <speaker>K. EDW.</speaker>
             <l n="52" xml:id="l2407">Seize on the shame-fac’d Henry, bear him hence,</l>
@@ -5674,7 +5677,7 @@
             <l n="55" xml:id="l2410">Now stops thy spring, my sea shall suck them dry,</l>
             <l n="56" xml:id="l2411">And swell so much the higher by their ebb.</l>
             <l n="57" xml:id="l2412">Hence with him to the Tower, let him not speak.</l>
-            <stage type="exit" who="#p-315b31c1-d203-4f50-b041-ea518c19bcb7 #p-62025eb3-165d-40d0-95e3-50d6abc01cb1" n="57.01" ana="#action-exit" xml:id="sd2412.01">Exit Exeter with King Henry guarded.</stage>
+            <stage type="exit" who="#p-315b31c1-d203-4f50-b041-ea518c19bcb7 #p-62025eb3-165d-40d0-95e3-50d6abc01cb1 #p-9e7bb88d-b519-4872-85f7-64de6972c5e0" n="57.01" ana="#action-exit" xml:id="sd2412.01">Exit Exeter with King Henry guarded.</stage>
             <l n="58" xml:id="l2413">And, lords, towards Coventry bend we our course,</l>
             <l n="59" xml:id="l2414">Where peremptory Warwick now remains.</l>
             <l n="60" ana="#rhyme" xml:id="l2415">The sun shines hot, and, if we use delay,</l>
@@ -5742,7 +5745,7 @@
             <speaker>SOM.</speaker>
             <l n="15" xml:id="l2434">They are at hand, and you shall quickly know.</l>
           </sp>
-          <stage type="entrance" who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d" n="15.01" ana="#action-enter" xml:id="sd2434.01">March. Flourish. Enter King Edward, Richard of Gloucester, and Soldiers.</stage>
+          <stage type="entrance" who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-9e7bb88d-b519-4872-85f7-64de6972c5e0" n="15.01" ana="#action-enter" xml:id="sd2434.01">March. Flourish. Enter King Edward, Richard of Gloucester, and Soldiers.</stage>
           <sp who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">
             <speaker>K. EDW.</speaker>
             <l n="16" xml:id="l2435">Go, trumpet, to the walls, and sound a parle.</l>
@@ -5955,7 +5958,7 @@
             <l n="112" ana="#rhyme" xml:id="l2531">Yes, Warwick, Edward dares, and leads the way.</l>
             <l n="113" ana="#rhyme" xml:id="l2532">Lords, to the field! Saint George and victory!</l>
           </sp>
-          <stage type="exit" who="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7 #p-1e0c838f-4e9d-4f2b-bbd8-75f44a02dd5a #p-7216deda-82b2-4162-8915-48a61aa44356 #p-2ba4e4cf-0fdb-4c3a-999d-d8634ebbd834 #p-7cd58338-11c0-4281-9214-ae2b180faefe #p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770" n="113.01" ana="#action-exit" xml:id="sd2532.01">Exeunt King Edward and his company. March. Warwick and his company follows.</stage>
+          <stage type="exit" who="#p-e5542e66-b33e-4b3a-9566-ab98d51b5fd7 #p-1e0c838f-4e9d-4f2b-bbd8-75f44a02dd5a #p-7216deda-82b2-4162-8915-48a61aa44356 #p-2ba4e4cf-0fdb-4c3a-999d-d8634ebbd834 #p-7cd58338-11c0-4281-9214-ae2b180faefe #p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-9e7bb88d-b519-4872-85f7-64de6972c5e0 #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770" n="113.01" ana="#action-exit" xml:id="sd2532.01">Exeunt King Edward and his company. March. Warwick and his company follows.</stage>
         </div>
         <div type="scene" n="5.2" xml:id="scene-5.2">
           <head>Scene 2</head>
@@ -6082,7 +6085,7 @@
         <div type="scene" n="5.4" xml:id="scene-5.4">
           <head>Scene 4</head>
           <stage type="setting">Plains near Tewksbury.</stage>
-          <stage type="entrance" who="#p-3e375b7a-4c1c-4f8d-91b1-4609ef64b4bc #p-c6dc03f2-d59e-47a2-b386-20ece1aa1fce #p-e7999bba-814d-433e-9867-a1e8ba656e2b #p-ae54c018-ea1b-4f65-8c93-71a20dd5e7e1" n="0.01" ana="#action-enter" xml:id="sd2606.02">Flourish. March. Enter the Queen Margaret, young Prince Edward, Somerset, Oxford, and Soldiers.</stage>
+          <stage type="entrance" who="#p-3e375b7a-4c1c-4f8d-91b1-4609ef64b4bc #p-c6dc03f2-d59e-47a2-b386-20ece1aa1fce #p-e7999bba-814d-433e-9867-a1e8ba656e2b #p-ae54c018-ea1b-4f65-8c93-71a20dd5e7e1 #p-9e7bb88d-b519-4872-85f7-64de6972c5e0" n="0.01" ana="#action-enter" xml:id="sd2606.02">Flourish. March. Enter the Queen Margaret, young Prince Edward, Somerset, Oxford, and Soldiers.</stage>
           <sp who="#p-3e375b7a-4c1c-4f8d-91b1-4609ef64b4bc">
             <speaker>Q. MARG.</speaker>
             <l n="1" xml:id="l2607">Great lords, wise men ne’er sit and wail their loss,</l>
@@ -6183,7 +6186,7 @@
             <speaker>OXF.</speaker>
             <l n="66" xml:id="l2672">Here pitch our battle, hence we will not budge.</l>
           </sp>
-          <stage type="entrance" who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770" n="66.01" ana="#action-enter" xml:id="sd2672.01">Flourish and march. Enter King Edward, Richard of Gloucester, Clarence, and Soldiers.</stage>
+          <stage type="entrance" who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770 #p-9e7bb88d-b519-4872-85f7-64de6972c5e0" n="66.01" ana="#action-enter" xml:id="sd2672.01">Flourish and march. Enter King Edward, Richard of Gloucester, Clarence, and Soldiers.</stage>
           <sp who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">
             <speaker>K. EDW.</speaker>
             <l n="67" xml:id="l2673">Brave followers, yonder stands the thorny wood,</l>
@@ -6206,15 +6209,15 @@
             <l n="81" xml:id="l2687">You fight in justice; then in God’s name, lords,</l>
             <l n="82" xml:id="l2688">Be valiant, and give signal to the fight.</l>
           </sp>
-          <stage type="exit" who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770" n="82.01" ana="#action-exit" xml:id="sd2688.01">Alarum to the battle. Retreat. King Edward, with his followers, flies. Excursions; the chambers be discharged.</stage>
-          <stage type="entrance" who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d" n="82.02" ana="#action-enter" xml:id="sd2688.02">Then enter King Edward, Clarence, Gloucester, and the rest of the King’s followers and make a great shout, and cry, “For York! For York!”.</stage>
+          <stage type="exit" who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770 #p-9e7bb88d-b519-4872-85f7-64de6972c5e0" n="82.01" ana="#action-exit" xml:id="sd2688.01">Alarum to the battle. Retreat. King Edward, with his followers, flies. Excursions; the chambers be discharged.</stage>
+          <stage type="entrance" who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-9e7bb88d-b519-4872-85f7-64de6972c5e0" n="82.02" ana="#action-enter" xml:id="sd2688.02">Then enter King Edward, Clarence, Gloucester, and the rest of the King’s followers and make a great shout, and cry, “For York! For York!”.</stage>
           <stage type="exit" who="#p-3e375b7a-4c1c-4f8d-91b1-4609ef64b4bc #p-c6dc03f2-d59e-47a2-b386-20ece1aa1fce #p-ae54c018-ea1b-4f65-8c93-71a20dd5e7e1 #p-e7999bba-814d-433e-9867-a1e8ba656e2b" n="82.03" ana="#action-exit" xml:id="sd2688.03">Then Queen Margaret is taken, and Prince Edward and Oxford and Somerset.</stage>
-          <stage type="exit" who="#p-e1954576-3d57-48cc-9fe3-5d460485dd76 #p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770" n="82.04" ana="#action-exit" xml:id="sd2688.04">Exeunt.</stage>
+          <stage type="exit" who="#p-e1954576-3d57-48cc-9fe3-5d460485dd76 #p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770 #p-9e7bb88d-b519-4872-85f7-64de6972c5e0" n="82.04" ana="#action-exit" xml:id="sd2688.04">Exeunt.</stage>
         </div>
         <div type="scene" n="5.5" xml:id="scene-5.5">
           <head>Scene 5</head>
           <stage type="setting">Another part of the battlefield.</stage>
-          <stage type="entrance" who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-3e375b7a-4c1c-4f8d-91b1-4609ef64b4bc #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770 #p-ae54c018-ea1b-4f65-8c93-71a20dd5e7e1 #p-e7999bba-814d-433e-9867-a1e8ba656e2b" n="0.01" ana="#action-enter" xml:id="sd2688.05">Flourish. Enter King Edward, Richard of Gloucester with Queen Margaret prisoner, Clarence, and Soldiers with Oxford, Somerset prisoners.</stage>
+          <stage type="entrance" who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-3e375b7a-4c1c-4f8d-91b1-4609ef64b4bc #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770 #p-9e7bb88d-b519-4872-85f7-64de6972c5e0 #p-ae54c018-ea1b-4f65-8c93-71a20dd5e7e1 #p-e7999bba-814d-433e-9867-a1e8ba656e2b" n="0.01" ana="#action-enter" xml:id="sd2688.05">Flourish. Enter King Edward, Richard of Gloucester with Queen Margaret prisoner, Clarence, and Soldiers with Oxford, Somerset prisoners.</stage>
           <sp who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">
             <speaker>K. EDW.</speaker>
             <l n="1" xml:id="l2689">Now here a period of tumultuous broils.</l>
@@ -6230,7 +6233,7 @@
             <speaker>D. SOM.</speaker>
             <l n="6" xml:id="l2694">Nor I, but stoop with patience to my fortune.</l>
           </sp>
-          <stage type="exit" who="#p-ae54c018-ea1b-4f65-8c93-71a20dd5e7e1 #p-e7999bba-814d-433e-9867-a1e8ba656e2b" n="6.01" ana="#action-exit" xml:id="sd2694.01">Exeunt Oxford and Somerset, guarded.</stage>
+          <stage type="exit" who="#p-ae54c018-ea1b-4f65-8c93-71a20dd5e7e1 #p-e7999bba-814d-433e-9867-a1e8ba656e2b #p-9e7bb88d-b519-4872-85f7-64de6972c5e0" n="6.01" ana="#action-exit" xml:id="sd2694.01">Exeunt Oxford and Somerset, guarded.</stage>
           <sp who="#p-3e375b7a-4c1c-4f8d-91b1-4609ef64b4bc">
             <speaker>Q. MARG.</speaker>
             <l n="7" xml:id="l2695">So part we sadly in this troublous world,</l>
@@ -6245,7 +6248,7 @@
             <speaker>GLOU.</speaker>
             <l n="11" xml:id="l2699">It is, and lo where youthful Edward comes!</l>
           </sp>
-          <stage type="entrance" who="#p-c6dc03f2-d59e-47a2-b386-20ece1aa1fce" n="11.01" ana="#action-enter" xml:id="sd2699.01">Enter Soldiers with the Prince Edward.</stage>
+          <stage type="entrance" who="#p-c6dc03f2-d59e-47a2-b386-20ece1aa1fce #p-9e7bb88d-b519-4872-85f7-64de6972c5e0" n="11.01" ana="#action-enter" xml:id="sd2699.01">Enter Soldiers with the Prince Edward.</stage>
           <sp who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">
             <speaker>K. EDW.</speaker>
             <l n="12" xml:id="l2700">Bring forth the gallant, let us hear him speak.</l>
@@ -6418,7 +6421,7 @@
             <speaker>Q. MARG.</speaker>
             <l n="82" xml:id="l2770">So come to you, and yours, as to this prince!</l>
           </sp>
-          <stage type="exit" toWhom="#p-3e375b7a-4c1c-4f8d-91b1-4609ef64b4bc" n="82.01" ana="#action-exit" xml:id="sd2770.01">Exit Queen Margaret, led out forcibly.</stage>
+          <stage type="exit" who="#p-9e7bb88d-b519-4872-85f7-64de6972c5e0" toWhom="#p-3e375b7a-4c1c-4f8d-91b1-4609ef64b4bc" n="82.01" ana="#action-exit" xml:id="sd2770.01">Exit Queen Margaret, led out forcibly.</stage>
           <sp who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">
             <speaker>K. EDW.</speaker>
             <l n="83" xml:id="l2771">Where’s Richard gone?</l>
@@ -6589,7 +6592,7 @@
         <div type="scene" n="5.7" xml:id="scene-5.7">
           <head>Scene 7</head>
           <stage type="setting">London. A room in the palace.</stage>
-          <stage type="entrance" who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-c9ac8209-6d7c-4574-8d69-63421e509ab5 #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-aa32f49e-307b-42f8-9f9b-cd0c8b42fc9c #p-e414c98e-75ed-426b-a6c5-d90cdbfd2080 #p-765a949d-1be2-4ef3-8112-4b8d3f210c53" n="0.01" ana="#action-enter" xml:id="sd2871.02">Flourish. Enter King Edward, Queen Elizabeth, Clarence, Richard of Gloucester, Hastings, Nurse with the young Prince, and Attendants.</stage>
+          <stage type="entrance" who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-c9ac8209-6d7c-4574-8d69-63421e509ab5 #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-aa32f49e-307b-42f8-9f9b-cd0c8b42fc9c #p-e414c98e-75ed-426b-a6c5-d90cdbfd2080 #p-765a949d-1be2-4ef3-8112-4b8d3f210c53 #p-65bc78da-8944-415e-ba8f-68964302e970" n="0.01" ana="#action-enter" xml:id="sd2871.02">Flourish. Enter King Edward, Queen Elizabeth, Clarence, Richard of Gloucester, Hastings, Nurse with the young Prince, and Attendants.</stage>
           <sp who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8">
             <speaker>K. EDW.</speaker>
             <l n="1" xml:id="l2872">Once more we sit in England’s royal throne,</l>
@@ -6607,6 +6610,7 @@
             <l n="13" xml:id="l2884">Thus have we swept suspicion from our seat,</l>
             <l n="14" xml:id="l2885">And made our footstool of security.</l>
             <l n="15" xml:id="l2886">Come hither, Bess, and let me kiss my boy.</l>
+            <stage type="business" who="#p-e414c98e-75ed-426b-a6c5-d90cdbfd2080 #p-8b2bfb1e-80cd-4491-a94c-321b293818c8" toWhom="#p-765a949d-1be2-4ef3-8112-4b8d3f210c53" n="15.01" ana="#action-action #action-action" xml:id="sd2886.01">The Nurse brings forward the infant. King Edward kisses him.</stage>
             <l n="16" xml:id="l2887">Young Ned, for thee, thine uncles and myself</l>
             <l n="17" xml:id="l2888">Have in our armors watch’d the winter’s night,</l>
             <l n="18" xml:id="l2889">Went all afoot in summer’s scalding heat,</l>
@@ -6665,7 +6669,7 @@
             <l n="45" ana="#rhyme" xml:id="l2916">Sound drums and trumpets! Farewell sour annoy!</l>
             <l n="46" ana="#rhyme" xml:id="l2917">For here I hope begins our lasting joy.</l>
           </sp>
-          <stage type="exit" who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-c9ac8209-6d7c-4574-8d69-63421e509ab5 #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-aa32f49e-307b-42f8-9f9b-cd0c8b42fc9c #p-e414c98e-75ed-426b-a6c5-d90cdbfd2080 #p-765a949d-1be2-4ef3-8112-4b8d3f210c53" n="46.01" ana="#action-exit" xml:id="sd2917.01">Exeunt omnes.</stage>
+          <stage type="exit" who="#p-8b2bfb1e-80cd-4491-a94c-321b293818c8 #p-c9ac8209-6d7c-4574-8d69-63421e509ab5 #p-3f029f21-c1a3-4d3e-823d-2ef6502c9770 #p-31c9b280-77e9-49f9-bc69-f6cd0566400d #p-aa32f49e-307b-42f8-9f9b-cd0c8b42fc9c #p-e414c98e-75ed-426b-a6c5-d90cdbfd2080 #p-765a949d-1be2-4ef3-8112-4b8d3f210c53 #p-65bc78da-8944-415e-ba8f-68964302e970" n="46.01" ana="#action-exit" xml:id="sd2917.01">Exeunt omnes.</stage>
         </div>
       </div>
     </body>

@@ -33,13 +33,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="Coriolanus">
@@ -78,7 +78,7 @@
         <role short="BOTH MEN. AND BRU.">Both Menenius and Brutus</role>
         <role short="BOTH BRU. AND SIC.">Both Brutus and Sicinius</role>
       </persaliases>
-      <roleDesc>Junius Brutus is an old bearded man named as one of tribunes of the Roman people after the latter&#8217;s riots force the establishment of that office.</roleDesc>
+      <roleDesc>Junius Brutus is an old bearded man named as one of the tribunes of the Roman people after the latter&#8217;s riots force the establishment of that office.</roleDesc>
     </castItem>
     <castItem gender="male" id="1123588b-c644-4d78-a45a-fdea6df3fc6b">
       <role short="LART.">Titus Lartius</role>
@@ -198,27 +198,27 @@
     <castItem gender="male" id="68236ba5-d83f-4533-8f3d-173b1eaaec7e">
       <role short="1. ROM. SOLD.">First Roman Soldier</role>
       <persaliases>
-        <role short="ROM. SOLD.">All Roman Soldiers</role>
+        <role short="ALL ROM. SOLD.">All Roman Soldiers</role>
       </persaliases>
       <roleDesc>The First Roman Soldier refuses to follow Caius Martius (later Coriolanus) inside the gates of Corioli, considering such an action idiotic in the extreme.</roleDesc>
     </castItem>
     <castItem gender="male" id="f418f665-77d8-40fa-ba4f-d25ec12dbb90">
       <role short="2. ROM. SOLD.">Second Roman Soldier</role>
       <persaliases>
-        <role short="ROM. SOLD.">All Roman Soldiers</role>
+        <role short="ALL ROM. SOLD.">All Roman Soldiers</role>
       </persaliases>
       <roleDesc>The Second Roman Soldier refuses to follow Caius Martius (later Coriolanus) inside the gates of Corioli, considering such an action idiotic in the extreme.</roleDesc>
     </castItem>
     <castItem gender="male" id="9ff67665-4f22-450f-9e67-da4d2059ac65">
-      <role short="ALL ROM. SOLD.">Roman Soldiers</role>
+      <role short="ROM. SOLD.">Roman Soldiers</role>
       <persaliases>
-        <role short="ROM. SOLD.">All Roman Soldiers</role>
+        <role short="ALL ROM. SOLD.">All Roman Soldiers</role>
       </persaliases>
       <roleDesc>Roman Soldiers are hugely impressed by Coriolanus, and cheer him to the skies when he is given his new name.</roleDesc>
     </castItem>
     <castItem gender="male" id="c78e3982-e85d-4a18-857f-55cc0fe40e80">
       <role short="VOL. SOLD.">Volscian Soldier</role>
-      <roleDesc>A Volscian Soldier urges Aufidius to leave the field of battle and evade capture.</roleDesc>
+      <roleDesc>A Volscian Soldier tells Aufidius that the captured town will be delivered back on good conditions, and is sent to the city for news.</roleDesc>
     </castItem>
     <castItem gender="male" id="9ec3d981-05a0-47fa-84b1-d2ade3b63229">
       <role short="VOL. SOLDS.">Volscian Soldiers</role>
@@ -364,9 +364,6 @@
     </castItem>
     <castItem gender="male" id="9f343980-84b3-4ada-a150-09ff9132d542">
       <role short="PATRICIAN">Patrician</role>
-      <persaliases>
-        <role short="PATRICIANS">Patricians</role>
-      </persaliases>
       <roleDesc>A Patrician is one of the old aristocracy of Rome, and speaks for them.</roleDesc>
     </castItem>
     <castItem gender="male" id="3ecade68-3bfc-4d5f-8277-45e1d186eefc">
@@ -385,9 +382,6 @@
     </castItem>
     <castItem gender="male" id="7a2f8087-41b5-4c93-be27-66506e822489">
       <role short="GENTRY.">Gentry</role>
-    </castItem>
-    <castItem gender="male" id="8d11b347-fe67-4391-ae16-13a03032e91c">
-      <role short="GUARDS.">Guards</role>
     </castItem>
     <castItem gender="male" id="efddf677-e02e-4856-98c0-ca9b33218c34">
       <role short="ATTENDANTS.">Attendants</role>
@@ -408,15 +402,22 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Rome. A street.</scenelocation>
       <scenepersonae>
-        <scenepersona short="ALL ROM. CIT.">Roman Citizens</scenepersona>
         <scenepersona short="MEN.">Menenius Agrippa</scenepersona>
         <scenepersona short="MAR.">Caius Martius</scenepersona>
-        <scenepersona short="1. MESS.">First Messenger</scenepersona>
         <scenepersona short="SIC.">Sicinius Velutus</scenepersona>
         <scenepersona short="BRU.">Junius Brutus</scenepersona>
         <scenepersona short="COM.">Cominius</scenepersona>
         <scenepersona short="LART.">Titus Lartius</scenepersona>
-        <scenepersona short="SENATORS.">Roman Senators</scenepersona>
+        <scenepersona short="1. ROM. CIT.">First Roman Citizen</scenepersona>
+        <scenepersona short="2. ROM. CIT.">Second Roman Citizen</scenepersona>
+        <scenepersona short="3. ROM. CIT.">Third Roman Citizen</scenepersona>
+        <scenepersona short="4. ROM. CIT.">Fourth Roman Citizen</scenepersona>
+        <scenepersona short="5. ROM. CIT.">Fifth Roman Citizen</scenepersona>
+        <scenepersona short="6. ROM. CIT.">Sixth Roman Citizen</scenepersona>
+        <scenepersona short="7. ROM. CIT.">Seventh Roman Citizen</scenepersona>
+        <scenepersona short="1. MESS.">First Messenger</scenepersona>
+        <scenepersona short="1. ROM. SEN.">First Roman Senator</scenepersona>
+        <scenepersona short="2. ROM. SEN.">Second Roman Senator</scenepersona>
       </scenepersonae>
       <stage sgn="0.01" sn="0.01">
         <dir>Enter a company of mutinous Roman Citizens with staves, clubs, and other weapons.</dir>
@@ -836,6 +837,7 @@
           <actor>COM.</actor>
           <actor>LART.</actor>
           <actor>1. ROM. SEN.</actor>
+          <actor>2. ROM. SEN.</actor>
         </action>
       </stage>
       <sp>
@@ -943,6 +945,7 @@
           <actor>MEN.</actor>
           <actor>MAR.</actor>
           <actor>1. ROM. SEN.</actor>
+          <actor>2. ROM. SEN.</actor>
           <actor>ALL ROM. CIT.</actor>
           <actor>1. MESS.</actor>
         </action>
@@ -1037,7 +1040,8 @@
       <scenelocation>Corioli. The Senate-house.</scenelocation>
       <scenepersonae>
         <scenepersona short="AUF.">Tullus Aufidius</scenepersona>
-        <scenepersona short="ALL VOL. SEN.">Volscian Senators</scenepersona>
+        <scenepersona short="1. VOL. SEN.">First Volscian Senator</scenepersona>
+        <scenepersona short="2. VOL. SEN.">Second Volscian Senator</scenepersona>
       </scenepersonae>
       <stage sgn="264.02" sn="0.01">
         <dir>Enter Tullus Aufidius with Senators of Corioli.</dir>
@@ -1391,13 +1395,14 @@
       <scenepersonae>
         <scenepersona short="MAR.">Caius Martius</scenepersona>
         <scenepersona short="LART.">Titus Lartius</scenepersona>
-        <scenepersona short="ROM. CAPTAINS.">Roman Captains</scenepersona>
-        <scenepersona short="ALL ROM. SOLD.">Roman Soldiers</scenepersona>
         <scenepersona short="2. MESS.">Second Messenger</scenepersona>
-        <scenepersona short="ALL VOL. SEN.">Volscian Senators</scenepersona>
-        <scenepersona short="VOL. SOLDS.">Army of the Volsces</scenepersona>
+        <scenepersona short="1. VOL. SEN.">First Volscian Senator</scenepersona>
+        <scenepersona short="2. VOL. SEN.">Second Volscian Senator</scenepersona>
+        <scenepersona short="ROM. SOLD.">Roman Soldiers</scenepersona>
         <scenepersona short="1. ROM. SOLD.">First Roman Soldier</scenepersona>
         <scenepersona short="2. ROM. SOLD.">Second Roman Soldier</scenepersona>
+        <scenepersona short="VOL. SOLDS.">Army of the Volsces</scenepersona>
+        <scenepersona short="ROM. CAPTAINS.">Roman Captains</scenepersona>
       </scenepersonae>
       <stage sgn="367.02" sn="0.01">
         <dir>Enter Martius, Titus Lartius, with Drum and Colors, with Captains and Roman Soldiers, as before the city Corioli; to them a Messenger.</dir>
@@ -1406,6 +1411,9 @@
           <actor>LART.</actor>
           <actor>2. MESS.</actor>
           <actor>ROM. CAPTAINS.</actor>
+          <actor>1. ROM. SOLD.</actor>
+          <actor>2. ROM. SOLD.</actor>
+          <actor>ROM. SOLD.</actor>
         </action>
       </stage>
       <sp>
@@ -1476,7 +1484,7 @@
         <l gn="386" n="15" form="verse">That&#8217;s lesser than a little.</l>
         <stage sgn="386.01" sn="15.01">
           <dir>Drum afar off.</dir>
-          <action type="sound">
+          <action type="sound" offstage="true">
 	</action>
         </stage>
         <l gn="387" n="15" form="verse" rend="indent(5)">Hark, our drums</l>
@@ -1486,7 +1494,7 @@
         <l gn="391" n="19" form="verse">They&#8217;ll open of themselves.</l>
         <stage sgn="391.01" sn="19.01">
           <dir>Alarum far off.</dir>
-          <action type="sound">
+          <action type="sound" offstage="true">
 	</action>
         </stage>
         <l gn="392" n="19" form="verse" rend="indent(6)">Hark you, far off!</l>
@@ -1522,11 +1530,18 @@
         <action type="sound">
 	</action>
         <action type="fight">
-	</action>
+          <actor>1. ROM. SOLD.</actor>
+          <actor>2. ROM. SOLD.</actor>
+          <actor>ROM. SOLD.</actor>
+          <actor>LART.</actor>
+        </action>
+        <action type="exit">
+          <actor>LART.</actor>
+        </action>
       </stage>
       <stage sgn="403.02" sn="29.02">
-        <dir>Enter Martius cursing.</dir>
-        <action type="enter">
+        <dir>Martius cursing.</dir>
+        <action type="speak">
           <actor>MAR.</actor>
         </action>
       </stage>
@@ -1559,8 +1574,8 @@
       </sp>
       <stage sgn="419.01" sn="45.01">
         <dir>Enter the gates.</dir>
-        <action type="enter">
-          <actor>ALL ROM. SOLD.</actor>
+        <action type="action">
+          <actor>MAR.</actor>
         </action>
       </stage>
       <sp>
@@ -1587,7 +1602,7 @@
 	</action>
       </stage>
       <sp>
-        <speaker long="Roman Soldiers">ALL ROM. SOLD.</speaker>
+        <speaker long="All Roman Soldiers">ALL ROM. SOLD.</speaker>
         <l gn="423" n="47" form="verse" rend="indent(5)">To th&#8217; pot, I warrant him.</l>
       </sp>
       <stage sgn="423.01" sn="47.02">
@@ -1601,7 +1616,7 @@
         <l gn="424" n="48" form="verse">What is become of Martius?</l>
       </sp>
       <sp>
-        <speaker long="Roman Soldiers">ALL ROM. SOLD.</speaker>
+        <speaker long="All Roman Soldiers">ALL ROM. SOLD.</speaker>
         <l gn="425" n="48" form="verse" rend="indent(6)">Slain, sir, doubtless.</l>
       </sp>
       <sp>
@@ -1648,7 +1663,9 @@
           <actor>1. VOL. SEN.</actor>
           <actor>2. VOL. SEN.</actor>
           <actor>VOL. SOLDS.</actor>
-          <actor>ALL ROM. SOLD.</actor>
+          <actor>1. ROM. SOLD.</actor>
+          <actor>2. ROM. SOLD.</actor>
+          <actor>ROM. SOLD.</actor>
           <actor>ROM. CAPTAINS.</actor>
         </action>
       </stage>
@@ -1657,11 +1674,11 @@
       <scenetitle>Scene 5</scenetitle>
       <scenelocation>Corioli. A street.</scenelocation>
       <scenepersonae>
+        <scenepersona short="MAR.">Caius Martius</scenepersona>
+        <scenepersona short="LART.">Titus Lartius</scenepersona>
         <scenepersona short="1. ROM.">First Roman</scenepersona>
         <scenepersona short="2. ROM.">Second Roman</scenepersona>
         <scenepersona short="3. ROM.">Third Roman</scenepersona>
-        <scenepersona short="MAR.">Caius Martius</scenepersona>
-        <scenepersona short="LART.">Titus Lartius</scenepersona>
       </scenepersonae>
       <stage sgn="442.02" sn="0.01">
         <dir>Enter certain Romans with spoils.</dir>
@@ -1767,16 +1784,16 @@
       <scenetitle>Scene 6</scenetitle>
       <scenelocation>Near Cominius&#8217; camp.</scenelocation>
       <scenepersonae>
-        <scenepersona short="COM.">Cominius</scenepersona>
-        <scenepersona short="ALL ROM. SOLD.">Roman Soldiers</scenepersona>
-        <scenepersona short="2. MESS.">Second Messenger</scenepersona>
         <scenepersona short="MAR.">Caius Martius</scenepersona>
+        <scenepersona short="COM.">Cominius</scenepersona>
+        <scenepersona short="ROM. SOLD.">Roman Soldiers</scenepersona>
+        <scenepersona short="2. MESS.">Second Messenger</scenepersona>
       </scenepersonae>
       <stage sgn="474.02" sn="0.01">
         <dir>Enter Cominius, as it were in retire, with Roman Soldiers.</dir>
         <action type="enter">
           <actor>COM.</actor>
-          <actor>ALL ROM. SOLD.</actor>
+          <actor>ROM. SOLD.</actor>
         </action>
       </stage>
       <sp>
@@ -1955,8 +1972,8 @@
         <l gn="565" n="75" form="verse">And follow Martius.</l>
         <stage sgn="565.01" sn="75.01">
           <dir>They all shout and wave their swords, take him up in their arms, and cast up their caps.</dir>
-          <action type="fight">
-            <actor>ALL ROM. SOLD.</actor>
+          <action type="action">
+            <actor>ROM. SOLD.</actor>
             <actor>MAR.</actor>
           </action>
         </stage>
@@ -1981,7 +1998,7 @@
         <dir>Exeunt.</dir>
         <action type="exit">
           <actor>COM.</actor>
-          <actor>ALL ROM. SOLD.</actor>
+          <actor>ROM. SOLD.</actor>
           <actor>2. MESS.</actor>
           <actor>MAR.</actor>
         </action>
@@ -1992,20 +2009,16 @@
       <scenelocation>The gates of Corioli.</scenelocation>
       <scenepersonae>
         <scenepersona short="LART.">Titus Lartius</scenepersona>
-        <scenepersona short="COM.">Cominius</scenepersona>
-        <scenepersona short="MAR.">Caius Martius</scenepersona>
         <scenepersona short="LIEU. LART.">Lieutenant to Lartius</scenepersona>
-        <scenepersona short="ALL ROM. SOLD.">Roman Soldiers</scenepersona>
+        <scenepersona short="ROM. SOLD.">Roman Soldiers</scenepersona>
         <scenepersona short="SCOUT.">Scout</scenepersona>
       </scenepersonae>
       <stage sgn="578.02" sn="0.01">
         <dir>Titus Lartius, having set a guard upon Corioli, going with Drum and Trumpet toward Cominius and Caius Martius, enters with a Lieutenant, other Roman Soldiers, and a Scout.</dir>
         <action type="enter">
           <actor>LART.</actor>
-          <actor>COM.</actor>
-          <actor>MAR.</actor>
           <actor>LIEU. LART.</actor>
-          <actor>ALL ROM. SOLD.</actor>
+          <actor>ROM. SOLD.</actor>
           <actor>SCOUT.</actor>
         </action>
       </stage>
@@ -2030,10 +2043,8 @@
         <dir>Exeunt.</dir>
         <action type="exit">
           <actor>LART.</actor>
-          <actor>COM.</actor>
-          <actor>MAR.</actor>
           <actor>LIEU. LART.</actor>
-          <actor>ALL ROM. SOLD.</actor>
+          <actor>ROM. SOLD.</actor>
           <actor>SCOUT.</actor>
         </action>
       </stage>
@@ -2116,10 +2127,10 @@
       <scenetitle>Scene 9</scenetitle>
       <scenelocation>The Roman camp.</scenelocation>
       <scenepersonae>
-        <scenepersona short="COM.">Cominius</scenepersona>
-        <scenepersona short="ALL ROM. SOLD.">Roman Soldiers</scenepersona>
         <scenepersona short="MAR." alias="COR.">Caius Martius</scenepersona>
+        <scenepersona short="COM.">Cominius</scenepersona>
         <scenepersona short="LART.">Titus Lartius</scenepersona>
+        <scenepersona short="ROM. SOLD.">Roman Soldiers</scenepersona>
       </scenepersonae>
       <stage sgn="605.02" sn="0.01">
         <dir>Flourish. Alarum. A retreat is sounded. Enter, at one door, Cominius, with the Roman Soldiers; at another door, Martius with his arm in a scarf.</dir>
@@ -2127,7 +2138,7 @@
 	</action>
         <action type="enter">
           <actor>COM.</actor>
-          <actor>ALL ROM. SOLD.</actor>
+          <actor>ROM. SOLD.</actor>
           <actor>MAR.</actor>
         </action>
       </stage>
@@ -2316,7 +2327,7 @@
         <dir>Exeunt.</dir>
         <action type="exit">
           <actor>COM.</actor>
-          <actor>ALL ROM. SOLD.</actor>
+          <actor>ROM. SOLD.</actor>
           <actor>MAR.</actor>
           <actor>LART.</actor>
         </action>
@@ -2337,6 +2348,7 @@
         <action type="enter">
           <actor>AUF.</actor>
           <actor>VOL. SOLD.</actor>
+          <actor>VOL. SOLDS.</actor>
         </action>
       </stage>
       <sp>
@@ -2404,6 +2416,7 @@
         <action type="exit">
           <actor>AUF.</actor>
           <actor>VOL. SOLD.</actor>
+          <actor>VOL. SOLDS.</actor>
         </action>
       </stage>
     </scene>
@@ -2415,18 +2428,18 @@
       <scenelocation>Rome. A public place.</scenelocation>
       <scenepersonae>
         <scenepersona short="MEN.">Menenius</scenepersona>
+        <scenepersona short="VOL.">Volumnia</scenepersona>
+        <scenepersona short="COR." alias="MAR.">Coriolanus</scenepersona>
         <scenepersona short="SIC.">Sicinius</scenepersona>
         <scenepersona short="BRU.">Brutus</scenepersona>
-        <scenepersona short="VOL.">Volumnia</scenepersona>
-        <scenepersona short="VIR.">Virgilia</scenepersona>
-        <scenepersona short="VAL.">Valeria</scenepersona>
         <scenepersona short="COM.">Cominius</scenepersona>
         <scenepersona short="LART.">Titus Lartius</scenepersona>
-        <scenepersona short="COR." alias="MAR.">Coriolanus</scenepersona>
-        <scenepersona short="ROM. CAPTAINS.">Roman Captains</scenepersona>
-        <scenepersona short="ALL ROM. SOLD.">Roman Soldiers</scenepersona>
+        <scenepersona short="VIR.">Virgilia</scenepersona>
+        <scenepersona short="VAL.">Valeria</scenepersona>
+        <scenepersona short="ROM. SOLD.">Roman Soldiers</scenepersona>
         <scenepersona short="ROM. HER.">Roman Herald</scenepersona>
         <scenepersona short="3. MESS.">Third Messenger</scenepersona>
+        <scenepersona short="ROM. CAPTAINS.">Roman Captains</scenepersona>
       </scenepersonae>
       <stage sgn="747.02" sn="0.01">
         <dir>Enter Menenius with the two tribunes of the people, Sicinius and Brutus.</dir>
@@ -2554,7 +2567,9 @@
         <stage sgn="776.01" sn="29.01">
           <dir>Brutus and Sicinius go aside.</dir>
           <action type="action">
-	</action>
+            <actor>BRU.</actor>
+            <actor>SIC.</actor>
+          </action>
         </stage>
         <stage sgn="776.02" sn="29.02">
           <dir>Enter Volumnia, Virgilia, and Valeria.</dir>
@@ -2705,7 +2720,7 @@
           <actor>LART.</actor>
           <actor alias="MAR.">COR.</actor>
           <actor>ROM. HER.</actor>
-          <actor>ALL ROM. SOLD.</actor>
+          <actor>ROM. SOLD.</actor>
           <actor>ROM. CAPTAINS.</actor>
         </action>
       </stage>
@@ -2774,7 +2789,7 @@
           <dir>To Valeria.</dir>
           <action type="speak">
             <actor alias="MAR.">COR.</actor>
-            <actor>VAL.</actor>
+            <recipient>VAL.</recipient>
           </action>
         </stage>
         <l gn="834" n="81" form="verse" rend="indent(4)">O my sweet lady, pardon.</l>
@@ -2855,7 +2870,7 @@
           <actor>LART.</actor>
           <actor alias="MAR.">COR.</actor>
           <actor>ROM. HER.</actor>
-          <actor>ALL ROM. SOLD.</actor>
+          <actor>ROM. SOLD.</actor>
           <actor>ROM. CAPTAINS.</actor>
         </action>
       </stage>
@@ -3018,15 +3033,16 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>Rome. The capitol.</scenelocation>
       <scenepersonae>
-        <scenepersona short="1. OFF.">First Officer</scenepersona>
-        <scenepersona short="2. OFF.">Second Officer</scenepersona>
-        <scenepersona short="SENATORS.">Senators</scenepersona>
-        <scenepersona short="SIC.">Sicinius</scenepersona>
-        <scenepersona short="BRU.">Brutus</scenepersona>
-        <scenepersona short="LICTORS.">Lictors</scenepersona>
         <scenepersona short="COR." alias="MAR.">Coriolanus</scenepersona>
         <scenepersona short="MEN.">Menenius</scenepersona>
+        <scenepersona short="SIC.">Sicinius</scenepersona>
+        <scenepersona short="BRU.">Brutus</scenepersona>
         <scenepersona short="COM.">Cominius</scenepersona>
+        <scenepersona short="1. OFF.">First Officer</scenepersona>
+        <scenepersona short="2. OFF.">Second Officer</scenepersona>
+        <scenepersona short="1. ROM. SEN.">First Roman Senator</scenepersona>
+        <scenepersona short="2. ROM. SEN.">Second Roman Senator</scenepersona>
+        <scenepersona short="LICTORS.">Lictors</scenepersona>
       </scenepersonae>
       <stage sgn="941.02" sn="0.01">
         <dir>Enter two Officers to lay cushions, as it were in the Capitol.</dir>
@@ -3073,7 +3089,7 @@
           <actor alias="MAR.">COR.</actor>
           <actor>MEN.</actor>
           <actor>COM.</actor>
-          <actor>Lictors</actor>
+          <actor>LICTORS.</actor>
           <actor>1. ROM. SEN.</actor>
           <actor>2. ROM. SEN.</actor>
         </action>
@@ -3369,7 +3385,7 @@
           <actor>COM.</actor>
           <actor>1. ROM. SEN.</actor>
           <actor>2. ROM. SEN.</actor>
-          <actor>Lictors</actor>
+          <actor>LICTORS.</actor>
         </action>
       </stage>
       <sp>
@@ -3400,11 +3416,17 @@
       <scenetitle>Scene 3</scenetitle>
       <scenelocation>Rome. The forum.</scenelocation>
       <scenepersonae>
-        <scenepersona short="ALL ROM. CIT.">Roman Citizens</scenepersona>
         <scenepersona short="COR." alias="MAR.">Coriolanus</scenepersona>
         <scenepersona short="MEN.">Menenius</scenepersona>
         <scenepersona short="BRU.">Brutus</scenepersona>
         <scenepersona short="SIC.">Sicinius</scenepersona>
+        <scenepersona short="1. ROM. CIT.">First Roman Citizen</scenepersona>
+        <scenepersona short="2. ROM. CIT.">Second Roman Citizen</scenepersona>
+        <scenepersona short="3. ROM. CIT.">Third Roman Citizen</scenepersona>
+        <scenepersona short="4. ROM. CIT.">Fourth Roman Citizen</scenepersona>
+        <scenepersona short="5. ROM. CIT.">Fifth Roman Citizen</scenepersona>
+        <scenepersona short="6. ROM. CIT.">Sixth Roman Citizen</scenepersona>
+        <scenepersona short="7. ROM. CIT.">Seventh Roman Citizen</scenepersona>
         <scenepersona short="ALL PLEBEIANS.">Plebeians</scenepersona>
       </scenepersonae>
       <stage sgn="1098.02" sn="0.01">
@@ -3586,7 +3608,9 @@
       <stage sgn="1145.01" sn="42.01">
         <dir>Exeunt Citizens.</dir>
         <action type="exit">
-          <actor>ALL ROM. CIT.</actor>
+          <actor>1. ROM. CIT.</actor>
+          <actor>2. ROM. CIT.</actor>
+          <actor>3. ROM. CIT.</actor>
         </action>
       </stage>
       <stage sgn="1145.02" sn="42.02">
@@ -3684,7 +3708,9 @@
       <stage sgn="1177.01" sn="74.01">
         <dir>Exeunt Citizens.</dir>
         <action type="exit">
-          <actor>ALL ROM. CIT.</actor>
+          <actor>5. ROM. CIT.</actor>
+          <actor>6. ROM. CIT.</actor>
+          <actor>7. ROM. CIT.</actor>
         </action>
       </stage>
       <sp>
@@ -3999,16 +4025,18 @@
       <scenepersonae>
         <scenepersona short="COR." alias="MAR.">Coriolanus</scenepersona>
         <scenepersona short="MEN.">Menenius</scenepersona>
-        <scenepersona short="GENTRY.">Gentry</scenepersona>
         <scenepersona short="COM.">Cominius</scenepersona>
         <scenepersona short="LART.">Titus Lartius</scenepersona>
-        <scenepersona short="SENATORS.">Roman Senators</scenepersona>
-        <scenepersona short="BOTH AEDILES.">Aediles</scenepersona>
-        <scenepersona short="ALL PLEBEIANS.">Plebeians</scenepersona>
         <scenepersona short="BRU.">Junius Brutus</scenepersona>
         <scenepersona short="SIC.">Sicinius Velutus</scenepersona>
+        <scenepersona short="1. ROM. SEN.">First Roman Senator</scenepersona>
+        <scenepersona short="2. ROM. SEN.">Second Roman Senator</scenepersona>
+        <scenepersona short="1. AED.">First Aedile</scenepersona>
+        <scenepersona short="2. AED.">Second Aedile</scenepersona>
+        <scenepersona short="ALL PLEBEIANS.">Plebeians</scenepersona>
         <scenepersona short="1. ROM. CIT.">First Roman Citizen</scenepersona>
         <scenepersona short="PATRICIAN">Patrician</scenepersona>
+        <scenepersona short="GENTRY.">Gentry</scenepersona>
         <scenepersona short="PATRICIANS">Patricians</scenepersona>
       </scenepersonae>
       <stage sgn="1322.02" sn="0.01">
@@ -4680,6 +4708,7 @@
           <actor>BRU.</actor>
           <actor>1. AED.</actor>
           <actor>2. AED.</actor>
+          <actor>ALL PLEBEIANS.</actor>
         </action>
       </stage>
       <sp>
@@ -4769,7 +4798,6 @@
         <action type="exit">
           <actor alias="MAR.">COR.</actor>
           <actor>COM.</actor>
-          <actor>ALL PLEBEIANS.</actor>
         </action>
       </stage>
       <sp>
@@ -5031,8 +5059,9 @@
         <scenepersona short="COR." alias="MAR.">Coriolanus</scenepersona>
         <scenepersona short="VOL.">Volumnia</scenepersona>
         <scenepersona short="MEN.">Menenius</scenepersona>
-        <scenepersona short="SENATORS.">Senators</scenepersona>
         <scenepersona short="COM.">Cominius</scenepersona>
+        <scenepersona short="1. ROM. SEN.">First Roman Senator</scenepersona>
+        <scenepersona short="2. ROM. SEN.">Second Roman Senator</scenepersona>
         <scenepersona short="PATRICIAN">Patrician</scenepersona>
         <scenepersona short="PATRICIANS">Patricians</scenepersona>
       </scenepersonae>
@@ -5040,6 +5069,7 @@
         <dir>Enter Coriolanus with Patricians.</dir>
         <action type="enter">
           <actor alias="MAR.">COR.</actor>
+          <actor>PATRICIAN</actor>
           <actor>PATRICIANS</actor>
         </action>
       </stage>
@@ -5370,6 +5400,7 @@
         <dir>Exeunt.</dir>
         <action type="exit">
           <actor alias="MAR.">COR.</actor>
+          <actor>PATRICIAN</actor>
           <actor>PATRICIANS</actor>
           <actor>MEN.</actor>
           <actor>SENATORS.</actor>
@@ -5381,15 +5412,16 @@
       <scenetitle>Scene 3</scenetitle>
       <scenelocation>Rome. The forum.</scenelocation>
       <scenepersonae>
-        <scenepersona short="SIC.">Sicinius</scenepersona>
-        <scenepersona short="BRU.">Brutus</scenepersona>
-        <scenepersona short="1. AED.">First Aedile</scenepersona>
         <scenepersona short="COR." alias="MAR.">Coriolanus</scenepersona>
         <scenepersona short="MEN.">Menenius</scenepersona>
+        <scenepersona short="SIC.">Sicinius</scenepersona>
+        <scenepersona short="BRU.">Brutus</scenepersona>
         <scenepersona short="COM.">Cominius</scenepersona>
-        <scenepersona short="SENATORS.">Senators</scenepersona>
-        <scenepersona short="PATRICIANS">All Patricians</scenepersona>
+        <scenepersona short="1. AED.">First Aedile</scenepersona>
+        <scenepersona short="1. ROM. SEN.">First Roman Senator</scenepersona>
+        <scenepersona short="2. ROM. SEN.">Second Roman Senator</scenepersona>
         <scenepersona short="ALL PLEBEIANS.">Plebeians</scenepersona>
+        <scenepersona short="PATRICIANS">All Patricians</scenepersona>
       </scenepersonae>
       <stage sgn="1911.02" sn="0.01">
         <dir>Enter Sicinius and Brutus.</dir>
@@ -5778,7 +5810,8 @@
       <stage sgn="2075.01" sn="137.01">
         <dir>They all shout and throw up their caps.</dir>
         <action type="action">
-	</action>
+          <actor>ALL PLEBEIANS.</actor>
+        </action>
       </stage>
       <sp>
         <speaker long="Sicinius Velutus">SIC.</speaker>
@@ -5811,9 +5844,9 @@
       <scenepersonae>
         <scenepersona short="COR." alias="MAR.">Coriolanus</scenepersona>
         <scenepersona short="VOL.">Volumnia</scenepersona>
-        <scenepersona short="VIR.">Virgilia</scenepersona>
         <scenepersona short="MEN.">Menenius</scenepersona>
         <scenepersona short="COM.">Cominius</scenepersona>
+        <scenepersona short="VIR.">Virgilia</scenepersona>
       </scenepersonae>
       <stage sgn="2081.02" sn="0.01">
         <dir>Enter Coriolanus, Volumnia, Virgilia, Menenius, Cominius, with the young Nobility of Rome.</dir>
@@ -5938,12 +5971,12 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>Rome. A street near the city gate.</scenelocation>
       <scenepersonae>
+        <scenepersona short="VOL.">Volumnia</scenepersona>
+        <scenepersona short="MEN.">Menenius</scenepersona>
         <scenepersona short="SIC.">Sicinius</scenepersona>
         <scenepersona short="BRU.">Brutus</scenepersona>
         <scenepersona short="1. AED.">First Aedile</scenepersona>
-        <scenepersona short="VOL.">Volumnia</scenepersona>
         <scenepersona short="VIR.">Virgilia</scenepersona>
-        <scenepersona short="MEN.">Menenius</scenepersona>
       </scenepersonae>
       <stage sgn="2146.02" sn="0.01">
         <dir>Enter Sicinius and Brutus, with the Aedile.</dir>
@@ -6357,15 +6390,15 @@
       <scenetitle>Scene 5</scenetitle>
       <scenelocation>Antium. A hall in Aufidius&#8217; house.</scenelocation>
       <scenepersonae>
+        <scenepersona short="COR." alias="MAR.">Coriolanus</scenepersona>
+        <scenepersona short="AUF.">Aufidius</scenepersona>
         <scenepersona short="1. SERV.">First Servingman</scenepersona>
         <scenepersona short="2. SERV.">Second Servingman</scenepersona>
         <scenepersona short="3. SERV.">Third Servingman</scenepersona>
-        <scenepersona short="COR." alias="MAR.">Coriolanus</scenepersona>
-        <scenepersona short="AUF.">Aufidius</scenepersona>
       </scenepersonae>
       <stage sgn="2265.02" sn="0.01">
         <dir>Music plays.</dir>
-        <action type="song">
+        <action type="sound">
 	</action>
       </stage>
       <stage sgn="2265.03" sn="0.02">
@@ -6916,14 +6949,20 @@
       <scenetitle>Scene 6</scenetitle>
       <scenelocation>Rome. A public place.</scenelocation>
       <scenepersonae>
+        <scenepersona short="MEN.">Menenius</scenepersona>
         <scenepersona short="SIC.">Sicinius</scenepersona>
         <scenepersona short="BRU.">Brutus</scenepersona>
-        <scenepersona short="MEN.">Menenius</scenepersona>
-        <scenepersona short="ALL ROM. CIT.">Roman Citizens</scenepersona>
+        <scenepersona short="COM.">Cominius</scenepersona>
+        <scenepersona short="1. ROM. CIT.">First Roman Citizen</scenepersona>
+        <scenepersona short="2. ROM. CIT.">Second Roman Citizen</scenepersona>
+        <scenepersona short="3. ROM. CIT.">Third Roman Citizen</scenepersona>
+        <scenepersona short="4. ROM. CIT.">Fourth Roman Citizen</scenepersona>
+        <scenepersona short="5. ROM. CIT.">Fifth Roman Citizen</scenepersona>
+        <scenepersona short="6. ROM. CIT.">Sixth Roman Citizen</scenepersona>
+        <scenepersona short="7. ROM. CIT.">Seventh Roman Citizen</scenepersona>
         <scenepersona short="1. AED.">First Aedile</scenepersona>
         <scenepersona short="1. MESS.">First Messenger</scenepersona>
         <scenepersona short="2. MESS.">Second Messenger</scenepersona>
-        <scenepersona short="COM.">Cominius</scenepersona>
       </scenepersonae>
       <stage sgn="2440.02" sn="0.01">
         <dir>Enter Sicinius and Brutus.</dir>
@@ -7709,11 +7748,10 @@
       <scenelocation>Entrance of the Volscian camp before Rome.</scenelocation>
       <scenepersonae>
         <scenepersona short="MEN.">Menenius</scenepersona>
-        <scenepersona short="1. WATCH.">First Watchman</scenepersona>
-        <scenepersona short="2. WATCH.">Second Watchman</scenepersona>
-        <scenepersona short="GUARDS.">Guards</scenepersona>
         <scenepersona short="COR." alias="MAR.">Coriolanus</scenepersona>
         <scenepersona short="AUF.">Aufidius</scenepersona>
+        <scenepersona short="1. WATCH.">First Watchman</scenepersona>
+        <scenepersona short="2. WATCH.">Second Watchman</scenepersona>
       </scenepersonae>
       <stage sgn="2776.02" sn="0.01">
         <dir>Enter Menenius to the Watch or Guard.</dir>
@@ -7887,7 +7925,7 @@
         <l gn="2834" n="53" form="prose">You keep a constant temper.</l>
       </sp>
       <stage sgn="2834.01" sn="53.01">
-        <dir>Exeunt. Manent the Guard and Menenius.</dir>
+        <dir>Exeunt. Manent the Watch and Menenius.</dir>
         <action type="exit">
           <actor alias="MAR.">COR.</actor>
           <actor>AUF.</actor>
@@ -7941,8 +7979,8 @@
       <scenepersonae>
         <scenepersona short="COR." alias="MAR.">Coriolanus</scenepersona>
         <scenepersona short="AUF.">Aufidius</scenepersona>
-        <scenepersona short="VIR.">Virgilia</scenepersona>
         <scenepersona short="VOL.">Volumnia</scenepersona>
+        <scenepersona short="VIR.">Virgilia</scenepersona>
         <scenepersona short="VAL.">Valeria</scenepersona>
         <scenepersona short="BOY.">Young Martius</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
@@ -7998,7 +8036,7 @@
             <actor>VOL.</actor>
             <actor>VAL.</actor>
             <actor>BOY.</actor>
-            <actor>Attendants</actor>
+            <actor>ATTENDANTS.</actor>
           </action>
         </stage>
         <l gn="2866" n="22" form="verse">My wife comes foremost; then the honor&#8217;d mold</l>
@@ -8326,7 +8364,6 @@
             <recipient>VOL.</recipient>
             <recipient>VIR.</recipient>
             <recipient>VAL.</recipient>
-            <recipient>AUF.</recipient>
             <recipient>BOY.</recipient>
           </action>
         </stage>
@@ -8348,7 +8385,7 @@
           <actor>VOL.</actor>
           <actor>VAL.</actor>
           <actor>BOY.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
     </scene>
@@ -8520,8 +8557,9 @@
       <scenetitle>Scene 5</scenetitle>
       <scenelocation>Rome. A street near the city gate.</scenelocation>
       <scenepersonae>
-        <scenepersona short="SENATORS.">Senators</scenepersona>
         <scenepersona short="VOL.">Volumnia</scenepersona>
+        <scenepersona short="1. ROM. SEN.">First Roman Senator</scenepersona>
+        <scenepersona short="2. ROM. SEN.">Second Roman Senator</scenepersona>
         <scenepersona short="VIR.">Virgilia</scenepersona>
         <scenepersona short="VAL.">Valeria</scenepersona>
         <scenepersona short="LORDS.">Lords</scenepersona>
@@ -8533,7 +8571,7 @@
           <actor>VOL.</actor>
           <actor>VIR.</actor>
           <actor>VAL.</actor>
-          <actor>Lords</actor>
+          <actor>LORDS.</actor>
         </action>
       </stage>
       <sp>
@@ -8559,7 +8597,7 @@
           <actor>VOL.</actor>
           <actor>VIR.</actor>
           <actor>VAL.</actor>
-          <actor>Lords</actor>
+          <actor>LORDS.</actor>
         </action>
       </stage>
     </scene>
@@ -8568,18 +8606,21 @@
       <scenelocation>Antium. A public place.</scenelocation>
       <scenepersonae>
         <scenepersona short="AUF.">Tullus Aufidius</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
-        <scenepersona short="ALL CONSP.">Conspirators</scenepersona>
-        <scenepersona short="ALL VOL. LORDS.">Volscian Lords</scenepersona>
         <scenepersona short="COR." alias="MAR.">Coriolanus</scenepersona>
+        <scenepersona short="1. CONSP.">First Conspirator</scenepersona>
+        <scenepersona short="2. CONSP.">Second Conspirator</scenepersona>
+        <scenepersona short="3. CONSP.">Third Conspirator</scenepersona>
+        <scenepersona short="1. VOL. LORD.">First Volscian Lord</scenepersona>
+        <scenepersona short="2. VOL. LORD.">Second Volscian Lord</scenepersona>
+        <scenepersona short="3. VOL. LORD.">Third Volscian Lord</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
         <scenepersona short="COMMONERS.">Commoners</scenepersona>
-        <scenepersona short="MAR.">Martius</scenepersona>
       </scenepersonae>
       <stage sgn="3122.02" sn="0.01">
         <dir>Enter Tullus Aufidius with Attendants.</dir>
         <action type="enter">
           <actor>AUF.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -8595,7 +8636,7 @@
         <stage sgn="3130.01" sn="8.01">
           <dir>Exeunt Attendants.</dir>
           <action type="exit">
-            <actor>Attendants</actor>
+            <actor>ATTENDANTS.</actor>
           </action>
         </stage>
         <stage sgn="3130.02" sn="8.02">
@@ -8754,6 +8795,7 @@
         <dir>Enter Coriolanus marching with Drum and Colors, the Commoners being with him.</dir>
         <action type="enter">
           <actor alias="MAR.">COR.</actor>
+          <actor>COMMONERS.</actor>
         </action>
       </stage>
       <sp>
@@ -8961,6 +9003,7 @@
           <actor>2. CONSP.</actor>
           <actor>3. CONSP.</actor>
           <actor>ALL VOL. LORDS.</actor>
+          <actor>COMMONERS.</actor>
           <recipient>COR.</recipient>
         </action>
       </stage>

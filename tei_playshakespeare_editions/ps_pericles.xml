@@ -21,11 +21,11 @@
         <title type="translated" xml:lang="ja">ペリクリーズ</title>
         <title type="translated" xml:lang="lv">Perikls</title>
         <title type="translated" xml:lang="pt">Péricles</title>
-        <title type="translated" xml:lang="sr">Perkile</title>
+        <title type="translated" xml:lang="sr">Perikle</title>
         <title type="translated" xml:lang="sk">Perikles</title>
         <title type="translated" xml:lang="sw">Pericles</title>
         <title type="translated" xml:lang="es">Pericles, príncipe de Tiro</title>
-        <title type="translated" xml:lang="uk">Перiкл</title>
+        <title type="translated" xml:lang="uk">Перікл</title>
         <author>William Shakespeare</author>
         <author>George Wilkins</author>
         <respStmt>
@@ -34,14 +34,14 @@
         </respStmt>
       </titleStmt>
       <editionStmt>
-        <edition n="6.0">PlayShakespeare.com edition</edition>
+        <edition n="6.2">PlayShakespeare.com edition</edition>
       </editionStmt>
       <publicationStmt>
         <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
         <address>
           <addrLine><email>william at playshakespeare.com</email></addrLine>
         </address>
-        <date from="2005" to="2026">2005-2026</date>
+        <date from="2005" to="2027">2005-2027</date>
         <availability status="free">
           <licence>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</licence>
         </availability>
@@ -66,6 +66,9 @@
           <category xml:id="action-aside">
             <catDesc>action-aside</catDesc>
           </category>
+          <category xml:id="action-dance">
+            <catDesc>action-dance</catDesc>
+          </category>
           <category xml:id="action-dumbshow">
             <catDesc>action-dumbshow</catDesc>
           </category>
@@ -86,6 +89,9 @@
           </category>
           <category xml:id="action-speak">
             <catDesc>action-speak</catDesc>
+          </category>
+          <category xml:id="offstage">
+            <catDesc>offstage</catDesc>
           </category>
           <category xml:id="rhyme">
             <catDesc>rhyme</catDesc>
@@ -382,10 +388,6 @@
             <persName type="full">Ladies</persName>
             <persName type="speechPrefix">LADIES.</persName>
           </person>
-          <person gender="male" xml:id="p-d2c30ab0-1f43-4f65-88c6-754036cf5fd3">
-            <persName type="full">Knights</persName>
-            <persName type="speechPrefix">KNIGHTS.</persName>
-          </person>
           <person gender="male" xml:id="p-0775675f-bb5b-4459-8768-ab8cfb67cf5d">
             <persName type="full">Gentlemen</persName>
             <persName type="speechPrefix">GENTLEMEN.</persName>
@@ -405,12 +407,12 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-1.1" xml:id="meta-scene-1.1">
         <note type="sceneMetadata">
-          <persName ref="#p-e6062515-e025-455d-ad62-691d15a3658f">Antiochus</persName>
           <persName ref="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46">Prince Pericles</persName>
-          <persName ref="#p-169ba50a-4935-463f-882a-ef06d8c165a4">Followers</persName>
-          <persName ref="#p-e3390e87-7a8b-4b3a-ab4d-b5af1f8d2258">Daughter of Antiochus</persName>
+          <persName ref="#p-e6062515-e025-455d-ad62-691d15a3658f">Antiochus</persName>
           <persName ref="#p-03110633-6078-41a4-9170-6b67c7857649">Thaliard</persName>
+          <persName ref="#p-e3390e87-7a8b-4b3a-ab4d-b5af1f8d2258">Daughter of Antiochus</persName>
           <persName ref="#p-bd79241e-0c30-410e-91ab-b0fecaf9f4fd">Antiochan Messenger</persName>
+          <persName ref="#p-169ba50a-4935-463f-882a-ef06d8c165a4">Followers</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -418,9 +420,9 @@
       <annotation target="#scene-1.2" xml:id="meta-scene-1.2">
         <note type="sceneMetadata">
           <persName ref="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46">Pericles</persName>
+          <persName ref="#p-3d19b686-80a6-49d1-b4b1-e602fe4592e6">Helicanus</persName>
           <persName ref="#p-bf33129c-7472-437f-bdde-192a057d08c5">First Lord of Tyre</persName>
           <persName ref="#p-fde12ab6-0dcb-4e77-a83f-cb252b86cfe9">Second Lord of Tyre</persName>
-          <persName ref="#p-3d19b686-80a6-49d1-b4b1-e602fe4592e6">Helicanus</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -437,11 +439,11 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-1.4" xml:id="meta-scene-1.4">
         <note type="sceneMetadata">
+          <persName ref="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46">Pericles</persName>
           <persName ref="#p-2e4e07f6-20b4-44aa-ad27-f0541c60e673">Cleon</persName>
           <persName ref="#p-6703646e-938c-4ead-8fdb-51411c1586c2">Dionyza</persName>
           <persName ref="#p-5d77f724-346b-4ec0-be42-b02aa0820e6e">Lord</persName>
           <persName ref="#p-bb343a51-5693-4306-90f3-dc9f4118ac98">Lord of Tarsus</persName>
-          <persName ref="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46">Pericles</persName>
           <persName ref="#p-b741572d-f88c-469b-8b2f-35dad7981cfc">Attendants</persName>
         </note>
       </annotation>
@@ -449,8 +451,8 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#prologue-2.0" xml:id="meta-prologue-2.0">
         <note type="sceneMetadata">
-          <persName ref="#p-d624afb4-fb34-425a-85e4-e137dc70307d">Gower</persName>
           <persName ref="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46">Pericles</persName>
+          <persName ref="#p-d624afb4-fb34-425a-85e4-e137dc70307d">Gower</persName>
           <persName ref="#p-2e4e07f6-20b4-44aa-ad27-f0541c60e673">Cleon</persName>
           <persName ref="#p-9e61c500-19e8-4041-ba18-eadb57f14159">First Tyrian Messenger</persName>
         </note>
@@ -469,32 +471,36 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-2.2" xml:id="meta-scene-2.2">
         <note type="sceneMetadata">
+          <persName ref="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46">Prince Pericles</persName>
           <persName ref="#p-603777c2-d4a3-43c0-91a9-095d24c6b1e0">Simonides</persName>
+          <persName ref="#p-efdbe0f9-a00f-4355-a83b-02afb792edfb">Princess Thaisa</persName>
           <persName ref="#p-2f8ff533-aed7-4730-8bc9-aeb57028d94a">First Lord of Pentapolis</persName>
           <persName ref="#p-4d890a43-a08b-4d16-9b41-dbf47fe2a64a">Second Lord of Pentapolis</persName>
           <persName ref="#p-afa22705-5376-4fb7-a92d-41e6948100f5">Third Lord of Pentapolis</persName>
-          <persName ref="#p-efdbe0f9-a00f-4355-a83b-02afb792edfb">Princess Thaisa</persName>
           <persName ref="#p-ea0bcba3-c581-49f4-9208-431fb43e5b58">First Knight</persName>
-          <persName ref="#p-7d785b14-d1c2-4106-be0a-168685961ff9">Pages</persName>
           <persName ref="#p-9b75ad63-cbc6-41ce-bccf-c93591bd6451">Second Knight</persName>
           <persName ref="#p-85f383e8-d399-4394-b60d-dd393441ec65">Third Knight</persName>
           <persName ref="#p-56a73784-65ed-4ed0-aeef-aea9d3843545">Fourth Knight</persName>
           <persName ref="#p-c568bf6e-f362-4884-b9f4-1b3a3436e4f4">Fifth Knight</persName>
-          <persName ref="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46">Prince Pericles</persName>
+          <persName ref="#p-7d785b14-d1c2-4106-be0a-168685961ff9">Pages</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-2.3" xml:id="meta-scene-2.3">
         <note type="sceneMetadata">
+          <persName ref="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46">Pericles</persName>
           <persName ref="#p-603777c2-d4a3-43c0-91a9-095d24c6b1e0">King Simonides</persName>
           <persName ref="#p-efdbe0f9-a00f-4355-a83b-02afb792edfb">Thaisa</persName>
           <persName ref="#p-68418cd5-c92a-454b-842d-68c8623a9c49">Marshal</persName>
-          <persName ref="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46">Pericles</persName>
+          <persName ref="#p-ea0bcba3-c581-49f4-9208-431fb43e5b58">First Knight</persName>
+          <persName ref="#p-9b75ad63-cbc6-41ce-bccf-c93591bd6451">Second Knight</persName>
+          <persName ref="#p-85f383e8-d399-4394-b60d-dd393441ec65">Third Knight</persName>
+          <persName ref="#p-56a73784-65ed-4ed0-aeef-aea9d3843545">Fourth Knight</persName>
+          <persName ref="#p-c568bf6e-f362-4884-b9f4-1b3a3436e4f4">Fifth Knight</persName>
           <persName ref="#p-cd6dcd77-d1f3-4193-a532-bc89de504601">Lords</persName>
           <persName ref="#p-9d6ca0b0-7c0b-4b4d-9201-291dff4f35ee">Ladies</persName>
           <persName ref="#p-b741572d-f88c-469b-8b2f-35dad7981cfc">Attendants</persName>
-          <persName ref="#p-ea0bcba3-c581-49f4-9208-431fb43e5b58 #p-9b75ad63-cbc6-41ce-bccf-c93591bd6451 #p-85f383e8-d399-4394-b60d-dd393441ec65 #p-56a73784-65ed-4ed0-aeef-aea9d3843545 #p-c568bf6e-f362-4884-b9f4-1b3a3436e4f4">Knights</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -512,9 +518,8 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-2.5" xml:id="meta-scene-2.5">
         <note type="sceneMetadata">
-          <persName ref="#p-603777c2-d4a3-43c0-91a9-095d24c6b1e0">King Simonides</persName>
-          <persName ref="#p-d2c30ab0-1f43-4f65-88c6-754036cf5fd3">Knights</persName>
           <persName ref="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46">Pericles</persName>
+          <persName ref="#p-603777c2-d4a3-43c0-91a9-095d24c6b1e0">King Simonides</persName>
           <persName ref="#p-efdbe0f9-a00f-4355-a83b-02afb792edfb">Thaisa</persName>
           <persName ref="#p-ea0bcba3-c581-49f4-9208-431fb43e5b58">First Knight</persName>
           <persName ref="#p-9b75ad63-cbc6-41ce-bccf-c93591bd6451">Second Knight</persName>
@@ -525,14 +530,14 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#prologue-3.0" xml:id="meta-prologue-3.0">
         <note type="sceneMetadata">
-          <persName ref="#p-d624afb4-fb34-425a-85e4-e137dc70307d">Gower</persName>
           <persName ref="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46">Pericles</persName>
+          <persName ref="#p-d624afb4-fb34-425a-85e4-e137dc70307d">Gower</persName>
           <persName ref="#p-603777c2-d4a3-43c0-91a9-095d24c6b1e0">Simonides</persName>
-          <persName ref="#p-b741572d-f88c-469b-8b2f-35dad7981cfc">Attendants</persName>
-          <persName ref="#p-41085137-0d11-4578-9a35-de59e61358c4">Second Tyrian Messenger</persName>
-          <persName ref="#p-cd6dcd77-d1f3-4193-a532-bc89de504601">Lords</persName>
           <persName ref="#p-efdbe0f9-a00f-4355-a83b-02afb792edfb">Thaisa</persName>
           <persName ref="#p-44761d72-20f5-41b7-89d4-18b324661fd6">Lychorida</persName>
+          <persName ref="#p-41085137-0d11-4578-9a35-de59e61358c4">Second Tyrian Messenger</persName>
+          <persName ref="#p-b741572d-f88c-469b-8b2f-35dad7981cfc">Attendants</persName>
+          <persName ref="#p-cd6dcd77-d1f3-4193-a532-bc89de504601">Lords</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -540,8 +545,8 @@
       <annotation target="#scene-3.1" xml:id="meta-scene-3.1">
         <note type="sceneMetadata">
           <persName ref="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46">Pericles</persName>
-          <persName ref="#p-44761d72-20f5-41b7-89d4-18b324661fd6">Lychorida</persName>
           <persName ref="#p-e06337dd-e877-4e1f-8d5b-1a1eaccff68b">Infant</persName>
+          <persName ref="#p-44761d72-20f5-41b7-89d4-18b324661fd6">Lychorida</persName>
           <persName ref="#p-faf19aa9-e7d9-4157-aa90-13c83483f822">First Sailor</persName>
           <persName ref="#p-5865b11f-a212-442c-a089-e1223bdefcc3">Second Sailor</persName>
         </note>
@@ -551,14 +556,14 @@
       <annotation target="#scene-3.2" xml:id="meta-scene-3.2">
         <note type="sceneMetadata">
           <persName ref="#p-117abade-9aa7-45b1-84d7-97966af8bd9f">Lord Cerimon</persName>
+          <persName ref="#p-efdbe0f9-a00f-4355-a83b-02afb792edfb">Thaisa</persName>
           <persName ref="#p-c49d9353-c386-43ab-a701-0b0378382cd5">Ephesian Servant</persName>
-          <persName ref="#p-50ea967a-347f-4de9-9450-6eb7113d226b">Man</persName>
           <persName ref="#p-4c315ade-ee75-4a4c-8f38-e859b632d347">Philemon</persName>
           <persName ref="#p-5fe19882-98ec-4bd4-8d65-b1860ebfac02">First Gentleman of Ephesus</persName>
           <persName ref="#p-2a5e55f5-06e3-4a15-9a5a-1e24e2573d87">Second Gentleman of Ephesus</persName>
           <persName ref="#p-7c12d517-3040-4f18-9d56-8bc9f4b6aa14">Cerimon’s First Servant</persName>
           <persName ref="#p-215e45ed-cfd1-469f-86dc-4fa53dcca57d">Cerimon’s Second Servant</persName>
-          <persName ref="#p-efdbe0f9-a00f-4355-a83b-02afb792edfb">Thaisa</persName>
+          <persName ref="#p-50ea967a-347f-4de9-9450-6eb7113d226b">Man</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -566,6 +571,7 @@
       <annotation target="#scene-3.3" xml:id="meta-scene-3.3">
         <note type="sceneMetadata">
           <persName ref="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46">Pericles</persName>
+          <persName ref="#p-e06337dd-e877-4e1f-8d5b-1a1eaccff68b">Infant</persName>
           <persName ref="#p-2e4e07f6-20b4-44aa-ad27-f0541c60e673">Cleon</persName>
           <persName ref="#p-6703646e-938c-4ead-8fdb-51411c1586c2">Dionyza</persName>
           <persName ref="#p-44761d72-20f5-41b7-89d4-18b324661fd6">Lychorida</persName>
@@ -590,9 +596,9 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-4.1" xml:id="meta-scene-4.1">
         <note type="sceneMetadata">
+          <persName ref="#p-e06337dd-e877-4e1f-8d5b-1a1eaccff68b">Marina</persName>
           <persName ref="#p-6703646e-938c-4ead-8fdb-51411c1586c2">Dionyza</persName>
           <persName ref="#p-75646149-f980-4fb8-9bf2-f782544d1212">Leonine</persName>
-          <persName ref="#p-e06337dd-e877-4e1f-8d5b-1a1eaccff68b">Marina</persName>
           <persName ref="#p-29925bfa-d93c-45cd-aee2-521edff5445c">First Pirate</persName>
           <persName ref="#p-2fbdbe7d-e286-4429-8747-531140edabe3">Second Pirate</persName>
           <persName ref="#p-6029ca27-0f05-446e-bec5-d6e1062d832b">Third Pirate</persName>
@@ -602,13 +608,13 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-4.2" xml:id="meta-scene-4.2">
         <note type="sceneMetadata">
+          <persName ref="#p-e06337dd-e877-4e1f-8d5b-1a1eaccff68b">Marina</persName>
           <persName ref="#p-cea51ead-c41b-4894-ac4f-0c1a4045df88">Pander</persName>
           <persName ref="#p-92cc56c8-30fc-41af-8ceb-a851627035f3">Bawd</persName>
           <persName ref="#p-f7778a7a-137b-49f0-842c-6dd3edb8bf9a">Boult</persName>
           <persName ref="#p-29925bfa-d93c-45cd-aee2-521edff5445c">First Pirate</persName>
           <persName ref="#p-2fbdbe7d-e286-4429-8747-531140edabe3">Second Pirate</persName>
           <persName ref="#p-6029ca27-0f05-446e-bec5-d6e1062d832b">Third Pirate</persName>
-          <persName ref="#p-e06337dd-e877-4e1f-8d5b-1a1eaccff68b">Marina</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -623,8 +629,8 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-4.4" xml:id="meta-scene-4.4">
         <note type="sceneMetadata">
-          <persName ref="#p-d624afb4-fb34-425a-85e4-e137dc70307d">Gower</persName>
           <persName ref="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46">Pericles</persName>
+          <persName ref="#p-d624afb4-fb34-425a-85e4-e137dc70307d">Gower</persName>
           <persName ref="#p-2e4e07f6-20b4-44aa-ad27-f0541c60e673">Cleon</persName>
           <persName ref="#p-6703646e-938c-4ead-8fdb-51411c1586c2">Dionyza</persName>
         </note>
@@ -641,11 +647,11 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-4.6" xml:id="meta-scene-4.6">
         <note type="sceneMetadata">
+          <persName ref="#p-e06337dd-e877-4e1f-8d5b-1a1eaccff68b">Marina</persName>
           <persName ref="#p-cea51ead-c41b-4894-ac4f-0c1a4045df88">Pander</persName>
           <persName ref="#p-92cc56c8-30fc-41af-8ceb-a851627035f3">Bawd</persName>
           <persName ref="#p-f7778a7a-137b-49f0-842c-6dd3edb8bf9a">Boult</persName>
           <persName ref="#p-580a6a72-21fd-43dd-a6d1-0863c7580e87">Lysimachus</persName>
-          <persName ref="#p-e06337dd-e877-4e1f-8d5b-1a1eaccff68b">Marina</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -660,17 +666,17 @@
       <annotation target="#scene-5.1" xml:id="meta-scene-5.1">
         <note type="sceneMetadata">
           <persName ref="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46">Pericles</persName>
-          <persName ref="#p-3d19b686-80a6-49d1-b4b1-e602fe4592e6">Helicanus</persName>
-          <persName ref="#p-349b1001-5b26-495f-a3a6-f392ca17e8a5">Sailor of Tyre</persName>
-          <persName ref="#p-a61e0c8b-a150-4546-a420-57070e8a17c5">Sailor of Mytilene</persName>
-          <persName ref="#p-0775675f-bb5b-4459-8768-ab8cfb67cf5d">Gentlemen</persName>
-          <persName ref="#p-bc96d5cf-41e3-49a0-94be-31b41b7583c0">First Gentleman of Tyre</persName>
-          <persName ref="#p-580a6a72-21fd-43dd-a6d1-0863c7580e87">Lysimachus</persName>
-          <persName ref="#p-cd6dcd77-d1f3-4193-a532-bc89de504601">Lords</persName>
           <persName ref="#p-e06337dd-e877-4e1f-8d5b-1a1eaccff68b">Marina</persName>
-          <persName ref="#p-4ead5e9f-783a-44cd-903b-cb4a02e45328">Marina’s Lady</persName>
+          <persName ref="#p-3d19b686-80a6-49d1-b4b1-e602fe4592e6">Helicanus</persName>
+          <persName ref="#p-580a6a72-21fd-43dd-a6d1-0863c7580e87">Lysimachus</persName>
+          <persName ref="#p-349b1001-5b26-495f-a3a6-f392ca17e8a5">Sailor of Tyre</persName>
+          <persName ref="#p-bc96d5cf-41e3-49a0-94be-31b41b7583c0">First Gentleman of Tyre</persName>
           <persName ref="#p-14f9a540-00dc-4a73-a47c-cb184d3f252b">Diana</persName>
           <persName ref="#p-35622e7d-45a3-4681-b3b2-de572ab6882b">Lord of Mytilene</persName>
+          <persName ref="#p-a61e0c8b-a150-4546-a420-57070e8a17c5">Sailor of Mytilene</persName>
+          <persName ref="#p-4ead5e9f-783a-44cd-903b-cb4a02e45328">Marina’s Lady</persName>
+          <persName ref="#p-0775675f-bb5b-4459-8768-ab8cfb67cf5d">Gentlemen</persName>
+          <persName ref="#p-cd6dcd77-d1f3-4193-a532-bc89de504601">Lords</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -678,29 +684,28 @@
       <annotation target="#scene-5.2" xml:id="meta-scene-5.2">
         <note type="sceneMetadata">
           <persName ref="#p-efdbe0f9-a00f-4355-a83b-02afb792edfb">Thaisa</persName>
-          <persName ref="#p-180fd542-7ca4-45b0-b342-5301fa9cbaa9">Virgins</persName>
           <persName ref="#p-117abade-9aa7-45b1-84d7-97966af8bd9f">Cerimon</persName>
           <persName ref="#p-d624afb4-fb34-425a-85e4-e137dc70307d">Gower</persName>
+          <persName ref="#p-180fd542-7ca4-45b0-b342-5301fa9cbaa9">Virgins</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-5.3" xml:id="meta-scene-5.3">
         <note type="sceneMetadata">
-          <persName ref="#p-efdbe0f9-a00f-4355-a83b-02afb792edfb">Thaisa</persName>
           <persName ref="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46">Pericles</persName>
+          <persName ref="#p-e06337dd-e877-4e1f-8d5b-1a1eaccff68b">Marina</persName>
+          <persName ref="#p-efdbe0f9-a00f-4355-a83b-02afb792edfb">Thaisa</persName>
           <persName ref="#p-580a6a72-21fd-43dd-a6d1-0863c7580e87">Lysimachus</persName>
           <persName ref="#p-3d19b686-80a6-49d1-b4b1-e602fe4592e6">Helicanus</persName>
-          <persName ref="#p-e06337dd-e877-4e1f-8d5b-1a1eaccff68b">Marina</persName>
+          <persName ref="#p-117abade-9aa7-45b1-84d7-97966af8bd9f">Cerimon</persName>
           <persName ref="#p-4ead5e9f-783a-44cd-903b-cb4a02e45328">Marina’s Lady</persName>
           <persName ref="#p-180fd542-7ca4-45b0-b342-5301fa9cbaa9">Virgins</persName>
-          <persName ref="#p-117abade-9aa7-45b1-84d7-97966af8bd9f">Cerimon</persName>
-          <persName ref="#p-d624afb4-fb34-425a-85e4-e137dc70307d">Gower</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
-      <annotation target="#epilogue-2527" xml:id="meta-epilogue-2527">
+      <annotation target="#epilogue-2525" xml:id="meta-epilogue-2525">
         <note type="sceneMetadata">
           <persName ref="#p-d624afb4-fb34-425a-85e4-e137dc70307d">Gower</persName>
         </note>
@@ -959,6 +964,7 @@
         </castItem>
         <castItem corresp="#p-5d77f724-346b-4ec0-be42-b02aa0820e6e">
           <role gender="male">Lord</role>
+          <roleDesc>The Lord is one of the people of Tarsus with Cleon and Dionyza when Pericles brings grain to the starving city, and joins in their blessing.</roleDesc>
         </castItem>
         <castItem corresp="#p-b741572d-f88c-469b-8b2f-35dad7981cfc">
           <role gender="male">Attendants</role>
@@ -968,9 +974,6 @@
         </castItem>
         <castItem corresp="#p-9d6ca0b0-7c0b-4b4d-9201-291dff4f35ee">
           <role gender="female">Ladies</role>
-        </castItem>
-        <castItem corresp="#p-d2c30ab0-1f43-4f65-88c6-754036cf5fd3">
-          <role gender="male">Knights</role>
         </castItem>
         <castItem corresp="#p-0775675f-bb5b-4459-8768-ab8cfb67cf5d">
           <role gender="male">Gentlemen</role>
@@ -1036,7 +1039,7 @@
         <div type="scene" n="1.1" xml:id="scene-1.1">
           <head>Scene 1</head>
           <stage type="setting">Antioch (Syria). A room in the palace.</stage>
-          <stage type="entrance" who="#p-e6062515-e025-455d-ad62-691d15a3658f #p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46" n="0.01" ana="#action-enter" xml:id="sd42.02">Enter Antiochus, Prince Pericles, and Followers.</stage>
+          <stage type="entrance" who="#p-e6062515-e025-455d-ad62-691d15a3658f #p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46 #p-169ba50a-4935-463f-882a-ef06d8c165a4" n="0.01" ana="#action-enter" xml:id="sd42.02">Enter Antiochus, Prince Pericles, and Followers.</stage>
           <sp who="#p-e6062515-e025-455d-ad62-691d15a3658f">
             <speaker>ANT.</speaker>
             <l n="1" xml:id="l43">Young Prince of Tyre, you have at large received</l>
@@ -1048,7 +1051,7 @@
             <l n="4" xml:id="l46">Embold’ned with the glory of her praise,</l>
             <l n="5" xml:id="l47">Think death no hazard in this enterprise.</l>
           </sp>
-          <stage type="delivery" n="5.01" ana="#action-song" xml:id="sd47.01">Music.</stage>
+          <stage type="sound" n="5.01" ana="#action-sound" xml:id="sd47.01">Music.</stage>
           <sp who="#p-e6062515-e025-455d-ad62-691d15a3658f">
             <speaker>ANT.</speaker>
             <l n="6" xml:id="l48">Bring in our daughter, clothed like a bride</l>
@@ -1136,7 +1139,7 @@
             <l n="62" xml:id="l104">Nor ask advice of any other thought</l>
             <l n="63" xml:id="l105">But faithfulness and courage.</l>
             <stage type="delivery" who="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46" n="63.01" ana="#action-read" xml:id="sd105.01">Reads.</stage>
-            <stage type="delivery" n="63.02" ana="#action-read" xml:id="sd105.02">The Riddle.</stage>
+            <stage type="delivery" who="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46" n="63.02" ana="#action-read" xml:id="sd105.02">The Riddle.</stage>
             <l n="64" ana="#rhyme" xml:id="l106">
           <q type="read">I am no viper, yet I feed</q>
         </l>
@@ -1223,7 +1226,7 @@
             <l n="119" xml:id="l161">And until then your entertain shall be</l>
             <l n="120" xml:id="l162">As doth befit our honor and your worth.</l>
           </sp>
-          <stage type="exit" who="#p-e6062515-e025-455d-ad62-691d15a3658f #p-e3390e87-7a8b-4b3a-ab4d-b5af1f8d2258" n="120.01" ana="#action-exit" xml:id="sd162.01">Exeunt. Manet Pericles solus.</stage>
+          <stage type="exit" who="#p-e6062515-e025-455d-ad62-691d15a3658f #p-169ba50a-4935-463f-882a-ef06d8c165a4 #p-e3390e87-7a8b-4b3a-ab4d-b5af1f8d2258" n="120.01" ana="#action-exit" xml:id="sd162.01">Exeunt. Manet Pericles solus.</stage>
           <sp who="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46">
             <speaker>PER.</speaker>
             <l n="121" xml:id="l163">How courtesy would seem to cover sin,</l>
@@ -1520,7 +1523,7 @@
             <speaker>THAL.</speaker>
             <p n="1" xml:id="l346">So this is Tyre, and this the court. Here must I kill King Pericles; and if I do it not, I am sure to be hang’d at home. ’Tis dangerous. Well, I perceive he was a wise fellow and had good discretion that, being bid to ask what he would of the king, desir’d he might know none of his secrets. Now do I see he had some reason for’t; for if a king bid a man be a villain, he’s bound by the indenture of his oath to be one. Husht! Here comes the lords of Tyre.</p>
           </sp>
-          <stage type="entrance" who="#p-3d19b686-80a6-49d1-b4b1-e602fe4592e6 #p-c6f0a428-630e-4e1c-a4f7-e2c4e911078b" n="1.01" ana="#action-enter" xml:id="sd346.01">Enter Helicanus, Escanes, with other Lords.</stage>
+          <stage type="entrance" who="#p-3d19b686-80a6-49d1-b4b1-e602fe4592e6 #p-c6f0a428-630e-4e1c-a4f7-e2c4e911078b #p-0688ce25-673d-48bb-a576-bdf5285fca55" n="1.01" ana="#action-enter" xml:id="sd346.01">Enter Helicanus, Escanes, with other Lords.</stage>
           <sp who="#p-3d19b686-80a6-49d1-b4b1-e602fe4592e6">
             <speaker>HEL.</speaker>
             <l n="2" xml:id="l347">You shall not need, my fellow peers of Tyre,</l>
@@ -1582,11 +1585,11 @@
             <l n="30" ana="#rhyme" xml:id="l376">Yet ere you shall depart, this we desire,</l>
             <l n="31" ana="#rhyme" xml:id="l377">As friends to Antioch, we may feast in Tyre.</l>
           </sp>
-          <stage type="exit" who="#p-03110633-6078-41a4-9170-6b67c7857649 #p-3d19b686-80a6-49d1-b4b1-e602fe4592e6 #p-c6f0a428-630e-4e1c-a4f7-e2c4e911078b" n="31.01" ana="#action-exit" xml:id="sd377.01">Exeunt.</stage>
+          <stage type="exit" who="#p-03110633-6078-41a4-9170-6b67c7857649 #p-3d19b686-80a6-49d1-b4b1-e602fe4592e6 #p-c6f0a428-630e-4e1c-a4f7-e2c4e911078b #p-0688ce25-673d-48bb-a576-bdf5285fca55" n="31.01" ana="#action-exit" xml:id="sd377.01">Exeunt.</stage>
         </div>
         <div type="scene" n="1.4" xml:id="scene-1.4">
           <head>Scene 4</head>
-          <stage type="setting">Tarsus. A room in the Governor’s house.</stage>
+          <stage type="setting">Tarsus. A room in Cleon’s house.</stage>
           <stage type="entrance" who="#p-2e4e07f6-20b4-44aa-ad27-f0541c60e673 #p-6703646e-938c-4ead-8fdb-51411c1586c2" n="0.01" ana="#action-enter" xml:id="sd377.02">Enter Cleon, the Governor of Tharsus, with his wife Dionyza and others.</stage>
           <sp who="#p-2e4e07f6-20b4-44aa-ad27-f0541c60e673">
             <speaker>CLE.</speaker>
@@ -2245,13 +2248,13 @@
             <l n="59" xml:id="l693">Into the gallery.</l>
           </sp>
           <stage type="exit" who="#p-603777c2-d4a3-43c0-91a9-095d24c6b1e0 #p-2f8ff533-aed7-4730-8bc9-aeb57028d94a #p-4d890a43-a08b-4d16-9b41-dbf47fe2a64a #p-afa22705-5376-4fb7-a92d-41e6948100f5 #p-efdbe0f9-a00f-4355-a83b-02afb792edfb" n="59.01" ana="#action-exit" xml:id="sd693.01">Exeunt.</stage>
-          <stage type="sound" n="59.02" ana="#action-sound" xml:id="sd693.02">Great shouts within, and all cry. “The mean knight!”</stage>
+          <stage type="sound delivery" n="59.02" ana="#action-sound #action-speak #offstage" xml:id="sd693.02">Great shouts within, and all cry. “The mean knight!”</stage>
         </div>
         <div type="scene" n="2.3" xml:id="scene-2.3">
           <head>Scene 3</head>
           <stage type="setting">Pentapolis. A hall of state and a banquet.</stage>
           <stage type="business" n="0.01" ana="#action-action" xml:id="sd693.03">A banquet prepared.</stage>
-          <stage type="entrance" who="#p-603777c2-d4a3-43c0-91a9-095d24c6b1e0 #p-efdbe0f9-a00f-4355-a83b-02afb792edfb #p-68418cd5-c92a-454b-842d-68c8623a9c49 #p-ea0bcba3-c581-49f4-9208-431fb43e5b58 #p-9b75ad63-cbc6-41ce-bccf-c93591bd6451 #p-85f383e8-d399-4394-b60d-dd393441ec65 #p-56a73784-65ed-4ed0-aeef-aea9d3843545 #p-c568bf6e-f362-4884-b9f4-1b3a3436e4f4 #p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46" n="0.02" ana="#action-enter" xml:id="sd693.04">Enter the King Simonides, Thaisa, Marshal, Lords, Ladies, Attendants, and Knights, from tilting.</stage>
+          <stage type="entrance" who="#p-603777c2-d4a3-43c0-91a9-095d24c6b1e0 #p-efdbe0f9-a00f-4355-a83b-02afb792edfb #p-68418cd5-c92a-454b-842d-68c8623a9c49 #p-cd6dcd77-d1f3-4193-a532-bc89de504601 #p-9d6ca0b0-7c0b-4b4d-9201-291dff4f35ee #p-b741572d-f88c-469b-8b2f-35dad7981cfc #p-ea0bcba3-c581-49f4-9208-431fb43e5b58 #p-9b75ad63-cbc6-41ce-bccf-c93591bd6451 #p-85f383e8-d399-4394-b60d-dd393441ec65 #p-56a73784-65ed-4ed0-aeef-aea9d3843545 #p-c568bf6e-f362-4884-b9f4-1b3a3436e4f4 #p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46" n="0.02" ana="#action-enter" xml:id="sd693.04">Enter the King Simonides, Thaisa, Marshal, Lords, Ladies, Attendants, and Knights, from tilting.</stage>
           <sp who="#p-603777c2-d4a3-43c0-91a9-095d24c6b1e0">
             <speaker>SIM.</speaker>
             <l n="1" xml:id="l694">Knights,</l>
@@ -2465,7 +2468,7 @@
             <l n="96" xml:id="l795">I will not have excuse with saying this,</l>
             <l n="97" ana="#rhyme" xml:id="l796">Loud music is too harsh for ladies’ heads,</l>
             <l n="98" ana="#rhyme" xml:id="l797">Since they love men in arms as well as beds.</l>
-            <stage type="delivery" n="98.01" ana="#action-song" xml:id="sd797.01">They dance.</stage>
+            <stage type="business" who="#p-ea0bcba3-c581-49f4-9208-431fb43e5b58 #p-9b75ad63-cbc6-41ce-bccf-c93591bd6451 #p-85f383e8-d399-4394-b60d-dd393441ec65 #p-56a73784-65ed-4ed0-aeef-aea9d3843545 #p-c568bf6e-f362-4884-b9f4-1b3a3436e4f4" n="98.01" ana="#action-dance" xml:id="sd797.01">They dance.</stage>
             <l n="99" xml:id="l798">So, this was well ask’d, ’twas so well perform’d.</l>
             <l n="100" xml:id="l799">Come, sir, here’s a lady that wants breathing too,</l>
             <l n="101" xml:id="l800">And I have heard you knights of Tyre</l>
@@ -2480,7 +2483,7 @@
             <speaker>SIM.</speaker>
             <l n="105" xml:id="l804">O, that’s as much as you would be denied</l>
             <l n="106" xml:id="l805">Of your fair courtesy.</l>
-            <stage type="delivery" who="#p-ea0bcba3-c581-49f4-9208-431fb43e5b58 #p-9b75ad63-cbc6-41ce-bccf-c93591bd6451 #p-85f383e8-d399-4394-b60d-dd393441ec65 #p-56a73784-65ed-4ed0-aeef-aea9d3843545 #p-c568bf6e-f362-4884-b9f4-1b3a3436e4f4" n="106.01" ana="#action-song" xml:id="sd805.01">They Knights and Ladies dance.</stage>
+            <stage type="business" who="#p-ea0bcba3-c581-49f4-9208-431fb43e5b58 #p-9b75ad63-cbc6-41ce-bccf-c93591bd6451 #p-85f383e8-d399-4394-b60d-dd393441ec65 #p-56a73784-65ed-4ed0-aeef-aea9d3843545 #p-c568bf6e-f362-4884-b9f4-1b3a3436e4f4 #p-9d6ca0b0-7c0b-4b4d-9201-291dff4f35ee" n="106.01" ana="#action-dance" xml:id="sd805.01">The Knights and Ladies dance.</stage>
             <l n="106" rend="indent(4)" xml:id="l806">Unclasp, unclasp:</l>
             <l n="107" xml:id="l807">Thanks, gentlemen, to all, all have done well;</l>
             <stage type="delivery" who="#p-603777c2-d4a3-43c0-91a9-095d24c6b1e0" toWhom="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46" n="107.01" ana="#action-speak" xml:id="sd807.01">To Pericles.</stage>
@@ -2501,7 +2504,7 @@
             <l n="114" ana="#rhyme" xml:id="l815">Therefore each one betake him to his rest;</l>
             <l n="115" ana="#rhyme" xml:id="l816">Tomorrow all for speeding do their best.</l>
           </sp>
-          <stage type="exit" who="#p-603777c2-d4a3-43c0-91a9-095d24c6b1e0 #p-efdbe0f9-a00f-4355-a83b-02afb792edfb #p-68418cd5-c92a-454b-842d-68c8623a9c49 #p-ea0bcba3-c581-49f4-9208-431fb43e5b58 #p-9b75ad63-cbc6-41ce-bccf-c93591bd6451 #p-85f383e8-d399-4394-b60d-dd393441ec65 #p-56a73784-65ed-4ed0-aeef-aea9d3843545 #p-c568bf6e-f362-4884-b9f4-1b3a3436e4f4" n="115.01" ana="#action-exit" xml:id="sd816.01">Exeunt.</stage>
+          <stage type="exit" who="#p-603777c2-d4a3-43c0-91a9-095d24c6b1e0 #p-efdbe0f9-a00f-4355-a83b-02afb792edfb #p-68418cd5-c92a-454b-842d-68c8623a9c49 #p-cd6dcd77-d1f3-4193-a532-bc89de504601 #p-9d6ca0b0-7c0b-4b4d-9201-291dff4f35ee #p-b741572d-f88c-469b-8b2f-35dad7981cfc #p-ea0bcba3-c581-49f4-9208-431fb43e5b58 #p-9b75ad63-cbc6-41ce-bccf-c93591bd6451 #p-85f383e8-d399-4394-b60d-dd393441ec65 #p-56a73784-65ed-4ed0-aeef-aea9d3843545 #p-c568bf6e-f362-4884-b9f4-1b3a3436e4f4 #p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46" n="115.01" ana="#action-exit" xml:id="sd816.01">Exeunt.</stage>
         </div>
         <div type="scene" n="2.4" xml:id="scene-2.4">
           <head>Scene 4</head>
@@ -2862,7 +2865,7 @@
             <l n="13" ana="#rhyme" xml:id="l986">With your fine fancies quaintly eche:</l>
             <l n="14" ana="#rhyme" xml:id="l987">What’s dumb in show I’ll plain with speech.</l>
             <stage type="business" n="14.01" ana="#action-dumbshow" xml:id="sd987.01">Dumb Show.</stage>
-            <stage type="entrance business exit" who="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46 #p-603777c2-d4a3-43c0-91a9-095d24c6b1e0 #p-41085137-0d11-4578-9a35-de59e61358c4 #p-efdbe0f9-a00f-4355-a83b-02afb792edfb #p-44761d72-20f5-41b7-89d4-18b324661fd6" toWhom="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46 #p-603777c2-d4a3-43c0-91a9-095d24c6b1e0 #p-efdbe0f9-a00f-4355-a83b-02afb792edfb" n="14.02" ana="#action-enter #action-enter #action-action #action-action #action-enter #action-action #action-exit #action-exit" xml:id="sd987.02">Enter Pericles and Simonides, at one door, with Attendants. The Second Tyrian Messenger meets them, kneels, and gives Pericles a letter. Pericles shows it Simonides; the Lords kneel to him. Then enter Thaisa with child, with Lychorida, a nurse. The King shows her the letter; she rejoices. She and Pericles take leave of her father, and depart with Lychorida and their Attendants. Then exeunt Simonides and the rest.</stage>
+            <stage type="entrance business exit" who="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46 #p-603777c2-d4a3-43c0-91a9-095d24c6b1e0 #p-cd6dcd77-d1f3-4193-a532-bc89de504601 #p-b741572d-f88c-469b-8b2f-35dad7981cfc #p-41085137-0d11-4578-9a35-de59e61358c4 #p-efdbe0f9-a00f-4355-a83b-02afb792edfb #p-44761d72-20f5-41b7-89d4-18b324661fd6" toWhom="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46 #p-603777c2-d4a3-43c0-91a9-095d24c6b1e0 #p-efdbe0f9-a00f-4355-a83b-02afb792edfb" n="14.02" ana="#action-enter #action-enter #action-action #action-action #action-enter #action-action #action-exit #action-exit" xml:id="sd987.02">Enter Pericles and Simonides, at one door, with Attendants. The Second Tyrian Messenger meets them, kneels, and gives Pericles a letter. Pericles shows it Simonides; the Lords kneel to him. Then enter Thaisa with child, with Lychorida, a nurse. The King shows her the letter; she rejoices. She and Pericles take leave of her father, and depart with Lychorida and their Attendants. Then exeunt Simonides and the rest.</stage>
             <l n="15" ana="#rhyme" xml:id="l988">By many a dern and painful perch,</l>
             <l n="16" ana="#rhyme" xml:id="l989">Of Pericles the careful search,</l>
             <l n="17" ana="#rhyme" xml:id="l990">By the four opposing coigns</l>
@@ -3338,7 +3341,7 @@
         <div type="scene" n="3.3" xml:id="scene-3.3">
           <head>Scene 3</head>
           <stage type="setting">Tarsus. A room in Cleon’s house.</stage>
-          <stage type="entrance" who="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46 #p-2e4e07f6-20b4-44aa-ad27-f0541c60e673 #p-6703646e-938c-4ead-8fdb-51411c1586c2 #p-44761d72-20f5-41b7-89d4-18b324661fd6" n="0.01" ana="#action-enter" xml:id="sd1238.02">Enter Pericles at Tharsus with Cleon and Dionyza and Lychorida with Marina in her arms.</stage>
+          <stage type="entrance" who="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46 #p-2e4e07f6-20b4-44aa-ad27-f0541c60e673 #p-6703646e-938c-4ead-8fdb-51411c1586c2 #p-44761d72-20f5-41b7-89d4-18b324661fd6" toWhom="#p-e06337dd-e877-4e1f-8d5b-1a1eaccff68b" n="0.01" ana="#action-enter" xml:id="sd1238.02">Enter Pericles at Tharsus with Cleon and Dionyza and Lychorida with Marina in her arms.</stage>
           <sp who="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46">
             <speaker>PER.</speaker>
             <l n="1" xml:id="l1239">Most honor’d Cleon, I must needs be gone.</l>
@@ -3417,7 +3420,7 @@
             <l n="40" xml:id="l1285">Look to your little mistress, on whose grace</l>
             <l n="41" xml:id="l1286">You may depend hereafter. Come, my lord.</l>
           </sp>
-          <stage type="exit" who="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46 #p-2e4e07f6-20b4-44aa-ad27-f0541c60e673 #p-6703646e-938c-4ead-8fdb-51411c1586c2 #p-44761d72-20f5-41b7-89d4-18b324661fd6" n="41.01" ana="#action-exit" xml:id="sd1286.01">Exeunt.</stage>
+          <stage type="exit" who="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46 #p-2e4e07f6-20b4-44aa-ad27-f0541c60e673 #p-6703646e-938c-4ead-8fdb-51411c1586c2 #p-44761d72-20f5-41b7-89d4-18b324661fd6" toWhom="#p-e06337dd-e877-4e1f-8d5b-1a1eaccff68b" n="41.01" ana="#action-exit" xml:id="sd1286.01">Exeunt.</stage>
         </div>
         <div type="scene" n="3.4" xml:id="scene-3.4">
           <head>Scene 4</head>
@@ -4766,7 +4769,7 @@
             <l n="50" xml:id="l1854">The leavy shelter that abuts against</l>
             <l n="51" xml:id="l1855">The island’s side.</l>
           </sp>
-          <stage type="business exit" who="#p-580a6a72-21fd-43dd-a6d1-0863c7580e87 #p-35622e7d-45a3-4681-b3b2-de572ab6882b #p-cd6dcd77-d1f3-4193-a532-bc89de504601" toWhom="#p-35622e7d-45a3-4681-b3b2-de572ab6882b #p-cd6dcd77-d1f3-4193-a532-bc89de504601" n="51.01" ana="#action-action #action-exit" xml:id="sd1855.01">Gives an order to a Lord, who goes out.</stage>
+          <stage type="business exit" who="#p-580a6a72-21fd-43dd-a6d1-0863c7580e87 #p-35622e7d-45a3-4681-b3b2-de572ab6882b" toWhom="#p-35622e7d-45a3-4681-b3b2-de572ab6882b" n="51.01" ana="#action-action #action-exit" xml:id="sd1855.01">Gives an order to a Lord, who goes out.</stage>
           <sp who="#p-3d19b686-80a6-49d1-b4b1-e602fe4592e6">
             <speaker>HEL.</speaker>
             <l n="52" xml:id="l1856">Sure all effectless; yet nothing we’ll omit</l>
@@ -4790,7 +4793,7 @@
             <l n="62" rend="indent(4)" xml:id="l1868">Sit, sir, I will recount it to you,</l>
             <l n="63" xml:id="l1869">But see, I am prevented.</l>
           </sp>
-          <stage type="entrance" who="#p-cd6dcd77-d1f3-4193-a532-bc89de504601 #p-e06337dd-e877-4e1f-8d5b-1a1eaccff68b #p-4ead5e9f-783a-44cd-903b-cb4a02e45328" n="63.01" ana="#action-enter" xml:id="sd1869.01">Enter Lord with Marina and a young Lady.</stage>
+          <stage type="entrance" who="#p-35622e7d-45a3-4681-b3b2-de572ab6882b #p-e06337dd-e877-4e1f-8d5b-1a1eaccff68b #p-4ead5e9f-783a-44cd-903b-cb4a02e45328" n="63.01" ana="#action-enter" xml:id="sd1869.01">Enter Lord with Marina and a young Lady.</stage>
           <sp who="#p-580a6a72-21fd-43dd-a6d1-0863c7580e87">
             <speaker>LYS.</speaker>
             <l n="64" xml:id="l1870">O, here’s</l>
@@ -5172,7 +5175,7 @@
             <l n="239" xml:id="l2069">If this but answer to my just belief,</l>
             <l n="240" xml:id="l2070">I’ll well remember you.</l>
           </sp>
-          <stage type="exit" who="#p-3d19b686-80a6-49d1-b4b1-e602fe4592e6 #p-580a6a72-21fd-43dd-a6d1-0863c7580e87 #p-cd6dcd77-d1f3-4193-a532-bc89de504601 #p-0775675f-bb5b-4459-8768-ab8cfb67cf5d #p-349b1001-5b26-495f-a3a6-f392ca17e8a5 #p-e06337dd-e877-4e1f-8d5b-1a1eaccff68b #p-4ead5e9f-783a-44cd-903b-cb4a02e45328" n="240.01" ana="#action-exit" xml:id="sd2070.01">Exeunt all but Pericles.</stage>
+          <stage type="exit" who="#p-3d19b686-80a6-49d1-b4b1-e602fe4592e6 #p-580a6a72-21fd-43dd-a6d1-0863c7580e87 #p-35622e7d-45a3-4681-b3b2-de572ab6882b #p-cd6dcd77-d1f3-4193-a532-bc89de504601 #p-0775675f-bb5b-4459-8768-ab8cfb67cf5d #p-bc96d5cf-41e3-49a0-94be-31b41b7583c0 #p-349b1001-5b26-495f-a3a6-f392ca17e8a5 #p-e06337dd-e877-4e1f-8d5b-1a1eaccff68b #p-4ead5e9f-783a-44cd-903b-cb4a02e45328" n="240.01" ana="#action-exit" xml:id="sd2070.01">Exeunt all but Pericles.</stage>
           <stage type="entrance" who="#p-14f9a540-00dc-4a73-a47c-cb184d3f252b" n="240.02" ana="#action-enter" xml:id="sd2070.02">Diana appears to Pericles as in a vision.</stage>
           <sp who="#p-14f9a540-00dc-4a73-a47c-cb184d3f252b">
             <speaker>DIA.</speaker>
@@ -5271,8 +5274,7 @@
           <seg type="actor">CER.</seg>
         </seg>
       </stage>
-          <stage type="entrance" who="#p-d624afb4-fb34-425a-85e4-e137dc70307d" n="0.02" ana="#action-enter" xml:id="sd2118.03">Enter Gower.</stage>
-          <stage type="entrance" who="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46 #p-580a6a72-21fd-43dd-a6d1-0863c7580e87 #p-3d19b686-80a6-49d1-b4b1-e602fe4592e6 #p-e06337dd-e877-4e1f-8d5b-1a1eaccff68b #p-4ead5e9f-783a-44cd-903b-cb4a02e45328" n="0.03" ana="#action-enter" xml:id="sd2118.04">Enter Pericles with his Train: Lysimachus, Helicanus, Marina, and a Lady.</stage>
+          <stage type="entrance" who="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46 #p-580a6a72-21fd-43dd-a6d1-0863c7580e87 #p-3d19b686-80a6-49d1-b4b1-e602fe4592e6 #p-e06337dd-e877-4e1f-8d5b-1a1eaccff68b #p-4ead5e9f-783a-44cd-903b-cb4a02e45328" n="0.02" ana="#action-enter" xml:id="sd2118.03">Enter Pericles with his Train: Lysimachus, Helicanus, Marina, and a Lady.</stage>
           <sp who="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46">
             <speaker>PER.</speaker>
             <l n="1" xml:id="l2119">Hail, Dian! To perform thy just command,</l>
@@ -5464,10 +5466,10 @@
             <l n="83" ana="#rhyme" xml:id="l2215">Lord Cerimon, we do our longing stay</l>
             <l n="84" ana="#rhyme" xml:id="l2216">To hear the rest untold. Sir, lead ’s the way.</l>
           </sp>
-          <stage type="exit" who="#p-d624afb4-fb34-425a-85e4-e137dc70307d #p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46 #p-580a6a72-21fd-43dd-a6d1-0863c7580e87 #p-3d19b686-80a6-49d1-b4b1-e602fe4592e6 #p-e06337dd-e877-4e1f-8d5b-1a1eaccff68b #p-4ead5e9f-783a-44cd-903b-cb4a02e45328 #p-efdbe0f9-a00f-4355-a83b-02afb792edfb #p-117abade-9aa7-45b1-84d7-97966af8bd9f #p-180fd542-7ca4-45b0-b342-5301fa9cbaa9" n="84.01" ana="#action-exit" xml:id="sd2216.01">Exeunt.</stage>
+          <stage type="exit" who="#p-c9c5dd35-8b1d-4502-aa36-07cf8e734d46 #p-580a6a72-21fd-43dd-a6d1-0863c7580e87 #p-3d19b686-80a6-49d1-b4b1-e602fe4592e6 #p-e06337dd-e877-4e1f-8d5b-1a1eaccff68b #p-4ead5e9f-783a-44cd-903b-cb4a02e45328 #p-efdbe0f9-a00f-4355-a83b-02afb792edfb #p-117abade-9aa7-45b1-84d7-97966af8bd9f #p-180fd542-7ca4-45b0-b342-5301fa9cbaa9" n="84.01" ana="#action-exit" xml:id="sd2216.01">Exeunt.</stage>
         </div>
       </div>
-      <div type="epilogue" xml:id="epilogue-2527">
+      <div type="epilogue" xml:id="epilogue-2525">
         <head>Epilogue</head>
         <stage type="entrance" who="#p-d624afb4-fb34-425a-85e4-e137dc70307d" n="0.01" ana="#action-enter" xml:id="sd2216.02">Enter Gower.</stage>
         <sp who="#p-d624afb4-fb34-425a-85e4-e137dc70307d">

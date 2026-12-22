@@ -7,7 +7,7 @@
     <title type="abbr">Ham</title>
     <title type="translated" xml:lang="ar">هاملت</title>
     <title type="translated" xml:lang="zh">哈姆雷特</title>
-    <title type="translated" xml:lang="cs">Hamlet, princ Dánskyh</title>
+    <title type="translated" xml:lang="cs">Hamlet, princ dánský</title>
     <title type="translated" xml:lang="da">Hamlet. Prins af Danmark. En Tragedie</title>
     <title type="translated" xml:lang="nl">De Tragedie van Hamlet</title>
     <title type="translated" xml:lang="fr">Hamlet</title>
@@ -17,7 +17,7 @@
     <title type="translated" xml:lang="hu">Hamlet</title>
     <title type="translated" xml:lang="it">Amleto</title>
     <title type="translated" xml:lang="ja">ハムレット</title>
-    <title type="translated" xml:lang="lv">Hamlet</title>
+    <title type="translated" xml:lang="lv">Hamlets</title>
     <title type="translated" xml:lang="pt">Hamlet</title>
     <title type="translated" xml:lang="sr">Hamlet</title>
     <title type="translated" xml:lang="sk">Hamlet</title>
@@ -33,13 +33,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="Hamlet">
@@ -177,7 +177,7 @@
     </castItem>
     <castItem gender="male" id="1fb2ce59-1442-4f0b-a7b0-2c3051fc18f7">
       <role short="GENT.">Gentleman</role>
-      <roleDesc>A Gentleman brings the sailors to Horatio.</roleDesc>
+      <roleDesc>A Gentleman reports Ophelia&#8217;s madness to the Queen, and later brings the sailors to Horatio.</roleDesc>
     </castItem>
     <castItem gender="male" id="47c6ead8-180e-4db7-b24d-e922384f9981">
       <role short="CAP.">Norwegian Captain</role>
@@ -220,10 +220,10 @@
       <scenelocation>Elsinore. A platform before the castle.</scenelocation>
       <scenepersonae>
         <scenepersona short="BAR.">Barnardo</scenepersona>
-        <scenepersona short="FRAN.">Francisco</scenepersona>
         <scenepersona short="HOR.">Horatio</scenepersona>
         <scenepersona short="MAR.">Marcellus</scenepersona>
         <scenepersona short="GHOST.">Ghost</scenepersona>
+        <scenepersona short="FRAN.">Francisco</scenepersona>
       </scenepersonae>
       <stage sgn="0.01" sn="0.01">
         <dir>Enter Barnardo and Francisco, two sentinels, meeting.</dir>
@@ -666,14 +666,14 @@
       <scenepersonae>
         <scenepersona short="KING.">Claudius</scenepersona>
         <scenepersona short="QUEEN.">Gertrude</scenepersona>
+        <scenepersona short="HAM.">Hamlet</scenepersona>
         <scenepersona short="POL.">Polonius</scenepersona>
         <scenepersona short="LAER.">Laertes</scenepersona>
-        <scenepersona short="HAM.">Hamlet</scenepersona>
-        <scenepersona short="VOL.">Voltemand</scenepersona>
-        <scenepersona short="COR.">Cornelius</scenepersona>
         <scenepersona short="HOR.">Horatio</scenepersona>
         <scenepersona short="MAR.">Marcellus</scenepersona>
         <scenepersona short="BAR.">Barnardo</scenepersona>
+        <scenepersona short="VOL.">Voltemand</scenepersona>
+        <scenepersona short="COR.">Cornelius</scenepersona>
       </scenepersonae>
       <stage sgn="191.02" sn="0.01">
         <dir>Flourish. Enter Claudius, King of Denmark, Gertrude the Queen; Council: as Polonius; and his son Laertes, Hamlet, <foreign xml:lang="la">cum aliis</foreign> including Voltemand and Cornelius.</dir>
@@ -1747,8 +1747,8 @@
       <scenetitle>Scene 5</scenetitle>
       <scenelocation>Elsinore. Another part of the platform before Elsinore castle.</scenelocation>
       <scenepersonae>
-        <scenepersona short="GHOST.">Ghost</scenepersona>
         <scenepersona short="HAM.">Hamlet</scenepersona>
+        <scenepersona short="GHOST.">Ghost</scenepersona>
         <scenepersona short="HOR.">Horatio</scenepersona>
         <scenepersona short="MAR.">Marcellus</scenepersona>
       </scenepersonae>
@@ -2235,8 +2235,8 @@
       <scenelocation>Elsinore. A room in Polonius&#8217; house.</scenelocation>
       <scenepersonae>
         <scenepersona short="POL.">Polonius</scenepersona>
-        <scenepersona short="REY.">Reynaldo</scenepersona>
         <scenepersona short="OPH.">Ophelia</scenepersona>
+        <scenepersona short="REY.">Reynaldo</scenepersona>
       </scenepersonae>
       <stage sgn="920.02" sn="0.01">
         <dir>Enter old Polonius with his man, Reynaldo.</dir>
@@ -2518,13 +2518,13 @@
         <scenepersona short="ROS.">Rosencrantz</scenepersona>
         <scenepersona short="GUIL.">Guildenstern</scenepersona>
         <scenepersona short="POL.">Polonius</scenepersona>
+        <scenepersona short="1. PLAY.">First Player</scenepersona>
         <scenepersona short="VOL.">Voltemand</scenepersona>
         <scenepersona short="COR.">Cornelius</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
-        <scenepersona short="1. PLAY.">First Player</scenepersona>
         <scenepersona short="P. QUEEN.">Player Queen</scenepersona>
         <scenepersona short="P. PRO.">Player Prologue</scenepersona>
         <scenepersona short="P. LUC.">Player Lucianus</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="1051.02" sn="0.01">
         <dir>Flourish. Enter King and Queen, Rosencrantz and Guildenstern <foreign xml:lang="la">cum aliis</foreign>.</dir>
@@ -2533,6 +2533,7 @@
           <actor>QUEEN.</actor>
           <actor>ROS.</actor>
           <actor>GUIL.</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -2606,7 +2607,7 @@
         <action type="exit">
           <actor>ROS.</actor>
           <actor>GUIL.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <stage sgn="1093.02" sn="39.02">
@@ -2666,6 +2667,7 @@
           <actor>POL.</actor>
           <actor>VOL.</actor>
           <actor>COR.</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -2718,7 +2720,7 @@
         <action type="exit">
           <actor>VOL.</actor>
           <actor>COR.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -3295,7 +3297,7 @@
       </sp>
       <stage sgn="1312.01" sn="248.01">
         <dir>A flourish for the Players.</dir>
-        <action type="action">
+        <action type="sound">
 	</action>
       </stage>
       <sp>
@@ -3799,12 +3801,12 @@
       <scenepersonae>
         <scenepersona short="KING.">King</scenepersona>
         <scenepersona short="QUEEN.">Queen</scenepersona>
+        <scenepersona short="HAM.">Hamlet</scenepersona>
         <scenepersona short="POL.">Polonius</scenepersona>
         <scenepersona short="OPH.">Ophelia</scenepersona>
         <scenepersona short="ROS.">Rosencrantz</scenepersona>
         <scenepersona short="GUIL.">Guildenstern</scenepersona>
         <scenepersona short="LORDS.">Lords</scenepersona>
-        <scenepersona short="HAM.">Hamlet</scenepersona>
       </scenepersonae>
       <stage sgn="1483.02" sn="0.01">
         <dir>Enter King, Queen, Polonius, Ophelia, Rosencrantz, Guildenstern, Lords.</dir>
@@ -3815,6 +3817,7 @@
           <actor>OPH.</actor>
           <actor>ROS.</actor>
           <actor>GUIL.</actor>
+          <actor>LORDS.</actor>
         </action>
       </stage>
       <sp>
@@ -3917,9 +3920,10 @@
         <l gn="1530" n="41" form="verse" rend="indent(4)">Madam, I wish it may.</l>
       </sp>
       <stage sgn="1530.01" sn="41.01">
-        <dir>Exit Queen.</dir>
+        <dir>Exit Queen and Lords.</dir>
         <action type="exit">
           <actor>QUEEN.</actor>
+          <actor>LORDS.</actor>
         </action>
       </stage>
       <sp>
@@ -4199,22 +4203,22 @@
       <scenelocation>Elsinore. A hall in Elsinore castle.</scenelocation>
       <scenepersonae>
         <scenepersona short="HAM.">Hamlet</scenepersona>
+        <scenepersona short="KING.">King</scenepersona>
+        <scenepersona short="QUEEN.">Queen</scenepersona>
         <scenepersona short="POL.">Polonius</scenepersona>
         <scenepersona short="GUIL.">Guildenstern</scenepersona>
         <scenepersona short="ROS.">Rosencrantz</scenepersona>
         <scenepersona short="HOR.">Horatio</scenepersona>
-        <scenepersona short="KING.">King</scenepersona>
-        <scenepersona short="QUEEN.">Queen</scenepersona>
         <scenepersona short="OPH.">Ophelia</scenepersona>
-        <scenepersona short="LORDS.">Lords</scenepersona>
-        <scenepersona short="GUARD.">Guard</scenepersona>
         <scenepersona short="1. PLAY.">First Player</scenepersona>
         <scenepersona short="P. QUEEN.">Player Queen</scenepersona>
         <scenepersona short="P. PRO.">Prologue</scenepersona>
         <scenepersona short="P. LUC.">Lucianus</scenepersona>
+        <scenepersona short="LORDS.">Lords</scenepersona>
+        <scenepersona short="GUARD.">Guard</scenepersona>
       </scenepersonae>
       <stage sgn="1652.02" sn="0.01">
-        <dir>Enter Hamlet and three of the Players.</dir>
+        <dir>Enter Hamlet and four of the Players.</dir>
         <action type="enter">
           <actor>HAM.</actor>
           <actor>1. PLAY.</actor>
@@ -4362,6 +4366,8 @@
           <actor>OPH.</actor>
           <actor>ROS.</actor>
           <actor>GUIL.</actor>
+          <actor>LORDS.</actor>
+          <actor>GUARD.</actor>
         </action>
       </stage>
       <sp>
@@ -4994,6 +5000,8 @@
           <actor>GUIL.</actor>
           <actor>1. PLAY.</actor>
           <actor>P. LUC.</actor>
+          <actor>LORDS.</actor>
+          <actor>GUARD.</actor>
         </action>
       </stage>
       <sp>
@@ -5300,10 +5308,10 @@
       <scenelocation>Elsinore. A room in Elsinore castle.</scenelocation>
       <scenepersonae>
         <scenepersona short="KING.">King</scenepersona>
+        <scenepersona short="HAM.">Hamlet</scenepersona>
         <scenepersona short="ROS.">Rosencrantz</scenepersona>
         <scenepersona short="GUIL.">Guildenstern</scenepersona>
         <scenepersona short="POL.">Polonius</scenepersona>
-        <scenepersona short="HAM.">Hamlet</scenepersona>
       </scenepersonae>
       <stage sgn="1928.02" sn="0.01">
         <dir>Enter King, Rosencrantz, and Guildenstern.</dir>
@@ -5496,8 +5504,8 @@
       <scenelocation>Elsinore. The Queen&#8217;s room in Elsinore castle.</scenelocation>
       <scenepersonae>
         <scenepersona short="QUEEN.">Queen Gertrude</scenepersona>
-        <scenepersona short="POL.">Polonius</scenepersona>
         <scenepersona short="HAM.">Hamlet</scenepersona>
+        <scenepersona short="POL.">Polonius</scenepersona>
         <scenepersona short="GHOST.">Ghost</scenepersona>
       </scenepersonae>
       <stage sgn="2029.02" sn="0.01">
@@ -6210,16 +6218,16 @@
       <scenelocation>Elsinore. Another room in Elsinore castle.</scenelocation>
       <scenepersonae>
         <scenepersona short="KING.">King</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
-        <scenepersona short="ROS.">Rosencrantz</scenepersona>
         <scenepersona short="HAM.">Hamlet</scenepersona>
+        <scenepersona short="ROS.">Rosencrantz</scenepersona>
         <scenepersona short="GUIL.">Guildenstern</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="2327.02" sn="0.01">
         <dir>Enter King and two or three.</dir>
         <action type="enter">
           <actor>KING.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -6317,7 +6325,7 @@
           <dir>To Attendants.</dir>
           <action type="speak">
             <actor>KING.</actor>
-            <recipient>Attendants</recipient>
+            <recipient>ATTENDANTS.</recipient>
           </action>
         </stage>
         <l gn="2356" n="27" form="prose">Go seek him there.</l>
@@ -6329,7 +6337,7 @@
       <stage sgn="2357.01" sn="28.01">
         <dir>Exeunt Attendants.</dir>
         <action type="exit">
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -6412,11 +6420,11 @@
       <scenetitle>Scene 4</scenetitle>
       <scenelocation>Near Elsinore. A plain in Denmark.</scenelocation>
       <scenepersonae>
-        <scenepersona short="FORT.">Fortinbras</scenepersona>
-        <scenepersona short="CAP.">Captain</scenepersona>
         <scenepersona short="HAM.">Hamlet</scenepersona>
         <scenepersona short="ROS.">Rosencrantz</scenepersona>
         <scenepersona short="GUIL.">Guildenstern</scenepersona>
+        <scenepersona short="FORT.">Fortinbras</scenepersona>
+        <scenepersona short="CAP.">Captain</scenepersona>
       </scenepersonae>
       <stage sgn="2386.02" sn="0.01">
         <dir>Enter Fortinbras with his army over the stage.</dir>
@@ -6582,13 +6590,13 @@
       <scenetitle>Scene 5</scenetitle>
       <scenelocation>Elsinore. A room in Elsinore castle.</scenelocation>
       <scenepersonae>
-        <scenepersona short="HOR.">Horatio</scenepersona>
         <scenepersona short="QUEEN.">Queen Gertrude</scenepersona>
-        <scenepersona short="GENT.">Gentleman</scenepersona>
-        <scenepersona short="OPH.">Ophelia</scenepersona>
         <scenepersona short="KING.">King</scenepersona>
-        <scenepersona short="MESS.">Messenger</scenepersona>
+        <scenepersona short="HOR.">Horatio</scenepersona>
+        <scenepersona short="OPH.">Ophelia</scenepersona>
         <scenepersona short="LAER.">Laertes</scenepersona>
+        <scenepersona short="GENT.">Gentleman</scenepersona>
+        <scenepersona short="MESS.">Messenger</scenepersona>
         <scenepersona short="LAER. FOL.">Laertes&#8217;s Followers</scenepersona>
       </scenepersonae>
       <stage sgn="2454.02" sn="0.01">
@@ -6785,7 +6793,7 @@
         <stage sgn="2515.01" sn="60.01">
           <dir>He answers.</dir>
           <action type="action">
-            <actor>KING.</actor>
+            <actor>OPH.</actor>
           </action>
         </stage>
         <l gn="2516" n="61" form="lyric" rend="indent(1)">&#8220;&#8216;So would I &#8217;a&#8217; done, by yonder sun,</l>
@@ -7011,8 +7019,8 @@
         <l gn="2610" n="144" form="verse">It shall as level to your judgment &#8217;pear</l>
         <l gn="2611" n="145" form="verse">As day does to your eye.</l>
         <stage sgn="2611.01" sn="145.01">
-          <dir>A noise within:</dir>
-          <action type="action">
+          <dir>A noise within.</dir>
+          <action type="sound" offstage="true">
 	</action>
         </stage>
         <l gn="2612" n="146" form="verse">&#8220;Let her come in!&#8221;</l>
@@ -7256,9 +7264,9 @@
       <scenelocation>Elsinore. Another room in Elsinore castle.</scenelocation>
       <scenepersonae>
         <scenepersona short="KING.">King</scenepersona>
+        <scenepersona short="QUEEN.">Queen</scenepersona>
         <scenepersona short="LAER.">Laertes</scenepersona>
         <scenepersona short="MESS.">Messenger</scenepersona>
-        <scenepersona short="QUEEN.">Queen</scenepersona>
       </scenepersonae>
       <stage sgn="2685.02" sn="0.01">
         <dir>Enter King and Laertes.</dir>
@@ -7642,17 +7650,16 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Elsinore. A churchyard.</scenelocation>
       <scenepersonae>
-        <scenepersona short="1. CLO.">First Clown</scenepersona>
-        <scenepersona short="2. CLO.">Second Clown</scenepersona>
         <scenepersona short="HAM.">Hamlet</scenepersona>
-        <scenepersona short="HOR.">Horatio</scenepersona>
         <scenepersona short="KING.">King</scenepersona>
         <scenepersona short="QUEEN.">Queen</scenepersona>
+        <scenepersona short="HOR.">Horatio</scenepersona>
         <scenepersona short="LAER.">Laertes</scenepersona>
         <scenepersona short="DOCTOR.">Doctor of Divinity</scenepersona>
-        <scenepersona short="LORDS.">Lords</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
         <scenepersona short="PALL.">Ophelia&#8217;s Pallbearers</scenepersona>
+        <scenepersona short="1. CLO.">First Clown</scenepersona>
+        <scenepersona short="2. CLO.">Second Clown</scenepersona>
+        <scenepersona short="LORDS.">Lords</scenepersona>
       </scenepersonae>
       <stage sgn="2893.02" sn="0.01">
         <dir>Enter two Clowns with spades and mattocks.</dir>
@@ -8087,7 +8094,8 @@
             <actor>QUEEN.</actor>
             <actor>LAER.</actor>
             <actor>DOCTOR.</actor>
-            <actor>Attendants</actor>
+            <actor>LORDS.</actor>
+            <actor>PALL.</actor>
           </action>
         </stage>
         <l gn="2995" n="102" form="verse">The Queen, the courtiers. Who is this they follow?</l>
@@ -8237,9 +8245,11 @@
         <l gn="3050" n="150" form="verse">Good my lord, be quiet.</l>
       </sp>
       <stage sgn="3050.01" sn="150.01">
-        <dir>The Attendants part them, and they come out of the grave.</dir>
+        <dir>The Pallbearers part them, and they come out of the grave.</dir>
         <action type="action">
-          <actor>Attendants</actor>
+          <actor>PALL.</actor>
+          <actor>HAM.</actor>
+          <actor>LAER.</actor>
         </action>
       </stage>
       <sp>
@@ -8332,6 +8342,8 @@
           <actor>QUEEN.</actor>
           <actor>LAER.</actor>
           <actor>DOCTOR.</actor>
+          <actor>LORDS.</actor>
+          <actor>PALL.</actor>
         </action>
       </stage>
     </scene>
@@ -8340,12 +8352,12 @@
       <scenelocation>Elsinore. A hall in Elsinore castle.</scenelocation>
       <scenepersonae>
         <scenepersona short="HAM.">Hamlet</scenepersona>
-        <scenepersona short="HOR.">Horatio</scenepersona>
-        <scenepersona short="OSR.">Osric</scenepersona>
-        <scenepersona short="LORD.">Lord</scenepersona>
         <scenepersona short="KING.">King</scenepersona>
         <scenepersona short="QUEEN.">Queen</scenepersona>
+        <scenepersona short="HOR.">Horatio</scenepersona>
         <scenepersona short="LAER.">Laertes</scenepersona>
+        <scenepersona short="OSR.">Osric</scenepersona>
+        <scenepersona short="LORD.">Lord</scenepersona>
         <scenepersona short="FORT.">Fortinbras</scenepersona>
         <scenepersona short="1. AMB.">English Ambassadors</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
@@ -9250,7 +9262,7 @@
         <action type="enter">
           <actor>FORT.</actor>
           <actor>1. AMB.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -9331,7 +9343,7 @@
           <actor>OSR.</actor>
           <actor>FORT.</actor>
           <actor>1. AMB.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
     </scene>

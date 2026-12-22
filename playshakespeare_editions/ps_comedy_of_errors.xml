@@ -7,7 +7,7 @@
     <title type="abbr">CE</title>
     <title type="translated" xml:lang="ar">كوميديا الأخطاء</title>
     <title type="translated" xml:lang="zh">错误的喜剧</title>
-    <title type="translated" xml:lang="cs">Komédie plná omylů</title>
+    <title type="translated" xml:lang="cs">Komedie plná omylů</title>
     <title type="translated" xml:lang="da">Tvillingerne</title>
     <title type="translated" xml:lang="nl">Komedie van fouten</title>
     <title type="translated" xml:lang="fr">La comédie des erreurs</title>
@@ -33,13 +33,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="The Comedy of Errors">
@@ -148,8 +148,8 @@
           <actor>DUKE.</actor>
           <actor>EGE.</actor>
           <actor>JAIL.</actor>
-          <actor>Attendants</actor>
-          <actor>Officers</actor>
+          <actor>ATTENDANTS.</actor>
+          <actor>OFFICERS.</actor>
         </action>
       </stage>
       <sp>
@@ -352,7 +352,8 @@
           <actor>DUKE.</actor>
           <actor>EGE.</actor>
           <actor>JAIL.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
+          <actor>OFFICERS.</actor>
         </action>
       </stage>
     </scene>
@@ -361,9 +362,9 @@
       <scenelocation>The mart.</scenelocation>
       <scenepersonae>
         <scenepersona short="S. ANT.">Antipholus Erotes of Syracuse</scenepersona>
-        <scenepersona short="1. MER.">First Merchant</scenepersona>
         <scenepersona short="S. DRO.">Dromio of Syracuse</scenepersona>
         <scenepersona short="E. DRO.">Dromio of Ephesus</scenepersona>
+        <scenepersona short="1. MER.">First Merchant</scenepersona>
       </scenepersonae>
       <stage sgn="158.02" sn="0.01">
         <dir>Enter Antipholus Erotes of Syracuse, First Merchant, and Dromio of Syracuse.</dir>
@@ -867,7 +868,7 @@
       <stage sgn="375.02" sn="0.01">
         <dir>Enter Antipholus Erotes of Syracuse.</dir>
         <action type="enter">
-          <actor>S. DRO.</actor>
+          <actor>S. ANT.</actor>
         </action>
       </stage>
       <sp>
@@ -881,7 +882,7 @@
         <stage sgn="381.01" sn="6.01">
           <dir>Enter Dromio of Syracuse.</dir>
           <action type="enter">
-            <actor>S. ANT.</actor>
+            <actor>S. DRO.</actor>
           </action>
         </stage>
         <l gn="382" n="7" form="verse">How now, sir, is your merry humor alter&#8217;d?</l>
@@ -1344,11 +1345,11 @@
       <scenepersonae>
         <scenepersona short="E. ANT.">Antipholus of Ephesus</scenepersona>
         <scenepersona short="E. DRO.">Dromio of Ephesus</scenepersona>
+        <scenepersona short="ADR.">Adriana</scenepersona>
+        <scenepersona short="S. DRO.">Dromio of Syracuse</scenepersona>
         <scenepersona short="ANG.">Angelo</scenepersona>
         <scenepersona short="BALTH.">Balthazar</scenepersona>
         <scenepersona short="LUCE.">Luce</scenepersona>
-        <scenepersona short="ADR.">Adriana</scenepersona>
-        <scenepersona short="S. DRO.">Dromio of Syracuse</scenepersona>
       </scenepersonae>
       <stage sgn="567.02" sn="0.01">
         <dir>Enter Antipholus of Ephesus, his man Dromio of Ephesus, Angelo the goldsmith, and Balthazar the merchant.</dir>
@@ -2217,12 +2218,12 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>A public place.</scenelocation>
       <scenepersonae>
-        <scenepersona short="2. MER.">Second Merchant</scenepersona>
-        <scenepersona short="ANG.">Angelo</scenepersona>
-        <scenepersona short="OFF.">Officer</scenepersona>
         <scenepersona short="E. ANT.">Antipholus of Ephesus</scenepersona>
         <scenepersona short="E. DRO.">Dromio of Ephesus</scenepersona>
         <scenepersona short="S. DRO.">Dromio of Syracuse</scenepersona>
+        <scenepersona short="ANG.">Angelo</scenepersona>
+        <scenepersona short="2. MER.">Second Merchant</scenepersona>
+        <scenepersona short="OFF.">Officer</scenepersona>
       </scenepersonae>
       <stage sgn="847.02" sn="0.01">
         <dir>Enter Second Merchant, Angelo the goldsmith, and an Officer.</dir>
@@ -2907,14 +2908,14 @@
       <scenelocation>A street.</scenelocation>
       <scenepersonae>
         <scenepersona short="E. ANT.">Antipholus of Ephesus</scenepersona>
-        <scenepersona short="OFF.">Officer</scenepersona>
         <scenepersona short="E. DRO.">Dromio of Ephesus</scenepersona>
         <scenepersona short="ADR.">Adriana</scenepersona>
         <scenepersona short="LUC.">Luciana</scenepersona>
-        <scenepersona short="COUR.">Courtesan</scenepersona>
-        <scenepersona short="PINCH.">Pinch</scenepersona>
         <scenepersona short="S. ANT.">Antipholus of Syracuse</scenepersona>
         <scenepersona short="S. DRO.">Dromio of Syracuse</scenepersona>
+        <scenepersona short="OFF.">Officer</scenepersona>
+        <scenepersona short="COUR.">Courtesan</scenepersona>
+        <scenepersona short="PINCH.">Pinch</scenepersona>
         <scenepersona short="OFFICERS.">Officers</scenepersona>
       </scenepersonae>
       <stage sgn="1097.02" sn="0.01">
@@ -3220,9 +3221,10 @@
       <stage sgn="1186.01" sn="89.01">
         <dir>Enter three or four, and offer to bind him; he strives.</dir>
         <action type="enter">
-          <actor>Officers</actor>
+          <actor>OFFICERS.</actor>
         </action>
         <action type="action">
+          <actor>OFFICERS.</actor>
           <recipient>E. ANT.</recipient>
         </action>
       </stage>
@@ -3256,7 +3258,7 @@
       <stage sgn="1195.01" sn="97.01">
         <dir>They offer to bind Dromio of Ephesus.</dir>
         <action type="action">
-          <actor>Officers</actor>
+          <actor>OFFICERS.</actor>
           <recipient>E. DRO.</recipient>
         </action>
       </stage>
@@ -3309,7 +3311,7 @@
             <actor>E. ANT.</actor>
             <actor>E. DRO.</actor>
             <actor>PINCH.</actor>
-            <actor>Officers</actor>
+            <actor>OFFICERS.</actor>
           </action>
         </stage>
         <l gn="1213" n="115" form="verse">Say now, whose suit is he arrested at?</l>
@@ -3417,21 +3419,21 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>A street before an abbey.</scenelocation>
       <scenepersonae>
-        <scenepersona short="2. MER.">Second Merchant</scenepersona>
-        <scenepersona short="ANG.">Angelo</scenepersona>
         <scenepersona short="S. ANT.">Antipholus of Syracuse</scenepersona>
         <scenepersona short="S. DRO.">Dromio of Syracuse</scenepersona>
         <scenepersona short="ADR.">Adriana</scenepersona>
         <scenepersona short="LUC.">Luciana</scenepersona>
-        <scenepersona short="COUR.">Courtesan</scenepersona>
+        <scenepersona short="E. ANT.">Antipholus of Ephesus</scenepersona>
+        <scenepersona short="E. DRO.">Dromio of Ephesus</scenepersona>
+        <scenepersona short="ANG.">Angelo</scenepersona>
         <scenepersona short="ABB.">Lady Abbess</scenepersona>
         <scenepersona short="DUKE.">Duke of Ephesus</scenepersona>
         <scenepersona short="EGE.">Egeon</scenepersona>
+        <scenepersona short="2. MER.">Second Merchant</scenepersona>
+        <scenepersona short="COUR.">Courtesan</scenepersona>
+        <scenepersona short="MESS.">Messenger</scenepersona>
         <scenepersona short="HEAD.">Headsman</scenepersona>
         <scenepersona short="OFFICERS.">Officers</scenepersona>
-        <scenepersona short="MESS.">Messenger</scenepersona>
-        <scenepersona short="E. ANT.">Antipholus of Ephesus</scenepersona>
-        <scenepersona short="E. DRO.">Dromio of Ephesus</scenepersona>
       </scenepersonae>
       <stage sgn="1237.02" sn="0.01">
         <dir>Enter the Second Merchant and Angelo the goldsmith.</dir>
@@ -3757,7 +3759,7 @@
           <actor>DUKE.</actor>
           <actor>EGE.</actor>
           <actor>HEAD.</actor>
-          <actor>Officers</actor>
+          <actor>OFFICERS.</actor>
         </action>
       </stage>
       <sp>
@@ -4352,7 +4354,7 @@
           <actor>EGE.</actor>
           <actor>HEAD.</actor>
           <actor>ABB.</actor>
-          <actor>Officers</actor>
+          <actor>OFFICERS.</actor>
         </action>
       </stage>
       <sp>

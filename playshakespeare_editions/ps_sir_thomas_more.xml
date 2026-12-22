@@ -7,20 +7,20 @@
     <title type="abbr">STM</title>
     <title type="translated" xml:lang="ar">سير توماس مور</title>
     <title type="translated" xml:lang="zh">托马斯·莫尔爵士</title>
-    <title type="translated" xml:lang="cs">Pan Tomas More</title>
+    <title type="translated" xml:lang="cs">Pan Tomáš More</title>
     <title type="translated" xml:lang="da">Sir Thomas More</title>
     <title type="translated" xml:lang="nl">Sir Thomas More</title>
     <title type="translated" xml:lang="fr">Sir Thomas More</title>
     <title type="translated" xml:lang="de">Sir Thomas More</title>
     <title type="translated" xml:lang="el">Τόμας Μορ</title>
     <title type="translated" xml:lang="hi">सर थॉमस मोर</title>
-    <title type="translated" xml:lang="hu">サー・トマス・モア</title>
+    <title type="translated" xml:lang="hu">Morus Tamás</title>
     <title type="translated" xml:lang="it">Sir Tommaso Moro</title>
     <title type="translated" xml:lang="ja">サー・トマス・モア</title>
     <title type="translated" xml:lang="lv">Sers Tomass Mors</title>
     <title type="translated" xml:lang="pt">Sir Thomas More</title>
-    <title type="translated" xml:lang="sr">Ser Tomas Mur</title>
-    <title type="translated" xml:lang="sk">Pan Tomas More</title>
+    <title type="translated" xml:lang="sr">Ser Tomas Mor</title>
+    <title type="translated" xml:lang="sk">Pán Tomáš More</title>
     <title type="translated" xml:lang="sw">Bwana Thomas More</title>
     <title type="translated" xml:lang="es">Tomás Moro</title>
     <title type="translated" xml:lang="uk">Сер Томас Мор</title>
@@ -37,13 +37,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="Sir Thomas More">
@@ -61,9 +61,6 @@
     </castItem>
     <castItem gender="male" id="714a580e-c7f1-4781-881c-c9aa52d3a5f9">
       <role short="SURESBY.">Justice Suresby</role>
-      <persaliases>
-        <role short="JUSTICES.">Suresby and Justices</role>
-      </persaliases>
       <roleDesc>Justice Suresby is a judge with some rather strong opinions.</roleDesc>
     </castItem>
     <castItem gender="male" id="9f5b502c-8a37-472f-b9ed-18ff7b51bb97">
@@ -208,7 +205,7 @@
     </castItem>
     <castItem gender="male" id="92dea6bd-924f-45fb-8ecb-65c063a4ab37">
       <role short="BARDE.">Francis de Barde</role>
-      <roleDesc>Francis de Barde is a French immigrant who has the Ambassador&#8217;s ear.</roleDesc>
+      <roleDesc>Francis de Barde is a Lombard immigrant who has the Ambassador&#8217;s ear.</roleDesc>
     </castItem>
     <castItem gender="male" id="091fd056-ed27-4a1b-b261-682c7131b887">
       <role short="CROFTS.">Crofts</role>
@@ -353,12 +350,13 @@
       <role short="GENTLEMAN PORTER.">Gentleman Porter of the Tower</role>
       <roleDesc>The Gentleman Porter guards the gate of the Tower of London; as part of the perks of his job, he is allowed to take the prisoners&#8217; rich coats from them for his own use.</roleDesc>
     </castItem>
+    <castItem gender="male" id="809b5cc0-3107-4365-9323-2b0a600a44c1">
+      <role short="JUSTICES.">Justices</role>
+      <roleDesc>The Justices sit with the Lord Mayor and Justice Suresby to try the pickpocket Lifter, and agree to walk in the garden while Sheriff More is left alone with the prisoner.</roleDesc>
+    </castItem>
     <castItem gender="male" id="03e18147-e975-4507-a34c-3dcfa5951c30">
       <role short="SMART.">Smart</role>
       <roleDesc>Smart is a rich man who has had his purse, which contained a great deal of money, stolen from him by Lifter.</roleDesc>
-    </castItem>
-    <castItem gender="male" id="809b5cc0-3107-4365-9323-2b0a600a44c1">
-      <role short="JUSTICES.">Justices</role>
     </castItem>
     <castItem gender="male" id="5a589518-3c00-4cc2-975f-f22c72975081">
       <role short="ATTENDANTS.">Attendants</role>
@@ -388,10 +386,10 @@
         <scenepersona short="LINCOLN.">John Lincoln</scenepersona>
         <scenepersona short="GEORGE.">George Betts</scenepersona>
         <scenepersona short="CLOWN.">Clown Betts</scenepersona>
-        <scenepersona short="BARDE.">Francis de Barde</scenepersona>
         <scenepersona short="DOLL.">Doll</scenepersona>
-        <scenepersona short="CAVELER.">Caveler</scenepersona>
         <scenepersona short="WILLIAMSON.">Williamson</scenepersona>
+        <scenepersona short="BARDE.">Francis de Barde</scenepersona>
+        <scenepersona short="CAVELER.">Caveler</scenepersona>
         <scenepersona short="SHERWIN.">Sherwin</scenepersona>
       </scenepersonae>
       <stage sgn="0.01" sn="0.01">
@@ -631,22 +629,23 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>London. The Sessions House.</scenelocation>
       <scenepersonae>
+        <scenepersona short="MORE.">Sheriff More</scenepersona>
         <scenepersona short="LORD MAYOR.">Lord Mayor</scenepersona>
         <scenepersona short="SURESBY.">Justice Suresby</scenepersona>
-        <scenepersona short="JUSTICES.">Justices</scenepersona>
-        <scenepersona short="MORE.">Sheriff More</scenepersona>
-        <scenepersona short="1. SHERIFF.">First Sheriff</scenepersona>
-        <scenepersona short="SMART.">Smart</scenepersona>
         <scenepersona short="LIFTER.">Lifter</scenepersona>
+        <scenepersona short="JUSTICES.">Justices</scenepersona>
+        <scenepersona short="1. SHERIFF.">First Sheriff</scenepersona>
         <scenepersona short="RECORDER.">Recorder</scenepersona>
-        <scenepersona short="OFFICERS.">Officers</scenepersona>
+        <scenepersona short="1. OFF.">First Officer</scenepersona>
+        <scenepersona short="2. OFF.">Second Officer</scenepersona>
+        <scenepersona short="SMART.">Smart</scenepersona>
       </scenepersonae>
       <stage sgn="46.02" sn="0.01">
         <dir>An arras is drawn, and behind it as in sessions sit the Lord Mayor, Justice Suresby, and other Justices; Sheriff More and the other Sheriff sitting by. Smart is the plaintiff, Lifter the prisoner at the bar. Recorder, Officers.</dir>
         <action type="enter">
           <actor>LORD MAYOR.</actor>
           <actor>SURESBY.</actor>
-          <actor>Justices</actor>
+          <actor>JUSTICES.</actor>
           <actor>MORE.</actor>
           <actor>1. SHERIFF.</actor>
           <actor>SMART.</actor>
@@ -763,7 +762,7 @@
         <action type="exit">
           <actor>LORD MAYOR.</actor>
           <actor>SURESBY.</actor>
-          <actor>Justices</actor>
+          <actor>JUSTICES.</actor>
         </action>
       </stage>
       <sp>
@@ -1424,8 +1423,8 @@
         <scenepersona short="GEORGE.">George Betts</scenepersona>
         <scenepersona short="CLOWN.">Clown Betts</scenepersona>
         <scenepersona short="WILLIAMSON.">Williamson</scenepersona>
-        <scenepersona short="SHERWIN.">Sherwin</scenepersona>
         <scenepersona short="DOLL.">Doll</scenepersona>
+        <scenepersona short="SHERWIN.">Sherwin</scenepersona>
       </scenepersonae>
       <stage sgn="360.02" sn="0.01">
         <dir>Enter Lincoln, two Bettses, Williamson, Sherwin, and other, armed; Doll in a shirt of mail, a headpiece, sword, and buckler; a crew attending.</dir>
@@ -1528,7 +1527,7 @@
         <dir>Exeunt some and Sherwin.</dir>
         <action type="exit">
           <actor>SHERWIN.</actor>
-          <actor>GEORGE.</actor>
+          <actor>CLOWN.</actor>
         </action>
       </stage>
       <sp>
@@ -1542,7 +1541,7 @@
       </sp>
       <sp>
         <speaker long="Doll Williamson">DOLL.</speaker>
-        <l gn="411" n="51" form="prose">And what of that? If thou beest afraid, husband, go home again, and hide they head; for, by the Lord, I&#8217;ll have a little sport, now we are at it.</l>
+        <l gn="411" n="51" form="prose">And what of that? If thou be&#8217;est afraid, husband, go home again, and hide thy head; for, by the Lord, I&#8217;ll have a little sport, now we are at it.</l>
       </sp>
       <sp>
         <speaker long="George Betts">GEORGE.</speaker>
@@ -1553,7 +1552,7 @@
         <dir>Enter Sherwin and the rest.</dir>
         <action type="enter">
           <actor>SHERWIN.</actor>
-          <actor>GEORGE.</actor>
+          <actor>CLOWN.</actor>
         </action>
       </stage>
       <sp>
@@ -1611,11 +1610,11 @@
       <scenepersonae>
         <scenepersona short="MORE.">Sir Thomas More</scenepersona>
         <scenepersona short="LORD MAYOR.">Lord Mayor</scenepersona>
-        <scenepersona short="MUNDAY.">Sir John Munday</scenepersona>
-        <scenepersona short="2. MESS.">Second Messenger</scenepersona>
         <scenepersona short="SHREWSBURY.">Shrewsbury</scenepersona>
         <scenepersona short="SURREY.">Surrey</scenepersona>
         <scenepersona short="PALMER.">Palmer</scenepersona>
+        <scenepersona short="MUNDAY.">Sir John Munday</scenepersona>
+        <scenepersona short="2. MESS.">Second Messenger</scenepersona>
         <scenepersona short="CHOLMLEY.">Cholmley</scenepersona>
       </scenepersonae>
       <stage sgn="424.02" sn="0.01">
@@ -1742,18 +1741,18 @@
       <scenetitle>Scene 4</scenetitle>
       <scenelocation>St. Martin&#8217;s Gate.</scenelocation>
       <scenepersonae>
+        <scenepersona short="MORE.">More</scenepersona>
         <scenepersona short="LINCOLN.">Lincoln</scenepersona>
         <scenepersona short="DOLL.">Doll</scenepersona>
         <scenepersona short="CLOWN.">Clown</scenepersona>
         <scenepersona short="GEORGE.">George Betts</scenepersona>
         <scenepersona short="WILLIAMSON.">Williamson</scenepersona>
-        <scenepersona short="SERG.">Sergeant at Arms</scenepersona>
         <scenepersona short="LORD MAYOR.">Lord Mayor</scenepersona>
         <scenepersona short="SURREY.">Surrey</scenepersona>
         <scenepersona short="SHREWSBURY.">Shrewsbury</scenepersona>
-        <scenepersona short="MORE.">More</scenepersona>
-        <scenepersona short="CROFTS.">Crofts</scenepersona>
         <scenepersona short="PALMER.">Sir Thomas Palmer</scenepersona>
+        <scenepersona short="SERG.">Sergeant at Arms</scenepersona>
+        <scenepersona short="CROFTS.">Crofts</scenepersona>
       </scenepersonae>
       <stage sgn="474.02" sn="0.01">
         <dir>Enter Lincoln, Doll, Clown, George Betts, Williamson, others; and a Sergeant at Arms.</dir>
@@ -1764,7 +1763,6 @@
           <actor>GEORGE.</actor>
           <actor>WILLIAMSON.</actor>
           <actor>SERG.</actor>
-          <actor>PALMER.</actor>
         </action>
       </stage>
       <sp>
@@ -1822,12 +1820,13 @@
         <l gn="489" n="15" form="prose">Prentices simple! Prentices simple!</l>
       </sp>
       <stage sgn="489.01" sn="15.01">
-        <dir>Enter the Lord Mayor, Surrey, Shrewsbury, More.</dir>
+        <dir>Enter the Lord Mayor, Surrey, Shrewsbury, Palmer, and More.</dir>
         <action type="enter">
           <actor>LORD MAYOR.</actor>
           <actor>SURREY.</actor>
           <actor>SHREWSBURY.</actor>
           <actor>MORE.</actor>
+          <actor>PALMER.</actor>
         </action>
       </stage>
       <sp>
@@ -2274,15 +2273,16 @@
       <scenetitle>Scene 5</scenetitle>
       <scenelocation>Cheapside.</scenelocation>
       <scenepersonae>
-        <scenepersona short="1. SHERIFF.">First Sheriff</scenepersona>
-        <scenepersona short="3. MESS.">Third Messenger</scenepersona>
-        <scenepersona short="OFFICERS.">Officers</scenepersona>
         <scenepersona short="LINCOLN.">Lincoln</scenepersona>
         <scenepersona short="DOLL.">Doll</scenepersona>
         <scenepersona short="CLOWN.">Clown</scenepersona>
         <scenepersona short="WILLIAMSON.">Williamson</scenepersona>
         <scenepersona short="SURREY.">Earl of Surrey</scenepersona>
         <scenepersona short="GEORGE.">George Betts</scenepersona>
+        <scenepersona short="1. SHERIFF.">First Sheriff</scenepersona>
+        <scenepersona short="3. MESS.">Third Messenger</scenepersona>
+        <scenepersona short="1. OFF.">First Officer</scenepersona>
+        <scenepersona short="2. OFF.">Second Officer</scenepersona>
       </scenepersonae>
       <stage sgn="697.02" sn="0.01">
         <dir>Enter First Sheriff, and meet a Messenger.</dir>
@@ -2314,7 +2314,8 @@
         <stage sgn="706.01" sn="8.01">
           <dir>Enter Officers.</dir>
           <action type="enter">
-            <actor>OFFICERS.</actor>
+            <actor>1. OFF.</actor>
+            <actor>2. OFF.</actor>
           </action>
         </stage>
         <l gn="707" n="9" form="verse">To suffer death, and that immediately.</l>
@@ -2588,6 +2589,8 @@
         <dir>A great shout and noise, cry within &#8220;Pardon, pardon, pardon, pardon! Room for the Earl of Surrey, room there, room!&#8221;</dir>
         <action type="sound">
 	</action>
+        <action type="speak" offstage="true">
+	</action>
       </stage>
       <stage sgn="828.02" sn="128.02">
         <dir>Enter Surrey.</dir>
@@ -2675,7 +2678,6 @@
         <dir>Exeunt.</dir>
         <action type="exit">
           <actor>1. SHERIFF.</actor>
-          <actor>OFFICERS.</actor>
           <actor>2. OFF.</actor>
           <actor>1. OFF.</actor>
           <actor>DOLL.</actor>
@@ -2694,14 +2696,15 @@
       <scenelocation>Chelsea. A room in More&#8217;s house.</scenelocation>
       <scenepersonae>
         <scenepersona short="MORE.">Sir Thomas More</scenepersona>
-        <scenepersona short="RANDALL.">Randall</scenepersona>
-        <scenepersona short="1. SHERIFF.">First Sheriff</scenepersona>
         <scenepersona short="FAULKNER.">Faulkner</scenepersona>
-        <scenepersona short="OFFICERS.">Officers</scenepersona>
         <scenepersona short="SURREY.">Surrey</scenepersona>
         <scenepersona short="ERASMUS.">Erasmus</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
+        <scenepersona short="RANDALL.">Randall</scenepersona>
+        <scenepersona short="1. SHERIFF.">First Sheriff</scenepersona>
+        <scenepersona short="1. OFF.">First Officer</scenepersona>
+        <scenepersona short="2. OFF.">Second Officer</scenepersona>
         <scenepersona short="MORRIS.">Master Morris</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="871.02" sn="0.01">
         <dir>A table being covered with a green carpet, a state cushion on it, and the purse and mace lying thereon.</dir>
@@ -2970,7 +2973,7 @@
         <action type="enter">
           <actor>SURREY.</actor>
           <actor>ERASMUS.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -3144,7 +3147,7 @@
           <action type="exit">
             <actor>SURREY.</actor>
             <actor>ERASMUS.</actor>
-            <actor>Attendants</actor>
+            <actor>ATTENDANTS.</actor>
           </action>
         </stage>
         <l gn="1058" n="180" form="verse">How now, Master Morris?</l>
@@ -3363,20 +3366,20 @@
       <scenepersonae>
         <scenepersona short="MORE.">Sir Thomas More</scenepersona>
         <scenepersona short="ROPER.">Master Roper</scenepersona>
-        <scenepersona short="MAN.">Servingmen</scenepersona>
         <scenepersona short="LADY MORE.">Lady More</scenepersona>
-        <scenepersona short="ALL PLAYERS.">Players</scenepersona>
         <scenepersona short="LORD MAYOR.">Lord Mayor</scenepersona>
-        <scenepersona short="ALDERMEN.">Aldermen</scenepersona>
-        <scenepersona short="LADY MAYORESS.">Lady Mayoress</scenepersona>
-        <scenepersona short="LADIES.">Ladies</scenepersona>
-        <scenepersona short="BOTH DAUGHTERS.">Sir Thomas More&#8217;s Daughters</scenepersona>
-        <scenepersona short="SERVANT.">Servants</scenepersona>
+        <scenepersona short="ROP. WIFE.">Roper&#8217;s Wife</scenepersona>
         <scenepersona short="INCLINATION.">Inclination</scenepersona>
+        <scenepersona short="MAN.">Servingmen</scenepersona>
+        <scenepersona short="LADY MAYORESS.">Lady Mayoress</scenepersona>
+        <scenepersona short="DAUGHTER.">Daughter to More</scenepersona>
+        <scenepersona short="SERVANT.">Servants</scenepersona>
         <scenepersona short="PLAYER.">Prologue</scenepersona>
         <scenepersona short="WIT.">Wit</scenepersona>
         <scenepersona short="VANITY.">Lady Vanity</scenepersona>
         <scenepersona short="LUGGINS.">Luggins</scenepersona>
+        <scenepersona short="ALDERMEN.">Aldermen</scenepersona>
+        <scenepersona short="LADIES.">Ladies</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="1120.02" sn="0.01">
@@ -3581,9 +3584,9 @@
         <dir>The waits plays; enter Lord Mayor, so many Aldermen as may, the Lady Mayoress in scarlet, with other Ladies and Sir Thomas More&#8217;s Daughters; Servants carrying lighted torches by them.</dir>
         <action type="enter">
           <actor>LORD MAYOR.</actor>
-          <actor>Aldermen</actor>
+          <actor>ALDERMEN.</actor>
           <actor>LADY MAYORESS.</actor>
-          <actor>Ladies</actor>
+          <actor>LADIES.</actor>
           <actor>BOTH DAUGHTERS.</actor>
         </action>
       </stage>
@@ -4002,9 +4005,9 @@
           <actor>MORE.</actor>
           <actor>LADY MORE.</actor>
           <actor>LORD MAYOR.</actor>
-          <actor>Aldermen</actor>
+          <actor>ALDERMEN.</actor>
           <actor>LADY MAYORESS.</actor>
-          <actor>Ladies</actor>
+          <actor>LADIES.</actor>
           <actor>BOTH DAUGHTERS.</actor>
           <actor>SERVANT.</actor>
           <actor>ROPER.</actor>
@@ -4074,7 +4077,7 @@
         <dir>Enter More, with Attendants with purse and mace.</dir>
         <action type="enter">
           <actor>MORE.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -4117,7 +4120,7 @@
         <dir>Exit More with Attendants.</dir>
         <action type="exit">
           <actor>MORE.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -4159,13 +4162,13 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Whitehall. The council chamber.</scenelocation>
       <scenepersonae>
+        <scenepersona short="MORE.">Sir Thomas More</scenepersona>
         <scenepersona short="SHREWSBURY.">Earl of Shrewsbury</scenepersona>
         <scenepersona short="SURREY.">Earl of Surrey</scenepersona>
         <scenepersona short="ROCHESTER.">Bishop of Rochester</scenepersona>
-        <scenepersona short="LORDS.">Lords</scenepersona>
-        <scenepersona short="CLERK.">Clerk of the Council</scenepersona>
-        <scenepersona short="MORE.">Sir Thomas More</scenepersona>
         <scenepersona short="PALMER.">Sir Thomas Palmer</scenepersona>
+        <scenepersona short="CLERK.">Clerk of the Council</scenepersona>
+        <scenepersona short="LORDS.">Lords</scenepersona>
       </scenepersonae>
       <stage sgn="1415.02" sn="0.01">
         <dir>Enter the Earls of Shrewsbury, Surrey, Bishop of Rochester, and other Lords; severally, doing courtesy to each other.</dir>
@@ -4173,7 +4176,7 @@
           <actor>SHREWSBURY.</actor>
           <actor>SURREY.</actor>
           <actor>ROCHESTER.</actor>
-          <actor>Lords</actor>
+          <actor>LORDS.</actor>
         </action>
       </stage>
       <stage sgn="1415.03" sn="0.02">
@@ -4236,7 +4239,7 @@
             <actor>SHREWSBURY.</actor>
             <actor>SURREY.</actor>
             <actor>ROCHESTER.</actor>
-            <actor>Lords</actor>
+            <actor>LORDS.</actor>
           </action>
         </stage>
         <l gn="1431" n="15" form="verse">Upon this little board is daily scanned</l>
@@ -4418,7 +4421,8 @@
         <dir>They write.</dir>
         <action type="action">
           <actor>SURREY.</actor>
-          <actor>PALMER.</actor>
+          <actor>SHREWSBURY.</actor>
+          <actor>LORDS.</actor>
         </action>
       </stage>
       <sp>
@@ -4456,7 +4460,7 @@
         <action type="exit">
           <actor>SHREWSBURY.</actor>
           <actor>SURREY.</actor>
-          <actor>Lords</actor>
+          <actor>LORDS.</actor>
           <actor>CLERK.</actor>
         </action>
       </stage>
@@ -4465,10 +4469,11 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>Chelsea.</scenelocation>
       <scenepersonae>
-        <scenepersona short="LADY MORE.">Lady More</scenepersona>
-        <scenepersona short="BOTH DAUGHTERS.">Two Daughters (one is Roper&#8217;s Wife)</scenepersona>
-        <scenepersona short="ROPER.">Master Roper</scenepersona>
         <scenepersona short="MORE.">Sir Thomas More</scenepersona>
+        <scenepersona short="LADY MORE.">Lady More</scenepersona>
+        <scenepersona short="ROP. WIFE.">Roper&#8217;s Wife</scenepersona>
+        <scenepersona short="ROPER.">Master Roper</scenepersona>
+        <scenepersona short="DAUGHTER.">Daughter to More</scenepersona>
         <scenepersona short="SERVANT.">Servants</scenepersona>
       </scenepersonae>
       <stage sgn="1534.02" sn="0.01">
@@ -4798,15 +4803,16 @@
       <scenepersonae>
         <scenepersona short="MORE.">Sir Thomas More</scenepersona>
         <scenepersona short="LADY MORE.">Lady More</scenepersona>
-        <scenepersona short="BOTH DAUGHTERS.">Daughters</scenepersona>
+        <scenepersona short="ROP. WIFE.">Roper&#8217;s Wife</scenepersona>
         <scenepersona short="ROPER.">Master Roper</scenepersona>
-        <scenepersona short="GENTLEMEN.">Gentlemen</scenepersona>
-        <scenepersona short="SERVANT.">Servants</scenepersona>
         <scenepersona short="SHREWSBURY.">Earl of Shrewsbury</scenepersona>
         <scenepersona short="SURREY.">Earl of Surrey</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
+        <scenepersona short="DAUGHTER.">Daughter to More</scenepersona>
+        <scenepersona short="SERVANT.">Servants</scenepersona>
         <scenepersona short="CATESBY.">Catesby</scenepersona>
         <scenepersona short="DOWNES.">Downes</scenepersona>
+        <scenepersona short="GENTLEMEN.">Gentlemen</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="1659.02" sn="0.01">
         <dir>Enter Sir Thomas More, his Lady, Daughters, Master Roper, Gentlemen, and Servants, as in his house at Chelsea.</dir>
@@ -4816,7 +4822,7 @@
           <actor>BOTH DAUGHTERS.</actor>
           <actor>ROPER.</actor>
           <actor>CATESBY.</actor>
-          <actor>Gentlemen</actor>
+          <actor>GENTLEMEN.</actor>
         </action>
       </stage>
       <sp>
@@ -5034,7 +5040,7 @@
           <actor>SURREY.</actor>
           <actor>SHREWSBURY.</actor>
           <actor>DOWNES.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -5049,11 +5055,11 @@
           <actor>BOTH DAUGHTERS.</actor>
           <actor>ROPER.</actor>
           <actor>CATESBY.</actor>
-          <actor>Gentlemen</actor>
+          <actor>GENTLEMEN.</actor>
           <actor>SURREY.</actor>
           <actor>SHREWSBURY.</actor>
           <actor>DOWNES.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -5221,11 +5227,11 @@
           <actor>BOTH DAUGHTERS.</actor>
           <actor>ROPER.</actor>
           <actor>CATESBY.</actor>
-          <actor>Gentlemen</actor>
+          <actor>GENTLEMEN.</actor>
           <actor>SURREY.</actor>
           <actor>SHREWSBURY.</actor>
           <actor>DOWNES.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
     </scene>
@@ -5236,17 +5242,16 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>The Tower Gate.</scenelocation>
       <scenepersonae>
+        <scenepersona short="MORE.">Sir Thomas More</scenepersona>
+        <scenepersona short="LIEU.">Lieutenant</scenepersona>
+        <scenepersona short="SHREWSBURY.">Shrewsbury</scenepersona>
+        <scenepersona short="SURREY.">Surrey</scenepersona>
+        <scenepersona short="GENTLEMAN PORTER.">Gentleman Porter</scenepersona>
         <scenepersona short="1. WARDER">First Warder of the Tower</scenepersona>
         <scenepersona short="2. WARDER.">Second Warder of the Tower</scenepersona>
         <scenepersona short="3. WARDER.">Third Warder of the Tower</scenepersona>
         <scenepersona short="POOR WOMAN.">Poor Woman</scenepersona>
-        <scenepersona short="LORDS.">Lords</scenepersona>
-        <scenepersona short="MORE.">Sir Thomas More</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
-        <scenepersona short="LIEU.">Lieutenant</scenepersona>
-        <scenepersona short="GENTLEMAN PORTER.">Gentleman Porter</scenepersona>
-        <scenepersona short="SHREWSBURY.">Shrewsbury</scenepersona>
-        <scenepersona short="SURREY.">Surrey</scenepersona>
       </scenepersonae>
       <stage sgn="1848.02" sn="0.01">
         <dir>Enter the Warders of the Tower, with halberds.</dir>
@@ -5343,7 +5348,7 @@
             <actor>SHREWSBURY.</actor>
             <actor>SURREY.</actor>
             <actor>MORE.</actor>
-            <actor>Attendants</actor>
+            <actor>ATTENDANTS.</actor>
             <actor>LIEU.</actor>
             <actor>GENTLEMAN PORTER.</actor>
           </action>
@@ -5395,6 +5400,7 @@
         <dir>He gives him his cap.</dir>
         <action type="action">
           <actor>MORE.</actor>
+          <recipient>GENTLEMAN PORTER.</recipient>
         </action>
       </stage>
       <sp>
@@ -5459,7 +5465,7 @@
           <actor>2. WARDER.</actor>
           <actor>3. WARDER.</actor>
           <actor>MORE.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
           <actor>LIEU.</actor>
           <actor>GENTLEMAN PORTER.</actor>
         </action>
@@ -5598,10 +5604,11 @@
       <scenepersonae>
         <scenepersona short="MORE.">Sir Thomas More</scenepersona>
         <scenepersona short="LIEU.">Lieutenant</scenepersona>
-        <scenepersona short="SERVANT.">Servant</scenepersona>
         <scenepersona short="LADY MORE.">Lady More</scenepersona>
-        <scenepersona short="BOTH DAUGHTERS.">Daughters</scenepersona>
+        <scenepersona short="ROP. WIFE.">Roper&#8217;s Wife</scenepersona>
         <scenepersona short="ROPER.">Master Roper</scenepersona>
+        <scenepersona short="SERVANT.">Servant</scenepersona>
+        <scenepersona short="DAUGHTER.">Daughter to More</scenepersona>
       </scenepersonae>
       <stage sgn="1957.02" sn="0.01">
         <dir>Enter Sir Thomas More, the Lieutenant, and a Servant attending, as in his chamber in the Tower.</dir>
@@ -5904,18 +5911,19 @@
       <scenetitle>Scene 4</scenetitle>
       <scenelocation>Tower Hill.</scenelocation>
       <scenepersonae>
+        <scenepersona short="MORE.">Sir Thomas More</scenepersona>
+        <scenepersona short="LIEU.">Lieutenant</scenepersona>
+        <scenepersona short="SURREY.">Earl of Surrey</scenepersona>
+        <scenepersona short="SHREWSBURY.">Earl of Shrewsbury</scenepersona>
         <scenepersona short="1. SHERIFF.">First Sheriff</scenepersona>
         <scenepersona short="2. SHERIFF.">Second Sheriff</scenepersona>
-        <scenepersona short="OFFICERS.">Officers</scenepersona>
+        <scenepersona short="1. OFF.">First Officer</scenepersona>
+        <scenepersona short="2. OFF.">Second Officer</scenepersona>
         <scenepersona short="1. WARDER">First Warder of the Tower</scenepersona>
         <scenepersona short="2. WARDER.">Second Warder of the Tower</scenepersona>
         <scenepersona short="3. WARDER.">Third Warder of the Tower</scenepersona>
-        <scenepersona short="LIEU.">Lieutenant</scenepersona>
-        <scenepersona short="GUARD.">Guard</scenepersona>
-        <scenepersona short="MORE.">Sir Thomas More</scenepersona>
-        <scenepersona short="SURREY.">Earl of Surrey</scenepersona>
-        <scenepersona short="SHREWSBURY.">Earl of Shrewsbury</scenepersona>
         <scenepersona short="HANGMAN.">Hangman</scenepersona>
+        <scenepersona short="GUARD.">Guard</scenepersona>
       </scenepersonae>
       <stage sgn="2090.02" sn="0.01">
         <dir>Enter the Sheriffs of London and their Officers at one door, the Warders with their halberds at another.</dir>
@@ -5959,7 +5967,7 @@
         <dir>Enter Lieutenant and his Guard, with More.</dir>
         <action type="enter">
           <actor>LIEU.</actor>
-          <actor>Guard</actor>
+          <actor>GUARD.</actor>
           <actor>MORE.</actor>
         </action>
       </stage>
@@ -6060,7 +6068,7 @@
           <actor>2. WARDER.</actor>
           <actor>3. WARDER.</actor>
           <actor>LIEU.</actor>
-          <actor>Guard</actor>
+          <actor>GUARD.</actor>
           <actor>MORE.</actor>
         </action>
         <action type="enter">
@@ -6208,7 +6216,7 @@
           <actor>2. WARDER.</actor>
           <actor>3. WARDER.</actor>
           <actor>LIEU.</actor>
-          <actor>Guard</actor>
+          <actor>GUARD.</actor>
           <actor>SHREWSBURY.</actor>
           <actor>SURREY.</actor>
         </action>

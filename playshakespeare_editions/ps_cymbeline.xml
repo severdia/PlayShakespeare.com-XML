@@ -33,13 +33,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="Cymbeline">
@@ -223,6 +223,9 @@
     </castItem>
     <castItem gender="female" id="bf8bee0e-14dd-4d47-a319-beaf083e890d">
       <role short="LADY">Lady Attendant</role>
+      <persaliases>
+        <role short="LADIES.">Ladies</role>
+      </persaliases>
       <roleDesc>Lady Attendant on the Queen gathers flowers and plants for the Queen&#8217;s &#8216;medical&#8217; experiments.</roleDesc>
     </castItem>
     <castItem gender="male" id="d33fbd89-656e-4db3-8482-673029e737ba">
@@ -259,14 +262,14 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Britain. The garden of Cymbeline&#8217;s palace.</scenelocation>
       <scenepersonae>
-        <scenepersona short="1. GENT.">First Gentleman</scenepersona>
-        <scenepersona short="2. GENT.">Second Gentleman</scenepersona>
         <scenepersona short="QUEEN.">Queen</scenepersona>
         <scenepersona short="POST.">Posthumus</scenepersona>
         <scenepersona short="IMO.">Imogen</scenepersona>
         <scenepersona short="CYM.">Cymbeline</scenepersona>
-        <scenepersona short="LORDS.">Lords</scenepersona>
         <scenepersona short="PIS.">Pisanio</scenepersona>
+        <scenepersona short="1. GENT.">First Gentleman</scenepersona>
+        <scenepersona short="2. GENT.">Second Gentleman</scenepersona>
+        <scenepersona short="LORDS.">Lords</scenepersona>
       </scenepersonae>
       <stage sgn="0.01" sn="0.01">
         <dir>Enter two Gentlemen.</dir>
@@ -562,7 +565,7 @@
         <dir>Enter Cymbeline and Lords.</dir>
         <action type="enter">
           <actor>CYM.</actor>
-          <actor>Lords</actor>
+          <actor>LORDS.</actor>
         </action>
       </stage>
       <sp>
@@ -692,7 +695,7 @@
         <dir>Exit with Lords.</dir>
         <action type="exit">
           <actor>CYM.</actor>
-          <actor>Lords</actor>
+          <actor>LORDS.</actor>
         </action>
       </stage>
       <stage sgn="191.02" sn="159.02">
@@ -1058,12 +1061,12 @@
       <scenetitle>Scene 4</scenetitle>
       <scenelocation>Rome. A room in Philario&#8217;s house.</scenelocation>
       <scenepersonae>
-        <scenepersona short="PHI.">Philario</scenepersona>
         <scenepersona short="JACH.">Jachimo</scenepersona>
+        <scenepersona short="POST.">Posthumus</scenepersona>
+        <scenepersona short="PHI.">Philario</scenepersona>
         <scenepersona short="FRENCH.">Frenchman</scenepersona>
         <scenepersona short="DUTCHMAN.">Dutchman</scenepersona>
         <scenepersona short="SPANIARD.">Spaniard</scenepersona>
-        <scenepersona short="POST.">Posthumus</scenepersona>
       </scenepersonae>
       <stage sgn="287.02" sn="0.01">
         <dir>Enter Philario, Jachimo, a Frenchman, a Dutchman, and a Spaniard.</dir>
@@ -1313,9 +1316,9 @@
       <scenelocation>Britain. A room in Cymbeline&#8217;s palace.</scenelocation>
       <scenepersonae>
         <scenepersona short="QUEEN.">Queen</scenepersona>
-        <scenepersona short="LADIES.">Ladies</scenepersona>
         <scenepersona short="COR.">Cornelius</scenepersona>
         <scenepersona short="PIS.">Pisanio</scenepersona>
+        <scenepersona short="OTH. LAD.">Other Ladies</scenepersona>
         <scenepersona short="LADY">Lady Attendant</scenepersona>
       </scenepersonae>
       <stage sgn="340.02" sn="0.01">
@@ -1324,6 +1327,7 @@
           <actor>QUEEN.</actor>
           <actor>LADIES.</actor>
           <actor>COR.</actor>
+          <actor>LADY</actor>
         </action>
       </stage>
       <sp>
@@ -1341,6 +1345,7 @@
         <stage sgn="344.01" sn="3.01">
           <dir>Exeunt Ladies.</dir>
           <action type="exit">
+            <actor>LADY</actor>
             <actor>LADIES.</actor>
           </action>
         </stage>
@@ -1555,8 +1560,8 @@
       <scenelocation>Britain. Another room in Cymbeline&#8217;s palace.</scenelocation>
       <scenepersonae>
         <scenepersona short="IMO.">Imogen</scenepersona>
-        <scenepersona short="PIS.">Pisanio</scenepersona>
         <scenepersona short="JACH.">Jachimo</scenepersona>
+        <scenepersona short="PIS.">Pisanio</scenepersona>
       </scenepersonae>
       <stage sgn="439.02" sn="0.01">
         <dir>Enter Imogen alone.</dir>
@@ -2213,8 +2218,8 @@
       <scenelocation>Britain. Imogen&#8217;s bedchamber in Cymbeline&#8217;s palace.</scenelocation>
       <scenepersonae>
         <scenepersona short="IMO.">Imogen</scenepersona>
-        <scenepersona short="HEL.">Helen</scenepersona>
         <scenepersona short="JACH.">Jachimo</scenepersona>
+        <scenepersona short="HEL.">Helen</scenepersona>
       </scenepersonae>
       <stage sgn="720.02" sn="0.01">
         <dir>Enter Imogen in her bed, and a Lady. A trunk in one corner.</dir>
@@ -2324,7 +2329,7 @@
         <l gn="772" n="50" form="rhyme">Though this a heavenly angel, hell is here.</l>
         <stage sgn="772.01" sn="50.01">
           <dir>Clock strikes.</dir>
-          <action type="action">
+          <action type="sound">
 	</action>
         </stage>
         <l gn="773" n="51" form="verse">One, two, three: time, time!</l>
@@ -2341,16 +2346,16 @@
       <scenelocation>Britain. An antechamber adjoining Imogen&#8217;s apartment in Cymbeline&#8217;s palace.</scenelocation>
       <scenepersonae>
         <scenepersona short="CLO.">Cloten</scenepersona>
+        <scenepersona short="CYM.">Cymbeline</scenepersona>
+        <scenepersona short="QUEEN.">Queen</scenepersona>
+        <scenepersona short="IMO.">Imogen</scenepersona>
+        <scenepersona short="PIS.">Pisanio</scenepersona>
         <scenepersona short="1. LORD.">First Lord</scenepersona>
         <scenepersona short="2. LORD.">Second Lord</scenepersona>
         <scenepersona short="SING.">Singer</scenepersona>
-        <scenepersona short="MUSICIANS.">Musicians</scenepersona>
-        <scenepersona short="CYM.">Cymbeline</scenepersona>
-        <scenepersona short="QUEEN.">Queen</scenepersona>
         <scenepersona short="MESS.">Messenger</scenepersona>
         <scenepersona short="HEL.">Helen</scenepersona>
-        <scenepersona short="IMO.">Imogen</scenepersona>
-        <scenepersona short="PIS.">Pisanio</scenepersona>
+        <scenepersona short="MUSICIANS.">Musicians</scenepersona>
       </scenepersonae>
       <stage sgn="773.02" sn="0.01">
         <dir>Enter Cloten and Lords.</dir>
@@ -2387,7 +2392,7 @@
           <dir>Enter Musicians.</dir>
           <action type="enter">
             <actor>SING.</actor>
-            <actor>Musicians</actor>
+            <actor>MUSICIANS.</actor>
           </action>
         </stage>
         <l gn="780" n="7" form="prose">Come on, tune. If you can penetrate her with your fingering, so; we&#8217;ll try with tongue too. If none will do, let her remain; but I&#8217;ll never give o&#8217;er. First, a very excellent good conceited thing; after, a wonderful sweet air, with admirable rich words to it&#8212;and then let her consider.</l>
@@ -2416,7 +2421,7 @@
         <dir>Exeunt Musicians.</dir>
         <action type="exit">
           <actor>SING.</actor>
-          <actor>Musicians</actor>
+          <actor>MUSICIANS.</actor>
         </action>
       </stage>
       <stage sgn="788.02" sn="15.02">
@@ -2776,8 +2781,8 @@
       <scenelocation>Rome. Philario&#8217;s house.</scenelocation>
       <scenepersonae>
         <scenepersona short="POST.">Posthumus</scenepersona>
-        <scenepersona short="PHI.">Philario</scenepersona>
         <scenepersona short="JACH.">Jachimo</scenepersona>
+        <scenepersona short="PHI.">Philario</scenepersona>
       </scenepersonae>
       <stage sgn="930.02" sn="0.01">
         <dir>Enter Posthumus and Philario.</dir>
@@ -3244,9 +3249,9 @@
         <scenepersona short="CYM.">Cymbeline</scenepersona>
         <scenepersona short="QUEEN.">Queen</scenepersona>
         <scenepersona short="CLO.">Cloten</scenepersona>
+        <scenepersona short="LUC.">Caius Lucius</scenepersona>
         <scenepersona short="1. LORD.">First Lord</scenepersona>
         <scenepersona short="2. LORD.">Second Lord</scenepersona>
-        <scenepersona short="LUC.">Caius Lucius</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="1158.02" sn="0.01">
@@ -3258,7 +3263,7 @@
           <actor>1. LORD.</actor>
           <actor>2. LORD.</actor>
           <actor>LUC.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -3392,7 +3397,7 @@
           <actor>1. LORD.</actor>
           <actor>2. LORD.</actor>
           <actor>LUC.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
     </scene>
@@ -3400,8 +3405,8 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>Britain. A room in Cymbeline&#8217;s palace.</scenelocation>
       <scenepersonae>
-        <scenepersona short="PIS.">Pisanio</scenepersona>
         <scenepersona short="IMO.">Imogen</scenepersona>
+        <scenepersona short="PIS.">Pisanio</scenepersona>
       </scenepersonae>
       <stage sgn="1235.02" sn="0.01">
         <dir>Enter Pisanio reading of a letter.</dir>
@@ -3722,8 +3727,8 @@
       <scenetitle>Scene 4</scenetitle>
       <scenelocation>The country near Milford-Haven.</scenelocation>
       <scenepersonae>
-        <scenepersona short="PIS.">Pisanio</scenepersona>
         <scenepersona short="IMO.">Imogen</scenepersona>
+        <scenepersona short="PIS.">Pisanio</scenepersona>
       </scenepersonae>
       <stage sgn="1427.02" sn="0.01">
         <dir>Enter Pisanio and Imogen.</dir>
@@ -4068,9 +4073,9 @@
         <scenepersona short="QUEEN.">Queen</scenepersona>
         <scenepersona short="CLO.">Cloten</scenepersona>
         <scenepersona short="LUC.">Lucius</scenepersona>
-        <scenepersona short="LORDS.">Lords</scenepersona>
-        <scenepersona short="MESS.">Messenger</scenepersona>
         <scenepersona short="PIS.">Pisanio</scenepersona>
+        <scenepersona short="MESS.">Messenger</scenepersona>
+        <scenepersona short="LORDS.">Lords</scenepersona>
       </scenepersonae>
       <stage sgn="1634.02" sn="0.01">
         <dir>Enter Cymbeline attended, Queen, Cloten, Lucius, and Lords.</dir>
@@ -4080,7 +4085,7 @@
           <actor>CLO.</actor>
           <actor>LUC.</actor>
           <actor>MESS.</actor>
-          <actor>Lords</actor>
+          <actor>LORDS.</actor>
         </action>
       </stage>
       <sp>
@@ -4136,7 +4141,7 @@
         <dir>Exit Lucius with Lords.</dir>
         <action type="exit">
           <actor>LUC.</actor>
-          <actor>Lords</actor>
+          <actor>LORDS.</actor>
         </action>
       </stage>
       <sp>
@@ -4844,10 +4849,10 @@
       <scenelocation>Before Belarius&#8217; cave.</scenelocation>
       <scenepersonae>
         <scenepersona short="BEL.">Belarius</scenepersona>
-        <scenepersona short="GUI.">Guiderius</scenepersona>
-        <scenepersona short="ARV.">Arviragus</scenepersona>
         <scenepersona short="IMO." alias="FID.">Imogen</scenepersona>
         <scenepersona short="CLO.">Cloten</scenepersona>
+        <scenepersona short="GUI.">Guiderius</scenepersona>
+        <scenepersona short="ARV.">Arviragus</scenepersona>
         <scenepersona short="LUC.">Lucius</scenepersona>
         <scenepersona short="CAP.">Roman Captain</scenepersona>
         <scenepersona short="PHIL.">Philarmonus</scenepersona>
@@ -5396,7 +5401,7 @@
       </sp>
       <stage sgn="2146.01" sn="188.01">
         <dir>Solemn music.</dir>
-        <action type="song">
+        <action type="sound">
 	</action>
       </stage>
       <sp>
@@ -5907,9 +5912,9 @@
       <scenelocation>Britain. A room in Cymbeline&#8217;s palace.</scenelocation>
       <scenepersonae>
         <scenepersona short="CYM.">Cymbeline</scenepersona>
+        <scenepersona short="PIS.">Pisanio</scenepersona>
         <scenepersona short="1. LORD.">First Lord</scenepersona>
         <scenepersona short="2. LORD.">Second Lord</scenepersona>
-        <scenepersona short="PIS.">Pisanio</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="2393.02" sn="0.01">
@@ -5919,7 +5924,7 @@
           <actor>1. LORD.</actor>
           <actor>2. LORD.</actor>
           <actor>PIS.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -5928,7 +5933,7 @@
         <stage sgn="2394.01" sn="1.01">
           <dir>Exit an Attendant.</dir>
           <action type="exit">
-            <actor>Attendant</actor>
+            <actor>ATTENDANTS.</actor>
           </action>
         </stage>
         <l gn="2395" n="2" form="verse">A fever with the absence of her son;</l>
@@ -6006,7 +6011,7 @@
           <actor>CYM.</actor>
           <actor>1. LORD.</actor>
           <actor>2. LORD.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -6227,14 +6232,14 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>Field of battle between the British and Roman camps.</scenelocation>
       <scenepersonae>
-        <scenepersona short="LUC.">Lucius</scenepersona>
         <scenepersona short="JACH.">Jachimo</scenepersona>
         <scenepersona short="POST.">Leonatus Posthumus</scenepersona>
         <scenepersona short="CYM.">Cymbeline</scenepersona>
         <scenepersona short="BEL.">Belarius</scenepersona>
+        <scenepersona short="IMO." alias="FID.">Imogen</scenepersona>
+        <scenepersona short="LUC.">Lucius</scenepersona>
         <scenepersona short="GUI.">Guiderius</scenepersona>
         <scenepersona short="ARV.">Arviragus</scenepersona>
-        <scenepersona short="IMO." alias="FID.">Imogen</scenepersona>
       </scenepersonae>
       <stage sgn="2543.02" sn="0.01">
         <dir>Enter Lucius, Jachimo, and the Roman army at one door, and the Britain army at another; Leonatus Posthumus following, like a poor soldier.</dir>
@@ -6297,7 +6302,8 @@
           <actor>CYM.</actor>
         </action>
         <action type="fight">
-	</action>
+          <actor>CYM.</actor>
+        </action>
         <action type="action">
           <recipient>CYM.</recipient>
         </action>
@@ -6386,16 +6392,16 @@
       <scenelocation>Another part of the field of battle between the British and Roman camps.</scenelocation>
       <scenepersonae>
         <scenepersona short="POST.">Posthumus</scenepersona>
-        <scenepersona short="BRIT. LORD.">British Lord</scenepersona>
-        <scenepersona short="1. BRIT. CAP.">First British Captain</scenepersona>
-        <scenepersona short="2. BRIT. CAP.">Second British Captain</scenepersona>
-        <scenepersona short="BRIT. SOLD.">British Soldiers</scenepersona>
         <scenepersona short="CYM.">Cymbeline</scenepersona>
         <scenepersona short="BEL.">Belarius</scenepersona>
         <scenepersona short="GUI.">Guiderius</scenepersona>
         <scenepersona short="ARV.">Arviragus</scenepersona>
         <scenepersona short="PIS.">Pisanio</scenepersona>
+        <scenepersona short="BRIT. LORD.">British Lord</scenepersona>
+        <scenepersona short="1. BRIT. CAP.">First British Captain</scenepersona>
+        <scenepersona short="2. BRIT. CAP.">Second British Captain</scenepersona>
         <scenepersona short="1. JAIL.">First Jailer</scenepersona>
+        <scenepersona short="BRIT. SOLD.">British Soldiers</scenepersona>
         <scenepersona short="ROM. PRISONERS.">Roman Prisoners</scenepersona>
       </scenepersonae>
       <stage sgn="2563.02" sn="0.01">
@@ -6580,7 +6586,7 @@
           <actor>GUI.</actor>
           <actor>ARV.</actor>
           <actor>PIS.</actor>
-          <actor>Roman Prisoners</actor>
+          <actor>ROM. PRISONERS.</actor>
         </action>
       </stage>
       <stage sgn="2665.02" sn="94.02">
@@ -6607,7 +6613,7 @@
           <actor>GUI.</actor>
           <actor>ARV.</actor>
           <actor>PIS.</actor>
-          <actor>Roman Prisoners</actor>
+          <actor>ROM. PRISONERS.</actor>
           <actor>1. JAIL.</actor>
         </action>
       </stage>
@@ -6688,7 +6694,7 @@
       </stage>
       <stage sgn="2695.02" sn="29.02">
         <dir>Solemn music.</dir>
-        <action type="song">
+        <action type="sound">
 	</action>
       </stage>
       <stage sgn="2695.03" sn="29.03">
@@ -7093,7 +7099,7 @@
       </sp>
       <sp>
         <speaker long="First Jailer">1. JAIL.</speaker>
-        <l gn="2820" n="153" form="prose">Your death has eyes in&#8217; s head then; I have not seen him so pictur&#8217;d. You must either be directed by some that take upon them to know, or to take upon yourself that which I am sure you do not know, or jump the after-inquiry on your own peril; and how you shall speed in your journey&#8217;s end, I think you&#8217;ll never return to tell one.</l>
+        <l gn="2820" n="153" form="prose">Your death has eyes in&#8217;s head then; I have not seen him so pictur&#8217;d. You must either be directed by some that take upon them to know, or to take upon yourself that which I am sure you do not know, or jump the after-inquiry on your own peril; and how you shall speed in your journey&#8217;s end, I think you&#8217;ll never return to tell one.</l>
       </sp>
       <sp>
         <speaker long="Posthumus Leonatus">POST.</speaker>
@@ -7149,21 +7155,22 @@
       <scenepersonae>
         <scenepersona short="CYM.">Cymbeline</scenepersona>
         <scenepersona short="BEL.">Belarius</scenepersona>
+        <scenepersona short="JACH.">Jachimo</scenepersona>
+        <scenepersona short="POST.">Leonatus Posthumus</scenepersona>
+        <scenepersona short="IMO." alias="FID.">Imogen</scenepersona>
         <scenepersona short="GUI.">Guiderius</scenepersona>
         <scenepersona short="ARV.">Arviragus</scenepersona>
         <scenepersona short="PIS.">Pisanio</scenepersona>
+        <scenepersona short="COR.">Cornelius</scenepersona>
+        <scenepersona short="LUC.">Lucius</scenepersona>
+        <scenepersona short="OTH. LAD.">Other Ladies</scenepersona>
+        <scenepersona short="LADY">Lady Attendant</scenepersona>
+        <scenepersona short="PHIL.">Philarmonus</scenepersona>
+        <scenepersona short="GUARD.">Guard</scenepersona>
         <scenepersona short="LORDS.">Lords</scenepersona>
         <scenepersona short="OFFICERS.">Officers</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
-        <scenepersona short="COR.">Cornelius</scenepersona>
-        <scenepersona short="LADIES.">Ladies</scenepersona>
-        <scenepersona short="LUC.">Lucius</scenepersona>
-        <scenepersona short="JACH.">Jachimo</scenepersona>
-        <scenepersona short="PHIL.">Philarmonus</scenepersona>
         <scenepersona short="ROM. PRISONERS.">Roman Prisoners</scenepersona>
-        <scenepersona short="POST.">Leonatus Posthumus</scenepersona>
-        <scenepersona short="IMO." alias="FID.">Imogen</scenepersona>
-        <scenepersona short="GUARD.">Guard</scenepersona>
       </scenepersonae>
       <stage sgn="2827.02" sn="0.01">
         <dir>Enter Cymbeline, Belarius, Guiderius, Arviragus, Pisanio, and Lords, Officers, and Attendants.</dir>
@@ -7173,9 +7180,9 @@
           <actor>GUI.</actor>
           <actor>ARV.</actor>
           <actor>PIS.</actor>
-          <actor>Lords</actor>
-          <actor>Officers</actor>
-          <actor>Attendants</actor>
+          <actor>LORDS.</actor>
+          <actor>OFFICERS.</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -7337,7 +7344,7 @@
             <actor>LUC.</actor>
             <actor>JACH.</actor>
             <actor>PHIL.</actor>
-            <actor>Roman Prisoners</actor>
+            <actor>ROM. PRISONERS.</actor>
             <actor>GUARD.</actor>
             <actor>POST.</actor>
             <actor alias="FID.">IMO.</actor>
@@ -7384,7 +7391,7 @@
         <l gn="2941" n="100" form="verse">The noblest ta&#8217;en.</l>
       </sp>
       <sp>
-        <speaker long="Imogen">IMO.</speaker>
+        <speaker long="Imogen (as Fidele)" alias="FID.">IMO.</speaker>
         <l gn="2942" n="100" form="verse" rend="indent(4)">I humbly thank your Highness.</l>
       </sp>
       <sp>
@@ -7671,7 +7678,7 @@
         <l gn="3087" n="227" form="verse">Imogen, Imogen!</l>
       </sp>
       <sp>
-        <speaker long="Imogen">IMO.</speaker>
+        <speaker long="Imogen (as Fidele)" alias="FID.">IMO.</speaker>
         <l gn="3088" n="227" form="verse" rend="indent(4)">Peace, my lord, hear, hear&#8288;&#8212;</l>
       </sp>
       <sp>
@@ -8315,15 +8322,15 @@
           <actor>GUI.</actor>
           <actor>ARV.</actor>
           <actor>PIS.</actor>
-          <actor>Lords</actor>
-          <actor>Officers</actor>
-          <actor>Attendants</actor>
+          <actor>LORDS.</actor>
+          <actor>OFFICERS.</actor>
+          <actor>ATTENDANTS.</actor>
           <actor>COR.</actor>
           <actor>LADIES.</actor>
           <actor>LUC.</actor>
           <actor>JACH.</actor>
           <actor>PHIL.</actor>
-          <actor>Roman Prisoners</actor>
+          <actor>ROM. PRISONERS.</actor>
           <actor>GUARD.</actor>
           <actor>POST.</actor>
           <actor>IMO.</actor>

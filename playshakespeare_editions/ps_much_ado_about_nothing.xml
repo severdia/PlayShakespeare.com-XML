@@ -33,13 +33,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="Much Ado About Nothing">
@@ -162,12 +162,12 @@
         <scenepersona short="LEON.">Leonato</scenepersona>
         <scenepersona short="HERO.">Hero</scenepersona>
         <scenepersona short="BEAT.">Beatrice</scenepersona>
-        <scenepersona short="MESS.">Messenger</scenepersona>
-        <scenepersona short="D. PEDRO.">Don Pedro</scenepersona>
         <scenepersona short="CLAUD.">Claudio</scenepersona>
         <scenepersona short="BENE.">Benedick</scenepersona>
-        <scenepersona short="BALTH.">Balthasar</scenepersona>
         <scenepersona short="D. JOHN.">Don John</scenepersona>
+        <scenepersona short="D. PEDRO.">Don Pedro</scenepersona>
+        <scenepersona short="BALTH.">Balthasar</scenepersona>
+        <scenepersona short="MESS.">Messenger</scenepersona>
       </scenepersonae>
       <stage sgn="0.01" sn="0.01">
         <dir>Enter Leonato, governor of Messina, Hero his daughter, and Beatrice his niece, with a Messenger.</dir>
@@ -909,17 +909,17 @@
       <scenelocation>A hall in Leonato&#8217;s house.</scenelocation>
       <scenepersonae>
         <scenepersona short="LEON.">Leonato</scenepersona>
-        <scenepersona short="ANT.">Antonio</scenepersona>
         <scenepersona short="HERO.">Hero</scenepersona>
         <scenepersona short="BEAT.">Beatrice</scenepersona>
-        <scenepersona short="MARG.">Margaret</scenepersona>
-        <scenepersona short="URS.">Ursula</scenepersona>
-        <scenepersona short="KINSMAN.">Kinsman</scenepersona>
-        <scenepersona short="D. PEDRO.">Prince Don Pedro</scenepersona>
         <scenepersona short="CLAUD.">Claudio</scenepersona>
         <scenepersona short="BENE.">Benedick</scenepersona>
         <scenepersona short="D. JOHN.">Don John</scenepersona>
+        <scenepersona short="ANT.">Antonio</scenepersona>
+        <scenepersona short="MARG.">Margaret</scenepersona>
+        <scenepersona short="URS.">Ursula</scenepersona>
+        <scenepersona short="D. PEDRO.">Prince Don Pedro</scenepersona>
         <scenepersona short="BORA.">Borachio</scenepersona>
+        <scenepersona short="KINSMAN.">Kinsman</scenepersona>
       </scenepersonae>
       <stage sgn="181.02" sn="0.01">
         <dir>Enter Leonato, Antonio his brother, Hero his daughter, and Beatrice his niece, Margaret, Ursula, and a Kinsman.</dir>
@@ -930,7 +930,7 @@
           <actor>BEAT.</actor>
           <actor>MARG.</actor>
           <actor>URS.</actor>
-          <actor>Kinsman</actor>
+          <actor>KINSMAN.</actor>
         </action>
       </stage>
       <sp>
@@ -1235,7 +1235,7 @@
         <l gn="244" n="63" form="prose">Do, do, he&#8217;ll but break a comparison or two on me, which peradventure, not mark&#8217;d, or not laugh&#8217;d at, strikes him into melancholy, and then there&#8217;s a partridge wing sav&#8217;d, for the fool will eat no supper that night.</l>
         <stage sgn="244.01" sn="63.01">
           <dir>Music for the dance begins.</dir>
-          <action type="song">
+          <action type="sound">
 	</action>
         </stage>
         <l gn="245" n="64" form="prose">We must follow the leaders.</l>
@@ -1250,14 +1250,14 @@
       </sp>
       <stage sgn="247.01" sn="66.01">
         <dir>Dance.</dir>
-        <action type="song">
+        <action type="dance">
           <actor>LEON.</actor>
           <actor>ANT.</actor>
           <actor>HERO.</actor>
           <actor>BEAT.</actor>
           <actor>MARG.</actor>
           <actor>URS.</actor>
-          <actor>Kinsman</actor>
+          <actor>KINSMAN.</actor>
           <actor>D. PEDRO.</actor>
           <actor>BENE.</actor>
           <actor>D. JOHN.</actor>
@@ -1274,7 +1274,7 @@
           <actor>BEAT.</actor>
           <actor>MARG.</actor>
           <actor>URS.</actor>
-          <actor>Kinsman</actor>
+          <actor>KINSMAN.</actor>
           <actor>D. PEDRO.</actor>
           <actor>BENE.</actor>
         </action>
@@ -1745,13 +1745,13 @@
       <scenelocation>Leonato&#8217;s orchard.</scenelocation>
       <scenepersonae>
         <scenepersona short="BENE.">Benedick</scenepersona>
-        <scenepersona short="BOY.">Boy</scenepersona>
-        <scenepersona short="D. PEDRO.">Prince Don Pedro</scenepersona>
         <scenepersona short="LEON.">Leonato</scenepersona>
         <scenepersona short="CLAUD.">Claudio</scenepersona>
-        <scenepersona short="BALTH.">Balthasar</scenepersona>
-        <scenepersona short="MUSICIANS.">Musicians</scenepersona>
         <scenepersona short="BEAT.">Beatrice</scenepersona>
+        <scenepersona short="D. PEDRO.">Prince Don Pedro</scenepersona>
+        <scenepersona short="BALTH.">Balthasar</scenepersona>
+        <scenepersona short="BOY.">Boy</scenepersona>
+        <scenepersona short="MUSICIANS.">Musicians</scenepersona>
       </scenepersonae>
       <stage sgn="350.02" sn="0.01">
         <dir>Enter Benedick alone.</dir>
@@ -1805,6 +1805,8 @@
           <actor>LEON.</actor>
           <actor>CLAUD.</actor>
         </action>
+        <action type="sound" offstage="true">
+	</action>
       </stage>
       <sp>
         <speaker long="Don Pedro">D. PEDRO.</speaker>
@@ -1828,6 +1830,7 @@
         <dir>Enter Balthasar with Music.</dir>
         <action type="enter">
           <actor>BALTH.</actor>
+          <actor>MUSICIANS.</actor>
         </action>
       </stage>
       <sp>
@@ -1870,8 +1873,9 @@
       </sp>
       <stage sgn="378.01" sn="26.01">
         <dir>Air.</dir>
-        <action type="song">
+        <action type="sound">
           <actor>BALTH.</actor>
+          <actor>MUSICIANS.</actor>
         </action>
       </stage>
       <sp>
@@ -1882,6 +1886,7 @@
         <dir>The Song.</dir>
         <action type="song">
           <actor>BALTH.</actor>
+          <actor>MUSICIANS.</actor>
         </action>
       </stage>
       <sp>
@@ -1925,9 +1930,10 @@
         <l gn="398" n="46" form="prose">The best I can, my lord.</l>
       </sp>
       <stage sgn="398.01" sn="46.01">
-        <dir>Exit Balthasar.</dir>
+        <dir>Exit Balthasar and musicians.</dir>
         <action type="exit">
           <actor>BALTH.</actor>
+          <actor>MUSICIANS.</actor>
         </action>
       </stage>
       <sp>
@@ -2229,9 +2235,9 @@
       <scenelocation>Leonato&#8217;s garden.</scenelocation>
       <scenepersonae>
         <scenepersona short="HERO.">Hero</scenepersona>
+        <scenepersona short="BEAT.">Beatrice</scenepersona>
         <scenepersona short="MARG.">Margaret</scenepersona>
         <scenepersona short="URS.">Ursula</scenepersona>
-        <scenepersona short="BEAT.">Beatrice</scenepersona>
       </scenepersonae>
       <stage sgn="455.02" sn="0.01">
         <dir>Enter Hero and two gentlewomen, Margaret and Ursula.</dir>
@@ -2493,11 +2499,11 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>A room in Leonato&#8217;s house.</scenelocation>
       <scenepersonae>
-        <scenepersona short="D. PEDRO.">Prince Don Pedro</scenepersona>
         <scenepersona short="CLAUD.">Claudio</scenepersona>
         <scenepersona short="BENE.">Benedick</scenepersona>
         <scenepersona short="LEON.">Leonato</scenepersona>
         <scenepersona short="D. JOHN.">Don John</scenepersona>
+        <scenepersona short="D. PEDRO.">Prince Don Pedro</scenepersona>
       </scenepersonae>
       <stage sgn="574.02" sn="0.01">
         <dir>Enter Prince Don Pedro, Claudio, Benedick, and Leonato.</dir>
@@ -2783,10 +2789,10 @@
       <scenepersonae>
         <scenepersona short="DOG.">Dogberry</scenepersona>
         <scenepersona short="VERG.">Verges</scenepersona>
-        <scenepersona short="1. WATCH.">First Watchman</scenepersona>
-        <scenepersona short="2. WATCH.">Second Watchman</scenepersona>
         <scenepersona short="BORA.">Borachio</scenepersona>
         <scenepersona short="CON.">Conrade</scenepersona>
+        <scenepersona short="1. WATCH.">First Watchman</scenepersona>
+        <scenepersona short="2. WATCH.">Second Watchman</scenepersona>
       </scenepersonae>
       <stage sgn="634.02" sn="0.01">
         <dir>Enter Dogberry and his compartner Verges with the Watch.</dir>
@@ -3116,9 +3122,9 @@
       <scenelocation>Hero&#8217;s apartment.</scenelocation>
       <scenepersonae>
         <scenepersona short="HERO.">Hero</scenepersona>
+        <scenepersona short="BEAT.">Beatrice</scenepersona>
         <scenepersona short="MARG.">Margaret</scenepersona>
         <scenepersona short="URS.">Ursula</scenepersona>
-        <scenepersona short="BEAT.">Beatrice</scenepersona>
       </scenepersonae>
       <stage sgn="702.02" sn="0.01">
         <dir>Enter Hero and Margaret and Ursula.</dir>
@@ -3486,14 +3492,14 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Messina. Inside a church.</scenelocation>
       <scenepersonae>
-        <scenepersona short="D. PEDRO.">Prince Don Pedro</scenepersona>
         <scenepersona short="D. JOHN.">Don John</scenepersona>
         <scenepersona short="LEON.">Leonato</scenepersona>
-        <scenepersona short="FRIAR.">Friar Francis</scenepersona>
         <scenepersona short="CLAUD.">Claudio</scenepersona>
         <scenepersona short="BENE.">Benedick</scenepersona>
         <scenepersona short="HERO.">Hero</scenepersona>
         <scenepersona short="BEAT.">Beatrice</scenepersona>
+        <scenepersona short="D. PEDRO.">Prince Don Pedro</scenepersona>
+        <scenepersona short="FRIAR.">Friar Francis</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="773.02" sn="0.01">
@@ -3507,7 +3513,7 @@
           <actor>BENE.</actor>
           <actor>HERO.</actor>
           <actor>BEAT.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -4003,7 +4009,7 @@
           <actor>LEON.</actor>
           <actor>FRIAR.</actor>
           <actor>HERO.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -4200,11 +4206,11 @@
       <scenepersonae>
         <scenepersona short="DOG.">Dogberry</scenepersona>
         <scenepersona short="VERG.">Verges</scenepersona>
+        <scenepersona short="CON.">Conrade</scenepersona>
+        <scenepersona short="BORA.">Borachio</scenepersona>
         <scenepersona short="SEX.">Town Clerk Sexton</scenepersona>
         <scenepersona short="1. WATCH.">First Watchman</scenepersona>
         <scenepersona short="2. WATCH.">Second Watchman</scenepersona>
-        <scenepersona short="CON.">Conrade</scenepersona>
-        <scenepersona short="BORA.">Borachio</scenepersona>
       </scenepersonae>
       <stage sgn="1074.02" sn="0.01">
         <dir>Enter the Constables Dogberry and Verges, and the Town Clerk Sexton in gowns, and the Watch with Conrade and Borachio.</dir>
@@ -4400,16 +4406,16 @@
       <scenelocation>Messina. Before Leonato&#8217;s house.</scenelocation>
       <scenepersonae>
         <scenepersona short="LEON.">Leonato</scenepersona>
-        <scenepersona short="ANT.">Antonio</scenepersona>
-        <scenepersona short="D. PEDRO.">Prince Don Pedro</scenepersona>
         <scenepersona short="CLAUD.">Claudio</scenepersona>
         <scenepersona short="BENE.">Benedick</scenepersona>
+        <scenepersona short="ANT.">Antonio</scenepersona>
+        <scenepersona short="D. PEDRO.">Prince Don Pedro</scenepersona>
         <scenepersona short="DOG.">Dogberry</scenepersona>
         <scenepersona short="VERG.">Verges</scenepersona>
-        <scenepersona short="1. WATCH.">First Watchman</scenepersona>
-        <scenepersona short="2. WATCH.">Second Watchman</scenepersona>
         <scenepersona short="CON.">Conrade</scenepersona>
         <scenepersona short="BORA.">Borachio</scenepersona>
+        <scenepersona short="1. WATCH.">First Watchman</scenepersona>
+        <scenepersona short="2. WATCH.">Second Watchman</scenepersona>
         <scenepersona short="SEX.">Sexton</scenepersona>
       </scenepersonae>
       <stage sgn="1113.02" sn="0.01">
@@ -5085,8 +5091,8 @@
       <scenelocation>Leonato&#8217;s garden.</scenelocation>
       <scenepersonae>
         <scenepersona short="BENE.">Benedick</scenepersona>
-        <scenepersona short="MARG.">Margaret</scenepersona>
         <scenepersona short="BEAT.">Beatrice</scenepersona>
+        <scenepersona short="MARG.">Margaret</scenepersona>
         <scenepersona short="URS.">Ursula</scenepersona>
       </scenepersonae>
       <stage sgn="1350.02" sn="0.01">
@@ -5269,8 +5275,8 @@
       <scenepersonae>
         <scenepersona short="CLAUD.">Claudio</scenepersona>
         <scenepersona short="D. PEDRO.">Prince Don Pedro</scenepersona>
-        <scenepersona short="LORD.">Lord</scenepersona>
         <scenepersona short="BALTH.">Balthasar</scenepersona>
+        <scenepersona short="LORD.">Lord</scenepersona>
       </scenepersonae>
       <stage sgn="1388.02" sn="0.01">
         <dir>Enter Claudio, Prince Don Pedro, and three or four with tapers, including Balthasar.</dir>
@@ -5300,7 +5306,8 @@
         <stage sgn="1390.02" sn="2.02">
           <dir>Epitaph.</dir>
           <action type="read">
-	</action>
+            <actor>CLAUD.</actor>
+          </action>
         </stage>
         <l gn="1391" n="3" form="prose">
           <recite>&#8220;Done to death by slanderous tongues</recite>
@@ -5395,13 +5402,13 @@
         <scenepersona short="LEON.">Leonato</scenepersona>
         <scenepersona short="BENE.">Benedick</scenepersona>
         <scenepersona short="BEAT.">Beatrice</scenepersona>
+        <scenepersona short="HERO.">Hero</scenepersona>
+        <scenepersona short="CLAUD.">Claudio</scenepersona>
         <scenepersona short="MARG.">Margaret</scenepersona>
         <scenepersona short="URS.">Ursula</scenepersona>
         <scenepersona short="ANT.">Antonio</scenepersona>
         <scenepersona short="FRIAR.">Friar Francis</scenepersona>
-        <scenepersona short="HERO.">Hero</scenepersona>
         <scenepersona short="D. PEDRO.">Prince Don Pedro</scenepersona>
-        <scenepersona short="CLAUD.">Claudio</scenepersona>
         <scenepersona short="MESS.">Messenger</scenepersona>
       </scenepersonae>
       <stage sgn="1421.02" sn="0.01">
@@ -5761,7 +5768,7 @@
       </sp>
       <stage sgn="1528.01" sn="102.01">
         <dir>Dance.</dir>
-        <action type="song">
+        <action type="dance">
           <actor>LEON.</actor>
           <actor>BENE.</actor>
           <actor>FRIAR.</actor>

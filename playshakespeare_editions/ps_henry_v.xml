@@ -6,8 +6,8 @@
     <title type="short">Henry 5</title>
     <title type="abbr">H5</title>
     <title type="translated" xml:lang="ar">هنري الخامس</title>
-    <title type="translated" xml:lang="zh">亨利五 世</title>
-    <title type="translated" xml:lang="cs">Král Jindrich V.</title>
+    <title type="translated" xml:lang="zh">亨利五世</title>
+    <title type="translated" xml:lang="cs">Král Jindřich V.</title>
     <title type="translated" xml:lang="da">Henrik V</title>
     <title type="translated" xml:lang="nl">Hendrik V</title>
     <title type="translated" xml:lang="fr">Henri V</title>
@@ -20,7 +20,7 @@
     <title type="translated" xml:lang="lv">Henrijs V</title>
     <title type="translated" xml:lang="pt">Henrique V</title>
     <title type="translated" xml:lang="sr">Henri Peti</title>
-    <title type="translated" xml:lang="sk">Král Jindrich V.</title>
+    <title type="translated" xml:lang="sk">Henrich V.</title>
     <title type="translated" xml:lang="sw">Henry wa 5</title>
     <title type="translated" xml:lang="es">Enrique V</title>
     <title type="translated" xml:lang="uk">Генріх V</title>
@@ -33,13 +33,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="Henry V">
@@ -260,17 +260,8 @@
     <castItem gender="male" id="dc6c457d-b2b3-448c-9fe4-f3c9b2db2f67">
       <role short="CITIZENS.">Citizens</role>
     </castItem>
-    <castItem gender="male" id="0d83f63b-d1a9-46a8-98b0-701f1c9ed08e">
-      <role short="ENG. CAPT.">English Captain</role>
-    </castItem>
-    <castItem gender="male" id="c48d0283-dd27-4992-bb0b-f34a1b5a2474">
-      <role short="WEL. CAPT.">Welsh Captain</role>
-    </castItem>
     <castItem gender="male" id="3c56732e-c823-421e-9325-3bf724b6ab97">
       <role short="HERALDS.">Heralds</role>
-    </castItem>
-    <castItem gender="male" id="00cdd41b-9c84-4fd1-a639-ba22449b380c">
-      <role short="FR. POWER.">French Power</role>
     </castItem>
   </castList>
   <act num="1">
@@ -525,16 +516,16 @@
       <scenelocation>London. Presence Chamber in the King&#8217;s Palace.</scenelocation>
       <scenepersonae>
         <scenepersona short="K. HEN.">King</scenepersona>
-        <scenepersona short="GLOU.">Humphrey Duke of Gloucester</scenepersona>
-        <scenepersona short="BED.">Bedford</scenepersona>
-        <scenepersona short="CLAR.">Clarence</scenepersona>
-        <scenepersona short="WAR.">Warwick</scenepersona>
         <scenepersona short="WEST.">Westmorland</scenepersona>
         <scenepersona short="EXE.">Exeter</scenepersona>
-        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
         <scenepersona short="CANT.">Archbishop of Canterbury</scenepersona>
         <scenepersona short="ELY.">Bishop of Ely</scenepersona>
+        <scenepersona short="GLOU.">Humphrey Duke of Gloucester</scenepersona>
+        <scenepersona short="BED.">Bedford</scenepersona>
+        <scenepersona short="WAR.">Warwick</scenepersona>
         <scenepersona short="1. AMB.">Ambassadors of France</scenepersona>
+        <scenepersona short="CLAR.">Clarence</scenepersona>
+        <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="136.02" sn="0.01">
         <dir>Enter the King, Humphrey Duke of Gloucester, Bedford, Clarence, Warwick, Westmorland, and Exeter, and other Attendants.</dir>
@@ -546,7 +537,7 @@
           <actor>WAR.</actor>
           <actor>WEST.</actor>
           <actor>EXE.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -852,7 +843,7 @@
         <stage sgn="360.01" sn="222.01">
           <dir>Exeunt some Attendants.</dir>
           <action type="exit">
-            <actor>Attendants</actor>
+            <actor>ATTENDANTS.</actor>
           </action>
         </stage>
         <l gn="361" n="223" form="verse">Now are we well resolv&#8217;d, and by God&#8217;s help</l>
@@ -1363,13 +1354,13 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>Southampton. A council-chamber.</scenelocation>
       <scenepersonae>
-        <scenepersona short="EXE.">Exeter</scenepersona>
-        <scenepersona short="BED.">Bedford</scenepersona>
-        <scenepersona short="WEST.">Westmorland</scenepersona>
         <scenepersona short="K. HEN.">King Henry the Fifth</scenepersona>
+        <scenepersona short="EXE.">Exeter</scenepersona>
+        <scenepersona short="WEST.">Westmorland</scenepersona>
         <scenepersona short="SCROOP.">Scroop</scenepersona>
         <scenepersona short="CAM.">Cambridge</scenepersona>
         <scenepersona short="GREY.">Grey</scenepersona>
+        <scenepersona short="BED.">Bedford</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="569.02" sn="0.01">
@@ -1415,7 +1406,7 @@
           <actor>SCROOP.</actor>
           <actor>CAM.</actor>
           <actor>GREY.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -1697,7 +1688,7 @@
           <actor>WEST.</actor>
           <actor>EXE.</actor>
           <actor>K. HEN.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
     </scene>
@@ -1708,8 +1699,8 @@
         <scenepersona short="PIST.">Pistol</scenepersona>
         <scenepersona short="NYM.">Nym</scenepersona>
         <scenepersona short="BARD.">Bardolph</scenepersona>
-        <scenepersona short="BOY.">Boy</scenepersona>
         <scenepersona short="HOST.">Hostess</scenepersona>
+        <scenepersona short="BOY.">Boy</scenepersona>
       </scenepersonae>
       <stage sgn="760.02" sn="0.01">
         <dir>Enter Pistol, Nym, Bardolph, Boy, and Hostess.</dir>
@@ -1845,13 +1836,13 @@
       <scenepersonae>
         <scenepersona short="FR. KING.">French King</scenepersona>
         <scenepersona short="DAU.">Dauphin</scenepersona>
-        <scenepersona short="BERRI.">Duke of Berri</scenepersona>
-        <scenepersona short="BRIT.">Duke of Britain</scenepersona>
         <scenepersona short="CON.">Constable</scenepersona>
-        <scenepersona short="FR. ATT.">French Court Attendant</scenepersona>
-        <scenepersona short="LORDS.">French Lords</scenepersona>
-        <scenepersona short="ENG. LORDS.">English Lords</scenepersona>
         <scenepersona short="EXE.">Exeter</scenepersona>
+        <scenepersona short="BRIT.">Duke of Britain</scenepersona>
+        <scenepersona short="FR. ATT.">French Court Attendant</scenepersona>
+        <scenepersona short="ENG. LORDS.">English Lords</scenepersona>
+        <scenepersona short="BERRI.">Duke of Berri</scenepersona>
+        <scenepersona short="LORDS.">French Lords</scenepersona>
       </scenepersonae>
       <stage sgn="794.02" sn="0.01">
         <dir>Flourish. Enter the French King, the Dauphin, the Dukes of Berri and Britain, the Constable, and others.</dir>
@@ -2173,8 +2164,6 @@
           <dir>Alarum, and chambers go off.</dir>
           <action type="sound">
 	</action>
-          <action type="exit">
-	</action>
         </stage>
         <l gn="979" n="34" form="rhyme">And down goes all before them. Still be kind,</l>
         <l gn="980" n="35" form="rhyme">And eche out our performance with your mind.</l>
@@ -2203,7 +2192,7 @@
           <actor>GLOU.</actor>
           <actor>BED.</actor>
           <actor>EXE.</actor>
-          <actor>Soldiers</actor>
+          <actor>SOLDIERS.</actor>
         </action>
       </stage>
       <sp>
@@ -2250,7 +2239,7 @@
           <actor>GLOU.</actor>
           <actor>BED.</actor>
           <actor>EXE.</actor>
-          <actor>Soldiers</actor>
+          <actor>SOLDIERS.</actor>
         </action>
       </stage>
     </scene>
@@ -2261,9 +2250,9 @@
         <scenepersona short="NYM.">Nym</scenepersona>
         <scenepersona short="BARD.">Bardolph</scenepersona>
         <scenepersona short="PIST.">Pistol</scenepersona>
-        <scenepersona short="BOY.">Boy</scenepersona>
         <scenepersona short="FLU.">Fluellen</scenepersona>
         <scenepersona short="GOW.">Gower</scenepersona>
+        <scenepersona short="BOY.">Boy</scenepersona>
         <scenepersona short="MAC.">Macmorris</scenepersona>
         <scenepersona short="JAMY.">Captain Jamy</scenepersona>
       </scenepersonae>
@@ -2499,16 +2488,17 @@
       <scenetitle>Scene 3</scenetitle>
       <scenelocation>France. Before the Harfleur Gates.</scenelocation>
       <scenepersonae>
-        <scenepersona short="CITIZENS.">Citizens</scenepersona>
         <scenepersona short="K. HEN.">King Henry the Fifth</scenepersona>
-        <scenepersona short="GOV.">Governor of Harfleur</scenepersona>
         <scenepersona short="EXE.">Exeter</scenepersona>
+        <scenepersona short="GOV.">Governor of Harfleur</scenepersona>
+        <scenepersona short="CITIZENS.">Citizens</scenepersona>
       </scenepersonae>
       <stage sgn="1059.02" sn="0.01">
         <dir>Enter some Citizens on the walls. Enter the King and all his Train before the gates.</dir>
         <action type="enter">
-          <actor>Citizens</actor>
+          <actor>CITIZENS.</actor>
           <actor>K. HEN.</actor>
+          <actor>EXE.</actor>
         </action>
       </stage>
       <sp>
@@ -2587,9 +2577,10 @@
       <stage sgn="1117.01" sn="58.01">
         <dir>Flourish, and enter the town.</dir>
         <action type="exit">
-          <actor>Citizens</actor>
+          <actor>CITIZENS.</actor>
           <actor>K. HEN.</actor>
           <actor>GOV.</actor>
+          <actor>EXE.</actor>
         </action>
       </stage>
     </scene>
@@ -2831,8 +2822,8 @@
       <scenepersonae>
         <scenepersona short="FR. KING.">King of France</scenepersona>
         <scenepersona short="DAU.">Dauphin</scenepersona>
-        <scenepersona short="BRIT.">Duke of Britain</scenepersona>
         <scenepersona short="CON.">Constable of France</scenepersona>
+        <scenepersona short="BRIT.">Duke of Britain</scenepersona>
       </scenepersonae>
       <stage sgn="1152.02" sn="0.01">
         <dir>Enter the King of France, the Dauphin, the Duke of Britain, the Constable of France, and others.</dir>
@@ -2965,24 +2956,20 @@
       <scenetitle>Scene 6</scenetitle>
       <scenelocation>Picardy. The English camp.</scenelocation>
       <scenepersonae>
-        <scenepersona short="ENG. CAPT.">English Captain</scenepersona>
-        <scenepersona short="WEL. CAPT.">Welsh Captain</scenepersona>
+        <scenepersona short="K. HEN.">King Henry the Fifth</scenepersona>
         <scenepersona short="GOW.">Gower</scenepersona>
         <scenepersona short="FLU.">Fluellen</scenepersona>
         <scenepersona short="PIST.">Pistol</scenepersona>
-        <scenepersona short="K. HEN.">King Henry the Fifth</scenepersona>
-        <scenepersona short="SOLDIERS.">Soldiers</scenepersona>
-        <scenepersona short="GLOU.">Gloucester</scenepersona>
         <scenepersona short="MONT.">Montjoy</scenepersona>
+        <scenepersona short="GLOU.">Gloucester</scenepersona>
+        <scenepersona short="SOLDIERS.">Soldiers</scenepersona>
       </scenepersonae>
       <scenedialect>
         <dialect short="cy">Welsh</dialect>
       </scenedialect>
       <stage sgn="1221.02" sn="0.01">
-        <dir>Enter Captains, English and Welsh, Gower and Fluellen.</dir>
+        <dir>Enter Captains (English and Welsh), Gower and Fluellen.</dir>
         <action type="enter">
-          <actor>English Captain</actor>
-          <actor>Welsh Captain</actor>
           <actor>FLU.</actor>
           <actor>GOW.</actor>
         </action>
@@ -3120,6 +3107,7 @@
           <action type="enter">
             <actor>K. HEN.</actor>
             <actor>GLOU.</actor>
+            <actor>SOLDIERS.</actor>
           </action>
         </stage>
         <l gn="1262" n="41" form="prose">God pless your Majesty!</l>
@@ -3146,6 +3134,8 @@
       </sp>
       <stage sgn="1267.01" sn="46.01">
         <dir>Tucket. Enter Montjoy.</dir>
+        <action type="sound">
+	</action>
         <action type="enter">
           <actor>MONT.</actor>
         </action>
@@ -3233,12 +3223,11 @@
       <stage sgn="1308.01" sn="87.01">
         <dir>Exeunt.</dir>
         <action type="exit">
-          <actor>English Captain</actor>
-          <actor>Welsh Captain</actor>
           <actor>FLU.</actor>
           <actor>GOW.</actor>
           <actor>K. HEN.</actor>
           <actor>GLOU.</actor>
+          <actor>SOLDIERS.</actor>
         </action>
       </stage>
     </scene>
@@ -3247,9 +3236,9 @@
       <scenelocation>Agincourt. The French camp.</scenelocation>
       <scenepersonae>
         <scenepersona short="CON.">Constable of France</scenepersona>
-        <scenepersona short="RAM.">Lord Rambures</scenepersona>
         <scenepersona short="ORL.">Duke of Orl&#233;ans</scenepersona>
         <scenepersona short="DAU.">Dauphin</scenepersona>
+        <scenepersona short="RAM.">Lord Rambures</scenepersona>
         <scenepersona short="FR. ATT.">French Court Attendant</scenepersona>
       </scenepersonae>
       <stage sgn="1308.02" sn="0.01">
@@ -3663,16 +3652,15 @@
       <scenelocation>Agincourt. The English camp.</scenelocation>
       <scenepersonae>
         <scenepersona short="K. HEN.">King Henry the Fifth</scenepersona>
-        <scenepersona short="BED.">Bedford</scenepersona>
-        <scenepersona short="GLOU.">Gloucester</scenepersona>
-        <scenepersona short="ERP.">Erpingham</scenepersona>
         <scenepersona short="PIST.">Pistol</scenepersona>
         <scenepersona short="FLU.">Fluellen</scenepersona>
         <scenepersona short="GOW.">Gower</scenepersona>
-        <scenepersona short="SOLDIERS.">Soldiers</scenepersona>
+        <scenepersona short="WILL.">Michael Williams</scenepersona>
+        <scenepersona short="BED.">Bedford</scenepersona>
+        <scenepersona short="GLOU.">Gloucester</scenepersona>
+        <scenepersona short="ERP.">Erpingham</scenepersona>
         <scenepersona short="BATES.">John Bates</scenepersona>
         <scenepersona short="COURT.">Alexander Court</scenepersona>
-        <scenepersona short="WILL.">Michael Williams</scenepersona>
       </scenepersonae>
       <scenedialect>
         <dialect short="cy">Welsh</dialect>
@@ -4215,10 +4203,10 @@
       <scenepersonae>
         <scenepersona short="DAU.">Dauphin</scenepersona>
         <scenepersona short="ORL.">Duke of Orl&#233;ans</scenepersona>
-        <scenepersona short="RAM.">Rambures</scenepersona>
         <scenepersona short="CON.">Constable</scenepersona>
-        <scenepersona short="FR. MESS.">French Messenger</scenepersona>
         <scenepersona short="GRAND.">Grandpr&#233;</scenepersona>
+        <scenepersona short="RAM.">Rambures</scenepersona>
+        <scenepersona short="FR. MESS.">French Messenger</scenepersona>
       </scenepersonae>
       <stage sgn="1627.02" sn="0.01">
         <dir>Enter the Dauphin, Orl&#233;ans, and Rambures.</dir>
@@ -4376,14 +4364,14 @@
       <scenetitle>Scene 3</scenetitle>
       <scenelocation>Agincourt. The English camp.</scenelocation>
       <scenepersonae>
+        <scenepersona short="K. HEN.">King Henry the Fifth</scenepersona>
+        <scenepersona short="EXE.">Exeter</scenepersona>
+        <scenepersona short="WEST.">Westmorland</scenepersona>
+        <scenepersona short="MONT.">Montjoy</scenepersona>
         <scenepersona short="GLOU.">Gloucester</scenepersona>
         <scenepersona short="BED.">Bedford</scenepersona>
-        <scenepersona short="EXE.">Exeter</scenepersona>
         <scenepersona short="ERP.">Erpingham</scenepersona>
         <scenepersona short="SAL.">Salisbury</scenepersona>
-        <scenepersona short="WEST.">Westmorland</scenepersona>
-        <scenepersona short="K. HEN.">King Henry the Fifth</scenepersona>
-        <scenepersona short="MONT.">Montjoy</scenepersona>
         <scenepersona short="YORK.">York</scenepersona>
       </scenepersonae>
       <stage sgn="1690.02" sn="0.01">
@@ -5036,16 +5024,17 @@
       <scenetitle>Scene 7</scenetitle>
       <scenelocation>Another part of the battlefield.</scenelocation>
       <scenepersonae>
+        <scenepersona short="K. HEN.">King Henry the Fifth</scenepersona>
         <scenepersona short="FLU.">Fluellen</scenepersona>
         <scenepersona short="GOW.">Gower</scenepersona>
-        <scenepersona short="K. HEN.">King Henry the Fifth</scenepersona>
         <scenepersona short="BOUR.">Bourbon</scenepersona>
-        <scenepersona short="WAR.">Warwick</scenepersona>
-        <scenepersona short="GLOU.">Gloucester</scenepersona>
         <scenepersona short="EXE.">Exeter</scenepersona>
-        <scenepersona short="HERALDS.">Heralds</scenepersona>
         <scenepersona short="MONT.">Montjoy</scenepersona>
         <scenepersona short="WILL.">Williams</scenepersona>
+        <scenepersona short="WAR.">Warwick</scenepersona>
+        <scenepersona short="GLOU.">Gloucester</scenepersona>
+        <scenepersona short="E. HER.">English Herald</scenepersona>
+        <scenepersona short="HERALDS.">Heralds</scenepersona>
       </scenepersonae>
       <scenedialect>
         <dialect short="cy">Welsh</dialect>
@@ -5119,7 +5108,8 @@
           <actor>WAR.</actor>
           <actor>GLOU.</actor>
           <actor>EXE.</actor>
-          <actor>Herald</actor>
+          <actor>E. HER.</actor>
+          <actor>HERALDS.</actor>
         </action>
       </stage>
       <sp>
@@ -5139,7 +5129,7 @@
       <stage sgn="1957.01" sn="23.01">
         <dir>Exit a Herald.</dir>
         <action type="exit">
-          <actor>Herald</actor>
+          <actor>E. HER.</actor>
         </action>
       </stage>
       <stage sgn="1957.02" sn="23.02">
@@ -5251,7 +5241,7 @@
         <dir>Exeunt Heralds with Montjoy.</dir>
         <action type="exit">
           <actor>MONT.</actor>
-          <actor>Herald</actor>
+          <actor>HERALDS.</actor>
         </action>
       </stage>
       <sp>
@@ -5386,13 +5376,13 @@
       <scenetitle>Scene 8</scenetitle>
       <scenelocation>Before King Henry&#8217;s pavilion.</scenelocation>
       <scenepersonae>
+        <scenepersona short="K. HEN.">King Henry the Fifth</scenepersona>
         <scenepersona short="GOW.">Gower</scenepersona>
         <scenepersona short="WILL.">Williams</scenepersona>
         <scenepersona short="FLU.">Fluellen</scenepersona>
+        <scenepersona short="EXE.">Exeter</scenepersona>
         <scenepersona short="WAR.">Warwick</scenepersona>
         <scenepersona short="GLOU.">Gloucester</scenepersona>
-        <scenepersona short="K. HEN.">King Henry the Fifth</scenepersona>
-        <scenepersona short="EXE.">Exeter</scenepersona>
         <scenepersona short="E. HER.">English Herald</scenepersona>
       </scenepersonae>
       <scenedialect>
@@ -5920,17 +5910,16 @@
       <scenepersonae>
         <scenepersona short="K. HEN.">King Henry the Fifth</scenepersona>
         <scenepersona short="EXE.">Exeter</scenepersona>
-        <scenepersona short="BED.">Bedford</scenepersona>
-        <scenepersona short="GLOU.">Gloucester</scenepersona>
-        <scenepersona short="WAR.">Warwick</scenepersona>
         <scenepersona short="WEST.">Westmorland</scenepersona>
-        <scenepersona short="ENG. LORDS.">English Lords</scenepersona>
         <scenepersona short="Q. ISA.">Queen Isabel</scenepersona>
         <scenepersona short="FR. KING.">French King</scenepersona>
         <scenepersona short="BUR.">Duke of Burgundy</scenepersona>
         <scenepersona short="KATH.">Katherine</scenepersona>
         <scenepersona short="ALICE.">Alice</scenepersona>
-        <scenepersona short="FR. POWER.">French Power</scenepersona>
+        <scenepersona short="BED.">Bedford</scenepersona>
+        <scenepersona short="GLOU.">Gloucester</scenepersona>
+        <scenepersona short="WAR.">Warwick</scenepersona>
+        <scenepersona short="ENG. LORDS.">English Lords</scenepersona>
       </scenepersonae>
       <stage sgn="2206.02" sn="0.01">
         <dir>Enter, at one door, King Henry, Exeter, Bedford, Gloucester, Warwick, Westmorland, and other English Lords; at another, Queen Isabel, the King of France, the Duke of Burgundy, Katherine, Alice, and other French.</dir>
@@ -6242,7 +6231,7 @@
       <sp>
         <speaker long="Katherine">KATH.</speaker>
         <l gn="2339" n="132" form="prose">
-          <foreign xml:lang="fr">Laissez, mon seigneur, lais sez, laissez! Ma foi, je ne veux point que vous abaissez votre grandeur en baisant la main d&#8217;une (Notre Seigneur!) indigne serviteur. Excusez-moi, je vous supplie, mon tr&#232;s puissant seigneur.</foreign>
+          <foreign xml:lang="fr">Laissez, mon seigneur, laissez, laissez! Ma foi, je ne veux point que vous abaissez votre grandeur en baisant la main d&#8217;une (Notre Seigneur!) indigne serviteur. Excusez-moi, je vous supplie, mon tr&#232;s puissant seigneur.</foreign>
         </l>
       </sp>
       <sp>
@@ -6289,7 +6278,7 @@
           <dir>Kissing her.</dir>
           <action type="action">
             <actor>K. HEN.</actor>
-            <actor>KATH.</actor>
+            <recipient>KATH.</recipient>
           </action>
         </stage>
         <l gn="2349" n="142" form="prose">You have witchcraft in your lips, Kate; there is more eloquence in a sugar touch of them than in the tongues of the French council; and they should sooner persuade Harry of England than a general petition of monarchs. Here comes your father.</l>
@@ -6297,7 +6286,14 @@
       <stage sgn="2349.01" sn="142.01">
         <dir>Enter the French Power and the English Lords.</dir>
         <action type="enter">
-          <actor>FR. POWER.</actor>
+          <actor>FR. KING.</actor>
+          <actor>Q. ISA.</actor>
+          <actor>BUR.</actor>
+          <actor>EXE.</actor>
+          <actor>BED.</actor>
+          <actor>GLOU.</actor>
+          <actor>WAR.</actor>
+          <actor>WEST.</actor>
           <actor>ENG. LORDS.</actor>
         </action>
       </stage>
@@ -6453,7 +6449,14 @@
           <actor>K. HEN.</actor>
           <actor>KATH.</actor>
           <actor>ALICE.</actor>
-          <actor>FR. POWER.</actor>
+          <actor>FR. KING.</actor>
+          <actor>Q. ISA.</actor>
+          <actor>BUR.</actor>
+          <actor>EXE.</actor>
+          <actor>BED.</actor>
+          <actor>GLOU.</actor>
+          <actor>WAR.</actor>
+          <actor>WEST.</actor>
           <actor>ENG. LORDS.</actor>
         </action>
       </stage>

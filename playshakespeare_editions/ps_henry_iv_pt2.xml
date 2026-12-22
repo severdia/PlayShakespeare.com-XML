@@ -7,7 +7,7 @@
     <title type="abbr">2H4</title>
     <title type="translated" xml:lang="ar">هنري الرابع، الجزء 2</title>
     <title type="translated" xml:lang="zh">亨利四世：第二部</title>
-    <title type="translated" xml:lang="cs">Druhy dil Krále Jindricha Ctvrt&#233;ho</title>
+    <title type="translated" xml:lang="cs">Druhý díl krále Jindřicha Čtvrt&#233;ho</title>
     <title type="translated" xml:lang="da">Henrik IV, del 2</title>
     <title type="translated" xml:lang="nl">Hendrik IV, Deel 2</title>
     <title type="translated" xml:lang="fr">Henri IV (deuxième partie)</title>
@@ -20,7 +20,7 @@
     <title type="translated" xml:lang="lv">Henrijs IV, 2.daļa</title>
     <title type="translated" xml:lang="pt">Henrique IV, Parte 2</title>
     <title type="translated" xml:lang="sr">Henri Četvrti, Deo 2</title>
-    <title type="translated" xml:lang="sk">Druhy dil Krále Jindricha Ctvrt&#233;ho</title>
+    <title type="translated" xml:lang="sk">Henrich IV., 2. časť</title>
     <title type="translated" xml:lang="sw">Henry wa 4, Sehemu ya 2</title>
     <title type="translated" xml:lang="es">Enrique IV Parte 2</title>
     <title type="translated" xml:lang="uk">Генріх IV, частина 2</title>
@@ -33,13 +33,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="Henry IV, Part 2">
@@ -274,6 +274,10 @@
       <role short="OFF.">Officer</role>
       <roleDesc>The Officer is a captain in the rebel army.</roleDesc>
     </castItem>
+    <castItem gender="male" id="a9ec733c-5270-496b-91dd-063014e9749b">
+      <role short="CAPT.">Captain</role>
+      <roleDesc>A captain in the rebel army.</roleDesc>
+    </castItem>
     <castItem gender="male" id="9aafe4ab-3aeb-41d8-94b2-fe0517238b77">
       <role short="SNEAK.">Sneak</role>
       <roleDesc>Sneak is the leader of a group of musicians who play at Hostess Quickly&#8217;s tavern, available for hire for private parties.</roleDesc>
@@ -298,6 +302,9 @@
     </castItem>
     <castItem gender="male" id="79d91429-42ef-4396-9749-bed70284ca9d">
       <role short="OFFICERS.">Officers</role>
+    </castItem>
+    <castItem gender="male" id="45de65c5-41bf-4961-aa6c-fc3606cf1ccc">
+      <role short="SERVANTS.">Servants</role>
     </castItem>
   </castList>
   <act num="1">
@@ -373,10 +380,10 @@
       <scenelocation>Warkworth. Before Northumberland&#8217;s castle.</scenelocation>
       <scenepersonae>
         <scenepersona short="L. BARD.">Lord Bardolph</scenepersona>
-        <scenepersona short="PORT.">Porter</scenepersona>
         <scenepersona short="NORTH.">Henry Percy</scenepersona>
-        <scenepersona short="TRA.">Travers</scenepersona>
         <scenepersona short="MOR.">Morton</scenepersona>
+        <scenepersona short="PORT.">Porter</scenepersona>
+        <scenepersona short="TRA.">Travers</scenepersona>
       </scenepersonae>
       <stage sgn="40.02" sn="0.01">
         <dir>Enter the Lord Bardolph at one door.</dir>
@@ -757,8 +764,8 @@
       <scenelocation>London. A street.</scenelocation>
       <scenepersonae>
         <scenepersona short="FAL.">Sir John Falstaff</scenepersona>
-        <scenepersona short="PAGE.">Page</scenepersona>
         <scenepersona short="CH. JUST.">Lord Chief Justice</scenepersona>
+        <scenepersona short="PAGE.">Page</scenepersona>
         <scenepersona short="SERV.">Servant to the Lord Chief Justice</scenepersona>
       </scenepersonae>
       <stage sgn="266.02" sn="0.01">
@@ -1295,16 +1302,16 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>London. A street.</scenelocation>
       <scenepersonae>
+        <scenepersona short="FAL.">Sir John Falstaff</scenepersona>
         <scenepersona short="HOST.">Hostess Quickly</scenepersona>
+        <scenepersona short="BARD.">Bardolph</scenepersona>
+        <scenepersona short="CH. JUST.">Lord Chief Justice</scenepersona>
         <scenepersona short="FANG.">Fang</scenepersona>
         <scenepersona short="SNARE.">Snare</scenepersona>
-        <scenepersona short="FAL.">Sir John Falstaff</scenepersona>
-        <scenepersona short="BARD.">Bardolph</scenepersona>
         <scenepersona short="PAGE.">Page</scenepersona>
-        <scenepersona short="CH. JUST.">Lord Chief Justice</scenepersona>
-        <scenepersona short="LORD CH. JUSTICE.">Lord Chief Justice&#8217;s Men</scenepersona>
         <scenepersona short="GOW.">Master Gower</scenepersona>
-        <scenepersona short="OFF.">Officers</scenepersona>
+        <scenepersona short="OFF.">Officer</scenepersona>
+        <scenepersona short="LORD CH. JUSTICE.">Lord Chief Justice&#8217;s Men</scenepersona>
       </scenepersonae>
       <stage sgn="452.02" sn="0.01">
         <dir>Enter Hostess Quickly of the Tavern and an officer or two&#8212;Fang and Snare, Snare lagging behind.</dir>
@@ -1312,6 +1319,7 @@
           <actor>HOST.</actor>
           <actor>FANG.</actor>
           <actor>SNARE.</actor>
+          <actor>OFF.</actor>
         </action>
       </stage>
       <sp>
@@ -1411,6 +1419,7 @@
           <dir>The Page attacks her.</dir>
           <action type="fight">
             <actor>PAGE.</actor>
+            <recipient>HOST.</recipient>
           </action>
         </stage>
         <l gn="476" n="24" form="prose">Thou wo&#8217;t, wo&#8217;t thou? Thou wo&#8217;t, wo&#8217;t ta? Do, do, thou rogue! Do, thou hempseed!</l>
@@ -1423,6 +1432,7 @@
         <dir>Enter Lord Chief Justice and his Men.</dir>
         <action type="enter">
           <actor>CH. JUST.</actor>
+          <actor>LORD CH. JUSTICE.</actor>
         </action>
       </stage>
       <sp>
@@ -1570,6 +1580,7 @@
           <actor>FANG.</actor>
           <actor>SNARE.</actor>
           <actor>BARD.</actor>
+          <actor>OFF.</actor>
         </action>
       </stage>
       <sp>
@@ -1652,6 +1663,7 @@
           <actor>FAL.</actor>
           <actor>PAGE.</actor>
           <actor>CH. JUST.</actor>
+          <actor>LORD CH. JUSTICE.</actor>
           <actor>GOW.</actor>
         </action>
       </stage>
@@ -1990,8 +2002,8 @@
       <scenelocation>Warkworth. Before Northumberland&#8217;s castle.</scenelocation>
       <scenepersonae>
         <scenepersona short="NORTH.">Henry Percy</scenepersona>
-        <scenepersona short="L. NORTH.">Lady Northumberland</scenepersona>
         <scenepersona short="LADY P.">Lady Percy</scenepersona>
+        <scenepersona short="L. NORTH.">Lady Northumberland</scenepersona>
       </scenepersonae>
       <stage sgn="604.02" sn="0.01">
         <dir>Enter Northumberland (Henry Percy), his wife, Lady Northumberland, and Lady Percy, the wife to Harry Percy.</dir>
@@ -2108,17 +2120,17 @@
       <scenetitle>Scene 4</scenetitle>
       <scenelocation>London. The Boar&#8217;s Head Tavern in Eastcheap.</scenelocation>
       <scenepersonae>
+        <scenepersona short="FAL.">Sir John Falstaff</scenepersona>
+        <scenepersona short="PRINCE.">Prince Henry</scenepersona>
+        <scenepersona short="HOST.">Mistress Quickly</scenepersona>
+        <scenepersona short="DOLL.">Doll Tearsheet</scenepersona>
+        <scenepersona short="PIST.">Pistol</scenepersona>
+        <scenepersona short="BARD.">Bardolph</scenepersona>
+        <scenepersona short="POINS.">Poins</scenepersona>
         <scenepersona short="FRAN.">Francis</scenepersona>
         <scenepersona short="2. DRAW.">Second Drawer</scenepersona>
         <scenepersona short="3. DRAW.">Third Drawer</scenepersona>
-        <scenepersona short="HOST.">Mistress Quickly</scenepersona>
-        <scenepersona short="DOLL.">Doll Tearsheet</scenepersona>
-        <scenepersona short="FAL.">Sir John Falstaff</scenepersona>
-        <scenepersona short="PIST.">Pistol</scenepersona>
-        <scenepersona short="BARD.">Bardolph</scenepersona>
         <scenepersona short="PAGE.">Page</scenepersona>
-        <scenepersona short="PRINCE.">Prince Henry</scenepersona>
-        <scenepersona short="POINS.">Poins</scenepersona>
         <scenepersona short="PETO.">Peto</scenepersona>
         <scenepersona short="SNEAK.">Sneak</scenepersona>
         <scenepersona short="MUSICIANS.">Musicians</scenepersona>
@@ -2510,7 +2522,7 @@
         <dir>Drawing, and driving Pistol out.</dir>
         <action type="action">
           <actor>FAL.</actor>
-          <actor>PIST.</actor>
+          <recipient>PIST.</recipient>
         </action>
       </stage>
       <sp>
@@ -2566,7 +2578,7 @@
         <dir>Enter Sneak and other musicians.</dir>
         <action type="enter">
           <actor>SNEAK.</actor>
-          <actor>Musicians</actor>
+          <actor>MUSICIANS.</actor>
         </action>
       </stage>
       <sp>
@@ -2954,7 +2966,7 @@
           <actor>HOST.</actor>
           <actor>DOLL.</actor>
           <actor>SNEAK.</actor>
-          <actor>Musicians</actor>
+          <actor>MUSICIANS.</actor>
         </action>
       </stage>
     </scene>
@@ -2966,8 +2978,8 @@
       <scenelocation>Westminster. A palace room.</scenelocation>
       <scenepersonae>
         <scenepersona short="KING.">King Henry IV</scenepersona>
-        <scenepersona short="K. HEN. PAGE">King Henry&#8217;s Page</scenepersona>
         <scenepersona short="WAR.">Warwick</scenepersona>
+        <scenepersona short="K. HEN. PAGE">King Henry&#8217;s Page</scenepersona>
         <scenepersona short="SURR.">Earl of Surrey</scenepersona>
         <scenepersona short="BLUNT.">Sir John Blunt</scenepersona>
       </scenepersonae>
@@ -3163,16 +3175,16 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>Gloucestershire. Court before Shallow&#8217;s house.</scenelocation>
       <scenepersonae>
+        <scenepersona short="FAL.">Falstaff</scenepersona>
         <scenepersona short="SHAL.">Justice Shallow</scenepersona>
         <scenepersona short="SIL.">Justice Silence</scenepersona>
+        <scenepersona short="BARD.">Bardolph</scenepersona>
         <scenepersona short="MOUL.">Mouldy</scenepersona>
         <scenepersona short="SHAD.">Shadow</scenepersona>
         <scenepersona short="WART.">Wart</scenepersona>
         <scenepersona short="FEE.">Feeble</scenepersona>
         <scenepersona short="BULL.">Bullcalf</scenepersona>
-        <scenepersona short="SERV.">Servants</scenepersona>
-        <scenepersona short="BARD.">Bardolph</scenepersona>
-        <scenepersona short="FAL.">Falstaff</scenepersona>
+        <scenepersona short="SERVANTS.">Servants</scenepersona>
       </scenepersonae>
       <stage sgn="963.02" sn="0.01">
         <dir>Enter Justice Shallow and Justice Silence, meeting; Mouldy, Shadow, Wart, Feeble, Bullcalf, and Servants behind.</dir>
@@ -3184,7 +3196,7 @@
           <actor>WART.</actor>
           <actor>FEE.</actor>
           <actor>BULL.</actor>
-          <actor>SERV.</actor>
+          <actor>SERVANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -3749,7 +3761,7 @@
             <actor>WART.</actor>
             <actor>FEE.</actor>
             <actor>BULL.</actor>
-            <actor>SERV.</actor>
+            <actor>SERVANTS.</actor>
           </action>
         </stage>
         <l gn="1092" n="129" form="prose">As I return, I will fetch off these justices. I do see the bottom of Justice Shallow. Lord, Lord, how subject we old men are to this vice of lying! This same starv&#8217;d justice hath done nothing but prate to me of the wildness of his youth, and the feats he hath done about Turnbull Street, and every third word a lie, duer paid to the hearer than the Turk&#8217;s tribute. I do remember him at Clement&#8217;s Inn, like a man made after supper of a cheese-paring. When &#8217;a was naked, he was for all the world like a fork&#8217;d radish, with a head fantastically carv&#8217;d upon it with a knife. &#8217;A was so forlorn, that his dimensions to any thick sight were invisible. &#8217;A was the very genius of famine, yet lecherous as a monkey, and the whores call&#8217;d him mandrake. &#8217;A came ever in the rearward of the fashion, and sung those tunes to the overscutch&#8217;d huswives that he heard the carmen whistle, and swear they were his fancies or his good-nights. And now is this Vice&#8217;s dagger become a squire, and talks as familiarly of John a&#8217; Gaunt as if he had been sworn brother to him, and I&#8217;ll be sworn &#8217;a ne&#8217;er saw him but once in the Tilt-yard, and then he burst his head for crowding among the marshal&#8217;s men. I saw it, and told John a&#8217; Gaunt he beat his own name, for you might have thrust him and all his apparel into an eel-skin. The case of a treble hoboy was a mansion for him, a court, and now has he land and beefs! Well, I&#8217;ll be acquainted with him if I return, and&#8217;t shall go hard but I&#8217;ll make him a philosopher&#8217;s two stones to me. If the young dace be a bait for the old pike, I see no reason in the law of nature but I may snap at him: let time shape, and there an end.</l>
@@ -3772,8 +3784,8 @@
         <scenepersona short="MOWB.">Mowbray</scenepersona>
         <scenepersona short="L. BARD.">Lord Bardolph</scenepersona>
         <scenepersona short="HAST.">Hastings</scenepersona>
-        <scenepersona short="MESS.">Messenger</scenepersona>
         <scenepersona short="WEST.">Earl of Westmorland</scenepersona>
+        <scenepersona short="MESS.">Messenger</scenepersona>
       </scenepersonae>
       <stage sgn="1092.02" sn="0.01">
         <dir>Enter the Archbishop of York, Mowbray, Lord Bardolph, Hastings, and others, within the forest of Gaultree.</dir>
@@ -4184,8 +4196,8 @@
         <scenepersona short="ARCH.">Richard Scroop, Archbishop of York</scenepersona>
         <scenepersona short="MOWB.">Mowbray</scenepersona>
         <scenepersona short="HAST.">Lord Hastings</scenepersona>
-        <scenepersona short="OFF.">Officer</scenepersona>
         <scenepersona short="WEST.">Earl of Westmorland</scenepersona>
+        <scenepersona short="CAPT.">Captain</scenepersona>
       </scenepersonae>
       <stage sgn="1325.02" sn="0.01">
         <dir>Enter Prince John of Lancaster and his army.</dir>
@@ -4194,7 +4206,7 @@
           <actor>ARCH.</actor>
           <actor>MOWB.</actor>
           <actor>HAST.</actor>
-          <actor>OFF.</actor>
+          <actor>CAPT.</actor>
           <actor>WEST.</actor>
         </action>
       </stage>
@@ -4302,9 +4314,9 @@
         <l gn="1398" n="71" form="verse">I know it will well please them. Hie thee, captain.</l>
       </sp>
       <stage sgn="1398.01" sn="71.01">
-        <dir>Exit Officer.</dir>
+        <dir>Exit Captain.</dir>
         <action type="exit">
-          <actor>OFF.</actor>
+          <actor>CAPT.</actor>
         </action>
       </stage>
       <sp>
@@ -4352,7 +4364,7 @@
       </sp>
       <stage sgn="1414.01" sn="86.01">
         <dir>Shout within.</dir>
-        <action type="sound">
+        <action type="sound" offstage="true">
 	</action>
       </stage>
       <sp>
@@ -4486,11 +4498,11 @@
       <scenelocation>Yorkshire. Another part of the Forest of Gaultree.</scenelocation>
       <scenepersonae>
         <scenepersona short="FAL.">Falstaff</scenepersona>
-        <scenepersona short="COL.">Colevile</scenepersona>
         <scenepersona short="P. JOHN.">Prince John of Lancaster</scenepersona>
         <scenepersona short="WEST.">Earl of Westmorland</scenepersona>
-        <scenepersona short="BLUNT.">Blunt</scenepersona>
         <scenepersona short="BARD.">Bardolph</scenepersona>
+        <scenepersona short="COL.">Colevile</scenepersona>
+        <scenepersona short="BLUNT.">Blunt</scenepersona>
       </scenepersonae>
       <stage sgn="1454.02" sn="0.01">
         <dir>Alarum. Excursions. Enter Falstaff and Colevile, meeting.</dir>
@@ -4688,7 +4700,7 @@
     </scene>
     <scene actnum="4" num="4">
       <scenetitle>Scene 4</scenetitle>
-      <scenelocation>Jerusalem Chamber in Westminster.</scenelocation>
+      <scenelocation>Westminster. The Jerusalem Chamber.</scenelocation>
       <scenepersonae>
         <scenepersona short="KING.">King Henry IV</scenepersona>
         <scenepersona short="WAR.">Warwick</scenepersona>
@@ -4963,18 +4975,21 @@
     </scene>
     <scene actnum="4" num="5">
       <scenetitle>Scene 5</scenetitle>
-      <scenelocation>Westminster. The Jerusalem Chamber.</scenelocation>
+      <scenelocation>Westminster. Another chamber.</scenelocation>
       <scenepersonae>
         <scenepersona short="KING.">King Henry IV</scenepersona>
+        <scenepersona short="PRINCE.">Prince Henry</scenepersona>
         <scenepersona short="WAR.">Warwick</scenepersona>
         <scenepersona short="CLAR.">Thomas Duke of Clarence</scenepersona>
         <scenepersona short="GLOU.">Humphrey of Gloucester</scenepersona>
-        <scenepersona short="PRINCE.">Prince Henry</scenepersona>
         <scenepersona short="P. JOHN.">Prince John of Lancaster</scenepersona>
       </scenepersonae>
       <stage sgn="1636.02" sn="0.01">
         <action type="enter">
           <actor>KING.</actor>
+          <actor>WAR.</actor>
+          <actor>GLOU.</actor>
+          <actor>CLAR.</actor>
         </action>
       </stage>
       <sp>
@@ -5442,8 +5457,8 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Gloucestershire. Shallow&#8217;s house.</scenelocation>
       <scenepersonae>
-        <scenepersona short="SHAL.">Shallow</scenepersona>
         <scenepersona short="FAL.">Falstaff</scenepersona>
+        <scenepersona short="SHAL.">Shallow</scenepersona>
         <scenepersona short="BARD.">Bardolph</scenepersona>
         <scenepersona short="PAGE.">Page</scenepersona>
         <scenepersona short="DAVY.">Davy</scenepersona>
@@ -5606,13 +5621,13 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>Westminster. A palace room.</scenelocation>
       <scenepersonae>
+        <scenepersona short="K. HEN." alias="PRINCE.">King Henry the Fifth</scenepersona>
         <scenepersona short="WAR.">Warwick</scenepersona>
         <scenepersona short="CH. JUST.">Lord Chief Justice</scenepersona>
         <scenepersona short="P. JOHN.">Prince John of Lancaster</scenepersona>
         <scenepersona short="CLAR.">Thomas Duke of Clarence</scenepersona>
         <scenepersona short="GLOU.">Humphrey of Gloucester</scenepersona>
         <scenepersona short="WEST.">Earl of Westmorland</scenepersona>
-        <scenepersona short="PRINCE.">Prince Henry</scenepersona>
         <scenepersona short="BLUNT.">Blunt</scenepersona>
       </scenepersonae>
       <stage sgn="1908.02" sn="0.01">
@@ -5740,7 +5755,7 @@
       <stage sgn="1951.01" sn="42.01">
         <dir>Enter the Prince (as King Henry) and Blunt.</dir>
         <action type="enter">
-          <actor>PRINCE.</actor>
+          <actor alias="PRINCE.">K. HEN.</actor>
           <actor>BLUNT.</actor>
         </action>
       </stage>
@@ -5749,7 +5764,7 @@
         <l gn="1952" n="43" form="verse">Good morrow, and God save your Majesty!</l>
       </sp>
       <sp>
-        <speaker long="Prince Henry">PRINCE.</speaker>
+        <speaker long="King Henry the Fifth" alias="PRINCE.">K. HEN.</speaker>
         <l gn="1953" n="44" form="verse">This new and gorgeous garment, majesty,</l>
         <l gn="1954" n="45" form="verse">Sits not so easy on me as you think.</l>
         <l gn="1955" n="46" form="verse">Brothers, you mix your sadness with some fear:</l>
@@ -5774,7 +5789,7 @@
         <l gn="1971" n="62" form="verse">We hope no otherwise from your Majesty.</l>
       </sp>
       <sp>
-        <speaker long="Prince Henry">PRINCE.</speaker>
+        <speaker long="King Henry the Fifth" alias="PRINCE.">K. HEN.</speaker>
         <l gn="1972" n="63" form="verse">You all look strangely on me, and you most.</l>
         <l gn="1973" n="64" form="verse">You are, I think, assur&#8217;d I love you not.</l>
       </sp>
@@ -5784,7 +5799,7 @@
         <l gn="1975" n="66" form="verse">Your Majesty hath no just cause to hate me.</l>
       </sp>
       <sp>
-        <speaker long="Prince Henry">PRINCE.</speaker>
+        <speaker long="King Henry the Fifth" alias="PRINCE.">K. HEN.</speaker>
         <l gn="1976" n="67" form="verse">No?</l>
         <l gn="1977" n="68" form="verse">How might a prince of my great hopes forget</l>
         <l gn="1978" n="69" form="verse">So great indignities you laid upon me?</l>
@@ -5825,7 +5840,7 @@
         <l gn="2010" n="101" form="verse">My person, or my liege&#8217;s sovereignty.</l>
       </sp>
       <sp>
-        <speaker long="Prince Henry">PRINCE.</speaker>
+        <speaker long="King Henry the Fifth" alias="PRINCE.">K. HEN.</speaker>
         <l gn="2011" n="102" form="verse">You are right justice, and you weigh this well,</l>
         <l gn="2012" n="103" form="verse">Therefore still bear the balance and the sword,</l>
         <l gn="2013" n="104" form="verse">And I do wish your honors may increase,</l>
@@ -5880,7 +5895,7 @@
           <actor>CLAR.</actor>
           <actor>GLOU.</actor>
           <actor>WEST.</actor>
-          <actor>PRINCE.</actor>
+          <actor alias="PRINCE.">K. HEN.</actor>
           <actor>BLUNT.</actor>
         </action>
       </stage>
@@ -5892,10 +5907,10 @@
         <scenepersona short="FAL.">Sir John Falstaff</scenepersona>
         <scenepersona short="SHAL.">Shallow</scenepersona>
         <scenepersona short="SIL.">Silence</scenepersona>
-        <scenepersona short="DAVY.">Davy</scenepersona>
         <scenepersona short="BARD.">Bardolph</scenepersona>
-        <scenepersona short="PAGE.">Page</scenepersona>
         <scenepersona short="PIST.">Pistol</scenepersona>
+        <scenepersona short="DAVY.">Davy</scenepersona>
+        <scenepersona short="PAGE.">Page</scenepersona>
       </scenepersonae>
       <stage sgn="2054.02" sn="0.01">
         <dir>Enter Sir John Falstaff, Shallow, Silence, Davy, Bardolph, Page.</dir>
@@ -6297,16 +6312,16 @@
       <scenetitle>Scene 4</scenetitle>
       <scenelocation>London. A street.</scenelocation>
       <scenepersonae>
-        <scenepersona short="BEAD.">Beadle</scenepersona>
-        <scenepersona short="OFFICERS.">Officers</scenepersona>
         <scenepersona short="HOST.">Hostess Quickly</scenepersona>
         <scenepersona short="DOLL.">Doll Tearsheet</scenepersona>
+        <scenepersona short="BEAD.">Beadle</scenepersona>
+        <scenepersona short="OFFICERS.">Officers</scenepersona>
       </scenepersonae>
       <stage sgn="2149.02" sn="0.01">
         <dir>Enter Beadle and three or four Officers with Hostess Quickly and Doll Tearsheet.</dir>
         <action type="enter">
           <actor>BEAD.</actor>
-          <actor>Officers</actor>
+          <actor>OFFICERS.</actor>
           <actor>HOST.</actor>
           <actor>DOLL.</actor>
         </action>
@@ -6371,7 +6386,7 @@
         <dir>Exeunt.</dir>
         <action type="exit">
           <actor>BEAD.</actor>
-          <actor>Officers</actor>
+          <actor>OFFICERS.</actor>
           <actor>HOST.</actor>
           <actor>DOLL.</actor>
         </action>
@@ -6381,15 +6396,18 @@
       <scenetitle>Scene 5</scenetitle>
       <scenelocation>Westminster. Near the Abbey.</scenelocation>
       <scenepersonae>
-        <scenepersona short="ALL STREWERS">Strewers of Rushes</scenepersona>
         <scenepersona short="K. HEN." alias="PRINCE.">King Henry the Fifth</scenepersona>
         <scenepersona short="FAL.">Falstaff</scenepersona>
         <scenepersona short="SHAL.">Shallow</scenepersona>
         <scenepersona short="PIST.">Pistol</scenepersona>
         <scenepersona short="BARD.">Bardolph</scenepersona>
-        <scenepersona short="PAGE.">Page</scenepersona>
         <scenepersona short="CH. JUST.">Lord Chief Justice</scenepersona>
         <scenepersona short="P. JOHN.">Prince John</scenepersona>
+        <scenepersona short="PAGE.">Page</scenepersona>
+        <scenepersona short="1. STREWER.">First Strewer</scenepersona>
+        <scenepersona short="2. STREWER.">Second Strewer</scenepersona>
+        <scenepersona short="3. STREWER.">Third Strewer</scenepersona>
+        <scenepersona short="OFFICERS.">Officers</scenepersona>
       </scenepersonae>
       <stage sgn="2163.02" sn="0.01">
         <dir>Enter Strewers of Rushes.</dir>
@@ -6420,7 +6438,10 @@
         <action type="sound">
 	</action>
         <action type="enter">
-          <actor>K. HEN.</actor>
+          <actor alias="PRINCE.">K. HEN.</actor>
+        </action>
+        <action type="exit">
+          <actor alias="PRINCE.">K. HEN.</actor>
         </action>
         <action type="enter">
           <actor>FAL.</actor>
@@ -6500,6 +6521,8 @@
       </sp>
       <stage sgn="2189.01" sn="26.01">
         <dir>Shouts within. The trumpets sound.</dir>
+        <action type="speak" offstage="true">
+	</action>
         <action type="sound">
 	</action>
       </stage>
@@ -6607,7 +6630,7 @@
         <action type="enter">
           <actor>CH. JUST.</actor>
           <actor>P. JOHN.</actor>
-          <actor>Officers</actor>
+          <actor>OFFICERS.</actor>
         </action>
       </stage>
       <sp>
@@ -6636,7 +6659,7 @@
           <actor>PIST.</actor>
           <actor>BARD.</actor>
           <actor>PAGE.</actor>
-          <actor>Officers</actor>
+          <actor>OFFICERS.</actor>
         </action>
       </stage>
       <sp>

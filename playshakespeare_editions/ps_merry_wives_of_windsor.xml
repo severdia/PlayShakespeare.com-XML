@@ -12,7 +12,7 @@
     <title type="translated" xml:lang="nl">De vrolijke vrouwtjes van Windsor</title>
     <title type="translated" xml:lang="fr">Les Joyeuses Commères de Windsor</title>
     <title type="translated" xml:lang="de">Die lustigen Weiber von Windsor</title>
-    <title type="translated" xml:lang="el">Ο Έμπορος της Βενετίας</title>
+    <title type="translated" xml:lang="el">Οι εύθυμες κυράδες του Ουίνδσορ</title>
     <title type="translated" xml:lang="hi">विंडसर की मस्त पत्नियाँ</title>
     <title type="translated" xml:lang="hu">A windsori víg nők</title>
     <title type="translated" xml:lang="it">Le allegre comari di Windsor</title>
@@ -20,7 +20,7 @@
     <title type="translated" xml:lang="lv">Jautrās vindzorietes</title>
     <title type="translated" xml:lang="pt">As alegres matronas de Windsor</title>
     <title type="translated" xml:lang="sr">Vesele žene vindzorske</title>
-    <title type="translated" xml:lang="sk">Vesel&#233; paničky Windsorsk&#233;</title>
+    <title type="translated" xml:lang="sk">Vesel&#233; panie z Windsoru</title>
     <title type="translated" xml:lang="sw">Wake Wenye Furaha wa Windsor</title>
     <title type="translated" xml:lang="es">Las alegres comadres de Windsor</title>
     <title type="translated" xml:lang="uk">Віндзорські пустунки</title>
@@ -33,13 +33,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="The Merry Wives of Windsor">
@@ -129,7 +129,7 @@
     </castItem>
     <castItem gender="female" id="d64a8f34-5b9b-40d2-a4e5-de00c826f4eb">
       <role short="QUICK.">Mistress Quickly</role>
-      <roleDesc>Mistress Nell Quickly is Dr. Caius&#8217;s housekeeper, a foolish woman with a poor command of language, mixing up her English words and unable to identify Latin as a foreign language as opposed to dirty English.</roleDesc>
+      <roleDesc>Mistress Quickly is Dr. Caius&#8217;s housekeeper, a foolish woman with a poor command of language, mixing up her English words and unable to identify Latin as a foreign language as opposed to dirty English.</roleDesc>
     </castItem>
     <castItem gender="female" id="3c1d5344-f07d-4a98-8ee7-b9bd50eae36f">
       <role short="MRS. FORD.">Mistress Alice Ford</role>
@@ -189,17 +189,17 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Windsor. A street in front of Page&#8217;s house.</scenelocation>
       <scenepersonae>
+        <scenepersona short="FAL.">Falstaff</scenepersona>
+        <scenepersona short="MRS. FORD.">Mistress Ford</scenepersona>
+        <scenepersona short="MRS. PAGE.">Mistress Margaret Page</scenepersona>
         <scenepersona short="SHAL.">Justice Shallow</scenepersona>
         <scenepersona short="SLEN.">Slender</scenepersona>
         <scenepersona short="EVANS.">Sir Hugh Evans</scenepersona>
         <scenepersona short="PAGE.">Page</scenepersona>
-        <scenepersona short="FAL.">Falstaff</scenepersona>
         <scenepersona short="BARD.">Bardolph</scenepersona>
         <scenepersona short="NYM.">Nym</scenepersona>
         <scenepersona short="PIST.">Pistol</scenepersona>
         <scenepersona short="ANNE.">Anne Page</scenepersona>
-        <scenepersona short="MRS. FORD.">Mistress Ford</scenepersona>
-        <scenepersona short="MRS. PAGE.">Mistress Margaret Page</scenepersona>
         <scenepersona short="SIM.">Simple</scenepersona>
       </scenepersonae>
       <scenedialect>
@@ -320,7 +320,7 @@
         <stage sgn="26.01" sn="26.01">
           <dir>Knocks.</dir>
           <action type="action">
-            <actor>PAGE.</actor>
+            <actor>EVANS.</actor>
           </action>
         </stage>
         <l gn="27" n="27" form="prose">What ho! Got <foreign xml:lang="cy">pless</foreign> your house here!</l>
@@ -1167,9 +1167,9 @@
       <scenepersonae>
         <scenepersona short="QUICK.">Mistress Quickly</scenepersona>
         <scenepersona short="SIM.">Simple</scenepersona>
-        <scenepersona short="RUG.">John Rugby</scenepersona>
         <scenepersona short="CAIUS.">Doctor Caius</scenepersona>
         <scenepersona short="FENT.">Fenton</scenepersona>
+        <scenepersona short="RUG.">John Rugby</scenepersona>
       </scenepersonae>
       <stage sgn="205.02" sn="0.01">
         <dir>Enter Mistress Quickly, Simple.</dir>
@@ -2043,11 +2043,11 @@
       <scenelocation>A room in the Garter Inn.</scenelocation>
       <scenepersonae>
         <scenepersona short="FAL.">Falstaff</scenepersona>
+        <scenepersona short="FORD." alias="BRO.">Ford</scenepersona>
         <scenepersona short="PIST.">Pistol</scenepersona>
-        <scenepersona short="ROB.">Robin</scenepersona>
         <scenepersona short="QUICK.">Mistress Quickly</scenepersona>
         <scenepersona short="BARD.">Bardolph</scenepersona>
-        <scenepersona short="FORD." alias="BRO.">Ford</scenepersona>
+        <scenepersona short="ROB.">Robin</scenepersona>
       </scenepersonae>
       <stage sgn="365.02" sn="0.01">
         <dir>Enter Falstaff, Pistol.</dir>
@@ -2478,11 +2478,11 @@
       <scenelocation>A field near Windsor.</scenelocation>
       <scenepersonae>
         <scenepersona short="CAIUS.">Caius</scenepersona>
-        <scenepersona short="RUG.">Rugby</scenepersona>
         <scenepersona short="PAGE.">Page</scenepersona>
         <scenepersona short="SHAL.">Shallow</scenepersona>
         <scenepersona short="SLEN.">Slender</scenepersona>
         <scenepersona short="HOST.">Host</scenepersona>
+        <scenepersona short="RUG.">Rugby</scenepersona>
       </scenepersonae>
       <stage sgn="457.02" sn="0.01">
         <dir>Enter Caius, Rugby.</dir>
@@ -2644,6 +2644,9 @@
         <dir>Aside to them.</dir>
         <action type="aside">
           <actor>HOST.</actor>
+          <recipient>PAGE.</recipient>
+          <recipient>SHAL.</recipient>
+          <recipient>SLEN.</recipient>
         </action>
       </stage>
       <sp>
@@ -3059,7 +3062,6 @@
       <scenelocation>Windsor. A street.</scenelocation>
       <scenepersonae>
         <scenepersona short="MRS. PAGE.">Mistress Margaret Page</scenepersona>
-        <scenepersona short="ROB.">Robin</scenepersona>
         <scenepersona short="FORD.">Ford</scenepersona>
         <scenepersona short="PAGE.">Page</scenepersona>
         <scenepersona short="SHAL.">Shallow</scenepersona>
@@ -3067,6 +3069,7 @@
         <scenepersona short="HOST.">Host</scenepersona>
         <scenepersona short="EVANS.">Evans</scenepersona>
         <scenepersona short="CAIUS.">Caius</scenepersona>
+        <scenepersona short="ROB.">Robin</scenepersona>
         <scenepersona short="RUG.">Rugby</scenepersona>
       </scenepersonae>
       <scenedialect>
@@ -3153,7 +3156,7 @@
         <l gn="577" n="15" form="prose">Has Page any brains? Hath he any eyes? Hath he any thinking? Sure they sleep, he hath no use of them. Why, this boy will carry a letter twenty mile, as easy as a cannon will shoot point-blank twelve score. He pieces out his wive&#8217;s inclination; he gives her folly motion and advantage; and now she&#8217;s going to my wife, and Falstaff&#8217;s boy with her. A man may hear this show&#8217;r sing in the wind. And Falstaff&#8217;s boy with her! Good plots, they are laid, and our revolted wives share damnation together. Well, I will take him, then torture my wife, pluck the borrow&#8217;d veil of modesty from the so-seeming Mistress Page, divulge Page himself for a secure and willful Actaeon; and to these violent proceedings all my neighbors shall cry aim.</l>
         <stage sgn="577.01" sn="15.01">
           <dir>Clock heard.</dir>
-          <action type="action">
+          <action type="sound">
 	</action>
         </stage>
         <l gn="578" n="16" form="prose">The clock gives me my cue, and my assurance bids me search&#8212;there I shall find Falstaff. I shall be rather prais&#8217;d for this than mock&#8217;d; for it is as positive as the earth is firm that Falstaff is there. I will go.</l>
@@ -3275,14 +3278,14 @@
       <scenepersonae>
         <scenepersona short="MRS. FORD.">Mistress Ford</scenepersona>
         <scenepersona short="MRS. PAGE.">Mistress Margaret Page</scenepersona>
-        <scenepersona short="1. SERV.">First Servant</scenepersona>
-        <scenepersona short="2. SERV.">Second Servant</scenepersona>
-        <scenepersona short="ROB.">Robin</scenepersona>
         <scenepersona short="FAL.">Falstaff</scenepersona>
         <scenepersona short="FORD.">Ford</scenepersona>
         <scenepersona short="PAGE.">Page</scenepersona>
         <scenepersona short="CAIUS.">Caius</scenepersona>
         <scenepersona short="EVANS.">Evans</scenepersona>
+        <scenepersona short="1. SERV.">First Servant</scenepersona>
+        <scenepersona short="2. SERV.">Second Servant</scenepersona>
+        <scenepersona short="ROB.">Robin</scenepersona>
       </scenepersonae>
       <scenedialect>
         <dialect short="cy">Welsh</dialect>
@@ -3840,13 +3843,13 @@
       <scenetitle>Scene 4</scenetitle>
       <scenelocation>A room in Page&#8217;s house.</scenelocation>
       <scenepersonae>
+        <scenepersona short="MRS. PAGE.">Mistress Margaret Page</scenepersona>
         <scenepersona short="FENT.">Fenton</scenepersona>
         <scenepersona short="ANNE.">Anne Page</scenepersona>
         <scenepersona short="SHAL.">Shallow</scenepersona>
         <scenepersona short="SLEN.">Slender</scenepersona>
         <scenepersona short="QUICK.">Mistress Quickly</scenepersona>
         <scenepersona short="PAGE.">Page</scenepersona>
-        <scenepersona short="MRS. PAGE.">Mistress Margaret Page</scenepersona>
       </scenepersonae>
       <stage sgn="693.02" sn="0.01">
         <dir>Enter Fenton, Anne Page.</dir>
@@ -4133,9 +4136,9 @@
       <scenelocation>A room in the Garter Inn.</scenelocation>
       <scenepersonae>
         <scenepersona short="FAL.">Falstaff</scenepersona>
+        <scenepersona short="FORD." alias="BRO.">Ford</scenepersona>
         <scenepersona short="BARD.">Bardolph</scenepersona>
         <scenepersona short="QUICK.">Mistress Quickly</scenepersona>
-        <scenepersona short="FORD." alias="BRO.">Ford</scenepersona>
       </scenepersonae>
       <stage sgn="775.02" sn="0.01">
         <dir>Enter Falstaff.</dir>
@@ -4381,8 +4384,8 @@
       <scenepersonae>
         <scenepersona short="MRS. PAGE.">Mistress Margaret Page</scenepersona>
         <scenepersona short="QUICK.">Mistress Quickly</scenepersona>
-        <scenepersona short="WILL.">William</scenepersona>
         <scenepersona short="EVANS.">Evans</scenepersona>
+        <scenepersona short="WILL.">William</scenepersona>
       </scenepersonae>
       <scenedialect>
         <dialect short="cy">Welsh</dialect>
@@ -4626,13 +4629,13 @@
         <scenepersona short="FAL." alias="AUNT.">Falstaff</scenepersona>
         <scenepersona short="MRS. FORD.">Mistress Ford</scenepersona>
         <scenepersona short="MRS. PAGE.">Mistress Margaret Page</scenepersona>
-        <scenepersona short="1. SERV.">First Servant</scenepersona>
-        <scenepersona short="2. SERV.">Second Servant</scenepersona>
         <scenepersona short="FORD.">Ford</scenepersona>
         <scenepersona short="PAGE.">Page</scenepersona>
         <scenepersona short="CAIUS.">Caius</scenepersona>
         <scenepersona short="EVANS.">Evans</scenepersona>
         <scenepersona short="SHAL.">Shallow</scenepersona>
+        <scenepersona short="1. SERV.">First Servant</scenepersona>
+        <scenepersona short="2. SERV.">Second Servant</scenepersona>
       </scenepersonae>
       <scenedialect>
         <dialect short="cy">Welsh</dialect>
@@ -5038,7 +5041,7 @@
         <dir>Ford beats him, and he runs away.</dir>
         <action type="action">
           <actor>FORD.</actor>
-          <actor alias="AUNT.">FAL.</actor>
+          <recipient alias="AUNT.">FAL.</recipient>
         </action>
         <action type="exit">
           <actor alias="AUNT.">FAL.</actor>
@@ -5166,10 +5169,10 @@
       <scenetitle>Scene 4</scenetitle>
       <scenelocation>A room in Ford&#8217;s house.</scenelocation>
       <scenepersonae>
-        <scenepersona short="PAGE.">Page</scenepersona>
         <scenepersona short="FORD.">Ford</scenepersona>
         <scenepersona short="MRS. PAGE.">Mistress Margaret Page</scenepersona>
         <scenepersona short="MRS. FORD.">Mistress Ford</scenepersona>
+        <scenepersona short="PAGE.">Page</scenepersona>
         <scenepersona short="EVANS.">Evans</scenepersona>
       </scenepersonae>
       <scenedialect>
@@ -5379,9 +5382,9 @@
       <scenetitle>Scene 5</scenetitle>
       <scenelocation>A room in the Garter Inn.</scenelocation>
       <scenepersonae>
+        <scenepersona short="FAL.">Falstaff</scenepersona>
         <scenepersona short="HOST.">Host</scenepersona>
         <scenepersona short="SIM.">Simple</scenepersona>
-        <scenepersona short="FAL.">Falstaff</scenepersona>
         <scenepersona short="BARD.">Bardolph</scenepersona>
         <scenepersona short="EVANS.">Evans</scenepersona>
         <scenepersona short="CAIUS.">Caius</scenepersona>
@@ -5433,7 +5436,7 @@
       </sp>
       <stage sgn="1059.01" sn="7.01">
         <dir>Enter Falstaff.</dir>
-        <action type="enter">
+        <action type="action">
           <actor>FAL.</actor>
         </action>
       </stage>
@@ -5758,8 +5761,8 @@
       <scenelocation>A room in the Garter Inn.</scenelocation>
       <scenepersonae>
         <scenepersona short="FAL.">Falstaff</scenepersona>
-        <scenepersona short="QUICK.">Mistress Quickly</scenepersona>
         <scenepersona short="FORD." alias="BRO.">Ford</scenepersona>
+        <scenepersona short="QUICK.">Mistress Quickly</scenepersona>
       </scenepersonae>
       <stage sgn="1152.02" sn="0.01">
         <dir>Enter Falstaff, Mistress Quickly.</dir>
@@ -5965,6 +5968,7 @@
         <scenepersona short="FAL.">Falstaff</scenepersona>
         <scenepersona short="MRS. PAGE.">Mistress Margaret Page</scenepersona>
         <scenepersona short="MRS. FORD.">Mistress Ford</scenepersona>
+        <scenepersona short="FORD.">Ford</scenepersona>
         <scenepersona short="EVANS.">Evans</scenepersona>
         <scenepersona short="PIST.">Pistol</scenepersona>
         <scenepersona short="QUICK.">Mistress Quickly</scenepersona>
@@ -5972,11 +5976,10 @@
         <scenepersona short="SLEN.">Slender</scenepersona>
         <scenepersona short="FENT.">Fenton</scenepersona>
         <scenepersona short="PAGE.">Page</scenepersona>
-        <scenepersona short="FORD.">Ford</scenepersona>
+        <scenepersona short="ANNE.">Anne Page</scenepersona>
         <scenepersona short="CHILD. WIND.">Children of Windsor</scenepersona>
         <scenepersona short="BOY.">Boy</scenepersona>
         <scenepersona short="POST. BOY">Postmaster&#8217;s Boy</scenepersona>
-        <scenepersona short="ANNE.">Anne Page</scenepersona>
       </scenepersonae>
       <scenedialect>
         <dialect short="cy">Welsh</dialect>
@@ -6171,7 +6174,8 @@
       <stage sgn="1237.01" sn="62.01">
         <dir>They put the tapers to his fingers, and he starts.</dir>
         <action type="action">
-          <actor>FAL.</actor>
+          <actor>CHILD. WIND.</actor>
+          <recipient>FAL.</recipient>
         </action>
       </stage>
       <sp>
@@ -6183,12 +6187,15 @@
         <l gn="1239" n="64" form="verse">Corrupt, corrupt, and tainted in desire!</l>
         <l gn="1240" n="65" form="verse">About him, fairies, sing a scornful rhyme,</l>
         <l gn="1241" n="66" form="verse">And as you trip, still pinch him to your time.</l>
-        <stage sgn="1241.01" sn="66.01">
-          <dir>The Song.</dir>
-          <action type="song">
-            <actor>QUICK.</actor>
-          </action>
-        </stage>
+      </sp>
+      <stage sgn="1241.01" sn="66.01">
+        <dir>The Song.</dir>
+        <action type="song">
+          <actor>CHILD. WIND.</actor>
+        </action>
+      </stage>
+      <sp>
+        <speaker long="Children of Windsor">CHILD. WIND.</speaker>
         <l gn="1242" n="67" form="lyric" rend="indent(1)">Fie on sinful fantasy!</l>
         <l gn="1243" n="68" form="lyric" rend="indent(1)">Fie on lust and luxury!</l>
         <l gn="1244" n="69" form="lyric" rend="indent(1)">Lust is but a bloody fire,</l>
@@ -6227,6 +6234,8 @@
 	</action>
         <action type="exit">
           <actor>CHILD. WIND.</actor>
+          <actor>PIST.</actor>
+          <actor>QUICK.</actor>
         </action>
         <action type="action">
           <actor>FAL.</actor>
@@ -6506,8 +6515,6 @@
         <action type="exit">
           <actor>FAL.</actor>
           <actor>EVANS.</actor>
-          <actor>PIST.</actor>
-          <actor>QUICK.</actor>
           <actor>PAGE.</actor>
           <actor>FORD.</actor>
           <actor>MRS. PAGE.</actor>

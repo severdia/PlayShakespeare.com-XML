@@ -7,7 +7,7 @@
     <title type="abbr">1H4</title>
     <title type="translated" xml:lang="ar">هنري الرابع، الجزء 1</title>
     <title type="translated" xml:lang="zh">亨利四世：第一部</title>
-    <title type="translated" xml:lang="cs">Prvni dil Krále Jindricha Ctvrt&#233;ho</title>
+    <title type="translated" xml:lang="cs">První díl krále Jindřicha Čtvrt&#233;ho</title>
     <title type="translated" xml:lang="da">Henrik IV, del 1</title>
     <title type="translated" xml:lang="nl">Hendrik IV, Deel 1</title>
     <title type="translated" xml:lang="fr">Henri IV (première partie)</title>
@@ -20,7 +20,7 @@
     <title type="translated" xml:lang="lv">Henrijs IV, 1.daļa</title>
     <title type="translated" xml:lang="pt">Henrique IV, Parte 1</title>
     <title type="translated" xml:lang="sr">Henri Četvrti, Deo 1</title>
-    <title type="translated" xml:lang="sk">Prvni dil Krále Jindricha Ctvrt&#233;ho</title>
+    <title type="translated" xml:lang="sk">Henrich IV., 1. časť</title>
     <title type="translated" xml:lang="sw">Henry wa 4, Sehemu ya 1</title>
     <title type="translated" xml:lang="es">Enrique IV Parte 1</title>
     <title type="translated" xml:lang="uk">Генріх IV, частина 1</title>
@@ -33,13 +33,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="Henry IV, Part 1">
@@ -210,9 +210,9 @@
       <scenelocation>London. The palace.</scenelocation>
       <scenepersonae>
         <scenepersona short="KING.">King Henry IV</scenepersona>
-        <scenepersona short="LAN.">Prince John of Lancaster</scenepersona>
         <scenepersona short="WEST.">Earl of Westmorland</scenepersona>
         <scenepersona short="BLUNT.">Sir Walter Blunt</scenepersona>
+        <scenepersona short="LAN.">Prince John of Lancaster</scenepersona>
       </scenepersonae>
       <stage sgn="0.01" sn="0.01">
         <dir>Enter the King Henry, Lord John of Lancaster, Earl of Westmorland, Sir Walter Blunt, with others.</dir>
@@ -687,10 +687,10 @@
       <scenelocation>London. The palace.</scenelocation>
       <scenepersonae>
         <scenepersona short="KING.">King Henry IV</scenepersona>
-        <scenepersona short="NORTH.">Northumberland</scenepersona>
-        <scenepersona short="WOR.">Worcester</scenepersona>
         <scenepersona short="HOT.">Hotspur</scenepersona>
+        <scenepersona short="WOR.">Worcester</scenepersona>
         <scenepersona short="BLUNT.">Sir Walter Blunt</scenepersona>
+        <scenepersona short="NORTH.">Northumberland</scenepersona>
       </scenepersonae>
       <stage sgn="193.02" sn="0.01">
         <dir>Enter the King, Northumberland, Worcester, Hotspur, Sir Walter Blunt, with others.</dir>
@@ -1219,9 +1219,9 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Rochester. An inn yard.</scenelocation>
       <scenepersonae>
+        <scenepersona short="GADS.">Gadshill</scenepersona>
         <scenepersona short="1. CAR.">First Carrier</scenepersona>
         <scenepersona short="2. CAR.">Second Carrier</scenepersona>
-        <scenepersona short="GADS.">Gadshill</scenepersona>
         <scenepersona short="CHAM.">Chamberlain</scenepersona>
         <scenepersona short="OST.">Ostler</scenepersona>
       </scenepersonae>
@@ -1403,13 +1403,13 @@
       <scenelocation>A highway near Gadshill.</scenelocation>
       <scenepersonae>
         <scenepersona short="PRINCE.">Prince Henry</scenepersona>
-        <scenepersona short="PETO.">Peto</scenepersona>
+        <scenepersona short="FAL.">Falstaff</scenepersona>
         <scenepersona short="BARD.">Bardolph</scenepersona>
         <scenepersona short="POINS.">Poins</scenepersona>
-        <scenepersona short="FAL.">Falstaff</scenepersona>
         <scenepersona short="GADS.">Gadshill</scenepersona>
-        <scenepersona short="TRAVELERS.">Travelers</scenepersona>
-        <scenepersona short="THIEVES.">Thieves</scenepersona>
+        <scenepersona short="PETO.">Peto</scenepersona>
+        <scenepersona short="1. TRAV.">First Traveler</scenepersona>
+        <scenepersona short="2. TRAV.">Second Traveler</scenepersona>
       </scenepersonae>
       <stage sgn="538.02" sn="0.01">
         <dir>Enter Prince, Peto, and Bardolph, with Poins following just behind.</dir>
@@ -1693,6 +1693,15 @@
         <speaker long="Edward Poins">POINS.</speaker>
         <l gn="580" n="42" form="prose">Stand close, I hear them coming.</l>
       </sp>
+      <stage sgn="580.01" sn="42.01">
+        <dir>Enter the Thieves again.</dir>
+        <action type="enter">
+          <actor>FAL.</actor>
+          <actor>GADS.</actor>
+          <actor>PETO.</actor>
+          <actor>BARD.</actor>
+        </action>
+      </stage>
       <sp>
         <speaker long="Sir John Falstaff">FAL.</speaker>
         <l gn="581" n="43" form="prose">Come, my masters, let us share, and then to horse before day. And the Prince and Poins be not two arrant cowards, there&#8217;s no equity stirring.</l>
@@ -1953,12 +1962,12 @@
       <scenelocation>Eastcheap. The Boar&#8217;s Head Tavern.</scenelocation>
       <scenepersonae>
         <scenepersona short="PRINCE.">Prince Henry</scenepersona>
-        <scenepersona short="POINS.">Poins</scenepersona>
-        <scenepersona short="FRAN.">Francis</scenepersona>
-        <scenepersona short="VINT.">Vintner</scenepersona>
         <scenepersona short="FAL.">Falstaff</scenepersona>
+        <scenepersona short="POINS.">Poins</scenepersona>
         <scenepersona short="GADS.">Gadshill</scenepersona>
         <scenepersona short="BARD.">Bardolph</scenepersona>
+        <scenepersona short="FRAN.">Francis</scenepersona>
+        <scenepersona short="VINT.">Vintner</scenepersona>
         <scenepersona short="PETO.">Peto</scenepersona>
         <scenepersona short="HOST.">Hostess</scenepersona>
         <scenepersona short="SHER.">Sheriff</scenepersona>
@@ -2807,9 +2816,8 @@
       </sp>
       <stage sgn="857.01" sn="174.01">
         <dir>A knocking heard.</dir>
-        <action type="action">
-          <actor>BARD.</actor>
-        </action>
+        <action type="sound">
+	</action>
       </stage>
       <stage sgn="857.02" sn="174.02">
         <dir>Exeunt Hostess, Francis, and Bardolph.</dir>
@@ -3033,9 +3041,9 @@
         <scenepersona short="WOR.">Worcester</scenepersona>
         <scenepersona short="MORT.">Lord Mortimer</scenepersona>
         <scenepersona short="GLEND.">Owen Glendower</scenepersona>
+        <scenepersona short="LADY P.">Lady Percy</scenepersona>
         <scenepersona short="L. MORT.">Lady Mortimer</scenepersona>
         <scenepersona short="WEL. LAD.">Welsh Ladies</scenepersona>
-        <scenepersona short="LADY P.">Lady Percy</scenepersona>
       </scenepersonae>
       <stage sgn="902.02" sn="0.01">
         <dir>Enter Hotspur, Worcester, Lord Mortimer, Owen Glendower.</dir>
@@ -3490,7 +3498,7 @@
       </sp>
       <stage sgn="1136.01" sn="228.01">
         <dir>The music plays.</dir>
-        <action type="song">
+        <action type="sound">
 	</action>
       </stage>
       <sp>
@@ -3607,15 +3615,15 @@
       <scenepersonae>
         <scenepersona short="KING.">King Henry IV</scenepersona>
         <scenepersona short="PRINCE.">Prince of Wales</scenepersona>
-        <scenepersona short="LORDS.">Lords</scenepersona>
         <scenepersona short="BLUNT.">Blunt</scenepersona>
+        <scenepersona short="LORDS.">Lords</scenepersona>
       </scenepersonae>
       <stage sgn="1166.02" sn="0.01">
         <dir>Enter the King, Prince of Wales, Lords, and others.</dir>
         <action type="enter">
           <actor>KING.</actor>
           <actor>PRINCE.</actor>
-          <actor>Lords</actor>
+          <actor>LORDS.</actor>
         </action>
       </stage>
       <sp>
@@ -3626,7 +3634,7 @@
         <stage sgn="1169.01" sn="3.01">
           <dir>Exeunt Lords.</dir>
           <action type="exit">
-            <actor>Lords</actor>
+            <actor>LORDS.</actor>
           </action>
         </stage>
         <l gn="1170" n="4" form="verse">I know not whether God will have it so</l>
@@ -3852,9 +3860,9 @@
       <scenelocation>Eastcheap. The Boar&#8217;s Head Tavern.</scenelocation>
       <scenepersonae>
         <scenepersona short="FAL.">Falstaff</scenepersona>
+        <scenepersona short="PRINCE.">Prince Henry</scenepersona>
         <scenepersona short="BARD.">Bardolph</scenepersona>
         <scenepersona short="HOST.">Hostess</scenepersona>
-        <scenepersona short="PRINCE.">Prince Henry</scenepersona>
         <scenepersona short="PETO.">Peto</scenepersona>
       </scenepersonae>
       <stage sgn="1347.02" sn="0.01">
@@ -4218,8 +4226,8 @@
         <scenepersona short="HOT.">Hotspur</scenepersona>
         <scenepersona short="WOR.">Worcester</scenepersona>
         <scenepersona short="DOUG.">Douglas</scenepersona>
-        <scenepersona short="1. MESS.">First Messenger</scenepersona>
         <scenepersona short="VER.">Sir Richard Vernon</scenepersona>
+        <scenepersona short="1. MESS.">First Messenger</scenepersona>
       </scenepersonae>
       <stage sgn="1431.02" sn="0.01">
         <dir>Enter Hotspur, Worcester, and Douglas.</dir>
@@ -4499,12 +4507,12 @@
       <scenelocation>A public road near Coventry.</scenelocation>
       <scenepersonae>
         <scenepersona short="FAL.">Falstaff</scenepersona>
-        <scenepersona short="BARD.">Bardolph</scenepersona>
         <scenepersona short="PRINCE.">Prince Henry</scenepersona>
+        <scenepersona short="BARD.">Bardolph</scenepersona>
         <scenepersona short="WEST.">Earl of Westmorland</scenepersona>
       </scenepersonae>
       <stage sgn="1574.02" sn="0.01">
-        <dir>Enter Falstaff, Bardolph.</dir>
+        <dir>Enter Falstaff and Bardolph.</dir>
         <action type="enter">
           <actor>FAL.</actor>
           <actor>BARD.</actor>
@@ -4969,11 +4977,11 @@
       <scenepersonae>
         <scenepersona short="KING.">King Henry IV</scenepersona>
         <scenepersona short="PRINCE.">Prince of Wales</scenepersona>
-        <scenepersona short="LAN.">Prince John of Lancaster</scenepersona>
-        <scenepersona short="BLUNT.">Sir Walter Blunt</scenepersona>
         <scenepersona short="FAL.">Falstaff</scenepersona>
+        <scenepersona short="BLUNT.">Sir Walter Blunt</scenepersona>
         <scenepersona short="WOR.">Worcester</scenepersona>
         <scenepersona short="VER.">Sir Richard Vernon</scenepersona>
+        <scenepersona short="LAN.">Prince John of Lancaster</scenepersona>
       </scenepersonae>
       <stage sgn="1760.02" sn="0.01">
         <dir>Enter the King, Prince of Wales, Lord John of Lancaster, Sir Walter Blunt, Falstaff.</dir>
@@ -5209,9 +5217,9 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>The rebel camp.</scenelocation>
       <scenepersonae>
+        <scenepersona short="HOT.">Henry Percy</scenepersona>
         <scenepersona short="WOR.">Worcester</scenepersona>
         <scenepersona short="VER.">Sir Richard Vernon</scenepersona>
-        <scenepersona short="HOT.">Henry Percy</scenepersona>
         <scenepersona short="DOUG.">Douglas</scenepersona>
         <scenepersona short="2. MESS.">Second Messenger</scenepersona>
         <scenepersona short="3. MESS.">Third Messenger</scenepersona>
@@ -5442,17 +5450,20 @@
       <scenelocation>The plain between the camps.</scenelocation>
       <scenepersonae>
         <scenepersona short="KING.">King Henry IV</scenepersona>
-        <scenepersona short="DOUG.">Douglas</scenepersona>
-        <scenepersona short="BLUNT.">Sir Walter Blunt</scenepersona>
         <scenepersona short="HOT.">Hotspur</scenepersona>
         <scenepersona short="FAL.">Falstaff</scenepersona>
         <scenepersona short="PRINCE.">Prince Henry</scenepersona>
+        <scenepersona short="DOUG.">Douglas</scenepersona>
+        <scenepersona short="BLUNT.">Sir Walter Blunt</scenepersona>
       </scenepersonae>
       <stage sgn="1988.02" sn="0.01">
         <dir>The trumpets sound. The King enters with his power and passes over.</dir>
         <action type="sound">
 	</action>
         <action type="enter">
+          <actor>KING.</actor>
+        </action>
+        <action type="exit">
           <actor>KING.</actor>
         </action>
       </stage>
@@ -5559,7 +5570,6 @@
       <stage sgn="2019.01" sn="29.01">
         <dir>Exeunt.</dir>
         <action type="exit">
-          <actor>KING.</actor>
           <actor>DOUG.</actor>
           <actor>HOT.</actor>
         </action>
@@ -5647,11 +5657,11 @@
       <scenepersonae>
         <scenepersona short="KING.">King Henry IV</scenepersona>
         <scenepersona short="PRINCE.">Henry, Prince of Wales</scenepersona>
-        <scenepersona short="LAN.">Prince John of Lancaster</scenepersona>
-        <scenepersona short="WEST.">Earl of Westmorland</scenepersona>
-        <scenepersona short="DOUG.">Douglas</scenepersona>
         <scenepersona short="HOT.">Hotspur</scenepersona>
         <scenepersona short="FAL.">Falstaff</scenepersona>
+        <scenepersona short="WEST.">Earl of Westmorland</scenepersona>
+        <scenepersona short="DOUG.">Douglas</scenepersona>
+        <scenepersona short="LAN.">Prince John of Lancaster</scenepersona>
       </scenepersonae>
       <stage sgn="2031.02" sn="0.01">
         <dir>Alarm. Excursions. Enter the King, the Prince wounded, Lord John of Lancaster, Earl of Westmorland.</dir>
@@ -6085,10 +6095,10 @@
       <scenepersonae>
         <scenepersona short="KING.">King Henry IV</scenepersona>
         <scenepersona short="PRINCE.">Prince of Wales</scenepersona>
-        <scenepersona short="LAN.">Prince John of Lancaster</scenepersona>
         <scenepersona short="WEST.">Earl of Westmorland</scenepersona>
         <scenepersona short="WOR.">Worcester</scenepersona>
         <scenepersona short="VER.">Sir Richard Vernon</scenepersona>
+        <scenepersona short="LAN.">Prince John of Lancaster</scenepersona>
       </scenepersonae>
       <stage sgn="2166.02" sn="0.01">
         <dir>The trumpets sound. Enter the King, Prince of Wales, Lord John of Lancaster, Earl of Westmorland, with Worcester and Vernon as prisoners.</dir>

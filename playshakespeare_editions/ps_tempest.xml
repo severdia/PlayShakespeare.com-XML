@@ -33,13 +33,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="The Tempest">
@@ -128,11 +128,15 @@
     <castItem gender="male" id="4c26534c-6733-4990-8c25-3a03f0fc1f61">
       <role short="SHAPES.">Shapes</role>
     </castItem>
-    <castItem gender="male" id="bd7d55f8-f4dc-49ab-b39d-e5af903ad5e5">
+    <castItem gender="female" id="bd7d55f8-f4dc-49ab-b39d-e5af903ad5e5">
       <role short="NYMPHS.">Nymphs</role>
     </castItem>
     <castItem gender="male" id="1e900c07-58ae-450b-8297-b2cf72430868">
       <role short="REAPERS.">Reapers</role>
+    </castItem>
+    <castItem gender="male" id="24da541a-02d6-4d08-9332-cacc8693f00e">
+      <role short="SPIRITS.">Spirits</role>
+      <roleDesc>Spirits are Prospero&#8217;s servants, who take the shape of hunting dogs to chase Caliban, Stephano and Trinculo.</roleDesc>
     </castItem>
   </castList>
   <act num="1">
@@ -141,14 +145,14 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>On a ship at sea.</scenelocation>
       <scenepersonae>
-        <scenepersona short="MAST.">Ship-Master</scenepersona>
         <scenepersona short="BOATS.">Boatswain</scenepersona>
-        <scenepersona short="MARINERS.">Mariners</scenepersona>
         <scenepersona short="ALON.">Alonso</scenepersona>
         <scenepersona short="SEB.">Sebastian</scenepersona>
         <scenepersona short="ANT.">Antonio</scenepersona>
         <scenepersona short="FER.">Ferdinand</scenepersona>
         <scenepersona short="GON.">Gonzalo</scenepersona>
+        <scenepersona short="MAST.">Ship-Master</scenepersona>
+        <scenepersona short="MARINERS.">Mariners</scenepersona>
       </scenepersonae>
       <stage sgn="0.01" sn="0.01">
         <dir>A tempestuous noise of thunder and lightning heard.</dir>
@@ -384,7 +388,7 @@
     </scene>
     <scene actnum="1" num="2">
       <scenetitle>Scene 2</scenetitle>
-      <scenelocation>The island. Before Prospero&#8217;s cell.</scenelocation>
+      <scenelocation>Before Prospero&#8217;s cell.</scenelocation>
       <scenepersonae>
         <scenepersona short="PROS.">Prospero</scenepersona>
         <scenepersona short="MIR.">Miranda</scenepersona>
@@ -1237,7 +1241,7 @@
         <l gn="489" n="387" form="lyric" rend="indent(1)">The strain of strutting chanticleer:</l>
         <stage sgn="489.01" sn="387.01">
           <dir>Cry within.</dir>
-          <action type="sound">
+          <action type="speak" offstage="true">
 	</action>
         </stage>
         <l gn="490" n="388" form="lyric" rend="indent(1)">Cock-a-diddle-dow.</l>
@@ -1601,9 +1605,9 @@
         <scenepersona short="SEB.">Sebastian</scenepersona>
         <scenepersona short="ANT.">Antonio</scenepersona>
         <scenepersona short="GON.">Gonzalo</scenepersona>
+        <scenepersona short="ARI.">Ariel</scenepersona>
         <scenepersona short="ADR.">Adrian</scenepersona>
         <scenepersona short="FRAN.">Francisco</scenepersona>
-        <scenepersona short="ARI.">Ariel</scenepersona>
       </scenepersonae>
       <stage sgn="634.02" sn="0.01">
         <dir>Enter Alonso, Sebastian, Antonio, Gonzalo, Adrian, Francisco, and others.</dir>
@@ -2571,6 +2575,9 @@
         <action type="enter">
           <actor>STE.</actor>
         </action>
+        <action type="song">
+          <actor>STE.</actor>
+        </action>
       </stage>
       <sp>
         <speaker long="Stephano">STE.</speaker>
@@ -2816,7 +2823,7 @@
         <speaker long="Caliban">CAL.</speaker>
         <stage sgn="1059.01" sn="89.01">
           <dir>Sings drunkenly.</dir>
-          <action type="action">
+          <action type="song">
             <actor>CAL.</actor>
           </action>
         </stage>
@@ -2856,9 +2863,9 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Before Prospero&#8217;s cell.</scenelocation>
       <scenepersonae>
+        <scenepersona short="PROS.">Prospero</scenepersona>
         <scenepersona short="FER.">Ferdinand</scenepersona>
         <scenepersona short="MIR.">Miranda</scenepersona>
-        <scenepersona short="PROS.">Prospero</scenepersona>
       </scenepersonae>
       <stage sgn="1069.02" sn="0.01">
         <dir>Enter Ferdinand bearing a log.</dir>
@@ -3371,7 +3378,7 @@
       </sp>
       <stage sgn="1272.01" sn="85.01">
         <dir>Ariel plays the tune on a tabor and pipe.</dir>
-        <action type="song">
+        <action type="sound">
           <actor>ARI.</actor>
         </action>
       </stage>
@@ -3453,15 +3460,15 @@
       <scenetitle>Scene 3</scenetitle>
       <scenelocation>Another part of the island.</scenelocation>
       <scenepersonae>
+        <scenepersona short="PROS.">Prospero</scenepersona>
         <scenepersona short="ALON.">Alonso</scenepersona>
         <scenepersona short="SEB.">Sebastian</scenepersona>
         <scenepersona short="ANT.">Antonio</scenepersona>
         <scenepersona short="GON.">Gonzalo</scenepersona>
+        <scenepersona short="ARI.">Ariel</scenepersona>
         <scenepersona short="ADR.">Adrian</scenepersona>
         <scenepersona short="FRAN.">Francisco</scenepersona>
-        <scenepersona short="PROS.">Prospero</scenepersona>
         <scenepersona short="SHAPES.">Shapes</scenepersona>
-        <scenepersona short="ARI.">Ariel</scenepersona>
       </scenepersonae>
       <stage sgn="1294.02" sn="0.01">
         <dir>Enter Alonso, Sebastian, Antonio, Gonzalo, Adrian, Francisco, etc.</dir>
@@ -3543,7 +3550,7 @@
       </sp>
       <stage sgn="1315.01" sn="17.02">
         <dir>Solemn and strange music.</dir>
-        <action type="song">
+        <action type="sound">
 	</action>
       </stage>
       <stage sgn="1315.02" sn="17.03">
@@ -3563,13 +3570,13 @@
       <stage sgn="1317.01" sn="19.01">
         <dir>Enter several strange Shapes, bringing in a banquet; and dance about it with gentle actions of salutations; and inviting the King, etc., to eat, they depart.</dir>
         <action type="enter">
-          <actor>Shapes</actor>
+          <actor>SHAPES.</actor>
         </action>
         <action type="action">
-          <actor>Shapes</actor>
+          <actor>SHAPES.</actor>
         </action>
         <action type="exit">
-          <actor>Shapes</actor>
+          <actor>SHAPES.</actor>
         </action>
       </stage>
       <sp>
@@ -3726,10 +3733,10 @@
           <actor>ARI.</actor>
         </action>
         <action type="enter">
-          <actor>Shapes</actor>
+          <actor>SHAPES.</actor>
         </action>
         <action type="exit">
-          <actor>Shapes</actor>
+          <actor>SHAPES.</actor>
         </action>
       </stage>
       <sp>
@@ -3826,11 +3833,12 @@
         <scenepersona short="IRIS.">Iris</scenepersona>
         <scenepersona short="JUNO.">Juno</scenepersona>
         <scenepersona short="CER.">Ceres</scenepersona>
-        <scenepersona short="NYMPHS.">Nymphs</scenepersona>
-        <scenepersona short="REAPERS.">Reapers</scenepersona>
         <scenepersona short="CAL.">Caliban</scenepersona>
         <scenepersona short="STE.">Stephano</scenepersona>
         <scenepersona short="TRIN.">Trinculo</scenepersona>
+        <scenepersona short="NYMPHS.">Nymphs</scenepersona>
+        <scenepersona short="REAPERS.">Reapers</scenepersona>
+        <scenepersona short="SPIRITS.">Spirits</scenepersona>
       </scenepersonae>
       <stage sgn="1420.02" sn="0.01">
         <dir>Enter Prospero, Ferdinand, and Miranda.</dir>
@@ -3965,7 +3973,7 @@
       </sp>
       <stage sgn="1486.01" sn="59.01">
         <dir>Soft music.</dir>
-        <action type="song">
+        <action type="sound">
 	</action>
       </stage>
       <stage sgn="1486.02" sn="59.02">
@@ -4065,7 +4073,6 @@
       <stage sgn="1535.01" sn="105.01">
         <dir>They sing.</dir>
         <action type="song">
-          <actor>IRIS.</actor>
           <actor>CER.</actor>
           <actor>JUNO.</actor>
         </action>
@@ -4108,12 +4115,14 @@
       </sp>
       <stage sgn="1556.01" sn="124.01">
         <dir>Juno and Ceres whisper, and send Iris on employment.</dir>
-        <action type="action">
+        <action type="speak">
           <actor>CER.</actor>
           <actor>JUNO.</actor>
           <recipient>IRIS.</recipient>
         </action>
-        <action type="exit">
+        <action type="action">
+          <actor>CER.</actor>
+          <actor>JUNO.</actor>
           <recipient>IRIS.</recipient>
         </action>
       </stage>
@@ -4135,7 +4144,7 @@
         <stage sgn="1566.01" sn="133.01">
           <dir>Enter certain Nymphs.</dir>
           <action type="enter">
-            <actor>Nymphs</actor>
+            <actor>NYMPHS.</actor>
           </action>
         </stage>
         <l gn="1567" n="134" form="rhyme">You sunburn&#8217;d sicklemen, of August weary,</l>
@@ -4147,15 +4156,15 @@
       <stage sgn="1571.01" sn="138.01">
         <dir>Enter certain Reapers, properly habited: they join with the Nymphs in a graceful dance, towards the end whereof Prospero starts suddenly, and speaks; after which, to a strange, hollow, and confused noise, they heavily vanish.</dir>
         <action type="enter">
-          <actor>Reapers</actor>
+          <actor>REAPERS.</actor>
         </action>
-        <action type="action">
-          <actor>Reapers</actor>
-          <actor>Nymphs</actor>
+        <action type="dance">
+          <actor>REAPERS.</actor>
+          <actor>NYMPHS.</actor>
         </action>
         <action type="exit">
-          <actor>Reapers</actor>
-          <actor>Nymphs</actor>
+          <actor>REAPERS.</actor>
+          <actor>NYMPHS.</actor>
         </action>
       </stage>
       <sp>
@@ -4176,10 +4185,12 @@
             <actor>PROS.</actor>
             <recipient>CER.</recipient>
             <recipient>JUNO.</recipient>
+            <recipient>IRIS.</recipient>
           </action>
           <action type="exit">
-            <recipient>CER.</recipient>
-            <recipient>JUNO.</recipient>
+            <actor>CER.</actor>
+            <actor>JUNO.</actor>
+            <actor>IRIS.</actor>
           </action>
         </stage>
         <l gn="1576" n="142" form="verse" rend="indent(3)">Well done, avoid; no more.</l>
@@ -4460,12 +4471,12 @@
         <action type="sound">
 	</action>
         <action type="enter">
-          <actor>Spirits</actor>
+          <actor>SPIRITS.</actor>
         </action>
         <action type="action">
           <actor>ARI.</actor>
           <actor>PROS.</actor>
-          <actor>Spirits</actor>
+          <actor>SPIRITS.</actor>
         </action>
       </stage>
       <sp>
@@ -4482,7 +4493,7 @@
         <stage sgn="1678.01" sn="237.01">
           <dir>Caliban, Stephano, and Trinculo are driven out.</dir>
           <action type="exit">
-            <actor>Spirits</actor>
+            <actor>SPIRITS.</actor>
             <actor>CAL.</actor>
             <actor>STE.</actor>
             <actor>TRIN.</actor>
@@ -4526,15 +4537,15 @@
         <scenepersona short="GON.">Gonzalo</scenepersona>
         <scenepersona short="SEB.">Sebastian</scenepersona>
         <scenepersona short="ANT.">Antonio</scenepersona>
-        <scenepersona short="ADR.">Adrian</scenepersona>
-        <scenepersona short="FRAN.">Francisco</scenepersona>
         <scenepersona short="FER.">Ferdinand</scenepersona>
         <scenepersona short="MIR.">Miranda</scenepersona>
-        <scenepersona short="MAST.">Master of a Ship</scenepersona>
         <scenepersona short="BOATS.">Boatswain</scenepersona>
         <scenepersona short="CAL.">Caliban</scenepersona>
         <scenepersona short="STE.">Stephano</scenepersona>
         <scenepersona short="TRIN.">Trinculo</scenepersona>
+        <scenepersona short="ADR.">Adrian</scenepersona>
+        <scenepersona short="FRAN.">Francisco</scenepersona>
+        <scenepersona short="MAST.">Master of a Ship</scenepersona>
       </scenepersonae>
       <stage sgn="1688.02" sn="0.01">
         <dir>Enter Prospero in his magic robes, and Ariel.</dir>
@@ -4645,7 +4656,7 @@
         <l gn="1750" n="57" form="verse">I&#8217;ll drown my book.</l>
         <stage sgn="1750.01" sn="57.01">
           <dir>Solemn music.</dir>
-          <action type="song">
+          <action type="sound">
 	</action>
         </stage>
         <stage sgn="1750.02" sn="57.02">

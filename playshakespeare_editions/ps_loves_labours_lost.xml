@@ -20,7 +20,7 @@
     <title type="translated" xml:lang="lv">Veltas pūles mīlā</title>
     <title type="translated" xml:lang="pt">Canseiras de amor baldadas</title>
     <title type="translated" xml:lang="sr">Uzaludni ljubavni trud</title>
-    <title type="translated" xml:lang="sk">Marná lásky snaha</title>
+    <title type="translated" xml:lang="sk">Márna lásky snaha</title>
     <title type="translated" xml:lang="sw">Juhudi za Mapenzi Zilizopotea</title>
     <title type="translated" xml:lang="es">Trabajos de amor perdidos</title>
     <title type="translated" xml:lang="uk">Безплідні зусилля кохання</title>
@@ -33,13 +33,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="Love&#8217;s Labour&#8217;s Lost">
@@ -173,7 +173,7 @@
     <acttitle>Act 1</acttitle>
     <scene actnum="1" num="1">
       <scenetitle>Scene 1</scenetitle>
-      <scenelocation>The King of Navarre&#8217;s park. Spain.</scenelocation>
+      <scenelocation>The King of Navarre&#8217;s park.</scenelocation>
       <scenepersonae>
         <scenepersona short="KING.">King of Navarre</scenepersona>
         <scenepersona short="BER.">Berowne</scenepersona>
@@ -865,7 +865,7 @@
     </scene>
     <scene actnum="1" num="2">
       <scenetitle>Scene 2</scenetitle>
-      <scenelocation>The King of Navarre&#8217;s park. Spain.</scenelocation>
+      <scenelocation>The King of Navarre&#8217;s park.</scenelocation>
       <scenepersonae>
         <scenepersona short="ARM.">Armado</scenepersona>
         <scenepersona short="MOTH.">Moth</scenepersona>
@@ -1324,20 +1324,19 @@
     <acttitle>Act 2</acttitle>
     <scene actnum="2" num="1">
       <scenetitle>Scene 1</scenetitle>
-      <scenelocation>The King of Navarre&#8217;s park. Spain.</scenelocation>
+      <scenelocation>The King of Navarre&#8217;s park.</scenelocation>
       <scenepersonae>
         <scenepersona short="PRIN.">Princess of France</scenepersona>
         <scenepersona short="ROS.">Rosaline</scenepersona>
+        <scenepersona short="KING.">King of Navarre</scenepersona>
+        <scenepersona short="BER.">Berowne</scenepersona>
         <scenepersona short="MAR.">Maria</scenepersona>
         <scenepersona short="KATH.">Katherine</scenepersona>
-        <scenepersona short="1. FR. LORD.">First French Lord</scenepersona>
-        <scenepersona short="2. FR. LORD.">Second French Lord</scenepersona>
-        <scenepersona short="LORDS.">Lords</scenepersona>
         <scenepersona short="BOYET.">Boyet</scenepersona>
-        <scenepersona short="KING.">King of Navarre</scenepersona>
         <scenepersona short="LONG.">Longaville</scenepersona>
         <scenepersona short="DUM.">Dumaine</scenepersona>
-        <scenepersona short="BER.">Berowne</scenepersona>
+        <scenepersona short="1. FR. LORD.">First French Lord</scenepersona>
+        <scenepersona short="2. FR. LORD.">Second French Lord</scenepersona>
         <scenepersona short="ATTENDANTS.">Attendants</scenepersona>
       </scenepersonae>
       <stage sgn="343.02" sn="0.01">
@@ -1508,7 +1507,7 @@
             <actor>LONG.</actor>
             <actor>DUM.</actor>
             <actor>BER.</actor>
-            <actor>Attendants</actor>
+            <actor>ATTENDANTS.</actor>
           </action>
         </stage>
         <l gn="434" n="89" form="verse">Here comes Navarre.</l>
@@ -1732,7 +1731,7 @@
           <actor>KING.</actor>
           <actor>LONG.</actor>
           <actor>DUM.</actor>
-          <actor>Attendants</actor>
+          <actor>ATTENDANTS.</actor>
         </action>
       </stage>
       <sp>
@@ -1945,6 +1944,7 @@
         <dir>Offering to kiss her.</dir>
         <action type="action">
           <actor>BOYET.</actor>
+          <recipient>KATH.</recipient>
         </action>
       </stage>
       <sp>
@@ -2063,12 +2063,12 @@
     <acttitle>Act 3</acttitle>
     <scene actnum="3" num="1">
       <scenetitle>Scene 1</scenetitle>
-      <scenelocation>The King of Navarre&#8217;s park. Spain.</scenelocation>
+      <scenelocation>The King of Navarre&#8217;s park.</scenelocation>
       <scenepersonae>
+        <scenepersona short="BER.">Berowne</scenepersona>
         <scenepersona short="ARM.">Armado</scenepersona>
         <scenepersona short="MOTH.">Moth</scenepersona>
         <scenepersona short="COST.">Costard</scenepersona>
-        <scenepersona short="BER.">Berowne</scenepersona>
       </scenepersonae>
       <stage sgn="609.02" sn="0.01">
         <dir>Enter Braggart Armado and his Boy Moth.</dir>
@@ -2546,16 +2546,16 @@
     <acttitle>Act 4</acttitle>
     <scene actnum="4" num="1">
       <scenetitle>Scene 1</scenetitle>
-      <scenelocation>The King of Navarre&#8217;s park. Spain.</scenelocation>
+      <scenelocation>The King of Navarre&#8217;s park.</scenelocation>
       <scenepersonae>
         <scenepersona short="PRIN.">Princess of France</scenepersona>
-        <scenepersona short="FOR.">Forester</scenepersona>
         <scenepersona short="ROS.">Rosaline</scenepersona>
         <scenepersona short="MAR.">Maria</scenepersona>
         <scenepersona short="KATH.">Katherine</scenepersona>
-        <scenepersona short="LORDS.">Lords</scenepersona>
         <scenepersona short="BOYET.">Boyet</scenepersona>
         <scenepersona short="COST.">Costard</scenepersona>
+        <scenepersona short="FOR.">Forester</scenepersona>
+        <scenepersona short="LORDS.">Lords</scenepersona>
       </scenepersonae>
       <stage sgn="756.02" sn="0.01">
         <dir>Enter the Princess, a Forester, her Ladies (Rosaline, Maria, Katherine), and her Lords, among them Boyet.</dir>
@@ -2565,7 +2565,7 @@
           <actor>ROS.</actor>
           <actor>MAR.</actor>
           <actor>KATH.</actor>
-          <actor>Lords</actor>
+          <actor>LORDS.</actor>
           <actor>BOYET.</actor>
         </action>
       </stage>
@@ -2809,7 +2809,7 @@
         <action type="exit">
           <actor>PRIN.</actor>
           <actor>FOR.</actor>
-          <actor>Lords</actor>
+          <actor>LORDS.</actor>
         </action>
       </stage>
       <sp>
@@ -2954,7 +2954,7 @@
         <l gn="881" n="117" form="rhyme">Ah, heavens, it is a most pathetical nit!</l>
         <stage sgn="881.01" sn="117.01">
           <dir>Shout within.</dir>
-          <action type="action">
+          <action type="sound">
 	</action>
         </stage>
         <l gn="882" n="118" form="verse">Sola, sola!</l>
@@ -2968,7 +2968,7 @@
     </scene>
     <scene actnum="4" num="2">
       <scenetitle>Scene 2</scenetitle>
-      <scenelocation>The King of Navarre&#8217;s park. Spain.</scenelocation>
+      <scenelocation>The King of Navarre&#8217;s park.</scenelocation>
       <scenepersonae>
         <scenepersona short="DULL.">Dull</scenepersona>
         <scenepersona short="HOL.">Holofernes</scenepersona>
@@ -3078,7 +3078,7 @@
         <l gn="914" n="32" form="verse">I will something affect the letter, for it argues facility.</l>
         <l gn="915" n="33" form="rhyme">The preyful Princess pierc&#8217;d and prick&#8217;d a pretty pleasing pricket;</l>
         <l gn="916" n="34" form="rhyme" rend="indent(1)">Some say a sore, but not a sore, till now made sore with shooting.</l>
-        <l gn="917" n="35" form="rhyme">The dogs did yell: put l to sore, then sorel jumps from thicket,</l>
+        <l gn="917" n="35" form="rhyme">The dogs did yell: put L to sore, then sorel jumps from thicket,</l>
         <l gn="918" n="36" form="rhyme" rend="indent(1)">Or pricket sore, or else sorel; the people fall a-hooting.</l>
         <l gn="919" n="37" form="rhyme">If sore be sore, then L to sore makes fifty sores o&#8217; sorel:</l>
         <l gn="920" n="38" form="rhyme">Of one sore I an hundred make by adding but one more L.</l>
@@ -3292,7 +3292,7 @@
     </scene>
     <scene actnum="4" num="3">
       <scenetitle>Scene 3</scenetitle>
-      <scenelocation>The King of Navarre&#8217;s park. Spain.</scenelocation>
+      <scenelocation>The King of Navarre&#8217;s park.</scenelocation>
       <scenepersonae>
         <scenepersona short="BER.">Berowne</scenepersona>
         <scenepersona short="KING.">King</scenepersona>
@@ -4344,7 +4344,7 @@
     <acttitle>Act 5</acttitle>
     <scene actnum="5" num="1">
       <scenetitle>Scene 1</scenetitle>
-      <scenelocation>The King of Navarre&#8217;s park. Spain.</scenelocation>
+      <scenelocation>The King of Navarre&#8217;s park.</scenelocation>
       <scenepersonae>
         <scenepersona short="HOL.">Holofernes</scenepersona>
         <scenepersona short="NATH.">Sir Nathaniel</scenepersona>
@@ -4649,26 +4649,26 @@
     </scene>
     <scene actnum="5" num="2">
       <scenetitle>Scene 2</scenetitle>
-      <scenelocation>The King of Navarre&#8217;s park. Spain.</scenelocation>
+      <scenelocation>The King of Navarre&#8217;s park.</scenelocation>
       <scenepersonae>
         <scenepersona short="PRIN.">Princess of France</scenepersona>
+        <scenepersona short="ROS.">Rosaline</scenepersona>
+        <scenepersona short="KING." alias="2. RUSS.">King Navarre</scenepersona>
+        <scenepersona short="BER." alias="1. RUSS.">Berowne</scenepersona>
         <scenepersona short="MAR.">Maria</scenepersona>
         <scenepersona short="KATH.">Katherine</scenepersona>
-        <scenepersona short="ROS.">Rosaline</scenepersona>
         <scenepersona short="BOYET.">Boyet</scenepersona>
-        <scenepersona short="BLACK.">Blackamoors</scenepersona>
         <scenepersona short="MOTH." alias="HERC.">Moth</scenepersona>
-        <scenepersona short="KING." alias="2. RUSS.">King Navarre</scenepersona>
         <scenepersona short="DUM." alias="3. RUSS.">Dumaine</scenepersona>
         <scenepersona short="LONG." alias="4. RUSS.">Longaville</scenepersona>
         <scenepersona short="COST." alias="POM.">Costard</scenepersona>
         <scenepersona short="ARM." alias="HECT.">Armado</scenepersona>
         <scenepersona short="NATH." alias="ALEX.">Sir Nathaniel</scenepersona>
         <scenepersona short="HOL." alias="JUD.">Holofernes</scenepersona>
-        <scenepersona short="BER." alias="1. RUSS.">Berowne</scenepersona>
         <scenepersona short="MARC.">Monsieur Marcade</scenepersona>
         <scenepersona short="WINTER.">Hiems, the Winter</scenepersona>
         <scenepersona short="SPRING.">Ver, the Spring</scenepersona>
+        <scenepersona short="BLACK.">Blackamoors</scenepersona>
       </scenepersonae>
       <stage sgn="1399.02" sn="0.01">
         <dir>Enter the Ladies: the Princess, Maria, Katherine, and Rosaline.</dir>
@@ -5194,7 +5194,7 @@
         <l gn="1615" n="211" form="rhyme">Play, music, then! Nay, you must do it soon.</l>
         <stage sgn="1615.01" sn="211.01">
           <dir>Music plays.</dir>
-          <action type="song">
+          <action type="sound">
 	</action>
         </stage>
         <l gn="1616" n="212" form="rhyme">Not yet; no dance: thus change I like the moon.</l>

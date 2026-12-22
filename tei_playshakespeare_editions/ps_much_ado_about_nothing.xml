@@ -33,14 +33,14 @@
         </respStmt>
       </titleStmt>
       <editionStmt>
-        <edition n="6.0">PlayShakespeare.com edition</edition>
+        <edition n="6.2">PlayShakespeare.com edition</edition>
       </editionStmt>
       <publicationStmt>
         <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
         <address>
           <addrLine><email>william at playshakespeare.com</email></addrLine>
         </address>
-        <date from="2005" to="2026">2005-2026</date>
+        <date from="2005" to="2027">2005-2027</date>
         <availability status="free">
           <licence>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</licence>
         </availability>
@@ -65,6 +65,9 @@
           <category xml:id="action-aside">
             <catDesc>action-aside</catDesc>
           </category>
+          <category xml:id="action-dance">
+            <catDesc>action-dance</catDesc>
+          </category>
           <category xml:id="action-enter">
             <catDesc>action-enter</catDesc>
           </category>
@@ -77,11 +80,17 @@
           <category xml:id="action-song">
             <catDesc>action-song</catDesc>
           </category>
+          <category xml:id="action-sound">
+            <catDesc>action-sound</catDesc>
+          </category>
           <category xml:id="action-speak">
             <catDesc>action-speak</catDesc>
           </category>
           <category xml:id="lyric">
             <catDesc>lyric</catDesc>
+          </category>
+          <category xml:id="offstage">
+            <catDesc>offstage</catDesc>
           </category>
           <category xml:id="rhyme">
             <catDesc>rhyme</catDesc>
@@ -214,12 +223,12 @@
           <persName ref="#p-ec4f74e9-0e40-4d87-9d7f-14a7c111cf06">Leonato</persName>
           <persName ref="#p-5e89c6e5-d4b9-4140-b2c5-c809d07ea7e2">Hero</persName>
           <persName ref="#p-3c2f9912-1d6c-4870-843c-9ca8356b9a86">Beatrice</persName>
-          <persName ref="#p-e12c2a1e-c7ff-4b86-9cb7-221ad7548d0c">Messenger</persName>
-          <persName ref="#p-69085ce6-55ac-40dc-b60a-1e6432dd3ce3">Don Pedro</persName>
           <persName ref="#p-ee3d78c2-5610-4965-b5af-a969322b4396">Claudio</persName>
           <persName ref="#p-fe9e1272-6d82-49dd-993e-6bb5d34c6c45">Benedick</persName>
-          <persName ref="#p-aae96994-a140-41db-b679-4f67a9d76230">Balthasar</persName>
           <persName ref="#p-cc529639-290b-4b46-9696-a312afb8aa51">Don John</persName>
+          <persName ref="#p-69085ce6-55ac-40dc-b60a-1e6432dd3ce3">Don Pedro</persName>
+          <persName ref="#p-aae96994-a140-41db-b679-4f67a9d76230">Balthasar</persName>
+          <persName ref="#p-e12c2a1e-c7ff-4b86-9cb7-221ad7548d0c">Messenger</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -244,17 +253,17 @@
       <annotation target="#scene-2.1" xml:id="meta-scene-2.1">
         <note type="sceneMetadata">
           <persName ref="#p-ec4f74e9-0e40-4d87-9d7f-14a7c111cf06">Leonato</persName>
-          <persName ref="#p-c16f9928-1388-48f8-b815-c2ab761fbdac">Antonio</persName>
           <persName ref="#p-5e89c6e5-d4b9-4140-b2c5-c809d07ea7e2">Hero</persName>
           <persName ref="#p-3c2f9912-1d6c-4870-843c-9ca8356b9a86">Beatrice</persName>
-          <persName ref="#p-ddcc29aa-2a30-4a6b-894d-0a0203ba8bf1">Margaret</persName>
-          <persName ref="#p-2ede8fe0-3613-42a7-b5a7-0f712643b51c">Ursula</persName>
-          <persName ref="#p-d71b09c3-12bd-4d4c-9ea6-d58e88642f05">Kinsman</persName>
-          <persName ref="#p-69085ce6-55ac-40dc-b60a-1e6432dd3ce3">Prince Don Pedro</persName>
           <persName ref="#p-ee3d78c2-5610-4965-b5af-a969322b4396">Claudio</persName>
           <persName ref="#p-fe9e1272-6d82-49dd-993e-6bb5d34c6c45">Benedick</persName>
           <persName ref="#p-cc529639-290b-4b46-9696-a312afb8aa51">Don John</persName>
+          <persName ref="#p-c16f9928-1388-48f8-b815-c2ab761fbdac">Antonio</persName>
+          <persName ref="#p-ddcc29aa-2a30-4a6b-894d-0a0203ba8bf1">Margaret</persName>
+          <persName ref="#p-2ede8fe0-3613-42a7-b5a7-0f712643b51c">Ursula</persName>
+          <persName ref="#p-69085ce6-55ac-40dc-b60a-1e6432dd3ce3">Prince Don Pedro</persName>
           <persName ref="#p-2286fc97-42ed-4a8c-8bea-676fda4c687f">Borachio</persName>
+          <persName ref="#p-d71b09c3-12bd-4d4c-9ea6-d58e88642f05">Kinsman</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -270,13 +279,13 @@
       <annotation target="#scene-2.3" xml:id="meta-scene-2.3">
         <note type="sceneMetadata">
           <persName ref="#p-fe9e1272-6d82-49dd-993e-6bb5d34c6c45">Benedick</persName>
-          <persName ref="#p-52cc1c69-af91-4488-86be-1a56b353faf8">Boy</persName>
-          <persName ref="#p-69085ce6-55ac-40dc-b60a-1e6432dd3ce3">Prince Don Pedro</persName>
           <persName ref="#p-ec4f74e9-0e40-4d87-9d7f-14a7c111cf06">Leonato</persName>
           <persName ref="#p-ee3d78c2-5610-4965-b5af-a969322b4396">Claudio</persName>
-          <persName ref="#p-aae96994-a140-41db-b679-4f67a9d76230">Balthasar</persName>
-          <persName ref="#p-66a57427-e6d1-4e4d-a9cf-fd740822eaab">Musicians</persName>
           <persName ref="#p-3c2f9912-1d6c-4870-843c-9ca8356b9a86">Beatrice</persName>
+          <persName ref="#p-69085ce6-55ac-40dc-b60a-1e6432dd3ce3">Prince Don Pedro</persName>
+          <persName ref="#p-aae96994-a140-41db-b679-4f67a9d76230">Balthasar</persName>
+          <persName ref="#p-52cc1c69-af91-4488-86be-1a56b353faf8">Boy</persName>
+          <persName ref="#p-66a57427-e6d1-4e4d-a9cf-fd740822eaab">Musicians</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -284,20 +293,20 @@
       <annotation target="#scene-3.1" xml:id="meta-scene-3.1">
         <note type="sceneMetadata">
           <persName ref="#p-5e89c6e5-d4b9-4140-b2c5-c809d07ea7e2">Hero</persName>
+          <persName ref="#p-3c2f9912-1d6c-4870-843c-9ca8356b9a86">Beatrice</persName>
           <persName ref="#p-ddcc29aa-2a30-4a6b-894d-0a0203ba8bf1">Margaret</persName>
           <persName ref="#p-2ede8fe0-3613-42a7-b5a7-0f712643b51c">Ursula</persName>
-          <persName ref="#p-3c2f9912-1d6c-4870-843c-9ca8356b9a86">Beatrice</persName>
         </note>
       </annotation>
     </listAnnotation>
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-3.2" xml:id="meta-scene-3.2">
         <note type="sceneMetadata">
-          <persName ref="#p-69085ce6-55ac-40dc-b60a-1e6432dd3ce3">Prince Don Pedro</persName>
           <persName ref="#p-ee3d78c2-5610-4965-b5af-a969322b4396">Claudio</persName>
           <persName ref="#p-fe9e1272-6d82-49dd-993e-6bb5d34c6c45">Benedick</persName>
           <persName ref="#p-ec4f74e9-0e40-4d87-9d7f-14a7c111cf06">Leonato</persName>
           <persName ref="#p-cc529639-290b-4b46-9696-a312afb8aa51">Don John</persName>
+          <persName ref="#p-69085ce6-55ac-40dc-b60a-1e6432dd3ce3">Prince Don Pedro</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -306,10 +315,10 @@
         <note type="sceneMetadata">
           <persName ref="#p-a49d459e-1104-45fe-bb23-5495b311bd2e">Dogberry</persName>
           <persName ref="#p-31f701be-6f21-4816-bbfe-2e9ab500b407">Verges</persName>
-          <persName ref="#p-67333f27-9e4c-4c50-b136-b9be15cfc558">First Watchman</persName>
-          <persName ref="#p-13a19949-c55b-44d4-8034-2fd59cb398df">Second Watchman</persName>
           <persName ref="#p-2286fc97-42ed-4a8c-8bea-676fda4c687f">Borachio</persName>
           <persName ref="#p-b645fc87-52e7-47f5-a8c1-d549f5a23934">Conrade</persName>
+          <persName ref="#p-67333f27-9e4c-4c50-b136-b9be15cfc558">First Watchman</persName>
+          <persName ref="#p-13a19949-c55b-44d4-8034-2fd59cb398df">Second Watchman</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -317,9 +326,9 @@
       <annotation target="#scene-3.4" xml:id="meta-scene-3.4">
         <note type="sceneMetadata">
           <persName ref="#p-5e89c6e5-d4b9-4140-b2c5-c809d07ea7e2">Hero</persName>
+          <persName ref="#p-3c2f9912-1d6c-4870-843c-9ca8356b9a86">Beatrice</persName>
           <persName ref="#p-ddcc29aa-2a30-4a6b-894d-0a0203ba8bf1">Margaret</persName>
           <persName ref="#p-2ede8fe0-3613-42a7-b5a7-0f712643b51c">Ursula</persName>
-          <persName ref="#p-3c2f9912-1d6c-4870-843c-9ca8356b9a86">Beatrice</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -336,14 +345,14 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-4.1" xml:id="meta-scene-4.1">
         <note type="sceneMetadata">
-          <persName ref="#p-69085ce6-55ac-40dc-b60a-1e6432dd3ce3">Prince Don Pedro</persName>
           <persName ref="#p-cc529639-290b-4b46-9696-a312afb8aa51">Don John</persName>
           <persName ref="#p-ec4f74e9-0e40-4d87-9d7f-14a7c111cf06">Leonato</persName>
-          <persName ref="#p-5afb2f5f-61b8-4c2a-a992-18479559ef30">Friar Francis</persName>
           <persName ref="#p-ee3d78c2-5610-4965-b5af-a969322b4396">Claudio</persName>
           <persName ref="#p-fe9e1272-6d82-49dd-993e-6bb5d34c6c45">Benedick</persName>
           <persName ref="#p-5e89c6e5-d4b9-4140-b2c5-c809d07ea7e2">Hero</persName>
           <persName ref="#p-3c2f9912-1d6c-4870-843c-9ca8356b9a86">Beatrice</persName>
+          <persName ref="#p-69085ce6-55ac-40dc-b60a-1e6432dd3ce3">Prince Don Pedro</persName>
+          <persName ref="#p-5afb2f5f-61b8-4c2a-a992-18479559ef30">Friar Francis</persName>
           <persName ref="#p-9c59cfec-d48a-4af0-9f96-a7a5c66759c8">Attendants</persName>
         </note>
       </annotation>
@@ -353,11 +362,11 @@
         <note type="sceneMetadata">
           <persName ref="#p-a49d459e-1104-45fe-bb23-5495b311bd2e">Dogberry</persName>
           <persName ref="#p-31f701be-6f21-4816-bbfe-2e9ab500b407">Verges</persName>
+          <persName ref="#p-b645fc87-52e7-47f5-a8c1-d549f5a23934">Conrade</persName>
+          <persName ref="#p-2286fc97-42ed-4a8c-8bea-676fda4c687f">Borachio</persName>
           <persName ref="#p-631cd6a7-9a10-4886-8618-2149839abb75">Town Clerk Sexton</persName>
           <persName ref="#p-67333f27-9e4c-4c50-b136-b9be15cfc558">First Watchman</persName>
           <persName ref="#p-13a19949-c55b-44d4-8034-2fd59cb398df">Second Watchman</persName>
-          <persName ref="#p-b645fc87-52e7-47f5-a8c1-d549f5a23934">Conrade</persName>
-          <persName ref="#p-2286fc97-42ed-4a8c-8bea-676fda4c687f">Borachio</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -365,16 +374,16 @@
       <annotation target="#scene-5.1" xml:id="meta-scene-5.1">
         <note type="sceneMetadata">
           <persName ref="#p-ec4f74e9-0e40-4d87-9d7f-14a7c111cf06">Leonato</persName>
-          <persName ref="#p-c16f9928-1388-48f8-b815-c2ab761fbdac">Antonio</persName>
-          <persName ref="#p-69085ce6-55ac-40dc-b60a-1e6432dd3ce3">Prince Don Pedro</persName>
           <persName ref="#p-ee3d78c2-5610-4965-b5af-a969322b4396">Claudio</persName>
           <persName ref="#p-fe9e1272-6d82-49dd-993e-6bb5d34c6c45">Benedick</persName>
+          <persName ref="#p-c16f9928-1388-48f8-b815-c2ab761fbdac">Antonio</persName>
+          <persName ref="#p-69085ce6-55ac-40dc-b60a-1e6432dd3ce3">Prince Don Pedro</persName>
           <persName ref="#p-a49d459e-1104-45fe-bb23-5495b311bd2e">Dogberry</persName>
           <persName ref="#p-31f701be-6f21-4816-bbfe-2e9ab500b407">Verges</persName>
-          <persName ref="#p-67333f27-9e4c-4c50-b136-b9be15cfc558">First Watchman</persName>
-          <persName ref="#p-13a19949-c55b-44d4-8034-2fd59cb398df">Second Watchman</persName>
           <persName ref="#p-b645fc87-52e7-47f5-a8c1-d549f5a23934">Conrade</persName>
           <persName ref="#p-2286fc97-42ed-4a8c-8bea-676fda4c687f">Borachio</persName>
+          <persName ref="#p-67333f27-9e4c-4c50-b136-b9be15cfc558">First Watchman</persName>
+          <persName ref="#p-13a19949-c55b-44d4-8034-2fd59cb398df">Second Watchman</persName>
           <persName ref="#p-631cd6a7-9a10-4886-8618-2149839abb75">Sexton</persName>
         </note>
       </annotation>
@@ -383,8 +392,8 @@
       <annotation target="#scene-5.2" xml:id="meta-scene-5.2">
         <note type="sceneMetadata">
           <persName ref="#p-fe9e1272-6d82-49dd-993e-6bb5d34c6c45">Benedick</persName>
-          <persName ref="#p-ddcc29aa-2a30-4a6b-894d-0a0203ba8bf1">Margaret</persName>
           <persName ref="#p-3c2f9912-1d6c-4870-843c-9ca8356b9a86">Beatrice</persName>
+          <persName ref="#p-ddcc29aa-2a30-4a6b-894d-0a0203ba8bf1">Margaret</persName>
           <persName ref="#p-2ede8fe0-3613-42a7-b5a7-0f712643b51c">Ursula</persName>
         </note>
       </annotation>
@@ -394,8 +403,8 @@
         <note type="sceneMetadata">
           <persName ref="#p-ee3d78c2-5610-4965-b5af-a969322b4396">Claudio</persName>
           <persName ref="#p-69085ce6-55ac-40dc-b60a-1e6432dd3ce3">Prince Don Pedro</persName>
-          <persName ref="#p-9829848d-21aa-4a6c-ade1-3e3bf1d63216">Lord</persName>
           <persName ref="#p-aae96994-a140-41db-b679-4f67a9d76230">Balthasar</persName>
+          <persName ref="#p-9829848d-21aa-4a6c-ade1-3e3bf1d63216">Lord</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -405,13 +414,13 @@
           <persName ref="#p-ec4f74e9-0e40-4d87-9d7f-14a7c111cf06">Leonato</persName>
           <persName ref="#p-fe9e1272-6d82-49dd-993e-6bb5d34c6c45">Benedick</persName>
           <persName ref="#p-3c2f9912-1d6c-4870-843c-9ca8356b9a86">Beatrice</persName>
+          <persName ref="#p-5e89c6e5-d4b9-4140-b2c5-c809d07ea7e2">Hero</persName>
+          <persName ref="#p-ee3d78c2-5610-4965-b5af-a969322b4396">Claudio</persName>
           <persName ref="#p-ddcc29aa-2a30-4a6b-894d-0a0203ba8bf1">Margaret</persName>
           <persName ref="#p-2ede8fe0-3613-42a7-b5a7-0f712643b51c">Ursula</persName>
           <persName ref="#p-c16f9928-1388-48f8-b815-c2ab761fbdac">Antonio</persName>
           <persName ref="#p-5afb2f5f-61b8-4c2a-a992-18479559ef30">Friar Francis</persName>
-          <persName ref="#p-5e89c6e5-d4b9-4140-b2c5-c809d07ea7e2">Hero</persName>
           <persName ref="#p-69085ce6-55ac-40dc-b60a-1e6432dd3ce3">Prince Don Pedro</persName>
-          <persName ref="#p-ee3d78c2-5610-4965-b5af-a969322b4396">Claudio</persName>
           <persName ref="#p-e12c2a1e-c7ff-4b86-9cb7-221ad7548d0c">Messenger</persName>
         </note>
       </annotation>
@@ -1171,7 +1180,7 @@
         <div type="scene" n="2.1" xml:id="scene-2.1">
           <head>Scene 1</head>
           <stage type="setting">A hall in Leonato’s house.</stage>
-          <stage type="entrance" who="#p-ec4f74e9-0e40-4d87-9d7f-14a7c111cf06 #p-c16f9928-1388-48f8-b815-c2ab761fbdac #p-5e89c6e5-d4b9-4140-b2c5-c809d07ea7e2 #p-3c2f9912-1d6c-4870-843c-9ca8356b9a86 #p-ddcc29aa-2a30-4a6b-894d-0a0203ba8bf1 #p-2ede8fe0-3613-42a7-b5a7-0f712643b51c" n="0.01" ana="#action-enter" xml:id="sd181.02">Enter Leonato, Antonio his brother, Hero his daughter, and Beatrice his niece, Margaret, Ursula, and a Kinsman.</stage>
+          <stage type="entrance" who="#p-ec4f74e9-0e40-4d87-9d7f-14a7c111cf06 #p-c16f9928-1388-48f8-b815-c2ab761fbdac #p-5e89c6e5-d4b9-4140-b2c5-c809d07ea7e2 #p-3c2f9912-1d6c-4870-843c-9ca8356b9a86 #p-ddcc29aa-2a30-4a6b-894d-0a0203ba8bf1 #p-2ede8fe0-3613-42a7-b5a7-0f712643b51c #p-d71b09c3-12bd-4d4c-9ea6-d58e88642f05" n="0.01" ana="#action-enter" xml:id="sd181.02">Enter Leonato, Antonio his brother, Hero his daughter, and Beatrice his niece, Margaret, Ursula, and a Kinsman.</stage>
           <sp who="#p-ec4f74e9-0e40-4d87-9d7f-14a7c111cf06">
             <speaker>LEON.</speaker>
             <p n="1" xml:id="l182">Was not Count John here at supper?</p>
@@ -1429,7 +1438,7 @@
           <sp who="#p-3c2f9912-1d6c-4870-843c-9ca8356b9a86">
             <speaker>BEAT.</speaker>
             <p n="63" xml:id="l244">Do, do, he’ll but break a comparison or two on me, which peradventure, not mark’d, or not laugh’d at, strikes him into melancholy, and then there’s a partridge wing sav’d, for the fool will eat no supper that night.</p>
-            <stage type="delivery" n="63.01" ana="#action-song" xml:id="sd244.01">Music for the dance begins.</stage>
+            <stage type="sound" n="63.01" ana="#action-sound" xml:id="sd244.01">Music for the dance begins.</stage>
             <p n="64" xml:id="l245">We must follow the leaders.</p>
           </sp>
           <sp who="#p-fe9e1272-6d82-49dd-993e-6bb5d34c6c45">
@@ -1440,8 +1449,8 @@
             <speaker>BEAT.</speaker>
             <p n="66" xml:id="l247">Nay, if they lead to any ill, I will leave them at the next turning.</p>
           </sp>
-          <stage type="delivery" who="#p-ec4f74e9-0e40-4d87-9d7f-14a7c111cf06 #p-c16f9928-1388-48f8-b815-c2ab761fbdac #p-5e89c6e5-d4b9-4140-b2c5-c809d07ea7e2 #p-3c2f9912-1d6c-4870-843c-9ca8356b9a86 #p-ddcc29aa-2a30-4a6b-894d-0a0203ba8bf1 #p-2ede8fe0-3613-42a7-b5a7-0f712643b51c #p-69085ce6-55ac-40dc-b60a-1e6432dd3ce3 #p-fe9e1272-6d82-49dd-993e-6bb5d34c6c45 #p-cc529639-290b-4b46-9696-a312afb8aa51 #p-2286fc97-42ed-4a8c-8bea-676fda4c687f #p-ee3d78c2-5610-4965-b5af-a969322b4396" n="66.01" ana="#action-song" xml:id="sd247.01">Dance.</stage>
-          <stage type="exit" who="#p-ec4f74e9-0e40-4d87-9d7f-14a7c111cf06 #p-c16f9928-1388-48f8-b815-c2ab761fbdac #p-5e89c6e5-d4b9-4140-b2c5-c809d07ea7e2 #p-3c2f9912-1d6c-4870-843c-9ca8356b9a86 #p-ddcc29aa-2a30-4a6b-894d-0a0203ba8bf1 #p-2ede8fe0-3613-42a7-b5a7-0f712643b51c #p-69085ce6-55ac-40dc-b60a-1e6432dd3ce3 #p-fe9e1272-6d82-49dd-993e-6bb5d34c6c45" n="66.02" ana="#action-exit" xml:id="sd247.02">Then exeunt all but Don John, Borachio, and Claudio.</stage>
+          <stage type="business" who="#p-ec4f74e9-0e40-4d87-9d7f-14a7c111cf06 #p-c16f9928-1388-48f8-b815-c2ab761fbdac #p-5e89c6e5-d4b9-4140-b2c5-c809d07ea7e2 #p-3c2f9912-1d6c-4870-843c-9ca8356b9a86 #p-ddcc29aa-2a30-4a6b-894d-0a0203ba8bf1 #p-2ede8fe0-3613-42a7-b5a7-0f712643b51c #p-d71b09c3-12bd-4d4c-9ea6-d58e88642f05 #p-69085ce6-55ac-40dc-b60a-1e6432dd3ce3 #p-fe9e1272-6d82-49dd-993e-6bb5d34c6c45 #p-cc529639-290b-4b46-9696-a312afb8aa51 #p-2286fc97-42ed-4a8c-8bea-676fda4c687f #p-ee3d78c2-5610-4965-b5af-a969322b4396" n="66.01" ana="#action-dance" xml:id="sd247.01">Dance.</stage>
+          <stage type="exit" who="#p-ec4f74e9-0e40-4d87-9d7f-14a7c111cf06 #p-c16f9928-1388-48f8-b815-c2ab761fbdac #p-5e89c6e5-d4b9-4140-b2c5-c809d07ea7e2 #p-3c2f9912-1d6c-4870-843c-9ca8356b9a86 #p-ddcc29aa-2a30-4a6b-894d-0a0203ba8bf1 #p-2ede8fe0-3613-42a7-b5a7-0f712643b51c #p-d71b09c3-12bd-4d4c-9ea6-d58e88642f05 #p-69085ce6-55ac-40dc-b60a-1e6432dd3ce3 #p-fe9e1272-6d82-49dd-993e-6bb5d34c6c45" n="66.02" ana="#action-exit" xml:id="sd247.02">Then exeunt all but Don John, Borachio, and Claudio.</stage>
           <sp who="#p-cc529639-290b-4b46-9696-a312afb8aa51">
             <speaker>D. JOHN.</speaker>
             <p n="67" xml:id="l248">Sure my brother is amorous on Hero, and hath withdrawn her father to break with him about it. The ladies follow her, and but one visor remains.</p>
@@ -1868,7 +1877,7 @@
             <p n="5" xml:id="l355">I know that, but I would have thee hence, and here again. I do much wonder that one man, seeing how much another man is a fool when he dedicates his behaviors to love, will, after he hath laugh’d at such shallow follies in others, become the argument of his own scorn by falling in love—and such a man is Claudio. I have known when there was no music with him but the drum and the fife, and now had he rather hear the tabor and the pipe; I have known when he would have walk’d ten mile afoot to see a good armor, and now will he lie ten nights awake carving the fashion of a new doublet; he was wont to speak plain and to the purpose (like an honest man and a soldier), and now is he turn’d orthography—his words are a very fantastical banquet, just so many strange dishes. May I be so converted and see with these eyes? I cannot tell; I think not. I will not be sworn but love may transform me to an oyster, but I’ll take my oath on it, till he have made an oyster of me, he shall never make me such a fool. One woman is fair, yet I am well; another is wise, yet I am well; another virtuous, yet I am well; but till all graces be in one woman, one woman shall not come in my grace. Rich she shall be, that’s certain; wise, or I’ll none; virtuous, or I’ll never cheapen her; fair, or I’ll never look on her; mild, or come not near me; noble, or not I for an angel; of good discourse, an excellent musician, and her hair shall be of what color it please God. Hah! The Prince and <foreign xml:lang="fr">Monsieur</foreign> Love. I will hide me in the arbor.</p>
           </sp>
           <stage type="business" who="#p-fe9e1272-6d82-49dd-993e-6bb5d34c6c45" n="5.01" ana="#action-action" xml:id="sd355.01">Withdraws.</stage>
-          <stage type="entrance" who="#p-69085ce6-55ac-40dc-b60a-1e6432dd3ce3 #p-ec4f74e9-0e40-4d87-9d7f-14a7c111cf06 #p-ee3d78c2-5610-4965-b5af-a969322b4396" n="5.02" ana="#action-enter" xml:id="sd355.02">Enter Prince Don Pedro, Leonato, Claudio. Music within.</stage>
+          <stage type="entrance sound" who="#p-69085ce6-55ac-40dc-b60a-1e6432dd3ce3 #p-ec4f74e9-0e40-4d87-9d7f-14a7c111cf06 #p-ee3d78c2-5610-4965-b5af-a969322b4396" n="5.02" ana="#action-enter #action-sound #offstage" xml:id="sd355.02">Enter Prince Don Pedro, Leonato, Claudio. Music within.</stage>
           <sp who="#p-69085ce6-55ac-40dc-b60a-1e6432dd3ce3">
             <speaker>D. PEDRO.</speaker>
             <l n="6" xml:id="l356">Come, shall we hear this music?</l>
@@ -1887,7 +1896,7 @@
             <l n="10" xml:id="l360">O, very well, my lord. The music ended,</l>
             <l n="11" xml:id="l361">We’ll fit the hid-fox with a pennyworth.</l>
           </sp>
-          <stage type="entrance" who="#p-aae96994-a140-41db-b679-4f67a9d76230" n="11.01" ana="#action-enter" xml:id="sd361.01">Enter Balthasar with Music.</stage>
+          <stage type="entrance" who="#p-aae96994-a140-41db-b679-4f67a9d76230 #p-66a57427-e6d1-4e4d-a9cf-fd740822eaab" n="11.01" ana="#action-enter" xml:id="sd361.01">Enter Balthasar with Music.</stage>
           <sp who="#p-69085ce6-55ac-40dc-b60a-1e6432dd3ce3">
             <speaker>D. PEDRO.</speaker>
             <l n="12" xml:id="l362">Come, Balthasar, we’ll hear that song again.</l>
@@ -1926,12 +1935,12 @@
             <l n="25" xml:id="l377">Why, these are very crotchets that he speaks⁠—</l>
             <l n="26" xml:id="l378">Note notes, forsooth, and nothing.</l>
           </sp>
-          <stage type="delivery" who="#p-aae96994-a140-41db-b679-4f67a9d76230" n="26.01" ana="#action-song" xml:id="sd378.01">Air.</stage>
+          <stage type="sound" who="#p-aae96994-a140-41db-b679-4f67a9d76230 #p-66a57427-e6d1-4e4d-a9cf-fd740822eaab" n="26.01" ana="#action-sound" xml:id="sd378.01">Air.</stage>
           <sp who="#p-fe9e1272-6d82-49dd-993e-6bb5d34c6c45">
             <speaker>BENE.</speaker>
             <p n="27" xml:id="l379">Now, divine air! Now is his soul ravish’d! Is it not strange that sheep’s guts should hale souls out of men’s bodies? Well, a horn for my money when all’s done.</p>
           </sp>
-          <stage type="delivery" who="#p-aae96994-a140-41db-b679-4f67a9d76230" n="27.01" ana="#action-song" xml:id="sd379.01">The Song.</stage>
+          <stage type="delivery" who="#p-aae96994-a140-41db-b679-4f67a9d76230 #p-66a57427-e6d1-4e4d-a9cf-fd740822eaab" n="27.01" ana="#action-song" xml:id="sd379.01">The Song.</stage>
           <sp who="#p-aae96994-a140-41db-b679-4f67a9d76230">
             <speaker>BALTH.</speaker>
             <l n="28" rend="indent(1)" ana="#lyric" xml:id="l380">Sigh no more, ladies, sigh no more,</l>
@@ -1972,7 +1981,7 @@
             <speaker>BALTH.</speaker>
             <p n="46" xml:id="l398">The best I can, my lord.</p>
           </sp>
-          <stage type="exit" who="#p-aae96994-a140-41db-b679-4f67a9d76230" n="46.01" ana="#action-exit" xml:id="sd398.01">Exit Balthasar.</stage>
+          <stage type="exit" who="#p-aae96994-a140-41db-b679-4f67a9d76230 #p-66a57427-e6d1-4e4d-a9cf-fd740822eaab" n="46.01" ana="#action-exit" xml:id="sd398.01">Exit Balthasar and musicians.</stage>
           <sp who="#p-69085ce6-55ac-40dc-b60a-1e6432dd3ce3">
             <speaker>D. PEDRO.</speaker>
             <p n="47" xml:id="l399">Do so, farewell. Come hither, Leonato. What was it you told me of today, that your niece Beatrice was in love with <foreign xml:lang="it">Signior</foreign> Benedick?</p>
@@ -3265,7 +3274,7 @@
         <div type="scene" n="4.1" xml:id="scene-4.1">
           <head>Scene 1</head>
           <stage type="setting">Messina. Inside a church.</stage>
-          <stage type="entrance" who="#p-69085ce6-55ac-40dc-b60a-1e6432dd3ce3 #p-cc529639-290b-4b46-9696-a312afb8aa51 #p-ec4f74e9-0e40-4d87-9d7f-14a7c111cf06 #p-5afb2f5f-61b8-4c2a-a992-18479559ef30 #p-ee3d78c2-5610-4965-b5af-a969322b4396 #p-fe9e1272-6d82-49dd-993e-6bb5d34c6c45 #p-5e89c6e5-d4b9-4140-b2c5-c809d07ea7e2 #p-3c2f9912-1d6c-4870-843c-9ca8356b9a86" n="0.01" ana="#action-enter" xml:id="sd773.02">Enter Prince Don Pedro, Don John the Bastard, Leonato, Friar Francis, Claudio, Benedick, Hero, and Beatrice with Attendants.</stage>
+          <stage type="entrance" who="#p-69085ce6-55ac-40dc-b60a-1e6432dd3ce3 #p-cc529639-290b-4b46-9696-a312afb8aa51 #p-ec4f74e9-0e40-4d87-9d7f-14a7c111cf06 #p-5afb2f5f-61b8-4c2a-a992-18479559ef30 #p-ee3d78c2-5610-4965-b5af-a969322b4396 #p-fe9e1272-6d82-49dd-993e-6bb5d34c6c45 #p-5e89c6e5-d4b9-4140-b2c5-c809d07ea7e2 #p-3c2f9912-1d6c-4870-843c-9ca8356b9a86 #p-9c59cfec-d48a-4af0-9f96-a7a5c66759c8" n="0.01" ana="#action-enter" xml:id="sd773.02">Enter Prince Don Pedro, Don John the Bastard, Leonato, Friar Francis, Claudio, Benedick, Hero, and Beatrice with Attendants.</stage>
           <sp who="#p-ec4f74e9-0e40-4d87-9d7f-14a7c111cf06">
             <speaker>LEON.</speaker>
             <p n="1" xml:id="l774">Come, Friar Francis, be brief—only to the plain form of marriage, and you shall recount their particular duties afterwards.</p>
@@ -3741,7 +3750,7 @@
             <l n="244" xml:id="l1028">Come, lady, die to live; this wedding-day</l>
             <l n="245" xml:id="l1029">Perhaps is but prolong’d, have patience and endure.</l>
           </sp>
-          <stage type="exit" who="#p-ec4f74e9-0e40-4d87-9d7f-14a7c111cf06 #p-5afb2f5f-61b8-4c2a-a992-18479559ef30 #p-5e89c6e5-d4b9-4140-b2c5-c809d07ea7e2" n="245.01" ana="#action-exit" xml:id="sd1029.01">Exit with all but Benedick and Beatrice.</stage>
+          <stage type="exit" who="#p-ec4f74e9-0e40-4d87-9d7f-14a7c111cf06 #p-5afb2f5f-61b8-4c2a-a992-18479559ef30 #p-5e89c6e5-d4b9-4140-b2c5-c809d07ea7e2 #p-9c59cfec-d48a-4af0-9f96-a7a5c66759c8" n="245.01" ana="#action-exit" xml:id="sd1029.01">Exit with all but Benedick and Beatrice.</stage>
           <sp who="#p-fe9e1272-6d82-49dd-993e-6bb5d34c6c45">
             <speaker>BENE.</speaker>
             <p n="246" xml:id="l1030">Lady Beatrice, have you wept all this while?</p>
@@ -4843,7 +4852,7 @@
           <sp who="#p-ee3d78c2-5610-4965-b5af-a969322b4396">
             <speaker>CLAUD.</speaker>
             <stage type="delivery" who="#p-ee3d78c2-5610-4965-b5af-a969322b4396" n="2.01" ana="#action-read" xml:id="sd1390.01">Reading out of a scroll.</stage>
-            <stage type="delivery" n="2.02" ana="#action-read" xml:id="sd1390.02">Epitaph.</stage>
+            <stage type="delivery" who="#p-ee3d78c2-5610-4965-b5af-a969322b4396" n="2.02" ana="#action-read" xml:id="sd1390.02">Epitaph.</stage>
             <p n="3" xml:id="l1391">
           <q type="read">“Done to death by slanderous tongues</q>
         </p>
@@ -5209,7 +5218,7 @@
             <speaker>BENE.</speaker>
             <p n="102" xml:id="l1528">Think not on him till tomorrow. I’ll devise thee brave punishments for him. Strike up, pipers!</p>
           </sp>
-          <stage type="delivery" who="#p-ec4f74e9-0e40-4d87-9d7f-14a7c111cf06 #p-fe9e1272-6d82-49dd-993e-6bb5d34c6c45 #p-5afb2f5f-61b8-4c2a-a992-18479559ef30 #p-69085ce6-55ac-40dc-b60a-1e6432dd3ce3 #p-ee3d78c2-5610-4965-b5af-a969322b4396 #p-c16f9928-1388-48f8-b815-c2ab761fbdac #p-5e89c6e5-d4b9-4140-b2c5-c809d07ea7e2 #p-3c2f9912-1d6c-4870-843c-9ca8356b9a86 #p-ddcc29aa-2a30-4a6b-894d-0a0203ba8bf1 #p-2ede8fe0-3613-42a7-b5a7-0f712643b51c #p-e12c2a1e-c7ff-4b86-9cb7-221ad7548d0c" n="102.01" ana="#action-song" xml:id="sd1528.01">Dance.</stage>
+          <stage type="business" who="#p-ec4f74e9-0e40-4d87-9d7f-14a7c111cf06 #p-fe9e1272-6d82-49dd-993e-6bb5d34c6c45 #p-5afb2f5f-61b8-4c2a-a992-18479559ef30 #p-69085ce6-55ac-40dc-b60a-1e6432dd3ce3 #p-ee3d78c2-5610-4965-b5af-a969322b4396 #p-c16f9928-1388-48f8-b815-c2ab761fbdac #p-5e89c6e5-d4b9-4140-b2c5-c809d07ea7e2 #p-3c2f9912-1d6c-4870-843c-9ca8356b9a86 #p-ddcc29aa-2a30-4a6b-894d-0a0203ba8bf1 #p-2ede8fe0-3613-42a7-b5a7-0f712643b51c #p-e12c2a1e-c7ff-4b86-9cb7-221ad7548d0c" n="102.01" ana="#action-dance" xml:id="sd1528.01">Dance.</stage>
           <stage type="exit" who="#p-ec4f74e9-0e40-4d87-9d7f-14a7c111cf06 #p-fe9e1272-6d82-49dd-993e-6bb5d34c6c45 #p-5afb2f5f-61b8-4c2a-a992-18479559ef30 #p-69085ce6-55ac-40dc-b60a-1e6432dd3ce3 #p-ee3d78c2-5610-4965-b5af-a969322b4396 #p-c16f9928-1388-48f8-b815-c2ab761fbdac #p-5e89c6e5-d4b9-4140-b2c5-c809d07ea7e2 #p-3c2f9912-1d6c-4870-843c-9ca8356b9a86 #p-ddcc29aa-2a30-4a6b-894d-0a0203ba8bf1 #p-2ede8fe0-3613-42a7-b5a7-0f712643b51c #p-e12c2a1e-c7ff-4b86-9cb7-221ad7548d0c" n="102.02" ana="#action-exit" xml:id="sd1528.02">Exeunt.</stage>
         </div>
       </div>

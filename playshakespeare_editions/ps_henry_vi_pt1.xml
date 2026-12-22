@@ -7,7 +7,7 @@
     <title type="abbr">1H6</title>
     <title type="translated" xml:lang="ar">هنري السادس، الجزء 1</title>
     <title type="translated" xml:lang="zh">亨利六世：第一部</title>
-    <title type="translated" xml:lang="cs">Král Jindrich VI. Dil I</title>
+    <title type="translated" xml:lang="cs">Král Jindřich VI., díl I</title>
     <title type="translated" xml:lang="da">Henrik VI, del 1</title>
     <title type="translated" xml:lang="nl">Hendrik VI, Deel 1</title>
     <title type="translated" xml:lang="fr">Henri VI (première partie)</title>
@@ -20,7 +20,7 @@
     <title type="translated" xml:lang="lv">Henrijs VI, 1.daļa</title>
     <title type="translated" xml:lang="pt">Henrique VI, Parte I</title>
     <title type="translated" xml:lang="sr">Henri Šesti, Deo 1</title>
-    <title type="translated" xml:lang="sk">Král Jindrich VI. Dil I</title>
+    <title type="translated" xml:lang="sk">Henrich VI., 1. časť</title>
     <title type="translated" xml:lang="sw">Henry wa 6, Sehemu ya 1</title>
     <title type="translated" xml:lang="es">Enrique VI Parte 1</title>
     <title type="translated" xml:lang="uk">Генріх VI, частина 1</title>
@@ -33,13 +33,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="Henry VI, Part 1">
@@ -198,7 +198,7 @@
     </castItem>
     <castItem gender="male" id="ce586c13-ab64-4e81-83cc-723230d3483e">
       <role short="ENG. SOLD.">English Soldier</role>
-      <roleDesc>An English Soldier knows perfectly well how much the French fears Talbot, and uses the fact to enrich himself by scaring them off with only the sound of Talbot&#8217;s name.</roleDesc>
+      <roleDesc>An English Soldier knows perfectly well how much the French fear Talbot, and uses the fact to enrich himself by scaring them off with only the sound of Talbot&#8217;s name.</roleDesc>
     </castItem>
     <castItem gender="male" id="2998c81f-259c-44a5-a043-2b7cb1932a5d">
       <role short="1. SOLD.">First Soldier</role>
@@ -234,7 +234,7 @@
     </castItem>
     <castItem gender="male" id="cc75b677-2f99-4e9f-ad66-89483b70b642">
       <role short="1. MESS.">First Messenger</role>
-      <roleDesc>The First Messenger brings news to the English court of how the French have taken back vast amounts of territory since Henry V dies.</roleDesc>
+      <roleDesc>The First Messenger brings news to the English court of how the French have taken back vast amounts of territory since Henry V died.</roleDesc>
     </castItem>
     <castItem gender="male" id="e485e792-4bb5-4673-bfd7-ea005470b127">
       <role short="2. MESS.">Second Messenger</role>
@@ -294,7 +294,7 @@
     </castItem>
     <castItem gender="male" id="ab825238-720f-46ce-a4d9-17e7d35a268c">
       <role short="AMB. EMP.">Ambassador from the Emperor</role>
-      <roleDesc>Ambassador from the Emperor has brought the Emperor&#8217;s request that England and France should make peace with King Henry.</roleDesc>
+      <roleDesc>Ambassador from the Emperor has brought King Henry the Emperor&#8217;s request that England and France should make peace.</roleDesc>
     </castItem>
     <castItem gender="male" id="fc056736-eb4b-4547-baed-81df36f619c3">
       <role short="AMB. ARM.">Ambassador from the Earl of Armagnac</role>
@@ -330,6 +330,9 @@
     <castItem gender="male" id="6eadfbad-cf26-4fed-bde5-86f7706e9261">
       <role short="YORK. SOLDIERS.">York&#8217;s Soldiers</role>
     </castItem>
+    <castItem gender="male" id="3623fbee-22e4-4180-ae88-5041569c03a1">
+      <role short="FR. SOLDIERS.">French Soldiers</role>
+    </castItem>
     <castItem gender="male" id="e342444d-c6b7-4dc8-af8c-3e9cd448e2ac">
       <role short="CORPSE OF HEN.">Corpse of King Henry the Fifth</role>
       <roleDesc>In the opening funeral scene, the corpse of King Henry V is brought in by pallbearers.</roleDesc>
@@ -341,17 +344,17 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Westminster Abbey.</scenelocation>
       <scenepersonae>
-        <scenepersona short="CORPSE OF HEN." type="dead">The corpse of King Henry the Fifth</scenepersona>
         <scenepersona short="BED.">Duke of Bedford</scenepersona>
         <scenepersona short="GLOU.">Duke of Gloucester</scenepersona>
         <scenepersona short="EXE.">Duke of Exeter</scenepersona>
         <scenepersona short="WAR.">Earl of Warwick</scenepersona>
         <scenepersona short="WIN.">Bishop of Winchester</scenepersona>
         <scenepersona short="SOM.">Duke of Somerset</scenepersona>
-        <scenepersona short="HERALDS.">Heralds</scenepersona>
         <scenepersona short="1. MESS.">First Messenger</scenepersona>
         <scenepersona short="2. MESS.">Second Messenger</scenepersona>
         <scenepersona short="3. MESS.">Third Messenger</scenepersona>
+        <scenepersona short="CORPSE OF HEN." type="dead">The corpse of King Henry the Fifth</scenepersona>
+        <scenepersona short="HERALDS.">Heralds</scenepersona>
       </scenepersonae>
       <stage sgn="0.01" sn="0.01">
         <dir>Dead march. Enter the Funeral of King Henry the Fifth, attended on by the Duke of Bedford, the Duke of Gloucester, the Duke of Exeter, the Earl of Warwick, the Bishop of Winchester, and the Duke of Somerset; Heralds, etc.</dir>
@@ -362,7 +365,7 @@
           <actor>WAR.</actor>
           <actor>WIN.</actor>
           <actor>SOM.</actor>
-          <actor>Heralds</actor>
+          <actor>HERALDS.</actor>
           <recipient>CORPSE OF HEN.</recipient>
         </action>
       </stage>
@@ -696,7 +699,7 @@
           <actor>WAR.</actor>
           <actor>WIN.</actor>
           <actor>SOM.</actor>
-          <actor>Heralds</actor>
+          <actor>HERALDS.</actor>
           <recipient>CORPSE OF HEN.</recipient>
         </action>
       </stage>
@@ -705,13 +708,24 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>France. Before Orl&#233;ans.</scenelocation>
       <scenepersonae>
+        <scenepersona short="PUC.">Joan de Pucelle</scenepersona>
         <scenepersona short="CHAR.">Charles the Dauphin of France</scenepersona>
         <scenepersona short="ALAN.">Duke of Alanson</scenepersona>
         <scenepersona short="REIG.">Reignier</scenepersona>
-        <scenepersona short="SOLDIERS.">Soldiers</scenepersona>
         <scenepersona short="BAST.">Bastard of Orl&#233;ans</scenepersona>
-        <scenepersona short="PUC.">Joan de Pucelle</scenepersona>
+        <scenepersona short="SOLDIERS.">Soldiers</scenepersona>
       </scenepersonae>
+      <stage sgn="177.02" sn="0.01">
+        <dir>Sound a flourish. Enter Charles, Alanson, and Reignier, marching with Drum and Soldiers.</dir>
+        <action type="sound">
+	</action>
+        <action type="enter">
+          <actor>CHAR.</actor>
+          <actor>ALAN.</actor>
+          <actor>REIG.</actor>
+          <actor>SOLDIERS.</actor>
+        </action>
+      </stage>
       <sp>
         <speaker long="Charles, Dauphin of France">CHAR.</speaker>
         <l gn="178" n="1" form="verse">Mars his true moving, even as in the heavens,</l>
@@ -748,20 +762,24 @@
       <stage sgn="198.01" sn="21.01">
         <dir>Exeunt.</dir>
         <action type="exit">
-	</action>
+          <actor>CHAR.</actor>
+          <actor>ALAN.</actor>
+          <actor>REIG.</actor>
+          <actor>SOLDIERS.</actor>
+        </action>
       </stage>
       <stage sgn="198.02" sn="21.02">
         <dir>Here alarum; they are beaten back by the English with great loss.</dir>
         <action type="sound">
 	</action>
         <action type="enter">
-          <actor short="SOLDIERS.">Soldiers</actor>
+          <actor>SOLDIERS.</actor>
         </action>
         <action type="fight">
-          <actor short="SOLDIERS.">Soldiers</actor>
+          <actor>SOLDIERS.</actor>
         </action>
         <action type="exit">
-          <actor short="SOLDIERS.">Soldiers</actor>
+          <actor>SOLDIERS.</actor>
         </action>
       </stage>
       <stage sgn="198.03" sn="21.03">
@@ -1049,12 +1067,13 @@
       <scenelocation>London. Before the Tower.</scenelocation>
       <scenepersonae>
         <scenepersona short="GLOU.">Duke of Gloucester</scenepersona>
+        <scenepersona short="WIN.">Bishop of Winchester</scenepersona>
         <scenepersona short="1. GLOU. SERV. ATT.">Gloucester&#8217;s First Serving Attendant</scenepersona>
         <scenepersona short="2. GLOU. SERV. ATT.">Gloucester&#8217;s Second Serving Attendant</scenepersona>
         <scenepersona short="1. WARDER">First Warder of the Tower</scenepersona>
         <scenepersona short="2. WARDER">Second Warder of the Tower</scenepersona>
         <scenepersona short="WOODV.">Lieutenant Woodville</scenepersona>
-        <scenepersona short="WIN.">Bishop of Winchester</scenepersona>
+        <scenepersona short="WIN. SERV. ATT.">Winchester&#8217;s Serving Attendant</scenepersona>
         <scenepersona short="MAY.">Mayor of London</scenepersona>
         <scenepersona short="OFF.">Officers</scenepersona>
       </scenepersonae>
@@ -1162,8 +1181,7 @@
         <dir>Enter to the Protector at the Tower gates Winchester and his Men in tawny coats.</dir>
         <action type="enter">
           <actor>WIN.</actor>
-          <actor>1. WARDER</actor>
-          <actor>2. WARDER</actor>
+          <actor>WIN. SERV. ATT.</actor>
         </action>
       </stage>
       <sp>
@@ -1229,8 +1247,7 @@
         <action type="action">
           <actor>1. GLOU. SERV. ATT.</actor>
           <actor>2. GLOU. SERV. ATT.</actor>
-          <actor>1. WARDER</actor>
-          <actor>2. WARDER</actor>
+          <recipient>WIN. SERV. ATT.</recipient>
         </action>
         <action type="enter">
           <actor>MAY.</actor>
@@ -1268,8 +1285,7 @@
           <actor>GLOU.</actor>
           <actor>1. GLOU. SERV. ATT.</actor>
           <actor>2. GLOU. SERV. ATT.</actor>
-          <actor>1. WARDER</actor>
-          <actor>2. WARDER</actor>
+          <actor>WIN. SERV. ATT.</actor>
           <actor>WIN.</actor>
         </action>
       </stage>
@@ -1316,8 +1332,7 @@
           <actor>GLOU.</actor>
           <actor>1. GLOU. SERV. ATT.</actor>
           <actor>2. GLOU. SERV. ATT.</actor>
-          <actor>1. WARDER</actor>
-          <actor>2. WARDER</actor>
+          <actor>WIN. SERV. ATT.</actor>
           <actor>WIN.</actor>
         </action>
       </stage>
@@ -1339,10 +1354,10 @@
       <scenetitle>Scene 4</scenetitle>
       <scenelocation>France. Before Orl&#233;ans.</scenelocation>
       <scenepersonae>
+        <scenepersona short="TAL.">Lord Talbot</scenepersona>
         <scenepersona short="M. GUN.">Master Gunner of Orl&#233;ans</scenepersona>
         <scenepersona short="M. GUN. BOY.">Master Gunner&#8217;s Boy</scenepersona>
         <scenepersona short="SAL.">Earl of Salisbury</scenepersona>
-        <scenepersona short="TAL.">Lord Talbot</scenepersona>
         <scenepersona short="GLAN.">Sir William Glansdale</scenepersona>
         <scenepersona short="GAR.">Sir Thomas Gargrave</scenepersona>
         <scenepersona short="4. MESS.">Fourth Messenger</scenepersona>
@@ -1489,8 +1504,9 @@
       <stage sgn="483.01" sn="69.01">
         <dir>Here they shoot, and Salisbury falls down together with Gargrave.</dir>
         <action type="fight">
-          <actor>SAL.</actor>
-          <actor>GAR.</actor>
+          <actor>M. GUN. BOY.</actor>
+          <recipient>SAL.</recipient>
+          <recipient>GAR.</recipient>
         </action>
       </stage>
       <sp>
@@ -1501,6 +1517,11 @@
         <speaker long="Sir Thomas Gargrave">GAR.</speaker>
         <l gn="485" n="71" form="verse">O Lord, have mercy on me, woeful man!</l>
       </sp>
+      <stage sgn="485.01" sn="71.01">
+        <action type="death">
+          <actor>GAR.</actor>
+        </action>
+      </stage>
       <sp>
         <speaker long="Lord Talbot">TAL.</speaker>
         <l gn="486" n="72" form="verse">What chance is this that suddenly hath cross&#8217;d us?</l>
@@ -1531,7 +1552,7 @@
         <l gn="511" n="97" form="verse">Wretched shall France be only in my name.</l>
         <stage sgn="511.01" sn="97.01">
           <dir>Here an alarum, and it thunders and lightens.</dir>
-          <action type="action">
+          <action type="sound">
 	</action>
         </stage>
         <l gn="512" n="98" form="verse">What stir is this? What tumult&#8217;s in the heavens?</l>
@@ -1575,12 +1596,12 @@
         <action type="sound">
 	</action>
         <action type="exit">
-          <actor>SAL.</actor>
           <actor>TAL.</actor>
           <actor>GLAN.</actor>
-          <actor>GAR.</actor>
           <actor>M. GUN. BOY.</actor>
           <actor>4. MESS.</actor>
+          <recipient>GAR.</recipient>
+          <recipient>SAL.</recipient>
         </action>
       </stage>
     </scene>
@@ -1589,9 +1610,10 @@
       <scenelocation>France. Before Orl&#233;ans.</scenelocation>
       <scenepersonae>
         <scenepersona short="TAL.">Lord Talbot</scenepersona>
-        <scenepersona short="CHAR.">Charles the Dauphin of France</scenepersona>
         <scenepersona short="PUC.">Joan de Pucelle</scenepersona>
+        <scenepersona short="CHAR.">Charles the Dauphin of France</scenepersona>
         <scenepersona short="ENGLISHMEN.">Englishmen</scenepersona>
+        <scenepersona short="FR. SOLDIERS.">French Soldiers</scenepersona>
       </scenepersonae>
       <stage sgn="525.02" sn="0.01">
         <dir>Here an alarum again, and Talbot pursueth the Dauphin, and driveth him.</dir>
@@ -1608,11 +1630,11 @@
         <dir>Then enter Joan De Pucelle, driving Englishmen before her, and exit after them.</dir>
         <action type="enter">
           <actor>PUC.</actor>
-          <actor>Englishmen</actor>
+          <actor>ENGLISHMEN.</actor>
         </action>
         <action type="exit">
           <actor>PUC.</actor>
-          <actor>Englishmen</actor>
+          <actor>ENGLISHMEN.</actor>
         </action>
       </stage>
       <stage sgn="525.04" sn="0.03">
@@ -1660,11 +1682,12 @@
         <l gn="538" n="13" form="verse">Talbot, farewell, thy hour is not yet come.</l>
         <l gn="539" n="14" form="verse">I must go victual Orl&#233;ans forthwith.</l>
         <stage sgn="539.01" sn="14.01">
-          <dir>A short alarum: then enter the town with soldiers.</dir>
+          <dir>A short alarum: then enter the town with French soldiers.</dir>
           <action type="sound">
 	</action>
           <action type="enter">
-	</action>
+            <actor>FR. SOLDIERS.</actor>
+          </action>
         </stage>
         <l gn="540" n="15" form="verse">O&#8217;ertake me if thou canst, I scorn thy strength.</l>
         <l gn="541" n="16" form="verse">Go, go, cheer up thy hungry-starved men;</l>
@@ -1675,6 +1698,7 @@
         <dir>Exit.</dir>
         <action type="exit">
           <actor>PUC.</actor>
+          <actor>FR. SOLDIERS.</actor>
         </action>
       </stage>
       <sp>
@@ -1806,17 +1830,17 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>France. Before Orl&#233;ans.</scenelocation>
       <scenepersonae>
-        <scenepersona short="FR. SERG.">French Sergeant</scenepersona>
-        <scenepersona short="1. SENT.">First Sentinel</scenepersona>
-        <scenepersona short="2. SENT.">Second Sentinel</scenepersona>
         <scenepersona short="TAL.">Lord Talbot</scenepersona>
+        <scenepersona short="PUC.">Joan de Pucelle</scenepersona>
         <scenepersona short="BED.">Duke of Bedford</scenepersona>
         <scenepersona short="BUR.">Duke of Burgundy</scenepersona>
         <scenepersona short="BAST.">Bastard of Orl&#233;ans</scenepersona>
         <scenepersona short="ALAN.">Duke of Alanson</scenepersona>
         <scenepersona short="REIG.">Reignier</scenepersona>
         <scenepersona short="CHAR.">Charles the Dauphin of France</scenepersona>
-        <scenepersona short="PUC.">Joan de Pucelle</scenepersona>
+        <scenepersona short="FR. SERG.">French Sergeant</scenepersona>
+        <scenepersona short="1. SENT.">First Sentinel</scenepersona>
+        <scenepersona short="2. SENT.">Second Sentinel</scenepersona>
         <scenepersona short="ENG. SOLD.">English Soldier</scenepersona>
       </scenepersonae>
       <stage sgn="595.02" sn="0.01">
@@ -2226,10 +2250,10 @@
       <scenetitle>Scene 3</scenetitle>
       <scenelocation>Auvergne. Court of the Countess&#8217;s castle.</scenelocation>
       <scenepersonae>
+        <scenepersona short="TAL.">Lord Talbot</scenepersona>
         <scenepersona short="COUNT.">Countess of Auvergne</scenepersona>
         <scenepersona short="PORT.">Porter</scenepersona>
         <scenepersona short="MESS. COUNT.">Messenger of the Countess</scenepersona>
-        <scenepersona short="TAL.">Lord Talbot</scenepersona>
         <scenepersona short="TAL. SOLDIERS.">Talbot&#8217;s Soldiers</scenepersona>
       </scenepersonae>
       <stage sgn="741.02" sn="0.01">
@@ -2404,7 +2428,7 @@
         <stage sgn="804.02" sn="60.02">
           <dir>Enter Talbot&#8217;s Soldiers.</dir>
           <action type="enter">
-            <actor>Talbot&#8217;s Soldiers</actor>
+            <actor>TAL. SOLDIERS.</actor>
           </action>
         </stage>
         <l gn="805" n="61" form="verse">How say you, madam? Are you now persuaded</l>
@@ -2446,7 +2470,7 @@
           <actor>TAL.</actor>
           <actor>MESS. COUNT.</actor>
           <actor>PORT.</actor>
-          <actor>Talbot&#8217;s Soldiers</actor>
+          <actor>TAL. SOLDIERS.</actor>
         </action>
       </stage>
     </scene>
@@ -2781,8 +2805,8 @@
       <scenetitle>Scene 5</scenetitle>
       <scenelocation>London. A room in the Tower of London.</scenelocation>
       <scenepersonae>
-        <scenepersona short="MORT.">Edmund Mortimer</scenepersona>
         <scenepersona short="PLAN.">Richard Plantagenet</scenepersona>
+        <scenepersona short="MORT.">Edmund Mortimer</scenepersona>
         <scenepersona short="1. KEEPER.">First Keeper</scenepersona>
         <scenepersona short="2. KEEPER.">Second Keeper</scenepersona>
       </scenepersonae>
@@ -3012,14 +3036,13 @@
       <scenelocation>London. The Parliament House.</scenelocation>
       <scenepersonae>
         <scenepersona short="KING.">King Henry the Sixth</scenepersona>
+        <scenepersona short="PLAN.">Richard Plantagenet</scenepersona>
         <scenepersona short="EXE.">Duke of Exeter</scenepersona>
         <scenepersona short="GLOU.">Duke of Gloucester</scenepersona>
         <scenepersona short="WIN.">Bishop of Winchester</scenepersona>
         <scenepersona short="WAR.">Earl Warwick</scenepersona>
         <scenepersona short="SOM.">Duke of Somerset</scenepersona>
-        <scenepersona short="BED.">Duke of Bedford</scenepersona>
         <scenepersona short="SUF.">Earl of Suffolk</scenepersona>
-        <scenepersona short="PLAN.">Richard Plantagenet</scenepersona>
         <scenepersona short="MAY.">Mayor of London</scenepersona>
         <scenepersona short="WIN. SERV. ATT.">Winchester&#8217;s Serving Attendant</scenepersona>
         <scenepersona short="1. GLOU. SERV. ATT.">Gloucester&#8217;s First Serving Attendant</scenepersona>
@@ -3034,7 +3057,6 @@
           <actor>WIN.</actor>
           <actor>WAR.</actor>
           <actor>SOM.</actor>
-          <actor>BED.</actor>
           <actor>SUF.</actor>
           <actor>PLAN.</actor>
         </action>
@@ -3502,7 +3524,6 @@
           <actor>WIN.</actor>
           <actor>WAR.</actor>
           <actor>SOM.</actor>
-          <actor>BED.</actor>
           <actor>SUF.</actor>
           <actor>PLAN.</actor>
         </action>
@@ -3537,25 +3558,25 @@
       <scenelocation>France. Before Rouen.</scenelocation>
       <scenepersonae>
         <scenepersona short="PUC." alias="FR. PEAS.">Joan de Pucelle</scenepersona>
-        <scenepersona short="1. SOLD.">First Soldier</scenepersona>
-        <scenepersona short="3. SOLDIERS.">Three Soldiers</scenepersona>
-        <scenepersona short="SOLD. WATCH.">Soldier of the Watch</scenepersona>
+        <scenepersona short="TAL.">Lord Talbot</scenepersona>
         <scenepersona short="CHAR.">Charles the Dauphin of France</scenepersona>
         <scenepersona short="BAST.">Bastard of Orl&#233;ans</scenepersona>
         <scenepersona short="ALAN.">Duke of Alanson</scenepersona>
         <scenepersona short="REIG.">Reignier</scenepersona>
-        <scenepersona short="TAL.">Lord Talbot</scenepersona>
         <scenepersona short="BED.">Duke of Bedford</scenepersona>
         <scenepersona short="BUR.">Duke of Burgundy</scenepersona>
+        <scenepersona short="1. SOLD.">First Soldier</scenepersona>
+        <scenepersona short="SOLD. WATCH.">Soldier of the Watch</scenepersona>
         <scenepersona short="FAL.">Sir John Falstaff</scenepersona>
         <scenepersona short="CAPT.">Captain</scenepersona>
+        <scenepersona short="3. SOLDIERS.">Three Soldiers</scenepersona>
       </scenepersonae>
       <stage sgn="1297.02" sn="0.01">
         <dir>Enter Pucelle, disguis&#8217;d, with four Soldiers with sacks upon their backs.</dir>
         <action type="enter">
           <actor alias="FR. PEAS.">PUC.</actor>
           <actor>1. SOLD.</actor>
-          <actor>Three Soldiers</actor>
+          <actor>3. SOLDIERS.</actor>
         </action>
       </stage>
       <sp>
@@ -3614,7 +3635,7 @@
         <action type="exit">
           <actor alias="FR. PEAS.">PUC.</actor>
           <actor>1. SOLD.</actor>
-          <actor>Three Soldiers</actor>
+          <actor>3. SOLDIERS.</actor>
         </action>
       </stage>
       <stage sgn="1314.02" sn="17.02">
@@ -3679,6 +3700,12 @@
       </sp>
       <stage sgn="1332.01" sn="35.01">
         <dir>An alarum. Enter Talbot in an excursion.</dir>
+        <action type="exit">
+          <actor>CHAR.</actor>
+          <actor>BAST.</actor>
+          <actor>ALAN.</actor>
+          <actor>REIG.</actor>
+        </action>
         <action type="sound">
 	</action>
         <action type="enter">
@@ -3708,6 +3735,10 @@
           <actor>TAL.</actor>
           <actor>BUR.</actor>
           <actor>PUC.</actor>
+          <actor>CHAR.</actor>
+          <actor>BAST.</actor>
+          <actor>ALAN.</actor>
+          <actor>REIG.</actor>
         </action>
       </stage>
       <sp>
@@ -3989,10 +4020,10 @@
       <scenetitle>Scene 3</scenetitle>
       <scenelocation>France. The plains near Rouen.</scenelocation>
       <scenepersonae>
+        <scenepersona short="PUC.">Joan de Pucelle</scenepersona>
         <scenepersona short="CHAR.">Charles the Dauphin of France</scenepersona>
         <scenepersona short="BAST.">Bastard of Orl&#233;ans</scenepersona>
         <scenepersona short="ALAN.">Duke of Alanson</scenepersona>
-        <scenepersona short="PUC.">Joan de Pucelle</scenepersona>
         <scenepersona short="BUR.">Duke of Burgundy</scenepersona>
       </scenepersonae>
       <stage sgn="1435.02" sn="0.01">
@@ -4221,9 +4252,10 @@
       <scenelocation>Paris. A room in the palace.</scenelocation>
       <scenepersonae>
         <scenepersona short="KING.">King Henry the Sixth</scenepersona>
+        <scenepersona short="YORK." alias="PLAN.">Duke of York</scenepersona>
+        <scenepersona short="TAL.">Lord Talbot</scenepersona>
         <scenepersona short="GLOU.">Duke of Gloucester</scenepersona>
         <scenepersona short="WIN.">Bishop of Winchester</scenepersona>
-        <scenepersona short="YORK." alias="PLAN.">Duke of York</scenepersona>
         <scenepersona short="SUF.">Earl of Suffolk</scenepersona>
         <scenepersona short="SOM.">Duke of Somerset</scenepersona>
         <scenepersona short="WAR.">Earl Warwick</scenepersona>
@@ -4231,7 +4263,6 @@
         <scenepersona short="VER.">Vernon</scenepersona>
         <scenepersona short="BAS.">Basset</scenepersona>
         <scenepersona short="TAL. SOLDIERS.">Talbot&#8217;s Soldiers</scenepersona>
-        <scenepersona short="TAL.">Lord Talbot</scenepersona>
       </scenepersonae>
       <stage sgn="1526.02" sn="0.01">
         <dir>Enter the King, Gloucester, Winchester, Richard Plantagenet, now Duke of York, Suffolk, Somerset, Warwick, Exeter, Vernon, Basset, and others. To them, with his Soldiers, Talbot.</dir>
@@ -4247,7 +4278,7 @@
           <actor>VER.</actor>
           <actor>BAS.</actor>
           <actor>TAL.</actor>
-          <actor>Talbot&#8217;s Soldiers</actor>
+          <actor>TAL. SOLDIERS.</actor>
         </action>
       </stage>
       <sp>
@@ -4312,7 +4343,7 @@
           <actor>SOM.</actor>
           <actor>EXE.</actor>
           <actor>TAL.</actor>
-          <actor>Talbot&#8217;s Soldiers</actor>
+          <actor>TAL. SOLDIERS.</actor>
         </action>
       </stage>
       <sp>
@@ -4377,18 +4408,18 @@
       <scenelocation>Paris. A hall of state.</scenelocation>
       <scenepersonae>
         <scenepersona short="KING.">King Henry the Sixth</scenepersona>
+        <scenepersona short="YORK." alias="PLAN.">Duke of York</scenepersona>
+        <scenepersona short="TAL.">Lord Talbot</scenepersona>
         <scenepersona short="GLOU.">Duke of Gloucester</scenepersona>
         <scenepersona short="WIN.">Bishop of Winchester</scenepersona>
-        <scenepersona short="YORK." alias="PLAN.">Duke of York</scenepersona>
         <scenepersona short="SUF.">Earl of Suffolk</scenepersona>
         <scenepersona short="SOM.">Duke of Somerset</scenepersona>
         <scenepersona short="WAR.">Earl Warwick</scenepersona>
-        <scenepersona short="TAL.">Lord Talbot</scenepersona>
-        <scenepersona short="GOV. PARIS.">Governor of Paris</scenepersona>
         <scenepersona short="EXE.">Duke of Exeter</scenepersona>
-        <scenepersona short="FAL.">Falstaff</scenepersona>
         <scenepersona short="VER.">Vernon</scenepersona>
         <scenepersona short="BAS.">Basset</scenepersona>
+        <scenepersona short="FAL.">Falstaff</scenepersona>
+        <scenepersona short="GOV. PARIS.">Governor of Paris</scenepersona>
       </scenepersonae>
       <stage sgn="1571.02" sn="0.01">
         <dir>Enter King, Gloucester, Winchester, York, Suffolk, Somerset, Warwick, Talbot, and Governor of Paris, Exeter, and others.</dir>
@@ -4451,7 +4482,7 @@
         <dir>Presents it.</dir>
         <action type="action">
           <actor>FAL.</actor>
-          <recipient>TAL.</recipient>
+          <recipient>KING.</recipient>
         </action>
       </stage>
       <sp>
@@ -4769,7 +4800,7 @@
       </sp>
       <stage sgn="1745.01" sn="174.01">
         <dir>Flourish.</dir>
-        <action type="action">
+        <action type="sound">
 	</action>
       </stage>
       <stage sgn="1745.02" sn="174.02">
@@ -4839,8 +4870,8 @@
       <scenelocation>France. Before Bordeaux.</scenelocation>
       <scenepersonae>
         <scenepersona short="TAL.">Lord Talbot</scenepersona>
-        <scenepersona short="TAL. TRUMP.">Talbot&#8217;s Trumpeter</scenepersona>
         <scenepersona short="GEN.">General of the French Force at Bordeaux</scenepersona>
+        <scenepersona short="TAL. TRUMP.">Talbot&#8217;s Trumpeter</scenepersona>
       </scenepersonae>
       <stage sgn="1766.02" sn="0.01">
         <dir>Enter Talbot with Trump and Drum before Bordeaux.</dir>
@@ -4943,17 +4974,17 @@
       <scenetitle>Scene 3</scenetitle>
       <scenelocation>France. Plains in Gascony.</scenelocation>
       <scenepersonae>
-        <scenepersona short="5. MESS.">Fifth Messenger</scenepersona>
         <scenepersona short="YORK." alias="PLAN.">Duke of York</scenepersona>
-        <scenepersona short="YORK. SOLDIERS.">York&#8217;s Soldiers</scenepersona>
         <scenepersona short="LUCY.">Sir William Lucy</scenepersona>
+        <scenepersona short="5. MESS.">Fifth Messenger</scenepersona>
+        <scenepersona short="YORK. SOLDIERS.">York&#8217;s Soldiers</scenepersona>
       </scenepersonae>
       <stage sgn="1822.02" sn="0.01">
         <dir>Enter a Messenger that meets York. Enter York with Trumpet and many Soldiers.</dir>
         <action type="enter">
           <actor>5. MESS.</actor>
           <actor alias="PLAN.">YORK.</actor>
-          <actor>York&#8217;s Soldiers</actor>
+          <actor>YORK. SOLDIERS.</actor>
         </action>
       </stage>
       <sp>
@@ -5045,7 +5076,7 @@
         <dir>Exit with his Soldiers.</dir>
         <action type="exit">
           <actor alias="PLAN.">YORK.</actor>
-          <actor>York&#8217;s Soldiers</actor>
+          <actor>YORK. SOLDIERS.</actor>
         </action>
       </stage>
       <sp>
@@ -5070,8 +5101,8 @@
       <scenelocation>France. Other plains in Gascony.</scenelocation>
       <scenepersonae>
         <scenepersona short="SOM.">Duke of Somerset</scenepersona>
-        <scenepersona short="CAPT.">Captain</scenepersona>
         <scenepersona short="LUCY.">Sir William Lucy</scenepersona>
+        <scenepersona short="CAPT.">Captain</scenepersona>
       </scenepersonae>
       <stage sgn="1875.02" sn="0.01">
         <dir>Enter Somerset with his army, a Captain of Talbot&#8217;s with him.</dir>
@@ -5407,16 +5438,16 @@
       <scenelocation>Another part of the battlefield.</scenelocation>
       <scenepersonae>
         <scenepersona short="TAL.">Lord Talbot</scenepersona>
-        <scenepersona short="TAL. SERV.">Talbot&#8217;s Servant</scenepersona>
-        <scenepersona short="TAL. SOLDIERS.">Talbot&#8217;s Soldiers</scenepersona>
+        <scenepersona short="PUC.">Joan de Pucelle</scenepersona>
         <scenepersona short="JOHN.">John Talbot</scenepersona>
         <scenepersona short="CHAR.">Charles the Dauphin of France</scenepersona>
         <scenepersona short="ALAN.">Duke of Alanson</scenepersona>
         <scenepersona short="BUR.">Duke of Burgundy</scenepersona>
         <scenepersona short="BAST.">Bastard of Orl&#233;ans</scenepersona>
-        <scenepersona short="PUC.">Joan de Pucelle</scenepersona>
         <scenepersona short="LUCY.">Sir William Lucy</scenepersona>
+        <scenepersona short="TAL. SERV.">Talbot&#8217;s Servant</scenepersona>
         <scenepersona short="FR. HER.">French Herald</scenepersona>
+        <scenepersona short="TAL. SOLDIERS.">Talbot&#8217;s Soldiers</scenepersona>
       </scenepersonae>
       <stage sgn="2033.02" sn="0.01">
         <dir>Alarum. Excursions. Enter old Talbot led by his Servant.</dir>
@@ -5449,7 +5480,7 @@
       <stage sgn="2049.01" sn="16.01">
         <dir>Enter Soldiers with John Talbot borne.</dir>
         <action type="enter">
-          <actor>Talbot&#8217;s Soldiers</actor>
+          <actor>TAL. SOLDIERS.</actor>
           <recipient>JOHN.</recipient>
         </action>
         <action type="death">
@@ -5625,7 +5656,7 @@
           <actor>BAST.</actor>
           <actor>PUC.</actor>
           <actor>TAL. SERV.</actor>
-          <actor>Talbot&#8217;s Soldiers</actor>
+          <actor>TAL. SOLDIERS.</actor>
           <actor>JOHN.</actor>
           <actor>LUCY.</actor>
           <actor>FR. HER.</actor>
@@ -5642,10 +5673,10 @@
         <scenepersona short="KING.">King Henry the Sixth</scenepersona>
         <scenepersona short="GLOU.">Duke of Gloucester</scenepersona>
         <scenepersona short="EXE.">Duke of Exeter</scenepersona>
-        <scenepersona short="WIN.">Bishop of Winchester</scenepersona>
+        <scenepersona short="CAR." alias="WIN.">Cardinal Beauford</scenepersona>
+        <scenepersona short="PAP.">Papal Legate</scenepersona>
         <scenepersona short="AMB. EMP.">Ambassador from the Emperor</scenepersona>
         <scenepersona short="AMB. ARM.">Ambassador from the Earl of Armagnac</scenepersona>
-        <scenepersona short="PAP.">Papal Legate</scenepersona>
       </scenepersonae>
       <stage sgn="2129.02" sn="0.01">
         <dir>Sennet. Enter King, Gloucester, and Exeter.</dir>
@@ -5708,7 +5739,7 @@
       <stage sgn="2156.01" sn="27.01">
         <dir>Enter Winchester in cardinal&#8217;s habit and three Ambassadors, one of them a Papal Legate.</dir>
         <action type="enter">
-          <actor>WIN.</actor>
+          <actor alias="WIN.">CAR.</actor>
           <actor>AMB. EMP.</actor>
           <actor>AMB. ARM.</actor>
           <actor>PAP.</actor>
@@ -5767,7 +5798,7 @@
         </action>
       </stage>
       <sp>
-        <speaker long="Henry Beauford, Bishop of Winchester">WIN.</speaker>
+        <speaker long="Cardinal Beauford of Winchester" alias="WIN.">CAR.</speaker>
         <l gn="2180" n="51" form="verse">Stay, my lord legate, you shall first receive</l>
         <l gn="2181" n="52" form="verse">The sum of money which I promised</l>
         <l gn="2182" n="53" form="verse">Should be delivered to his Holiness</l>
@@ -5784,7 +5815,7 @@
         </action>
       </stage>
       <sp>
-        <speaker long="Henry Beauford, Bishop of Winchester">WIN.</speaker>
+        <speaker long="Cardinal Beauford of Winchester" alias="WIN.">CAR.</speaker>
         <l gn="2185" n="56" form="verse">Now Winchester will not submit, I trow,</l>
         <l gn="2186" n="57" form="verse">Or be inferior to the proudest peer.</l>
         <l gn="2187" n="58" form="verse">Humphrey of Gloucester, thou shalt well perceive</l>
@@ -5796,7 +5827,7 @@
       <stage sgn="2191.01" sn="62.01">
         <dir>Exit.</dir>
         <action type="exit">
-          <actor>WIN.</actor>
+          <actor alias="WIN.">CAR.</actor>
         </action>
       </stage>
     </scene>
@@ -5804,12 +5835,12 @@
       <scenetitle>Scene 2</scenetitle>
       <scenelocation>France. Plains in Anjou.</scenelocation>
       <scenepersonae>
+        <scenepersona short="PUC.">Joan de Pucelle</scenepersona>
         <scenepersona short="CHAR.">Charles the Dauphin of France</scenepersona>
         <scenepersona short="BUR.">Duke of Burgundy</scenepersona>
         <scenepersona short="ALAN.">Duke of Alanson</scenepersona>
         <scenepersona short="BAST.">Bastard of Orl&#233;ans</scenepersona>
         <scenepersona short="REIG.">Reignier</scenepersona>
-        <scenepersona short="PUC.">Joan de Pucelle</scenepersona>
         <scenepersona short="SCOUT.">Scout</scenepersona>
       </scenepersonae>
       <stage sgn="2191.02" sn="0.01">
@@ -5898,12 +5929,12 @@
       <scenelocation>France. Before Angiers.</scenelocation>
       <scenepersonae>
         <scenepersona short="PUC.">Joan de Pucelle</scenepersona>
-        <scenepersona short="FIENDS.">Fiends</scenepersona>
-        <scenepersona short="BUR.">Duke of Burgundy</scenepersona>
         <scenepersona short="YORK." alias="PLAN.">Duke of York</scenepersona>
+        <scenepersona short="BUR.">Duke of Burgundy</scenepersona>
         <scenepersona short="SUF.">Earl of Suffolk</scenepersona>
         <scenepersona short="MARG.">Margaret</scenepersona>
         <scenepersona short="REIG.">Reignier</scenepersona>
+        <scenepersona short="FIENDS.">Fiends</scenepersona>
       </scenepersonae>
       <stage sgn="2212.02" sn="0.01">
         <dir>Alarum. Excursions. Enter Joan de Pucelle.</dir>
@@ -6536,14 +6567,14 @@
       <scenelocation>Anjou. Camp of the Duke of York.</scenelocation>
       <scenepersonae>
         <scenepersona short="YORK." alias="PLAN.">Duke of York</scenepersona>
-        <scenepersona short="WAR.">Earl Warwick</scenepersona>
-        <scenepersona short="SHEP.">Shepherd</scenepersona>
         <scenepersona short="PUC.">Joan de Pucelle</scenepersona>
+        <scenepersona short="WAR.">Earl Warwick</scenepersona>
         <scenepersona short="CAR." alias="WIN.">Cardinal Beauford</scenepersona>
         <scenepersona short="CHAR.">Charles the Dauphin of France</scenepersona>
         <scenepersona short="ALAN.">Duke of Alanson</scenepersona>
         <scenepersona short="BAST.">Bastard of Orl&#233;ans</scenepersona>
         <scenepersona short="REIG.">Reignier</scenepersona>
+        <scenepersona short="SHEP.">Shepherd</scenepersona>
       </scenepersonae>
       <stage sgn="2413.02" sn="0.01">
         <dir>Enter York, Warwick, Shepherd, Pucelle guarded.</dir>
@@ -6922,8 +6953,8 @@
       <scenetitle>Scene 5</scenetitle>
       <scenelocation>London. A room in the palace.</scenelocation>
       <scenepersonae>
-        <scenepersona short="SUF.">Earl of Suffolk</scenepersona>
         <scenepersona short="KING.">King Henry the Sixth</scenepersona>
+        <scenepersona short="SUF.">Earl of Suffolk</scenepersona>
         <scenepersona short="GLOU.">Duke of Gloucester</scenepersona>
         <scenepersona short="EXE.">Duke of Exeter</scenepersona>
       </scenepersonae>

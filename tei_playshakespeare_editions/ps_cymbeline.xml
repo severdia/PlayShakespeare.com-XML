@@ -33,14 +33,14 @@
         </respStmt>
       </titleStmt>
       <editionStmt>
-        <edition n="6.0">PlayShakespeare.com edition</edition>
+        <edition n="6.2">PlayShakespeare.com edition</edition>
       </editionStmt>
       <publicationStmt>
         <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
         <address>
           <addrLine><email>william at playshakespeare.com</email></addrLine>
         </address>
-        <date from="2005" to="2026">2005-2026</date>
+        <date from="2005" to="2027">2005-2027</date>
         <availability status="free">
           <licence>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</licence>
         </availability>
@@ -272,6 +272,7 @@
           <person gender="female" xml:id="p-bf8bee0e-14dd-4d47-a319-beaf083e890d">
             <persName type="full">Lady Attendant</persName>
             <persName type="speechPrefix">LADY</persName>
+            <persName type="alias">Ladies</persName>
           </person>
           <person gender="male" xml:id="p-d33fbd89-656e-4db3-8482-673029e737ba">
             <persName type="full">Frenchman</persName>
@@ -313,14 +314,14 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-1.1" xml:id="meta-scene-1.1">
         <note type="sceneMetadata">
-          <persName ref="#p-2b8af707-915e-47c2-ab10-ffd8fcfd900c">First Gentleman</persName>
-          <persName ref="#p-d65ba8a3-1291-4133-930c-0c0561efe9e9">Second Gentleman</persName>
           <persName ref="#p-02f67976-bd64-439f-a80f-a77ab4335475">Queen</persName>
           <persName ref="#p-fd02062f-7682-42c1-9ef1-c825034c6dc0">Posthumus</persName>
           <persName ref="#p-cd837fa0-da43-4654-9538-fe74538a9dbf">Imogen</persName>
           <persName ref="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630">Cymbeline</persName>
-          <persName ref="#p-a4034b5a-f376-4e5a-a4c9-b70f94af37e2">Lords</persName>
           <persName ref="#p-aa668705-20d4-4933-8198-eac247e397cd">Pisanio</persName>
+          <persName ref="#p-2b8af707-915e-47c2-ab10-ffd8fcfd900c">First Gentleman</persName>
+          <persName ref="#p-d65ba8a3-1291-4133-930c-0c0561efe9e9">Second Gentleman</persName>
+          <persName ref="#p-a4034b5a-f376-4e5a-a4c9-b70f94af37e2">Lords</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -345,12 +346,12 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-1.4" xml:id="meta-scene-1.4">
         <note type="sceneMetadata">
-          <persName ref="#p-6f447505-58a2-41af-9ffe-03819c5cb38b">Philario</persName>
           <persName ref="#p-2eb7b79e-8052-4a4c-91b0-bda6c88aef7d">Jachimo</persName>
+          <persName ref="#p-fd02062f-7682-42c1-9ef1-c825034c6dc0">Posthumus</persName>
+          <persName ref="#p-6f447505-58a2-41af-9ffe-03819c5cb38b">Philario</persName>
           <persName ref="#p-d33fbd89-656e-4db3-8482-673029e737ba">Frenchman</persName>
           <persName ref="#p-dc115f35-44c3-4a1b-b13f-49a1b56ebc65">Dutchman</persName>
           <persName ref="#p-c02b9684-a2c2-4d46-9696-1a9eeaf42412">Spaniard</persName>
-          <persName ref="#p-fd02062f-7682-42c1-9ef1-c825034c6dc0">Posthumus</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -358,9 +359,9 @@
       <annotation target="#scene-1.5" xml:id="meta-scene-1.5">
         <note type="sceneMetadata">
           <persName ref="#p-02f67976-bd64-439f-a80f-a77ab4335475">Queen</persName>
-          <persName ref="#p-d05ce656-6033-4a0e-9c94-872cf5c753f0">Ladies</persName>
           <persName ref="#p-a92364e8-9a26-4029-84fd-ebbe8252a36b">Cornelius</persName>
           <persName ref="#p-aa668705-20d4-4933-8198-eac247e397cd">Pisanio</persName>
+          <persName ref="#p-d05ce656-6033-4a0e-9c94-872cf5c753f0">Other Ladies</persName>
           <persName ref="#p-bf8bee0e-14dd-4d47-a319-beaf083e890d">Lady Attendant</persName>
         </note>
       </annotation>
@@ -369,8 +370,8 @@
       <annotation target="#scene-1.6" xml:id="meta-scene-1.6">
         <note type="sceneMetadata">
           <persName ref="#p-cd837fa0-da43-4654-9538-fe74538a9dbf">Imogen</persName>
-          <persName ref="#p-aa668705-20d4-4933-8198-eac247e397cd">Pisanio</persName>
           <persName ref="#p-2eb7b79e-8052-4a4c-91b0-bda6c88aef7d">Jachimo</persName>
+          <persName ref="#p-aa668705-20d4-4933-8198-eac247e397cd">Pisanio</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -387,8 +388,8 @@
       <annotation target="#scene-2.2" xml:id="meta-scene-2.2">
         <note type="sceneMetadata">
           <persName ref="#p-cd837fa0-da43-4654-9538-fe74538a9dbf">Imogen</persName>
-          <persName ref="#p-7084864c-63d8-4ac7-9e54-3f9134a2259e">Helen</persName>
           <persName ref="#p-2eb7b79e-8052-4a4c-91b0-bda6c88aef7d">Jachimo</persName>
+          <persName ref="#p-7084864c-63d8-4ac7-9e54-3f9134a2259e">Helen</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -396,16 +397,16 @@
       <annotation target="#scene-2.3" xml:id="meta-scene-2.3">
         <note type="sceneMetadata">
           <persName ref="#p-fc670faa-66b1-4ba4-aa58-2470c6cc0830">Cloten</persName>
+          <persName ref="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630">Cymbeline</persName>
+          <persName ref="#p-02f67976-bd64-439f-a80f-a77ab4335475">Queen</persName>
+          <persName ref="#p-cd837fa0-da43-4654-9538-fe74538a9dbf">Imogen</persName>
+          <persName ref="#p-aa668705-20d4-4933-8198-eac247e397cd">Pisanio</persName>
           <persName ref="#p-960fa65f-991c-4393-ac78-1e27af0e30b0">First Lord</persName>
           <persName ref="#p-b86dc453-5ad7-4532-b9a1-8dc40f3b3979">Second Lord</persName>
           <persName ref="#p-44e275e5-468e-489e-b46e-cd3510bb803f">Singer</persName>
-          <persName ref="#p-bcb20e2c-14ea-42bb-9776-73cfe89f8bc0">Musicians</persName>
-          <persName ref="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630">Cymbeline</persName>
-          <persName ref="#p-02f67976-bd64-439f-a80f-a77ab4335475">Queen</persName>
           <persName ref="#p-ab8d1fb7-0bec-4fad-9f17-ffc9192494f0">Messenger</persName>
           <persName ref="#p-7084864c-63d8-4ac7-9e54-3f9134a2259e">Helen</persName>
-          <persName ref="#p-cd837fa0-da43-4654-9538-fe74538a9dbf">Imogen</persName>
-          <persName ref="#p-aa668705-20d4-4933-8198-eac247e397cd">Pisanio</persName>
+          <persName ref="#p-bcb20e2c-14ea-42bb-9776-73cfe89f8bc0">Musicians</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -413,8 +414,8 @@
       <annotation target="#scene-2.4" xml:id="meta-scene-2.4">
         <note type="sceneMetadata">
           <persName ref="#p-fd02062f-7682-42c1-9ef1-c825034c6dc0">Posthumus</persName>
-          <persName ref="#p-6f447505-58a2-41af-9ffe-03819c5cb38b">Philario</persName>
           <persName ref="#p-2eb7b79e-8052-4a4c-91b0-bda6c88aef7d">Jachimo</persName>
+          <persName ref="#p-6f447505-58a2-41af-9ffe-03819c5cb38b">Philario</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -431,9 +432,9 @@
           <persName ref="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630">Cymbeline</persName>
           <persName ref="#p-02f67976-bd64-439f-a80f-a77ab4335475">Queen</persName>
           <persName ref="#p-fc670faa-66b1-4ba4-aa58-2470c6cc0830">Cloten</persName>
+          <persName ref="#p-f655db77-3dcd-4b90-9bfb-0cfec24359b7">Caius Lucius</persName>
           <persName ref="#p-960fa65f-991c-4393-ac78-1e27af0e30b0">First Lord</persName>
           <persName ref="#p-b86dc453-5ad7-4532-b9a1-8dc40f3b3979">Second Lord</persName>
-          <persName ref="#p-f655db77-3dcd-4b90-9bfb-0cfec24359b7">Caius Lucius</persName>
           <persName ref="#p-ff1faccf-0224-472f-891e-56ff791d5747">Attendants</persName>
         </note>
       </annotation>
@@ -441,8 +442,8 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-3.2" xml:id="meta-scene-3.2">
         <note type="sceneMetadata">
-          <persName ref="#p-aa668705-20d4-4933-8198-eac247e397cd">Pisanio</persName>
           <persName ref="#p-cd837fa0-da43-4654-9538-fe74538a9dbf">Imogen</persName>
+          <persName ref="#p-aa668705-20d4-4933-8198-eac247e397cd">Pisanio</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -458,8 +459,8 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-3.4" xml:id="meta-scene-3.4">
         <note type="sceneMetadata">
-          <persName ref="#p-aa668705-20d4-4933-8198-eac247e397cd">Pisanio</persName>
           <persName ref="#p-cd837fa0-da43-4654-9538-fe74538a9dbf">Imogen</persName>
+          <persName ref="#p-aa668705-20d4-4933-8198-eac247e397cd">Pisanio</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -470,9 +471,9 @@
           <persName ref="#p-02f67976-bd64-439f-a80f-a77ab4335475">Queen</persName>
           <persName ref="#p-fc670faa-66b1-4ba4-aa58-2470c6cc0830">Cloten</persName>
           <persName ref="#p-f655db77-3dcd-4b90-9bfb-0cfec24359b7">Lucius</persName>
-          <persName ref="#p-a4034b5a-f376-4e5a-a4c9-b70f94af37e2">Lords</persName>
-          <persName ref="#p-ab8d1fb7-0bec-4fad-9f17-ffc9192494f0">Messenger</persName>
           <persName ref="#p-aa668705-20d4-4933-8198-eac247e397cd">Pisanio</persName>
+          <persName ref="#p-ab8d1fb7-0bec-4fad-9f17-ffc9192494f0">Messenger</persName>
+          <persName ref="#p-a4034b5a-f376-4e5a-a4c9-b70f94af37e2">Lords</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -506,10 +507,10 @@
       <annotation target="#scene-4.2" xml:id="meta-scene-4.2">
         <note type="sceneMetadata">
           <persName ref="#p-b7673a49-e700-4592-986b-c53277a94f33">Belarius</persName>
-          <persName ref="#p-8b0499f4-7733-49a8-a24a-4edec06e24f8">Guiderius</persName>
-          <persName ref="#p-95b33145-1455-4530-b47e-10f341e7ae1d">Arviragus</persName>
           <persName ref="#p-cd837fa0-da43-4654-9538-fe74538a9dbf">Imogen</persName>
           <persName ref="#p-fc670faa-66b1-4ba4-aa58-2470c6cc0830">Cloten</persName>
+          <persName ref="#p-8b0499f4-7733-49a8-a24a-4edec06e24f8">Guiderius</persName>
+          <persName ref="#p-95b33145-1455-4530-b47e-10f341e7ae1d">Arviragus</persName>
           <persName ref="#p-f655db77-3dcd-4b90-9bfb-0cfec24359b7">Lucius</persName>
           <persName ref="#p-1225475f-e8ef-4a40-bfe6-ec4408cfaf9c">Roman Captain</persName>
           <persName ref="#p-0c750ff3-7ec9-4147-a72c-650a299344af">Philarmonus</persName>
@@ -520,9 +521,9 @@
       <annotation target="#scene-4.3" xml:id="meta-scene-4.3">
         <note type="sceneMetadata">
           <persName ref="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630">Cymbeline</persName>
+          <persName ref="#p-aa668705-20d4-4933-8198-eac247e397cd">Pisanio</persName>
           <persName ref="#p-960fa65f-991c-4393-ac78-1e27af0e30b0">First Lord</persName>
           <persName ref="#p-b86dc453-5ad7-4532-b9a1-8dc40f3b3979">Second Lord</persName>
-          <persName ref="#p-aa668705-20d4-4933-8198-eac247e397cd">Pisanio</persName>
           <persName ref="#p-ff1faccf-0224-472f-891e-56ff791d5747">Attendants</persName>
         </note>
       </annotation>
@@ -546,14 +547,14 @@
     <listAnnotation type="sceneMetadata">
       <annotation target="#scene-5.2" xml:id="meta-scene-5.2">
         <note type="sceneMetadata">
-          <persName ref="#p-f655db77-3dcd-4b90-9bfb-0cfec24359b7">Lucius</persName>
           <persName ref="#p-2eb7b79e-8052-4a4c-91b0-bda6c88aef7d">Jachimo</persName>
           <persName ref="#p-fd02062f-7682-42c1-9ef1-c825034c6dc0">Leonatus Posthumus</persName>
           <persName ref="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630">Cymbeline</persName>
           <persName ref="#p-b7673a49-e700-4592-986b-c53277a94f33">Belarius</persName>
+          <persName ref="#p-cd837fa0-da43-4654-9538-fe74538a9dbf">Imogen</persName>
+          <persName ref="#p-f655db77-3dcd-4b90-9bfb-0cfec24359b7">Lucius</persName>
           <persName ref="#p-8b0499f4-7733-49a8-a24a-4edec06e24f8">Guiderius</persName>
           <persName ref="#p-95b33145-1455-4530-b47e-10f341e7ae1d">Arviragus</persName>
-          <persName ref="#p-cd837fa0-da43-4654-9538-fe74538a9dbf">Imogen</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -561,16 +562,16 @@
       <annotation target="#scene-5.3" xml:id="meta-scene-5.3">
         <note type="sceneMetadata">
           <persName ref="#p-fd02062f-7682-42c1-9ef1-c825034c6dc0">Posthumus</persName>
-          <persName ref="#p-56a55566-bde1-484f-ba86-59cfba2e09b2">British Lord</persName>
-          <persName ref="#p-0d904530-7423-4b22-9beb-068e0aacdfd5">First British Captain</persName>
-          <persName ref="#p-1c41dac6-440b-4196-992a-1b74b995e739">Second British Captain</persName>
-          <persName ref="#p-9e6c8ec0-bd89-4d19-bd8f-96e9eab5518f">British Soldiers</persName>
           <persName ref="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630">Cymbeline</persName>
           <persName ref="#p-b7673a49-e700-4592-986b-c53277a94f33">Belarius</persName>
           <persName ref="#p-8b0499f4-7733-49a8-a24a-4edec06e24f8">Guiderius</persName>
           <persName ref="#p-95b33145-1455-4530-b47e-10f341e7ae1d">Arviragus</persName>
           <persName ref="#p-aa668705-20d4-4933-8198-eac247e397cd">Pisanio</persName>
+          <persName ref="#p-56a55566-bde1-484f-ba86-59cfba2e09b2">British Lord</persName>
+          <persName ref="#p-0d904530-7423-4b22-9beb-068e0aacdfd5">First British Captain</persName>
+          <persName ref="#p-1c41dac6-440b-4196-992a-1b74b995e739">Second British Captain</persName>
           <persName ref="#p-af316283-8dc3-44f3-93d3-c2d9874e9228">First Jailer</persName>
+          <persName ref="#p-9e6c8ec0-bd89-4d19-bd8f-96e9eab5518f">British Soldiers</persName>
           <persName ref="#p-19bdf634-801a-49e1-b048-66e44bef40c6">Roman Prisoners</persName>
         </note>
       </annotation>
@@ -595,21 +596,22 @@
         <note type="sceneMetadata">
           <persName ref="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630">Cymbeline</persName>
           <persName ref="#p-b7673a49-e700-4592-986b-c53277a94f33">Belarius</persName>
+          <persName ref="#p-2eb7b79e-8052-4a4c-91b0-bda6c88aef7d">Jachimo</persName>
+          <persName ref="#p-fd02062f-7682-42c1-9ef1-c825034c6dc0">Leonatus Posthumus</persName>
+          <persName ref="#p-cd837fa0-da43-4654-9538-fe74538a9dbf">Imogen</persName>
           <persName ref="#p-8b0499f4-7733-49a8-a24a-4edec06e24f8">Guiderius</persName>
           <persName ref="#p-95b33145-1455-4530-b47e-10f341e7ae1d">Arviragus</persName>
           <persName ref="#p-aa668705-20d4-4933-8198-eac247e397cd">Pisanio</persName>
+          <persName ref="#p-a92364e8-9a26-4029-84fd-ebbe8252a36b">Cornelius</persName>
+          <persName ref="#p-f655db77-3dcd-4b90-9bfb-0cfec24359b7">Lucius</persName>
+          <persName ref="#p-d05ce656-6033-4a0e-9c94-872cf5c753f0">Other Ladies</persName>
+          <persName ref="#p-bf8bee0e-14dd-4d47-a319-beaf083e890d">Lady Attendant</persName>
+          <persName ref="#p-0c750ff3-7ec9-4147-a72c-650a299344af">Philarmonus</persName>
+          <persName ref="#p-6cedc66c-da40-4208-881b-4d48402f67fe">Guard</persName>
           <persName ref="#p-a4034b5a-f376-4e5a-a4c9-b70f94af37e2">Lords</persName>
           <persName ref="#p-f0a42d75-3a70-4028-be37-b1bcc104324e">Officers</persName>
           <persName ref="#p-ff1faccf-0224-472f-891e-56ff791d5747">Attendants</persName>
-          <persName ref="#p-a92364e8-9a26-4029-84fd-ebbe8252a36b">Cornelius</persName>
-          <persName ref="#p-d05ce656-6033-4a0e-9c94-872cf5c753f0">Ladies</persName>
-          <persName ref="#p-f655db77-3dcd-4b90-9bfb-0cfec24359b7">Lucius</persName>
-          <persName ref="#p-2eb7b79e-8052-4a4c-91b0-bda6c88aef7d">Jachimo</persName>
-          <persName ref="#p-0c750ff3-7ec9-4147-a72c-650a299344af">Philarmonus</persName>
           <persName ref="#p-19bdf634-801a-49e1-b048-66e44bef40c6">Roman Prisoners</persName>
-          <persName ref="#p-fd02062f-7682-42c1-9ef1-c825034c6dc0">Leonatus Posthumus</persName>
-          <persName ref="#p-cd837fa0-da43-4654-9538-fe74538a9dbf">Imogen</persName>
-          <persName ref="#p-6cedc66c-da40-4208-881b-4d48402f67fe">Guard</persName>
         </note>
       </annotation>
     </listAnnotation>
@@ -1049,7 +1051,7 @@
             <l n="124" rend="indent(5)" xml:id="l143">O the gods!</l>
             <l n="125" xml:id="l144">When shall we see again?</l>
           </sp>
-          <stage type="entrance" who="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630" n="125.01" ana="#action-enter" xml:id="sd144.01">Enter Cymbeline and Lords.</stage>
+          <stage type="entrance" who="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630 #p-a4034b5a-f376-4e5a-a4c9-b70f94af37e2" n="125.01" ana="#action-enter" xml:id="sd144.01">Enter Cymbeline and Lords.</stage>
           <sp who="#p-fd02062f-7682-42c1-9ef1-c825034c6dc0">
             <speaker>POST.</speaker>
             <l n="125" rend="indent(5)" xml:id="l145">Alack, the King!</l>
@@ -1157,7 +1159,7 @@
             <l n="158" xml:id="l190">A drop of blood a day, and being aged</l>
             <l n="159" xml:id="l191">Die of this folly!</l>
           </sp>
-          <stage type="exit" who="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630" n="159.01" ana="#action-exit" xml:id="sd191.01">Exit with Lords.</stage>
+          <stage type="exit" who="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630 #p-a4034b5a-f376-4e5a-a4c9-b70f94af37e2" n="159.01" ana="#action-exit" xml:id="sd191.01">Exit with Lords.</stage>
           <stage type="entrance" who="#p-aa668705-20d4-4933-8198-eac247e397cd" n="159.02" ana="#action-enter" xml:id="sd191.02">Enter Pisanio.</stage>
           <sp who="#p-02f67976-bd64-439f-a80f-a77ab4335475">
             <speaker>QUEEN.</speaker>
@@ -1638,7 +1640,7 @@
         <div type="scene" n="1.5" xml:id="scene-1.5">
           <head>Scene 5</head>
           <stage type="setting">Britain. A room in Cymbeline’s palace.</stage>
-          <stage type="entrance" who="#p-02f67976-bd64-439f-a80f-a77ab4335475 #p-d05ce656-6033-4a0e-9c94-872cf5c753f0 #p-a92364e8-9a26-4029-84fd-ebbe8252a36b" n="0.01" ana="#action-enter" xml:id="sd340.02">Enter Queen, Ladies, and Cornelius.</stage>
+          <stage type="entrance" who="#p-02f67976-bd64-439f-a80f-a77ab4335475 #p-d05ce656-6033-4a0e-9c94-872cf5c753f0 #p-bf8bee0e-14dd-4d47-a319-beaf083e890d #p-a92364e8-9a26-4029-84fd-ebbe8252a36b" n="0.01" ana="#action-enter" xml:id="sd340.02">Enter Queen, Ladies, and Cornelius.</stage>
           <sp who="#p-02f67976-bd64-439f-a80f-a77ab4335475">
             <speaker>QUEEN.</speaker>
             <l n="1" xml:id="l341">Whiles yet the dew’s on ground, gather those flowers;</l>
@@ -1651,7 +1653,7 @@
           <sp who="#p-02f67976-bd64-439f-a80f-a77ab4335475">
             <speaker>QUEEN.</speaker>
             <l n="3" xml:id="l344">Dispatch.</l>
-            <stage type="exit" who="#p-d05ce656-6033-4a0e-9c94-872cf5c753f0" n="3.01" ana="#action-exit" xml:id="sd344.01">Exeunt Ladies.</stage>
+            <stage type="exit" who="#p-bf8bee0e-14dd-4d47-a319-beaf083e890d #p-d05ce656-6033-4a0e-9c94-872cf5c753f0" n="3.01" ana="#action-exit" xml:id="sd344.01">Exeunt Ladies.</stage>
             <l n="4" xml:id="l345">Now, master doctor, have you brought those drugs?</l>
           </sp>
           <sp who="#p-a92364e8-9a26-4029-84fd-ebbe8252a36b">
@@ -1779,13 +1781,13 @@
             <l n="80" xml:id="l430">Of liegers for her sweet; and which she after,</l>
             <l n="81" xml:id="l431">Except she bend her humor, shall be assur’d</l>
             <l n="82" xml:id="l432">To taste of too.</l>
-            <stage type="entrance" who="#p-aa668705-20d4-4933-8198-eac247e397cd #p-d05ce656-6033-4a0e-9c94-872cf5c753f0" n="82.01" ana="#action-enter" xml:id="sd432.01">Enter Pisanio and Ladies.</stage>
+            <stage type="entrance" who="#p-aa668705-20d4-4933-8198-eac247e397cd #p-d05ce656-6033-4a0e-9c94-872cf5c753f0 #p-bf8bee0e-14dd-4d47-a319-beaf083e890d" n="82.01" ana="#action-enter" xml:id="sd432.01">Enter Pisanio and Ladies.</stage>
             <l n="82" rend="indent(3)" xml:id="l433">So, so. Well done, well done.</l>
             <l n="83" xml:id="l434">The violets, cowslips, and the primeroses,</l>
             <l n="84" xml:id="l435">Bear to my closet. Fare thee well, Pisanio;</l>
             <l n="85" xml:id="l436">Think on my words.</l>
           </sp>
-          <stage type="exit" who="#p-02f67976-bd64-439f-a80f-a77ab4335475 #p-d05ce656-6033-4a0e-9c94-872cf5c753f0" n="85.01" ana="#action-exit" xml:id="sd436.01">Exeunt Queen and Ladies.</stage>
+          <stage type="exit" who="#p-02f67976-bd64-439f-a80f-a77ab4335475 #p-d05ce656-6033-4a0e-9c94-872cf5c753f0 #p-bf8bee0e-14dd-4d47-a319-beaf083e890d" n="85.01" ana="#action-exit" xml:id="sd436.01">Exeunt Queen and Ladies.</stage>
           <sp who="#p-aa668705-20d4-4933-8198-eac247e397cd">
             <speaker>PIS.</speaker>
             <l n="85" rend="indent(4)" xml:id="l437">And shall do.</l>
@@ -2428,7 +2430,7 @@
             <l n="48" xml:id="l770">Swift, swift, you dragons of the night, that dawning</l>
             <l n="49" ana="#rhyme" xml:id="l771">May bare the raven’s eye! I lodge in fear;</l>
             <l n="50" ana="#rhyme" xml:id="l772">Though this a heavenly angel, hell is here.</l>
-            <stage type="business" n="50.01" ana="#action-action" xml:id="sd772.01">Clock strikes.</stage>
+            <stage type="sound" n="50.01" ana="#action-sound" xml:id="sd772.01">Clock strikes.</stage>
             <l n="51" xml:id="l773">One, two, three: time, time!</l>
           </sp>
           <stage type="exit" who="#p-2eb7b79e-8052-4a4c-91b0-bda6c88aef7d" n="51.01" ana="#action-exit" xml:id="sd773.01">Exit into the trunk.</stage>
@@ -2460,7 +2462,7 @@
           <sp who="#p-fc670faa-66b1-4ba4-aa58-2470c6cc0830">
             <speaker>CLO.</speaker>
             <p n="6" xml:id="l779">I would this music would come. I am advis’d to give her music a’ mornings; they say it will penetrate.</p>
-            <stage type="entrance" who="#p-44e275e5-468e-489e-b46e-cd3510bb803f" n="6.01" ana="#action-enter" xml:id="sd779.01">Enter Musicians.</stage>
+            <stage type="entrance" who="#p-44e275e5-468e-489e-b46e-cd3510bb803f #p-bcb20e2c-14ea-42bb-9776-73cfe89f8bc0" n="6.01" ana="#action-enter" xml:id="sd779.01">Enter Musicians.</stage>
             <p n="7" xml:id="l780">Come on, tune. If you can penetrate her with your fingering, so; we’ll try with tongue too. If none will do, let her remain; but I’ll never give o’er. First, a very excellent good conceited thing; after, a wonderful sweet air, with admirable rich words to it—and then let her consider.</p>
           </sp>
           <sp who="#p-44e275e5-468e-489e-b46e-cd3510bb803f">
@@ -2478,7 +2480,7 @@
             <speaker>CLO.</speaker>
             <p n="15" xml:id="l788">So, get you gone. If this penetrate, I will consider your music the better; if it do not, it is a vice in her ears, which horsehairs and calves’-guts, nor the voice of unpav’d eunuch to boot, can never amend.</p>
           </sp>
-          <stage type="exit" who="#p-44e275e5-468e-489e-b46e-cd3510bb803f" n="15.01" ana="#action-exit" xml:id="sd788.01">Exeunt Musicians.</stage>
+          <stage type="exit" who="#p-44e275e5-468e-489e-b46e-cd3510bb803f #p-bcb20e2c-14ea-42bb-9776-73cfe89f8bc0" n="15.01" ana="#action-exit" xml:id="sd788.01">Exeunt Musicians.</stage>
           <stage type="entrance" who="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630 #p-02f67976-bd64-439f-a80f-a77ab4335475" n="15.02" ana="#action-enter" xml:id="sd788.02">Enter Cymbeline and Queen.</stage>
           <sp who="#p-b86dc453-5ad7-4532-b9a1-8dc40f3b3979">
             <speaker>2. LORD.</speaker>
@@ -3184,7 +3186,7 @@
         <div type="scene" n="3.1" xml:id="scene-3.1">
           <head>Scene 1</head>
           <stage type="setting">Britain. A hall in Cymbeline’s palace.</stage>
-          <stage type="entrance" who="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630 #p-02f67976-bd64-439f-a80f-a77ab4335475 #p-fc670faa-66b1-4ba4-aa58-2470c6cc0830 #p-960fa65f-991c-4393-ac78-1e27af0e30b0 #p-b86dc453-5ad7-4532-b9a1-8dc40f3b3979 #p-f655db77-3dcd-4b90-9bfb-0cfec24359b7" n="0.01" ana="#action-enter" xml:id="sd1158.02">Enter in state Cymbeline, Queen, Cloten, and Lords at one door, and at another, Caius Lucius and Attendants.</stage>
+          <stage type="entrance" who="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630 #p-02f67976-bd64-439f-a80f-a77ab4335475 #p-fc670faa-66b1-4ba4-aa58-2470c6cc0830 #p-960fa65f-991c-4393-ac78-1e27af0e30b0 #p-b86dc453-5ad7-4532-b9a1-8dc40f3b3979 #p-f655db77-3dcd-4b90-9bfb-0cfec24359b7 #p-ff1faccf-0224-472f-891e-56ff791d5747" n="0.01" ana="#action-enter" xml:id="sd1158.02">Enter in state Cymbeline, Queen, Cloten, and Lords at one door, and at another, Caius Lucius and Attendants.</stage>
           <sp who="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630">
             <speaker>CYM.</speaker>
             <l n="1" xml:id="l1159">Now say, what would Augustus Caesar with us?</l>
@@ -3307,7 +3309,7 @@
             <l n="70" xml:id="l1234">I know your master’s pleasure and he mine:</l>
             <l n="71" xml:id="l1235">All the remain is “Welcome!”</l>
           </sp>
-          <stage type="exit" who="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630 #p-02f67976-bd64-439f-a80f-a77ab4335475 #p-fc670faa-66b1-4ba4-aa58-2470c6cc0830 #p-960fa65f-991c-4393-ac78-1e27af0e30b0 #p-b86dc453-5ad7-4532-b9a1-8dc40f3b3979 #p-f655db77-3dcd-4b90-9bfb-0cfec24359b7" n="71.01" ana="#action-exit" xml:id="sd1235.01">Exeunt.</stage>
+          <stage type="exit" who="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630 #p-02f67976-bd64-439f-a80f-a77ab4335475 #p-fc670faa-66b1-4ba4-aa58-2470c6cc0830 #p-960fa65f-991c-4393-ac78-1e27af0e30b0 #p-b86dc453-5ad7-4532-b9a1-8dc40f3b3979 #p-f655db77-3dcd-4b90-9bfb-0cfec24359b7 #p-ff1faccf-0224-472f-891e-56ff791d5747" n="71.01" ana="#action-exit" xml:id="sd1235.01">Exeunt.</stage>
         </div>
         <div type="scene" n="3.2" xml:id="scene-3.2">
           <head>Scene 2</head>
@@ -3902,7 +3904,7 @@
         <div type="scene" n="3.5" xml:id="scene-3.5">
           <head>Scene 5</head>
           <stage type="setting">Britain. A room in Cymbeline’s palace.</stage>
-          <stage type="entrance" who="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630 #p-02f67976-bd64-439f-a80f-a77ab4335475 #p-fc670faa-66b1-4ba4-aa58-2470c6cc0830 #p-f655db77-3dcd-4b90-9bfb-0cfec24359b7 #p-ab8d1fb7-0bec-4fad-9f17-ffc9192494f0" n="0.01" ana="#action-enter" xml:id="sd1634.02">Enter Cymbeline attended, Queen, Cloten, Lucius, and Lords.</stage>
+          <stage type="entrance" who="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630 #p-02f67976-bd64-439f-a80f-a77ab4335475 #p-fc670faa-66b1-4ba4-aa58-2470c6cc0830 #p-f655db77-3dcd-4b90-9bfb-0cfec24359b7 #p-ab8d1fb7-0bec-4fad-9f17-ffc9192494f0 #p-a4034b5a-f376-4e5a-a4c9-b70f94af37e2" n="0.01" ana="#action-enter" xml:id="sd1634.02">Enter Cymbeline attended, Queen, Cloten, Lucius, and Lords.</stage>
           <sp who="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630">
             <speaker>CYM.</speaker>
             <l n="1" xml:id="l1635">Thus far, and so farewell.</l>
@@ -3952,7 +3954,7 @@
             <l n="16" xml:id="l1655">Leave not the worthy Lucius, good my lords,</l>
             <l n="17" xml:id="l1656">Till he have cross’d the Severn. Happiness!</l>
           </sp>
-          <stage type="exit" who="#p-f655db77-3dcd-4b90-9bfb-0cfec24359b7" n="17.01" ana="#action-exit" xml:id="sd1656.01">Exit Lucius with Lords.</stage>
+          <stage type="exit" who="#p-f655db77-3dcd-4b90-9bfb-0cfec24359b7 #p-a4034b5a-f376-4e5a-a4c9-b70f94af37e2" n="17.01" ana="#action-exit" xml:id="sd1656.01">Exit Lucius with Lords.</stage>
           <sp who="#p-02f67976-bd64-439f-a80f-a77ab4335475">
             <speaker>QUEEN.</speaker>
             <l n="18" xml:id="l1657">He goes hence frowning; but it honors us</l>
@@ -4943,7 +4945,7 @@
             <l n="187" xml:id="l2145">In embassy to his mother. His body’s hostage</l>
             <l n="188" xml:id="l2146">For his return.</l>
           </sp>
-          <stage type="delivery" n="188.01" ana="#action-song" xml:id="sd2146.01">Solemn music.</stage>
+          <stage type="sound" n="188.01" ana="#action-sound" xml:id="sd2146.01">Solemn music.</stage>
           <sp who="#p-b7673a49-e700-4592-986b-c53277a94f33">
             <speaker>BEL.</speaker>
             <l n="188" rend="indent(3)" xml:id="l2147">My ingenious instrument</l>
@@ -5383,11 +5385,11 @@
         <div type="scene" n="4.3" xml:id="scene-4.3">
           <head>Scene 3</head>
           <stage type="setting">Britain. A room in Cymbeline’s palace.</stage>
-          <stage type="entrance" who="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630 #p-960fa65f-991c-4393-ac78-1e27af0e30b0 #p-b86dc453-5ad7-4532-b9a1-8dc40f3b3979 #p-aa668705-20d4-4933-8198-eac247e397cd" n="0.01" ana="#action-enter" xml:id="sd2393.02">Enter Cymbeline, Lords, and Pisanio with Attendants.</stage>
+          <stage type="entrance" who="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630 #p-960fa65f-991c-4393-ac78-1e27af0e30b0 #p-b86dc453-5ad7-4532-b9a1-8dc40f3b3979 #p-aa668705-20d4-4933-8198-eac247e397cd #p-ff1faccf-0224-472f-891e-56ff791d5747" n="0.01" ana="#action-enter" xml:id="sd2393.02">Enter Cymbeline, Lords, and Pisanio with Attendants.</stage>
           <sp who="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630">
             <speaker>CYM.</speaker>
             <l n="1" xml:id="l2394">Again; and bring me word how ’tis with her.</l>
-            <stage type="exit" n="1.01" ana="#action-exit" xml:id="sd2394.01">Exit an Attendant.</stage>
+            <stage type="exit" who="#p-ff1faccf-0224-472f-891e-56ff791d5747" n="1.01" ana="#action-exit" xml:id="sd2394.01">Exit an Attendant.</stage>
             <l n="2" xml:id="l2395">A fever with the absence of her son;</l>
             <l n="3" xml:id="l2396">A madness, of which her life’s in danger. Heavens,</l>
             <l n="4" xml:id="l2397">How deeply you at once do touch me! Imogen,</l>
@@ -5451,7 +5453,7 @@
             <l n="34" xml:id="l2433">What can from Italy annoy us, but</l>
             <l n="35" xml:id="l2434">We grieve at chances here. Away!</l>
           </sp>
-          <stage type="exit" who="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630 #p-960fa65f-991c-4393-ac78-1e27af0e30b0 #p-b86dc453-5ad7-4532-b9a1-8dc40f3b3979" n="35.01" ana="#action-exit" xml:id="sd2434.01">Exeunt all but Pisanio.</stage>
+          <stage type="exit" who="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630 #p-960fa65f-991c-4393-ac78-1e27af0e30b0 #p-b86dc453-5ad7-4532-b9a1-8dc40f3b3979 #p-ff1faccf-0224-472f-891e-56ff791d5747" n="35.01" ana="#action-exit" xml:id="sd2434.01">Exeunt all but Pisanio.</stage>
           <sp who="#p-aa668705-20d4-4933-8198-eac247e397cd">
             <speaker>PIS.</speaker>
             <l n="36" xml:id="l2435">I heard no letter from my master since</l>
@@ -5837,9 +5839,9 @@
             <l n="93" xml:id="l2664">What crows have peck’d them here. He brags his service</l>
             <l n="94" xml:id="l2665">As if he were of note. Bring him to th’ King.</l>
           </sp>
-          <stage type="entrance" who="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630 #p-b7673a49-e700-4592-986b-c53277a94f33 #p-8b0499f4-7733-49a8-a24a-4edec06e24f8 #p-95b33145-1455-4530-b47e-10f341e7ae1d #p-aa668705-20d4-4933-8198-eac247e397cd" n="94.01" ana="#action-enter" xml:id="sd2665.01">Enter Cymbeline, Belarius, Guiderius, Arviragus, Pisanio, and Roman prisoners.</stage>
+          <stage type="entrance" who="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630 #p-b7673a49-e700-4592-986b-c53277a94f33 #p-8b0499f4-7733-49a8-a24a-4edec06e24f8 #p-95b33145-1455-4530-b47e-10f341e7ae1d #p-aa668705-20d4-4933-8198-eac247e397cd #p-19bdf634-801a-49e1-b048-66e44bef40c6" n="94.01" ana="#action-enter" xml:id="sd2665.01">Enter Cymbeline, Belarius, Guiderius, Arviragus, Pisanio, and Roman prisoners.</stage>
           <stage type="business entrance" who="#p-0d904530-7423-4b22-9beb-068e0aacdfd5 #p-1c41dac6-440b-4196-992a-1b74b995e739 #p-af316283-8dc3-44f3-93d3-c2d9874e9228" toWhom="#p-fd02062f-7682-42c1-9ef1-c825034c6dc0 #p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630" n="94.02" ana="#action-action #action-enter" xml:id="sd2665.02">The Captains present Posthumus to Cymbeline, who delivers him over to a Jailer.</stage>
-          <stage type="exit" who="#p-fd02062f-7682-42c1-9ef1-c825034c6dc0 #p-0d904530-7423-4b22-9beb-068e0aacdfd5 #p-1c41dac6-440b-4196-992a-1b74b995e739 #p-9e6c8ec0-bd89-4d19-bd8f-96e9eab5518f #p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630 #p-b7673a49-e700-4592-986b-c53277a94f33 #p-8b0499f4-7733-49a8-a24a-4edec06e24f8 #p-95b33145-1455-4530-b47e-10f341e7ae1d #p-aa668705-20d4-4933-8198-eac247e397cd #p-af316283-8dc3-44f3-93d3-c2d9874e9228" n="94.03" ana="#action-exit" xml:id="sd2665.03">Then exeunt omnes.</stage>
+          <stage type="exit" who="#p-fd02062f-7682-42c1-9ef1-c825034c6dc0 #p-0d904530-7423-4b22-9beb-068e0aacdfd5 #p-1c41dac6-440b-4196-992a-1b74b995e739 #p-9e6c8ec0-bd89-4d19-bd8f-96e9eab5518f #p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630 #p-b7673a49-e700-4592-986b-c53277a94f33 #p-8b0499f4-7733-49a8-a24a-4edec06e24f8 #p-95b33145-1455-4530-b47e-10f341e7ae1d #p-aa668705-20d4-4933-8198-eac247e397cd #p-19bdf634-801a-49e1-b048-66e44bef40c6 #p-af316283-8dc3-44f3-93d3-c2d9874e9228" n="94.03" ana="#action-exit" xml:id="sd2665.03">Then exeunt omnes.</stage>
         </div>
         <div type="scene" n="5.4" xml:id="scene-5.4">
           <head>Scene 4</head>
@@ -5886,7 +5888,7 @@
             <l n="29" xml:id="l2695">I’ll speak to thee in silence.</l>
           </sp>
           <stage type="business" who="#p-fd02062f-7682-42c1-9ef1-c825034c6dc0" n="29.01" ana="#action-action" xml:id="sd2695.01">Sleeps.</stage>
-          <stage type="delivery" n="29.02" ana="#action-song" xml:id="sd2695.02">Solemn music.</stage>
+          <stage type="sound" n="29.02" ana="#action-sound" xml:id="sd2695.02">Solemn music.</stage>
           <stage type="entrance" who="#p-6e060404-6d9f-418c-a210-5d531e17930e #p-a6689356-fa9e-4aca-9256-45be41f64a2f" n="29.03" ana="#action-enter" xml:id="sd2695.03">Enter (as in an apparition) Sicilius Leonatus, father to Posthumus, an old man, attired like a warrior; leading in his hand an ancient Matron, his wife and mother to Posthumus, with music before them.</stage>
           <stage type="sound entrance" who="#p-63356943-8c15-478e-902f-2238615844bd #p-b964b8f2-55f8-4294-aa65-17d0cf84950e" n="29.04" ana="#action-sound #action-enter" xml:id="sd2695.04">Then, after other music, follows the two young Leonati, brothers to Posthumus, with wounds as they died in the wars. They circle Posthumus round as he lies sleeping.</stage>
           <sp who="#p-6e060404-6d9f-418c-a210-5d531e17930e">
@@ -6225,7 +6227,7 @@
           </sp>
           <sp who="#p-af316283-8dc3-44f3-93d3-c2d9874e9228">
             <speaker>1. JAIL.</speaker>
-            <p n="153" xml:id="l2820">Your death has eyes in’ s head then; I have not seen him so pictur’d. You must either be directed by some that take upon them to know, or to take upon yourself that which I am sure you do not know, or jump the after-inquiry on your own peril; and how you shall speed in your journey’s end, I think you’ll never return to tell one.</p>
+            <p n="153" xml:id="l2820">Your death has eyes in’s head then; I have not seen him so pictur’d. You must either be directed by some that take upon them to know, or to take upon yourself that which I am sure you do not know, or jump the after-inquiry on your own peril; and how you shall speed in your journey’s end, I think you’ll never return to tell one.</p>
           </sp>
           <sp who="#p-fd02062f-7682-42c1-9ef1-c825034c6dc0">
             <speaker>POST.</speaker>
@@ -6262,7 +6264,7 @@
         <div type="scene" n="5.5" xml:id="scene-5.5">
           <head>Scene 5</head>
           <stage type="setting">Cymbeline’s tent.</stage>
-          <stage type="entrance" who="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630 #p-b7673a49-e700-4592-986b-c53277a94f33 #p-8b0499f4-7733-49a8-a24a-4edec06e24f8 #p-95b33145-1455-4530-b47e-10f341e7ae1d #p-aa668705-20d4-4933-8198-eac247e397cd" n="0.01" ana="#action-enter" xml:id="sd2827.02">Enter Cymbeline, Belarius, Guiderius, Arviragus, Pisanio, and Lords, Officers, and Attendants.</stage>
+          <stage type="entrance" who="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630 #p-b7673a49-e700-4592-986b-c53277a94f33 #p-8b0499f4-7733-49a8-a24a-4edec06e24f8 #p-95b33145-1455-4530-b47e-10f341e7ae1d #p-aa668705-20d4-4933-8198-eac247e397cd #p-a4034b5a-f376-4e5a-a4c9-b70f94af37e2 #p-f0a42d75-3a70-4028-be37-b1bcc104324e #p-ff1faccf-0224-472f-891e-56ff791d5747" n="0.01" ana="#action-enter" xml:id="sd2827.02">Enter Cymbeline, Belarius, Guiderius, Arviragus, Pisanio, and Lords, Officers, and Attendants.</stage>
           <sp who="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630">
             <speaker>CYM.</speaker>
             <l n="1" xml:id="l2828">Stand by my side, you whom the gods have made</l>
@@ -6312,7 +6314,7 @@
             <l n="20" xml:id="l2853">Arise my knights o’ th’ battle. I create you</l>
             <l n="21" xml:id="l2854">Companions to our person, and will fit you</l>
             <l n="22" xml:id="l2855">With dignities becoming your estates.</l>
-            <stage type="entrance" who="#p-a92364e8-9a26-4029-84fd-ebbe8252a36b #p-d05ce656-6033-4a0e-9c94-872cf5c753f0" n="22.01" ana="#action-enter" xml:id="sd2855.01">Enter Cornelius and Ladies.</stage>
+            <stage type="entrance" who="#p-a92364e8-9a26-4029-84fd-ebbe8252a36b #p-d05ce656-6033-4a0e-9c94-872cf5c753f0 #p-bf8bee0e-14dd-4d47-a319-beaf083e890d" n="22.01" ana="#action-enter" xml:id="sd2855.01">Enter Cornelius and Ladies.</stage>
             <l n="23" xml:id="l2856">There’s business in these faces. Why so sadly</l>
             <l n="24" xml:id="l2857">Greet you our victory? You look like Romans,</l>
             <l n="25" xml:id="l2858">And not o’ th’ court of Britain.</l>
@@ -6389,7 +6391,7 @@
             <speaker>CYM.</speaker>
             <l n="61" rend="indent(3)" xml:id="l2900">Heard you all this, her women?</l>
           </sp>
-          <sp who="#p-d05ce656-6033-4a0e-9c94-872cf5c753f0">
+          <sp who="#p-d05ce656-6033-4a0e-9c94-872cf5c753f0 #p-bf8bee0e-14dd-4d47-a319-beaf083e890d">
             <speaker>LADIES.</speaker>
             <l n="62" xml:id="l2901">We did, so please your Highness.</l>
           </sp>
@@ -6402,7 +6404,7 @@
             <l n="66" xml:id="l2906">To have mistrusted her; yet, O my daughter,</l>
             <l n="67" xml:id="l2907">That it was folly in me, thou mayst say,</l>
             <l n="68" xml:id="l2908">And prove it in thy feeling. Heaven mend all!</l>
-            <stage type="entrance" who="#p-f655db77-3dcd-4b90-9bfb-0cfec24359b7 #p-2eb7b79e-8052-4a4c-91b0-bda6c88aef7d #p-0c750ff3-7ec9-4147-a72c-650a299344af #p-6cedc66c-da40-4208-881b-4d48402f67fe #p-fd02062f-7682-42c1-9ef1-c825034c6dc0 #p-cd837fa0-da43-4654-9538-fe74538a9dbf" n="68.01" ana="#action-enter" xml:id="sd2908.01">Enter Lucius, Jachimo, Philarmonus, and other Roman prisoners guarded; Leonatus Posthumus behind, and Imogen.</stage>
+            <stage type="entrance" who="#p-f655db77-3dcd-4b90-9bfb-0cfec24359b7 #p-2eb7b79e-8052-4a4c-91b0-bda6c88aef7d #p-0c750ff3-7ec9-4147-a72c-650a299344af #p-19bdf634-801a-49e1-b048-66e44bef40c6 #p-6cedc66c-da40-4208-881b-4d48402f67fe #p-fd02062f-7682-42c1-9ef1-c825034c6dc0 #p-cd837fa0-da43-4654-9538-fe74538a9dbf" n="68.01" ana="#action-enter" xml:id="sd2908.01">Enter Lucius, Jachimo, Philarmonus, and other Roman prisoners guarded; Leonatus Posthumus behind, and Imogen.</stage>
             <l n="69" xml:id="l2909">Thou com’st not, Caius, now for tribute; that</l>
             <l n="70" xml:id="l2910">The Britains have ras’d out, though with the loss</l>
             <l n="71" xml:id="l2911">Of many a bold one, whose kinsmen have made suit</l>
@@ -7270,7 +7272,7 @@
             <l n="477" ana="#rhyme" xml:id="l3396">Set on there! Never was a war did cease</l>
             <l n="478" ana="#rhyme" xml:id="l3397">(Ere bloody hands were wash’d) with such a peace.</l>
           </sp>
-          <stage type="exit" who="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630 #p-b7673a49-e700-4592-986b-c53277a94f33 #p-8b0499f4-7733-49a8-a24a-4edec06e24f8 #p-95b33145-1455-4530-b47e-10f341e7ae1d #p-aa668705-20d4-4933-8198-eac247e397cd #p-a92364e8-9a26-4029-84fd-ebbe8252a36b #p-d05ce656-6033-4a0e-9c94-872cf5c753f0 #p-f655db77-3dcd-4b90-9bfb-0cfec24359b7 #p-2eb7b79e-8052-4a4c-91b0-bda6c88aef7d #p-0c750ff3-7ec9-4147-a72c-650a299344af #p-6cedc66c-da40-4208-881b-4d48402f67fe #p-fd02062f-7682-42c1-9ef1-c825034c6dc0 #p-cd837fa0-da43-4654-9538-fe74538a9dbf" n="478.01" ana="#action-exit" xml:id="sd3397.01">Exeunt.</stage>
+          <stage type="exit" who="#p-ab371c49-38b0-49c4-bc4c-b9b2b6a5c630 #p-b7673a49-e700-4592-986b-c53277a94f33 #p-8b0499f4-7733-49a8-a24a-4edec06e24f8 #p-95b33145-1455-4530-b47e-10f341e7ae1d #p-aa668705-20d4-4933-8198-eac247e397cd #p-a4034b5a-f376-4e5a-a4c9-b70f94af37e2 #p-f0a42d75-3a70-4028-be37-b1bcc104324e #p-ff1faccf-0224-472f-891e-56ff791d5747 #p-a92364e8-9a26-4029-84fd-ebbe8252a36b #p-d05ce656-6033-4a0e-9c94-872cf5c753f0 #p-bf8bee0e-14dd-4d47-a319-beaf083e890d #p-f655db77-3dcd-4b90-9bfb-0cfec24359b7 #p-2eb7b79e-8052-4a4c-91b0-bda6c88aef7d #p-0c750ff3-7ec9-4147-a72c-650a299344af #p-19bdf634-801a-49e1-b048-66e44bef40c6 #p-6cedc66c-da40-4208-881b-4d48402f67fe #p-fd02062f-7682-42c1-9ef1-c825034c6dc0 #p-cd837fa0-da43-4654-9538-fe74538a9dbf" n="478.01" ana="#action-exit" xml:id="sd3397.01">Exeunt.</stage>
         </div>
       </div>
     </body>

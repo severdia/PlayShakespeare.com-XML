@@ -33,13 +33,13 @@
       <publisher ref="http://www.playshakespeare.com">PlayShakespeare.com</publisher>
       <name type="person" role="editor">Ron Severdia</name>
       <email>william at playshakespeare.com</email>
-      <date from="2005" to="2026">2005-2026</date>
+      <date from="2005" to="2027">2005-2027</date>
       <availability status="free">
         <license>GFDL License 1.3. Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation.</license>
       </availability>
     </publicationStmt>
     <editionStmt>
-      <edition n="6.0" />
+      <edition n="6.2" />
     </editionStmt>
   </fileDesc>
   <castList playtitle="Julius Caesar">
@@ -68,7 +68,7 @@
     </castItem>
     <castItem gender="male" id="999727b9-7560-4262-bc6c-0d83e6010871">
       <role short="OCT.">Octavius Caesar</role>
-      <roleDesc>Octavius is Caesar&#8217;s nephew.</roleDesc>
+      <roleDesc>Octavius is Caesar&#8217;s great-nephew and adopted heir.</roleDesc>
     </castItem>
     <castItem gender="male" id="852d2bc6-78e5-4f87-924a-3f93356b6736">
       <role short="DEC.">Decius Brutus</role>
@@ -101,7 +101,7 @@
       <roleDesc>Lucilius is an officer in Brutus&#8217;s army.</roleDesc>
     </castItem>
     <castItem gender="male" id="38676f06-b498-4367-9eef-97989ea43ccd">
-      <role short="FLAV.">Flavius</role>
+      <role short="FLAV. TRI.">Flavius the Tribune</role>
       <roleDesc>Flavius is one of the Tribunes of the People of Rome.</roleDesc>
     </castItem>
     <castItem gender="male" id="a4b44846-0bbb-44de-9cd2-4a1390ed6543">
@@ -188,7 +188,7 @@
     </castItem>
     <castItem gender="male" id="d00ad035-adf6-4c89-bdc1-78bfecc6083c">
       <role short="POP.">Popilius Lena</role>
-      <roleDesc>Popillius is a Senator of Rome.</roleDesc>
+      <roleDesc>Popilius is a Senator of Rome.</roleDesc>
     </castItem>
     <castItem gender="male" id="75ac732b-7edb-4f61-b7b4-db14125d7c82">
       <role short="PUB.">Publius</role>
@@ -277,6 +277,10 @@
       <role short="CAR.">Carpenter</role>
       <roleDesc>A Carpenter leaves his shop to go see Caesar&#8217;s triumph, dressed in his best clothes.</roleDesc>
     </castItem>
+    <castItem gender="male" id="b8681693-7937-4035-af3c-ccaa3b8c1b98">
+      <role short="FLAV.">Flavius</role>
+      <roleDesc>Flavius is an officer in Brutus&#8217;s army at Philippi.</roleDesc>
+    </castItem>
     <castItem gender="male" id="98d404f0-7379-4399-bbc9-0cba5795356c">
       <role short="CITIZENS.">Citizens</role>
     </castItem>
@@ -290,7 +294,7 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>Rome. A street.</scenelocation>
       <scenepersonae>
-        <scenepersona short="FLAV.">Flavius</scenepersona>
+        <scenepersona short="FLAV. TRI.">Flavius the Tribune</scenepersona>
         <scenepersona short="MUR.">Murellus</scenepersona>
         <scenepersona short="COB.">Cobbler</scenepersona>
         <scenepersona short="CAR.">Carpenter</scenepersona>
@@ -298,14 +302,14 @@
       <stage sgn="0.01" sn="0.01">
         <dir>Enter Flavius, Murellus, and certain Commoners over the stage.</dir>
         <action type="enter">
-          <actor>FLAV.</actor>
+          <actor>FLAV. TRI.</actor>
           <actor>MUR.</actor>
           <actor>COB.</actor>
           <actor>CAR.</actor>
         </action>
       </stage>
       <sp>
-        <speaker long="Flavius">FLAV.</speaker>
+        <speaker long="Flavius the Tribune">FLAV. TRI.</speaker>
         <l gn="1" n="1" form="verse">Hence! Home, you idle creatures, get you home!</l>
         <l gn="2" n="2" form="verse">Is this a holiday? What, know you not,</l>
         <l gn="3" n="3" form="verse">Being mechanical, you ought not walk</l>
@@ -335,7 +339,7 @@
         <l gn="12" n="12" form="prose">A trade, sir, that I hope I may use with a safe conscience, which is indeed, sir, a mender of bad soles.</l>
       </sp>
       <sp>
-        <speaker long="Flavius">FLAV.</speaker>
+        <speaker long="Flavius the Tribune">FLAV. TRI.</speaker>
         <l gn="13" n="13" form="prose">What trade, thou knave? Thou naughty knave, what trade?</l>
       </sp>
       <sp>
@@ -351,7 +355,7 @@
         <l gn="16" n="16" form="prose">Why, sir, cobble you.</l>
       </sp>
       <sp>
-        <speaker long="Flavius">FLAV.</speaker>
+        <speaker long="Flavius the Tribune">FLAV. TRI.</speaker>
         <l gn="17" n="17" form="prose">Thou art a cobbler, art thou?</l>
       </sp>
       <sp>
@@ -359,7 +363,7 @@
         <l gn="18" n="18" form="prose">Truly, sir, all that I live by is with the awl: I meddle with no tradesman&#8217;s matters, nor women&#8217;s matters; but withal I am indeed, sir, a surgeon to old shoes; when they are in great danger, I recover them. As proper men as ever trod upon neat&#8217;s-leather have gone upon my handiwork.</l>
       </sp>
       <sp>
-        <speaker long="Flavius">FLAV.</speaker>
+        <speaker long="Flavius the Tribune">FLAV. TRI.</speaker>
         <l gn="19" n="19" form="verse">But wherefore art not in thy shop today?</l>
         <l gn="20" n="20" form="verse">Why dost thou lead these men about the streets?</l>
       </sp>
@@ -395,7 +399,7 @@
         <l gn="45" n="45" form="verse">That needs must light on this ingratitude.</l>
       </sp>
       <sp>
-        <speaker long="Flavius">FLAV.</speaker>
+        <speaker long="Flavius the Tribune">FLAV. TRI.</speaker>
         <l gn="46" n="46" form="verse">Go, go, good countrymen, and for this fault</l>
         <l gn="47" n="47" form="verse">Assemble all the poor men of your sort;</l>
         <l gn="48" n="48" form="verse">Draw them to Tiber banks, and weep your tears</l>
@@ -420,7 +424,7 @@
         <l gn="57" n="57" form="verse">You know it is the feast of <date when="--02-15" type="holiday" subtype="Roman">Lupercal</date>.</l>
       </sp>
       <sp>
-        <speaker long="Flavius">FLAV.</speaker>
+        <speaker long="Flavius the Tribune">FLAV. TRI.</speaker>
         <l gn="58" n="58" form="verse">It is no matter, let no images</l>
         <l gn="59" n="59" form="verse">Be hung with Caesar&#8217;s trophies, I&#8217;ll about,</l>
         <l gn="60" n="60" form="verse">And drive away the vulgar from the streets;</l>
@@ -433,7 +437,7 @@
       <stage sgn="65.01" sn="65.01">
         <dir>Exeunt.</dir>
         <action type="exit">
-          <actor>FLAV.</actor>
+          <actor>FLAV. TRI.</actor>
           <actor>MUR.</actor>
         </action>
       </stage>
@@ -444,17 +448,17 @@
       <scenepersonae>
         <scenepersona short="CAES.">Caesar</scenepersona>
         <scenepersona short="ANT.">Antony</scenepersona>
+        <scenepersona short="BRU.">Brutus</scenepersona>
+        <scenepersona short="CAS.">Cassius</scenepersona>
         <scenepersona short="CAL.">Calphurnia</scenepersona>
         <scenepersona short="POR.">Portia</scenepersona>
         <scenepersona short="DEC.">Decius</scenepersona>
-        <scenepersona short="CIC.">Cicero</scenepersona>
-        <scenepersona short="BRU.">Brutus</scenepersona>
-        <scenepersona short="CAS.">Cassius</scenepersona>
         <scenepersona short="CASCA.">Casca</scenepersona>
-        <scenepersona short="CITIZENS.">Citizens</scenepersona>
         <scenepersona short="SOOTH.">Soothsayer</scenepersona>
         <scenepersona short="MUR.">Murellus</scenepersona>
-        <scenepersona short="FLAV.">Flavius</scenepersona>
+        <scenepersona short="FLAV. TRI.">Flavius the Tribune</scenepersona>
+        <scenepersona short="CIC.">Cicero</scenepersona>
+        <scenepersona short="CITIZENS.">Citizens</scenepersona>
       </scenepersonae>
       <stage sgn="65.02" sn="0.01">
         <dir>Enter Caesar, Antony for the course, Calphurnia, Portia, Decius, Cicero, Brutus, Cassius, Casca, Citizens, and a Soothsayer; after them Murellus and Flavius.</dir>
@@ -468,10 +472,10 @@
           <actor>BRU.</actor>
           <actor>CAS.</actor>
           <actor>CASCA.</actor>
-          <actor>Citizens</actor>
+          <actor>CITIZENS.</actor>
           <actor>SOOTH.</actor>
           <actor>MUR.</actor>
-          <actor>FLAV.</actor>
+          <actor>FLAV. TRI.</actor>
         </action>
       </stage>
       <sp>
@@ -517,7 +521,7 @@
       </sp>
       <stage sgn="79.01" sn="11.01">
         <dir>Flourish.</dir>
-        <action type="action">
+        <action type="sound">
 	</action>
       </stage>
       <sp>
@@ -585,10 +589,10 @@
           <actor>DEC.</actor>
           <actor>CIC.</actor>
           <actor>CASCA.</actor>
-          <actor>Citizens</actor>
+          <actor>CITIZENS.</actor>
           <actor>SOOTH.</actor>
           <actor>MUR.</actor>
-          <actor>FLAV.</actor>
+          <actor>FLAV. TRI.</actor>
         </action>
       </stage>
       <sp>
@@ -681,7 +685,7 @@
       </sp>
       <stage sgn="148.01" sn="78.01">
         <dir>Flourish and shout.</dir>
-        <action type="action">
+        <action type="sound">
 	</action>
       </stage>
       <sp>
@@ -823,10 +827,10 @@
           <actor>DEC.</actor>
           <actor>CIC.</actor>
           <actor>CASCA.</actor>
-          <actor>Citizens</actor>
+          <actor>CITIZENS.</actor>
           <actor>SOOTH.</actor>
           <actor>MUR.</actor>
-          <actor>FLAV.</actor>
+          <actor>FLAV. TRI.</actor>
         </action>
       </stage>
       <sp>
@@ -904,10 +908,10 @@
           <actor>POR.</actor>
           <actor>DEC.</actor>
           <actor>CIC.</actor>
-          <actor>Citizens</actor>
+          <actor>CITIZENS.</actor>
           <actor>SOOTH.</actor>
           <actor>MUR.</actor>
-          <actor>FLAV.</actor>
+          <actor>FLAV. TRI.</actor>
         </action>
       </stage>
       <sp>
@@ -1111,10 +1115,10 @@
       <scenetitle>Scene 3</scenetitle>
       <scenelocation>Rome. A street.</scenelocation>
       <scenepersonae>
-        <scenepersona short="CASCA.">Casca</scenepersona>
-        <scenepersona short="CIC.">Cicero</scenepersona>
         <scenepersona short="CAS.">Cassius</scenepersona>
+        <scenepersona short="CASCA.">Casca</scenepersona>
         <scenepersona short="CIN.">Cinna</scenepersona>
+        <scenepersona short="CIC.">Cicero</scenepersona>
       </scenepersonae>
       <stage sgn="349.02" sn="0.01">
         <dir>Thunder and lightning.</dir>
@@ -1454,8 +1458,8 @@
       <scenelocation>Rome. Brutus&#8217;s orchard.</scenelocation>
       <scenepersonae>
         <scenepersona short="BRU.">Brutus</scenepersona>
-        <scenepersona short="LUC.">Lucius</scenepersona>
         <scenepersona short="CAS.">Cassius</scenepersona>
+        <scenepersona short="LUC.">Lucius</scenepersona>
         <scenepersona short="CASCA.">Casca</scenepersona>
         <scenepersona short="DEC.">Decius</scenepersona>
         <scenepersona short="CIN.">Cinna</scenepersona>
@@ -1616,7 +1620,7 @@
       </sp>
       <stage sgn="578.01" sn="59.01">
         <dir>Knock within.</dir>
-        <action type="action">
+        <action type="sound" offstage="true">
           <actor>CAS.</actor>
         </action>
       </stage>
@@ -2116,8 +2120,7 @@
         <l gn="835" n="303" form="verse">Render me worthy of this noble wife!</l>
         <stage sgn="835.01" sn="303.01">
           <dir>Knock.</dir>
-          <action type="action">
-            <actor>LUC.</actor>
+          <action type="sound" offstage="true">
             <actor>LIG.</actor>
           </action>
         </stage>
@@ -2230,17 +2233,17 @@
       <scenelocation>Rome. Caesar&#8217;s house.</scenelocation>
       <scenepersonae>
         <scenepersona short="CAES.">Julius Caesar</scenepersona>
-        <scenepersona short="CAES. SERV.">Caesar&#8217;s Servant</scenepersona>
+        <scenepersona short="BRU.">Brutus</scenepersona>
+        <scenepersona short="ANT.">Mark Antony</scenepersona>
         <scenepersona short="CAL.">Calphurnia</scenepersona>
         <scenepersona short="DEC.">Decius</scenepersona>
-        <scenepersona short="BRU.">Brutus</scenepersona>
         <scenepersona short="LIG.">Ligarius</scenepersona>
         <scenepersona short="MET.">Metellus</scenepersona>
         <scenepersona short="CASCA.">Casca</scenepersona>
         <scenepersona short="TREB.">Trebonius</scenepersona>
         <scenepersona short="CIN.">Cinna</scenepersona>
+        <scenepersona short="CAES. SERV.">Caesar&#8217;s Servant</scenepersona>
         <scenepersona short="PUB.">Publius</scenepersona>
-        <scenepersona short="ANT.">Mark Antony</scenepersona>
       </scenepersonae>
       <stage sgn="870.02" sn="0.01">
         <dir>Thunder and lightning.</dir>
@@ -2578,6 +2581,9 @@
         <action type="enter">
           <actor>ART.</actor>
         </action>
+        <action type="read">
+          <actor>ART.</actor>
+        </action>
       </stage>
       <sp>
         <speaker long="Artemidorus of Cnidos">ART.</speaker>
@@ -2750,17 +2756,17 @@
         <scenepersona short="CAES.">Caesar</scenepersona>
         <scenepersona short="BRU.">Brutus</scenepersona>
         <scenepersona short="CAS.">Cassius</scenepersona>
+        <scenepersona short="ANT.">Antony</scenepersona>
         <scenepersona short="CASCA.">Casca</scenepersona>
         <scenepersona short="DEC.">Decius</scenepersona>
         <scenepersona short="MET.">Metellus</scenepersona>
         <scenepersona short="TREB.">Trebonius</scenepersona>
         <scenepersona short="CIN.">Cinna</scenepersona>
-        <scenepersona short="ANT.">Antony</scenepersona>
-        <scenepersona short="LEP.">Lepidus</scenepersona>
         <scenepersona short="ART.">Artemidorus</scenepersona>
+        <scenepersona short="SOOTH.">Soothsayer</scenepersona>
+        <scenepersona short="LEP.">Lepidus</scenepersona>
         <scenepersona short="PUB.">Publius</scenepersona>
         <scenepersona short="POP.">Popilius</scenepersona>
-        <scenepersona short="SOOTH.">Soothsayer</scenepersona>
         <scenepersona short="ANT. MESS.">Antony&#8217;s Messenger</scenepersona>
         <scenepersona short="OCT. ATT.">Octavius&#8217;s Attendant</scenepersona>
       </scenepersonae>
@@ -3017,6 +3023,7 @@
           <actor>DEC.</actor>
           <actor>CIN.</actor>
           <actor>MET.</actor>
+          <recipient>CAES.</recipient>
         </action>
       </stage>
       <sp>
@@ -3502,15 +3509,15 @@
       <scenepersonae>
         <scenepersona short="BRU.">Brutus</scenepersona>
         <scenepersona short="CAS.">Cassius</scenepersona>
+        <scenepersona short="ANT.">Mark Antony</scenepersona>
+        <scenepersona short="CAES.">Caesar</scenepersona>
         <scenepersona short="1. PLEB.">First Plebeian</scenepersona>
         <scenepersona short="2. PLEB.">Second Plebeian</scenepersona>
         <scenepersona short="3. PLEB.">Third Plebeian</scenepersona>
         <scenepersona short="4. PLEB.">Fourth Plebeian</scenepersona>
         <scenepersona short="5. PLEB.">Fifth Plebeian</scenepersona>
-        <scenepersona short="PLEBEIANS.">Plebeians</scenepersona>
-        <scenepersona short="ANT.">Mark Antony</scenepersona>
-        <scenepersona short="CAES.">Caesar</scenepersona>
         <scenepersona short="OCT. ATT.">Octavius&#8217;s Attendant</scenepersona>
+        <scenepersona short="PLEBEIANS.">Plebeians</scenepersona>
       </scenepersonae>
       <stage sgn="1380.02" sn="0.01">
         <dir>Enter Brutus and Cassius with the Plebeians.</dir>
@@ -3522,7 +3529,7 @@
           <actor>3. PLEB.</actor>
           <actor>4. PLEB.</actor>
           <actor>5. PLEB.</actor>
-          <actor>Plebeians</actor>
+          <actor>PLEBEIANS.</actor>
         </action>
       </stage>
       <sp>
@@ -3553,7 +3560,7 @@
         <action type="exit">
           <actor>CAS.</actor>
           <actor>2. PLEB.</actor>
-          <actor>Plebeians</actor>
+          <actor>PLEBEIANS.</actor>
         </action>
       </stage>
       <stage sgn="1391.02" sn="10.02">
@@ -3582,7 +3589,7 @@
           <dir>Enter Mark Antony and others with Caesar&#8217;s body.</dir>
           <action type="enter">
             <actor>ANT.</actor>
-            <actor>CAES.</actor>
+            <recipient>CAES.</recipient>
           </action>
         </stage>
         <l gn="1397" n="16" form="prose">Here comes his body, mourn&#8217;d by Mark Antony, who, though he had no hand in his death, shall receive the benefit of his dying, a place in the commonwealth, as which of you shall not? With this I depart, that, as I slew my best lover for the good of Rome, I have the same dagger for myself, when it shall please my country to need my death.</l>
@@ -4125,7 +4132,11 @@
       <scenelocation>Rome. A street.</scenelocation>
       <scenepersonae>
         <scenepersona short="CIN. POET.">Cinna, a Poet</scenepersona>
-        <scenepersona short="ALL PLEBEIANS.">Plebeians</scenepersona>
+        <scenepersona short="1. PLEB.">First Plebeian</scenepersona>
+        <scenepersona short="2. PLEB.">Second Plebeian</scenepersona>
+        <scenepersona short="3. PLEB.">Third Plebeian</scenepersona>
+        <scenepersona short="4. PLEB.">Fourth Plebeian</scenepersona>
+        <scenepersona short="5. PLEB.">Fifth Plebeian</scenepersona>
       </scenepersonae>
       <stage sgn="1628.02" sn="0.01">
         <dir>Enter Cinna the poet, and after him the Plebeians.</dir>
@@ -4382,11 +4393,11 @@
       <scenelocation>A camp near Sardis. Before Brutus&#8217;s tent.</scenelocation>
       <scenepersonae>
         <scenepersona short="BRU.">Brutus</scenepersona>
+        <scenepersona short="CAS.">Cassius</scenepersona>
         <scenepersona short="LUCIL.">Lucilius</scenepersona>
         <scenepersona short="LUC.">Lucius</scenepersona>
         <scenepersona short="TIT.">Titinius</scenepersona>
         <scenepersona short="PIN.">Pindarus</scenepersona>
-        <scenepersona short="CAS.">Cassius</scenepersona>
         <scenepersona short="1. SOLD.">First Soldier</scenepersona>
         <scenepersona short="2. SOLD.">Second Soldier</scenepersona>
         <scenepersona short="3. SOLD.">Third Soldier</scenepersona>
@@ -4565,14 +4576,14 @@
       <scenepersonae>
         <scenepersona short="BRU.">Brutus</scenepersona>
         <scenepersona short="CAS.">Cassius</scenepersona>
-        <scenepersona short="POET.">Poet</scenepersona>
+        <scenepersona short="GHOST." alias="CAES.">Ghost of Caesar</scenepersona>
         <scenepersona short="LUCIL.">Lucilius</scenepersona>
         <scenepersona short="TIT.">Titinius</scenepersona>
         <scenepersona short="LUC.">Lucius</scenepersona>
         <scenepersona short="MES.">Messala</scenepersona>
+        <scenepersona short="POET.">Poet</scenepersona>
         <scenepersona short="VAR.">Varrus</scenepersona>
         <scenepersona short="CLAU.">Claudio</scenepersona>
-        <scenepersona short="GHOST." alias="CAES.">Ghost of Caesar</scenepersona>
       </scenepersonae>
       <stage sgn="1767.02" sn="0.01">
         <dir>The scene continues inside Brutus&#8217; tent while Lucilius and Titinius mount guard without.</dir>
@@ -5375,7 +5386,8 @@
         <stage sgn="2068.01" sn="266.01">
           <dir>Music, and a song.</dir>
           <action type="song">
-	</action>
+            <actor>LUC.</actor>
+          </action>
         </stage>
         <l gn="2069" n="267" form="verse">This is a sleepy tune. O murd&#8217;rous slumber!</l>
         <l gn="2070" n="268" form="verse">Layest thou thy leaden mace upon my boy,</l>
@@ -5529,14 +5541,14 @@
       <scenetitle>Scene 1</scenetitle>
       <scenelocation>The plains of Philippi.</scenelocation>
       <scenepersonae>
-        <scenepersona short="OCT.">Octavius</scenepersona>
         <scenepersona short="ANT.">Antony</scenepersona>
-        <scenepersona short="MESS.">Messenger</scenepersona>
         <scenepersona short="BRU.">Brutus</scenepersona>
         <scenepersona short="CAS.">Cassius</scenepersona>
+        <scenepersona short="OCT.">Octavius</scenepersona>
         <scenepersona short="LUCIL.">Lucilius</scenepersona>
         <scenepersona short="TIT.">Titinius</scenepersona>
         <scenepersona short="MES.">Messala</scenepersona>
+        <scenepersona short="MESS.">Messenger</scenepersona>
       </scenepersonae>
       <stage sgn="2114.02" sn="0.01">
         <dir>Enter Octavius, Antony, and their army.</dir>
@@ -5595,7 +5607,7 @@
       </sp>
       <stage sgn="2135.01" sn="20.01">
         <dir>March.</dir>
-        <action type="action">
+        <action type="sound">
 	</action>
       </stage>
       <stage sgn="2135.02" sn="20.02">
@@ -5726,6 +5738,7 @@
         <action type="exit">
           <actor>OCT.</actor>
           <actor>ANT.</actor>
+          <actor>MESS.</actor>
         </action>
       </stage>
       <sp>
@@ -5855,7 +5868,6 @@
       <stage sgn="2250.01" sn="126.01">
         <dir>Exeunt.</dir>
         <action type="exit">
-          <actor>MESS.</actor>
           <actor>BRU.</actor>
           <actor>CAS.</actor>
           <actor>LUCIL.</actor>
@@ -5905,14 +5917,14 @@
       <scenelocation>The plains of Philippi. Another part of the battlefield.</scenelocation>
       <scenepersonae>
         <scenepersona short="CAS.">Cassius</scenepersona>
+        <scenepersona short="BRU.">Brutus</scenepersona>
         <scenepersona short="TIT.">Titinius</scenepersona>
         <scenepersona short="PIN.">Pindarus</scenepersona>
         <scenepersona short="MES.">Messala</scenepersona>
-        <scenepersona short="BRU.">Brutus</scenepersona>
+        <scenepersona short="LUCIL.">Lucilius</scenepersona>
         <scenepersona short="CATO.">Cato</scenepersona>
         <scenepersona short="STRA.">Strato</scenepersona>
         <scenepersona short="VOL.">Volumnius</scenepersona>
-        <scenepersona short="LUCIL.">Lucilius</scenepersona>
       </scenepersonae>
       <stage sgn="2256.02" sn="0.01">
         <dir>Alarums. Enter Cassius and Titinius.</dir>
@@ -6244,13 +6256,13 @@
       <scenelocation>The plains of Philippi. Another part of the battlefield.</scenelocation>
       <scenepersonae>
         <scenepersona short="BRU.">Brutus</scenepersona>
+        <scenepersona short="ANT.">Antony</scenepersona>
         <scenepersona short="MES.">Messala</scenepersona>
-        <scenepersona short="CATO.">Cato</scenepersona>
         <scenepersona short="LUCIL.">Lucilius</scenepersona>
-        <scenepersona short="FLAV.">Flavius</scenepersona>
+        <scenepersona short="CATO.">Cato</scenepersona>
         <scenepersona short="1. ANT. SOLD.">First Soldier of Antony&#8217;s</scenepersona>
         <scenepersona short="2. ANT. SOLD.">Second Soldier of Antony&#8217;s</scenepersona>
-        <scenepersona short="ANT.">Antony</scenepersona>
+        <scenepersona short="FLAV.">Flavius</scenepersona>
       </scenepersonae>
       <stage sgn="2374.02" sn="0.01">
         <dir>Alarum. Enter Brutus, Messala, young Cato, Lucilius, and Flavius.</dir>
@@ -6270,6 +6282,8 @@
         <dir>Exit.</dir>
         <action type="exit">
           <actor>BRU.</actor>
+          <actor>MES.</actor>
+          <actor>FLAV.</actor>
         </action>
       </stage>
       <sp>
@@ -6286,6 +6300,12 @@
           <actor>1. ANT. SOLD.</actor>
           <actor>2. ANT. SOLD.</actor>
         </action>
+        <action type="fight">
+          <actor>1. ANT. SOLD.</actor>
+          <actor>2. ANT. SOLD.</actor>
+          <recipient>CATO.</recipient>
+          <recipient>LUCIL.</recipient>
+        </action>
       </stage>
       <sp>
         <speaker long="Lucilius">LUCIL.</speaker>
@@ -6293,6 +6313,11 @@
         <l gn="2382" n="8" form="verse">Brutus, my country&#8217;s friend; know me for Brutus!</l>
         <stage sgn="2382.01" sn="8.01">
           <dir>Young Cato is slain.</dir>
+          <action type="fight">
+            <actor>1. ANT. SOLD.</actor>
+            <actor>2. ANT. SOLD.</actor>
+            <recipient>CATO.</recipient>
+          </action>
           <action type="death">
             <actor>CATO.</actor>
           </action>
@@ -6356,9 +6381,7 @@
       <stage sgn="2407.01" sn="32.01">
         <dir>Exeunt.</dir>
         <action type="exit">
-          <actor>MES.</actor>
           <actor>LUCIL.</actor>
-          <actor>FLAV.</actor>
           <actor>1. ANT. SOLD.</actor>
           <actor>2. ANT. SOLD.</actor>
           <actor>ANT.</actor>
@@ -6370,14 +6393,14 @@
       <scenelocation>The plains of Philippi. Another part of the battlefield.</scenelocation>
       <scenepersonae>
         <scenepersona short="BRU.">Brutus</scenepersona>
-        <scenepersona short="DAR.">Dardanius</scenepersona>
-        <scenepersona short="CLI.">Clitus</scenepersona>
-        <scenepersona short="STRA.">Strato</scenepersona>
-        <scenepersona short="VOL.">Volumnius</scenepersona>
         <scenepersona short="ANT.">Antony</scenepersona>
         <scenepersona short="OCT.">Octavius</scenepersona>
         <scenepersona short="MES.">Messala</scenepersona>
         <scenepersona short="LUCIL.">Lucilius</scenepersona>
+        <scenepersona short="DAR.">Dardanius</scenepersona>
+        <scenepersona short="CLI.">Clitus</scenepersona>
+        <scenepersona short="STRA.">Strato</scenepersona>
+        <scenepersona short="VOL.">Volumnius</scenepersona>
       </scenepersonae>
       <stage sgn="2407.02" sn="0.01">
         <dir>Enter Brutus, Dardanius, Clitus, Strato, and Volumnius.</dir>
@@ -6523,6 +6546,8 @@
       <stage sgn="2453.01" sn="42.01">
         <dir>Alarum. Cry within, &#8220;Fly, fly, fly!&#8221;</dir>
         <action type="sound">
+	</action>
+        <action type="speak" offstage="true">
 	</action>
       </stage>
       <sp>
